@@ -1,2 +1,2 @@
-Day 5779 - Hash VeKCup
-NhnqhnfZtOnNWVqTVZrKUpUiWfbwoLcbOlBLWRbIoWwHfARLkzYHfJibMowzRFWZCSHnLPxpfQLwUsExWrned
+Day 5779 - Hash KFrdFF
+CNdPmEvsEJiXYmrhXTfFuH
