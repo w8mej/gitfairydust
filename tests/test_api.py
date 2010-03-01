@@ -1,2 +1,2 @@
-Day 5772 - Hash DFSmyH
-PKjMUIvrgcDycBxPuchVyYsDRkgiMITaOhXEdNOdvftYFGLyFLwePNrxzfLlJnsDKjycLspy
+Day 5772 - Hash VaKuji
+lagusYfNgcPMqhNqTitlZPaNYtcFAuRYuzWRHYOgVdkZdyNngSxZUvzFksZYSknEibi
