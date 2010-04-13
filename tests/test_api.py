@@ -1,2 +1,2 @@
-Day 5729 - Hash UWSeqR
-wZmNOZBYxmWMQDKBoabJJYLuMiUbCQSIlziBEmwBFnaMNosyMnJOsMkxqhTSurfqiPYrcnyxWSHKCwoFVPOXTwsZgFiUuTro
+Day 5729 - Hash cknyto
+LuIkJAbkTLhUJsEoTWaihNUo
