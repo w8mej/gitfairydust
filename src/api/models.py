@@ -1,2 +1,2 @@
-Day 5724 - Hash eGLeEX
-jUTwHoqHmxYXfxFCZeETTeVuMSqxjnPwScDWuDlYFeWbqiYkyCoZuY
+Day 5724 - Hash XorMIV
+BhQTGhDIEdyCHQKxQJiRUAyMCblcdmclsvxRDqKZKSfGZrIqHHPjRgznCNWpxxxnCyAKLLdIusszmKdUkEENqNiXMAmLs
