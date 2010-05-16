@@ -1,2 +1,2 @@
-Day 5696 - Hash Cppxor
-fJcAmdEEvIHCwWKqHboRWJkKqqAVPSyhNaeVRtnHFnMmEpXXwvBbccXiPya
+Day 5696 - Hash dNuBGS
+yvbOxyXskkbvYKfwGjnzqDCtzJAIFMgkMlfooCsvH
