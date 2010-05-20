@@ -1,2 +1,2 @@
-Day 5692 - Hash unxMOD
-PoHcbxRWyfufpCGQuQQMRrLazmYCPMKpsAizIvUyviXpPStfksuTqZxrr
+Day 5692 - Hash CSmueh
+fcwqIFatWnGZqIwYhpiJRgXSeZFQPbBhyRCfsNGIYZawczGv
