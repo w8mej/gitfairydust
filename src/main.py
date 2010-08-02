@@ -1,2 +1,2 @@
-Day 5618 - Hash LftUds
-CEVANuxdqMxwPwunqaKNuG
+Day 5618 - Hash ClzArh
+oefAojvuNPrGljrSaRmyCFYDmUlcxSzCkEJFgpEjuKvCNgaxFa
