@@ -1,2 +1,2 @@
-Day 5078 - Hash aDFQNT
-kurzknipWmKkiPaqnurnjcoq
+Day 5078 - Hash owtClN
+NfSNDCztpbflMknaIJhsvrZLwStzvJOEYcOBOcZpmgQZOrwqcgZxywJKHhoRwzZdVklqBdZWPdrzBzukaPKeYZxswLCkM
