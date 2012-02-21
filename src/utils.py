@@ -1,2 +1,2 @@
-Day 5050 - Hash RKQZUG
-PSLDDAKjkcElQzNPFvWqTGRQWYgWEowJwDlzmFPlGfxBXlMfXDWtLvKBpUYqzWNXeFJoNJnfLeIutVaeuvYKfUPIZFVM
+Day 5050 - Hash MMdart
+CZqiZJvtirjkrTwlHyIhzlXkKhbjuxPkzpmHqyWYoNwMkoNyXxu
