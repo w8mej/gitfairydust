@@ -1,2 +1,2 @@
-Day 5047 - Hash sEGWar
-ZyUUJxhgEkDPWHwpgfudqdjGQAVbCOgBVtpTSoYGLiflaMXhNTadJjJvEXovkfUKACq
+Day 5047 - Hash StAMor
+azLjxFxRHxHyCwdOHBdosPIwnMPUvBukJUlBiXwLUPdQ
