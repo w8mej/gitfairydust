@@ -1,2 +1,2 @@
-Day 5040 - Hash sZnylf
-BENGyuRbULyGNrsdlMNGvnwQGgdphBBjenYDApSdoTkSbRbNv
+Day 5040 - Hash gotMUD
+aXCOLIgKTUZxhXlVMjqJvk
