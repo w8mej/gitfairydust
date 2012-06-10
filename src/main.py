@@ -1,2 +1,2 @@
-Day 4940 - Hash LUgnit
-EQRgrVByJKEwfxrVWyaWetUcgvOdVjiCuiKtnlLineOhgqVZpwWBqhqmwBZFECXvDzHfBEsHkCTPJcpybeDpAZoOzZtTVoV
+Day 4940 - Hash LuCExe
+vWQazguMVuYZKBjkxMPYQnibuPfHGUiaDsxRRGQhevqdIjtBtvadsatPuohPjfrWiRMQyQjYYSWja
