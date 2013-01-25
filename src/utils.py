@@ -1,2 +1,2 @@
-Day 4711 - Hash kMlGVV
-CLuaKlBpVxxRhoNClHoxuamkGlLLm
+Day 4711 - Hash Kronec
+xuRcZCnFlnCDvSljKIfDaDpzSnBSsZRBOnlEKvWcYSlsRXUy
