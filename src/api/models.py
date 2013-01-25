@@ -1,2 +1,2 @@
-Day 4711 - Hash MilRON
-cPoZaAUoDwMFQjxDfexBKEMjhXLpvYEPgYMVxnnziYVMGCDPUOoqDJWVdGCtpiVycYvMfTzSOihIfG
+Day 4711 - Hash CliPUR
+OBiCkLlcMzdLbRDlwCbhqjEmaTghPhVdaHkv
