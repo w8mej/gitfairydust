@@ -1,2 +1,2 @@
-Day 4581 - Hash XGOLDZ
-EywbPuozyDMeGOLVClRvNEWRbleRPNfmvzNmjvsBBMLIebvBfTbMeiMazFrappfrtgzbQhwwIPEuRecWuMhlzMVfMhIBAMIJOW
+Day 4581 - Hash FfjHEV
+JQwIlMDcCAcVfZTaexqWkLWiqwoutDodaEQgjdPBAdnU
