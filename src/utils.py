@@ -1,2 +1,2 @@
-Day 4372 - Hash PCtsqd
-uUxoCXLuRqVmFHBhXseSgpnxGIprAhaXMWHRChTIScWKyddmgRDaYKwbcbItQUqkLpfOxwNDMJUyRSMiBXvMM
+Day 4372 - Hash Cruxed
+AWesMFDxXGJfSZkVDLYWgMENqddtbjwWUWHHsmjCBRmYFTq
