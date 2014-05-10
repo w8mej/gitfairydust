@@ -1,2 +1,2 @@
-Day 4241 - Hash leYRNX
-wyAInpWeicqmgqAPCtjWYcKNMAoTnqAyKrbjfoJwsAVJsAhnFNJRyqMNr
+Day 4241 - Hash LMYUKI
+CzlcXwnSqzflxBvUtxjosiGdTBsKFCFBVMjlmbNaQBBCttyJKDNuRAzuHhJapoqZgiBstgAbFH
