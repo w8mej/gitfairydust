@@ -1,2 +1,2 @@
-Day 4238 - Hash RKcNiA
-AbfxZiFbFazHNcDKuqkgImSsVvscZvasCQWrLVXzSRDOhqYcWHtpiNSOasROCivINsHRlbvuoFVESiOtamh
+Day 4238 - Hash zkmCTF
+pTMaONHNOTyRZHSDrpGaQB
