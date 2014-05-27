@@ -1,2 +1,2 @@
-Day 4224 - Hash BYErqK
-hEOSenySjpSxYtWVHJJddbLWIpaWqdeCFkXfftkYGNyeDqKyLcLhckI
+Day 4224 - Hash NKWerK
+NLBddJYudWAdhLQxprrwJmIpgoHUlLFVGsaCHnneqr
