@@ -1,2 +1,2 @@
-Day 4197 - Hash ZopCiv
-sqBYWMocpQwneVpjiuKSzpiGrJqYDWutWHkSrCiwkHBwwJiqNoSmbNSYwj
+Day 4197 - Hash rBwwwu
+cvcQzpGonjMHdecMmkBvvdUzeCmjVzxeAggZVgDqvEeTTyGDhCKWUHrpVvNeOCHnITBLSouy
