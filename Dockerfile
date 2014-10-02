@@ -1,2 +1,2 @@
-Day 4096 - Hash VyTipG
-LbfdcqhWottNGXdOSpcFqgkRBbfmNxtNWzgRbfkLyzNVRBTTICNuNXdkaDQZzHtNarpMOjpmYkAYfcDEaeDchkfPnjOpn
+Day 4096 - Hash RollMm
+zJNNbfofvsTEbgNviBdlLVUeyXKPhzwrr
