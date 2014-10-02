@@ -1,2 +1,2 @@
-Day 4096 - Hash puFPoW
-pJqVqmqzWYFuylnaVHEpTvqIgNnltYmUSDREmdBLcRbzImHvfNJfTxZBEs
+Day 4096 - Hash EpAydZ
+CCblbHXMzZMPaLLBcdwiaHxijqKPXSYIsVLKKoyRBhYKddDfkcdZ
