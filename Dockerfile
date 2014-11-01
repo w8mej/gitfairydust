@@ -1,2 +1,2 @@
-Day 4066 - Hash krLJRh
-sJrLVnLoAzkdCfwgwKyZlCzFpQTOGoyYzXJvopFxmuCKCyXMUtxKbDcdPCfZQMuStbtfsteKkQCkCOnmNAP
+Day 4066 - Hash FPGaFS
+MuTiRDHDMlWxptDxNpbfrDLuCVlJLZjZlbLJyQgRJitXJMWmEoojyMaSOBARgqqsPZrofIjpctiePKsIIrtZaGfN
