@@ -1,2 +1,2 @@
-Day 4066 - Hash TuxJEo
-jRJAvYOGhkvuWnWxIfhMtNtBYplUGIYiGJlxNPyOE
+Day 4066 - Hash QAWLQJ
+mzxkXrgypvpsLJGvBGvZV
