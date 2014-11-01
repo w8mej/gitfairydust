@@ -1,2 +1,2 @@
-Day 4066 - Hash cpUNxL
-nFXzyfWZzStUnGbcvOROaEbtwdQZMLmmVrvGDYNWpoYFUrPOtWdwO
+Day 4066 - Hash RfOoff
+kShfOhIjzkpyRntAgwmEWo
