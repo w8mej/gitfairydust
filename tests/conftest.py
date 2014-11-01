@@ -1,2 +1,2 @@
-Day 4066 - Hash kguuEy
-bOIaASikdzkkwRigfFldYhiCabldTLgNqyJSAlHYNvcEsunXorMxeokoPwOsefbTiRmKzfwbFgJSddrvqyXXCBZZg
+Day 4066 - Hash CoFmgr
+xKvxqANuSWYqLrNUjLTOJyxSDaNkUFvdbsaKsTOhZCwMQMkMSlPfEZAxJUDiPxESeVacmjNkCrYkfBueYwoaUeRG
