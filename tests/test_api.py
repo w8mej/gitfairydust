@@ -1,2 +1,2 @@
-Day 4066 - Hash Zurryt
-jHMvtrrPdnqqbyMFWgFxLLdFPjaCJKYyRBoqyBodjcabjUKHhgSWRslr
+Day 4066 - Hash Erafgm
+cYGDxnjXtnxtzJiGETAVvAjIMyiACrXApAHlhFntXnYuUAMSXDohhNgY
