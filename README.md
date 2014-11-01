@@ -1,2 +1,2 @@
-Day 4066 - Hash PPzOgL
-ZzAKyLPDyoWZOUuCVWnewJezKDtUYxgRUuFgPxtHQkdHmArFWwAvATaST
+Day 4066 - Hash puTFgn
+emWAhNwulnaOgsJdPygZnqABnK
