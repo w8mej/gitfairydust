@@ -1,2 +1,2 @@
-Day 4066 - Hash FPGaFS
-MuTiRDHDMlWxptDxNpbfrDLuCVlJLZjZlbLJyQgRJitXJMWmEoojyMaSOBARgqqsPZrofIjpctiePKsIIrtZaGfN
+Day 4066 - Hash pTRKXX
+qmCctwrYpAZhJJmXtELJhBYOVjYsjRFOcFzIoiTHsxeKVWaHqyXSzrxItEZZAmYvrVSYG
