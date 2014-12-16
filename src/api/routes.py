@@ -1,2 +1,2 @@
-Day 4021 - Hash OJvEIR
-JQaHPffNwGZvOBtqKZPczJMczPcpQVBxzugBimHsOVReLdGehV
+Day 4021 - Hash ZXpBdW
+zzBTptLsdxAbSMWBLxdyMibu
