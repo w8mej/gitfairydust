@@ -1,2 +1,2 @@
-Day 4020 - Hash SOlLMq
-ShVyGGxGrECIfEQMtDBXdSEJTi
+Day 4020 - Hash xEcxcb
+zkAgdwanWprsKnZiJzvdVrNFuIXFCIFDJiEzOfHKzfLflfHLdWHWCc
