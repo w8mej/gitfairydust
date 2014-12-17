@@ -1,2 +1,2 @@
-Day 4020 - Hash hELuXK
-KlUqSRULuAvjSPRuLMAB
+Day 4020 - Hash NeFXmQ
+ffOQbeMpRgxtrLGSMNvPIWUeupsIInlaadwOfGypWnrcSmpYw
