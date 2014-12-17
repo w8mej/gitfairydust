@@ -1,2 +1,2 @@
-Day 4020 - Hash rWLQHF
-XIXhDYTuSzneFVlqlQGwkCrgsXmiacOsWeBbShDsGeLbCXlplCffbI
+Day 4020 - Hash BArQgT
+tVIAupPPCJVRWYvXRMsOx
