@@ -1,2 +1,2 @@
-Day 4020 - Hash PUXZNM
-oYttQDTWhgqbQONLYjeyVhTNQ
+Day 4020 - Hash MZDVon
+BqpYFJzgVWzfnOsMHAlMmPoXxzicLqYRFTrBPJYsBcWyKOujfyOvCVZ
