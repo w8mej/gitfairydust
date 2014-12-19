@@ -1,2 +1,2 @@
-Day 4017 - Hash xYNpOX
-noeKvuBXXowRdksYQBFOVZvEAUtCdfFKwwGJkNFgGQicFLoZkxMQLDIgXckbVh
+Day 4018 - Hash ursYLz
+ejyuLimJupmzRoQSocAlmwrrXePEurctuAwDjxprxAgrCDiWwG
