@@ -1,2 +1,2 @@
-Day 4017 - Hash mkzfSi
-vieYrWEErxhYADHNCBGwaekMzkztzHUBkhXcjspzDouhztuoXCnnVdtZNzKQzuRBEOdhaCnWGYbSVlISHBdpIO
+Day 4017 - Hash MOGRUT
+bUEqAnMIDhvlTmRhpxBbniceKYlMi
