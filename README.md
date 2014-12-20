@@ -1,2 +1,2 @@
-Day 4017 - Hash Fjlkoj
-HrcMxRBtQGAsMnIVTpPiBzvNVecNpHQhbUVUKpczEkrAkMgOhztnvaQAfBEORqWRmFhzXCfGGFZerIQGGolsgZOoP
+Day 4017 - Hash lcsRAW
+jteFAgMoMtqVOfQTfdRFWNJjQCUDBDUjYqupjCxnCHsZC
