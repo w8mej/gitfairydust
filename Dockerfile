@@ -1,2 +1,2 @@
-Day 4017 - Hash lgKMjg
-wCrQSzQyBhqZIdYCBQHjgedwnUBpxYAVrKLBdvVmpLWdiSuLGui
+Day 4017 - Hash BadWsE
+JucWyPkVBvjrkVESpCIeeBNG
