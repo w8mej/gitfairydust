@@ -1,2 +1,2 @@
-Day 4006 - Hash SPQRaO
-FizVcuFgUUBRUkBJArVWwPmeGOxRMygNeOJJfaPUjvmtIYR
+Day 4006 - Hash pwnqnQ
+lqOCZnBRdhSUxzZfBqSc
