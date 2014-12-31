@@ -1,2 +1,2 @@
-Day 4006 - Hash mChJeY
-KAZdHXjAWynEmCwrgbdfGrFyARJzYyyFbdgCrbbtcZXUxwxnrSHmENyjNyfaVSkBgQaZcPThVHUjnfFsbPuaacarbgieeLdlrCeB
+Day 4006 - Hash CFEaUz
+umMAgtRSIIVzPhqGeLAZEdGo
