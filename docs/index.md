@@ -1,2 +1,2 @@
-Day 4004 - Hash GMsbAv
-WDDdMuPeVqwrBlaHWihlFxbvFqlPfYYfwwGg
+Day 4004 - Hash Bitsfy
+SWhSknMXdaidrOxbVjUnszQUiLnCSzNvobpMBGNyDuVFE
