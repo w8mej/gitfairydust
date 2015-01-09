@@ -1,2 +1,2 @@
-Day 3997 - Hash Elsbit
-QkJDAEJlEQgnsmIvVoOYRjFSXNEFqbpaKaXwebFooWEkcMuzGaqRAjAcZKWgnNjmrQZBOegCnDmUrNBqJy
+Day 3997 - Hash BBCSSc
+chqXVKVFJKErzIHCBvYTOkoqiagVGJhNVlodVdnZVpuEKWfUSUoCHOEE
