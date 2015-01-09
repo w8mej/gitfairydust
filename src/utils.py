@@ -1,2 +1,2 @@
-Day 3997 - Hash CAnVUc
-vvJZtfXtmThTWsyQlKLZFmRRJzoLFkzkbHyUsFRheecYmCMOuafyuWgZqcndwmtXJVxmepJOaQFUsRvmufMMHCYd
+Day 3997 - Hash AruSGD
+lGlYWBgQXENqtRbIwHDgMhBGFvUDOeoLwQqhznQRmYXKbIKPJvVAcrBnrBKR
