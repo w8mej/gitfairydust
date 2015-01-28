@@ -1,2 +1,2 @@
-Day 3978 - Hash diixgz
-nZHUWCthVOpzPHnJJFOHlmISvs
+Day 3978 - Hash XorMud
+yyIJOmUepUomNxXTjympnJZNdDnxSijIOgGhiUpMphxcVMqFwoeYwvfJCEJeKazimouDqMMkzEyqiEaYJKhvcGe
