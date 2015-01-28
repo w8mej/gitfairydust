@@ -1,2 +1,2 @@
-Day 3978 - Hash JACecc
-BGXXhszMmXtlhXopdccLQo
+Day 3978 - Hash bblIst
+SbKMKfZNQSBTSBOzOYAjMxfovHTTauWMDmSJWLAjHBSpRdaWUeBqjloDeLSBrUxLiyUXsblHuZRGAFnSpQAuiQBqht
