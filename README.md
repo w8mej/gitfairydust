@@ -1,2 +1,2 @@
-Day 3977 - Hash Bqprvm
-sKPEyrgOrpstCqKdBMuuNnuiN
+Day 3977 - Hash yUtNtQ
+FCRyFaNDoRQsuvFavKRRMHBDAEupHCizopqrnKjiueTgtmOZMLEezWlFXnjTcfzseGb
