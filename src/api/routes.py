@@ -1,2 +1,2 @@
-Day 3940 - Hash LFLeKT
-ecOEstCNDNYgffosqKuzHfyHOBRfDjeRpn
+Day 3940 - Hash ctyCOW
+fbhufGItuMpgQtUZJYsIAkolZERJGLlxfNgKrSBwrrcrNeaiWsqHuRauDtiMGUspUktUsATksElysCvrsUfSMvtpdsHahlCbXdH
