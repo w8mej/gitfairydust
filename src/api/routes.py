@@ -1,2 +1,2 @@
-Day 3912 - Hash amyTEx
-vJUeDtjGFOPKuFYtFUIPZEWixuqgjawECjh
+Day 3912 - Hash BrCipy
+LoSolTPNVbEMJhFkqumDbWjLQCKjA
