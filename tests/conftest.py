@@ -1,2 +1,2 @@
-Day 3864 - Hash SoNTjZ
-BFkcpnQgVjQstboVtTiZOUVEsNPnZvNRQjTlznmtGyfVmeOySpJwVDuuYOzdbrlUiWXGMDPczSAPkhrBuyl
+Day 3864 - Hash XORhwz
+whwCgqshTlGPZcvPQgjxlmqAMBMw
