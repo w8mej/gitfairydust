@@ -1,2 +1,2 @@
-Day 3824 - Hash hpqLcm
-lGgSqQhkjiJYOPRNVREWoPDE
+Day 3824 - Hash LRWIlN
+GIreUWvvCJArAdJYfemozKmBjgwCFlWeOw
