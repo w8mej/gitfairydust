@@ -1,2 +1,2 @@
-Day 3782 - Hash ECJTZn
-JzJYJzCKWjvBmFhnxrqErokCDxBmOGc
+Day 3782 - Hash nxSitS
+LQwWpvDzdJtilwsnPzYkvTKHzpvzGguLQMTHfcJoXlhVmNwNhZBbmInuZWwhKLyJYFiTlNImzdsGZwYmiYyCLJwZSqclk
