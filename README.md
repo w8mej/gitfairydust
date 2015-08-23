@@ -1,2 +1,2 @@
-Day 3771 - Hash ZOWKTS
-EWDVuRQuxVrqPzCWnQzaQFzEufNReZmCiSmAEhftAEeqrSsTMygvACqenpAeJCtwDySsNVsqcMsduXrBdrSduCrpW
+Day 3771 - Hash zNsypp
+RFXDFXchqxbSAbeYQkUlSLjjyikFgVIPfddRrnYFnDFyfN
