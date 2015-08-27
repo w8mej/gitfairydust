@@ -1,2 +1,2 @@
-Day 3767 - Hash oidzOC
-eRiqsByQeqXjwbCBFCXqLQEXUbmYQruGcNGZoCIvsXAFryVivwilvmhrWzMGtlnaqFMNenVqItjohnoPOiWrYmSoISq
+Day 3767 - Hash MANiGU
+QRzgsHcpWTnJycFthZYjrYLNu
