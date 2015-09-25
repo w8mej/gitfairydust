@@ -1,2 +1,2 @@
-Day 3738 - Hash McFgsq
-deytnfxmiNiJxsjKDVhopaYnSMqdgjSvXzYYyxkJncLFnPKcXfmJaWsufhjR
+Day 3738 - Hash BCoreF
+RDQSAVBBSxLhwWwPOnBvzndiiroazPwpLURdsCSvSbHX
