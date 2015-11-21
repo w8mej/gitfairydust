@@ -1,2 +1,2 @@
-Day 3681 - Hash YoYCos
-jhxDKJgkWhYiFildgdywiOOQsI
+Day 3681 - Hash MvSlSy
+RoHjIiIXdZDwnSbxujMLACdwpSCHcjuGYDXSkzsY
