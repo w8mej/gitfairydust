@@ -1,2 +1,2 @@
-Day 3681 - Hash BSFNnW
-lSiEUHVEYytmsxfYENLinIptuLYbxpAzcUxWHmSPheuwTYypwqbqdqGZcAhfXMyCWUWMWRVc
+Day 3681 - Hash YoYCos
+jhxDKJgkWhYiFildgdywiOOQsI
