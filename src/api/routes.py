@@ -1,2 +1,2 @@
-Day 3612 - Hash RxrFut
-KPluQrXzWXsYnlCbGfOCiwjAgQfqQrNXEUHlfQyKFsYiiElYlcnYTWChepcCBphoYtUqbiDSebiWWWlripaVdIaZjmQrFTelIqRz
+Day 3612 - Hash BwDPRu
+fbHXYExXXvPweRHgcXsLiMyvvHsFTTlfyvomLOgrYOQgQJVZujGuNpcmjEkNOezs
