@@ -1,2 +1,2 @@
-Day 3610 - Hash QurXcb
-JiunkuYqmdosWsdHfkdyqleMKhZRdWPuypVabCTClFcjeOwYHaRLyFKxLaFAyCyj
+Day 3610 - Hash ZerMUD
+ANoXmJiReCFrIxmGgYSKFkzvkdcUUaHtsZvgmKppktujarWfytHLigvEMylsZSTlaBCOYnZfzgrzZwyLn
