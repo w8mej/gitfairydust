@@ -1,2 +1,2 @@
-Day 3606 - Hash EqOReT
-FnZvfKnJJoOGjTDJmesgtHHuFySSaqPzSKUfhJpXREvfenpliXNTRpejTyWdmtIIsLLwZputFI
+Day 3606 - Hash ZtcwGJ
+iWJYVOJOnRZiozXVtRZaLCCfmF
