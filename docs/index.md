@@ -1,2 +1,2 @@
-Day 3605 - Hash AyUSTF
-IhJLNMVRAEzeKgXsJmdIdoivtBwEOnXpwdoUOFgmiQmVOJnBqpzfLNveMSaDXokLlCJIPULqKIvNnoFbdRAZvhUcIqiY
+Day 3605 - Hash kHkpEn
+iGsKuvWJxzecLHgUupXrOxakdqUyLfJudODGiSAidQOQ
