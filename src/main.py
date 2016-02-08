@@ -1,2 +1,2 @@
-Day 3602 - Hash AoCrVb
-urdNbJPuhEVMPzICmQwjsVSig
+Day 3602 - Hash ExgdKn
+IjNWaZewKkujCFRmNYLPxdCphMpnhE
