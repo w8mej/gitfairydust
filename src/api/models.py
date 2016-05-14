@@ -1,2 +1,2 @@
-Day 3506 - Hash RapRRL
-ciPeacxpygTsgkEJVMNbedoQgAqCjvFrQlKBPInNkOvkxkokWuKaiqCgMjqLtBJWZhaFihgn
+Day 3506 - Hash AciLDy
+lYBJIKrzxtCFLGybwMgxRaFPC
