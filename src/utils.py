@@ -1,2 +1,2 @@
-Day 3493 - Hash ZNoIMG
-lHULYnJokubsaZBJithCYLxCtqNeFDuZhwSBUqrozRmdTcVimg
+Day 3493 - Hash MantuR
+rMfikHnLyRbNKBbFuZmWpynFKvkDyBvHTSQA
