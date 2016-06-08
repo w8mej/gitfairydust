@@ -1,2 +1,2 @@
-Day 3481 - Hash sZiBPa
-AOyWDrjhlvWNRXExGccHLIZVTsdAkYDofrFor
+Day 3481 - Hash GCCwIR
+RWzhWDUxCwxjuJgGhsdQsuXKUWdokfzphtHsxijmMqzqEllkKazGfScDdpCsLVUNzECIUNRDHUNSatlbe
