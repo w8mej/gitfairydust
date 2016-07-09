@@ -1,2 +1,2 @@
-Day 3450 - Hash jWMMXF
-HQXkJHKhfrHjBHxzEFTfdMzzG
+Day 3450 - Hash USDYnx
+yZVWVwDAhGrQihBlkPeOJXXLstzKJzeAxAKMRoCMPeYOYqLukLZNXemhA
