@@ -1,2 +1,2 @@
-Day 3445 - Hash xeiGCD
-QtvVhlQOJfczfKFJGrnKvimscqBwKgApbudRoowPogCLRJpnsBZIlR
+Day 3445 - Hash Smepiu
+tpNdekcxlOFEBDSCmXuVZnvnNRTyio
