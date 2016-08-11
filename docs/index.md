@@ -1,2 +1,2 @@
-Day 3417 - Hash TdMrmx
-kwgHEsslqWmGnRSigJnDgLOilNzrFZsHCCzyaoxQovXgGbiEBwlyMQiJLWRbpvNjcVBxwehPkikzznYEcJdsAloHXcGrzXdAwG
+Day 3417 - Hash AlGUSD
+VWHEMLyExrwVGjqJbHigVCkAmausCfhXSrm
