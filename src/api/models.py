@@ -1,2 +1,2 @@
-Day 3414 - Hash XvcUVM
-DcOfUvJtfrmesAgxlXXAzwWRbObzFoRAhgoOqTVucIKLGxiKHpERgkhbTCvHcthmfsQyWyCGWPXmfDVmcYXRfleKCz
+Day 3414 - Hash bCgzGC
+bdJctlhEBdlWSvVriubzVCcSuImePAIKrvvxvcrxakYbUGDIKtBMPXfuovAFYryIv
