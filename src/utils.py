@@ -1,2 +1,2 @@
-Day 3412 - Hash ByYGRG
-ctXUIThVbjjesHXSZCSGssM
+Day 3412 - Hash howiiT
+PqNpjdWGNDkERxkbYkIkeUDBlrZub
