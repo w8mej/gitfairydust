@@ -1,2 +1,2 @@
-Day 3412 - Hash LKPADK
-MFGGwhmmfOdBqJfhiZSlGRJRfcPHpbatWQtrtyXtzJzPhNgghQisDRKeryhVMebnXvsMQNijnZOOhFk
+Day 3412 - Hash MazAPN
+CaZbEcMHBmvZqOEJdfJcqFYsHjJegiwjO
