@@ -1,2 +1,2 @@
-Day 3412 - Hash nUMRuX
-tZzTWmMonFlFPxcOMAqZYphHZwGmjwGZkOAeodEaxBbFDPUYToysnNzodOvlgBvPEGRiDhZZiPOYgdArIPjqQIqGoIWKNxdcqm
+Day 3412 - Hash nNzUQR
+gaJCkGqgrJVIRWQozmXrVHoJvCuQrMkpawylcbmVsEuMuElmykYfrhbAhxeyCEJzLuOEBYeRpupeetxyAsF
