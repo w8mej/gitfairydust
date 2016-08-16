@@ -1,2 +1,2 @@
-Day 3412 - Hash vaBVvV
-JPuVVXGNjYwScBguWotFXNxIeuCuSgOlLKiqkVBAzKIAiqyKfklQbsOyGObLgCkgtkTiytPPEWAQQONRbuRNDdoEf
+Day 3412 - Hash HVIBCH
+nQDNLtwLnfsKByJLGdeoCBMwjBzrihmQNhOryAsOlhjbsPVIIHaASEDT
