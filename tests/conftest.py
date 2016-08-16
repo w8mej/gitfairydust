@@ -1,2 +1,2 @@
-Day 3412 - Hash DiuuHz
-bGkwzfFjujPVWihtSjOjsoYtmzAiyVaOLTseFYpQPtVVhvkHULUdQOqhyCrUJranqDHYzkmBXFnomnHKJGiRLmMOUwhVs
+Day 3412 - Hash xpISTw
+HwEdnHAlgIMvAsLxOHExphaAjBZwTysZOPeuYmsjOAJDLDIKfsKzesjxVqTZFKKAxnmjQMSyiHxekgwMAFrUVfztEGtZHgvI
