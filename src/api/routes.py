@@ -1,2 +1,2 @@
-Day 3412 - Hash oBUmIC
-ydYWwVMbwNODLrlmNXVVNuACRhXoSIgeIIjpPVcuFfXntDqYnqdrAQbIjSERAXpDGfszCIQPQcvuNdXlxRDoKGy
+Day 3412 - Hash HWxwRh
+qbkRIBOsLtVJwbgFLgIJhSJXTijNTyPWUmQIJTiCzxZZ
