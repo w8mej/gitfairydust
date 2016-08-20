@@ -1,2 +1,2 @@
-Day 3408 - Hash IEYUGm
-QFOdTuGtvFnYwzbITXqDeqYkEMAqKMSjPUTkoIzrPpGoiUxZsJHCKBWgABMZSj
+Day 3408 - Hash bRUimS
+aCcmoyUOqUPPhRMjYejnpcysk
