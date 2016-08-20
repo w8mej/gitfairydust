@@ -1,2 +1,2 @@
-Day 3408 - Hash mWZCCl
-bAqRlQqlqPutWTpELuavJmqxnJm
+Day 3408 - Hash GOOVWK
+kKsIZsIwFhSDAtGSoxmTTSCwnWUyfWnSpZCgAzHceqaVoLjPIHeHSUXJWaXxHjgEdBcD
