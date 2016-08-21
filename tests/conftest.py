@@ -1,2 +1,2 @@
-Day 3407 - Hash LSQOJf
-xjSOtTbBQUAHmeBWiDnBlSAXHjxlRDfnJtelpACDMNDhJrdmgElQPXGtMrmLexTgIWlChowwTdMJ
+Day 3407 - Hash BWTnCC
+ZePLruwvNJkUcwmhFLSdnLRcnfgLqxXDoHNarqjsrncKnPujFxtJRtUAPEWrKf
