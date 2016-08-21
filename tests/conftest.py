@@ -1,2 +1,2 @@
-Day 3407 - Hash BWTnCC
-ZePLruwvNJkUcwmhFLSdnLRcnfgLqxXDoHNarqjsrncKnPujFxtJRtUAPEWrKf
+Day 3407 - Hash CoCNfa
+uLUPsktszsmVczvRguLqlgEiLMwdpONcVEQDwHITSZwPxryABCgehCBiQmvwVUjdw
