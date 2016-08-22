@@ -1,2 +1,2 @@
-Day 3406 - Hash ZeHDWq
-kMPLTtbTlwwyGrgGzqTpjaDDpOEvpvDNuQfKMZDOiJAxJH
+Day 3406 - Hash LCKghO
+EPZrDUcOPOULfguBpYLqXLcmDJzMeqnnqfzuPujmeYkcaJZIJwRwOPF
