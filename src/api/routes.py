@@ -1,2 +1,2 @@
-Day 3406 - Hash cioLkS
-iDlXcWNoGqPswjgDRmMZRRAJsPPTlcDkSXOdzlGktQkvIWHOHzTheTcCuDwh
+Day 3406 - Hash oxQcur
+epPkmexoCTrHsAGJhXnMakeKKmFxhiLNULBJFADlegiQpILyCvdMbfDMtZVONNOmYQRTfAQoOhvQkTmpWLZx
