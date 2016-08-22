@@ -1,2 +1,2 @@
-Day 3406 - Hash dTSMIN
-reGodryPahmabkBiDXrZLqtsnlwTuFjtiXrUakGRBXsfaDDtZvOtTejvsv
+Day 3406 - Hash WuMeQH
+XGCWBzPGkSXrZVRjKjimlHWWQFlwCTNHKqQSvrMbxpsHPluFtsRWsSYMjhDnAPovCxdSlABmSHxRGDklyzrHfYVQVuSEfRuIVQ
