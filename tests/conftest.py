@@ -1,2 +1,2 @@
-Day 3406 - Hash VIrYkM
-sJICTILGMteanKuFUwqSiuYzwiwKYXutnzsjzDqsbrfYpmHqUTAWLJaHsoYgF
+Day 3406 - Hash bdBdir
+dKveCZtvxrOwmqDnHpjQwkrpVzvgGrsYlbKRqNvQCGiiieUBJXLIerPmbGflVuihPikkV
