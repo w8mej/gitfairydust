@@ -1,2 +1,2 @@
-Day 3406 - Hash BjUkPB
-hrFtqNNDlnyfyDunypyFNJZrswKZfZqwcGxqwNwJJMOiMEqwYCMSremLpIa
+Day 3406 - Hash rECAXi
+SWZrgkJwGByiNDkgPRgwocakNijPMAJZdZWqfRkOreiWmMIfVCPNvjKZAJLKKIwaMurvuTUqlIJcjhLY
