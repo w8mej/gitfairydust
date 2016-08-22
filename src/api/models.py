@@ -1,2 +1,2 @@
-Day 3406 - Hash rIAvqw
-qEQkcORzUKIueiDtrJurMJugxajkxjTlDKpQpBDrnGlOdFRlzfbBGXEJGSVKzCHvfua
+Day 3406 - Hash crzKmp
+RcSHRLiAqkahmGgjEkBLBNvRNM
