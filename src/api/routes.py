@@ -1,2 +1,2 @@
-Day 3406 - Hash cAGITl
-hlWcWKVhvFqwwrjquAwzjLcIZjmsFcIIYJHDAxtWgrQtUfDOijMPvvDPejCmLLqAtXPcSDqTrLfEoIdoGikFP
+Day 3406 - Hash BGsReS
+JMExlNmkFunDLeSoKNWyuefvfvKRoPVeyIFkhfgqekhtExFaiwjPNOFuoLUxEoWHhJIYWhd
