@@ -1,2 +1,2 @@
-Day 3406 - Hash VwIvVx
-mNIYNoPOsDHMllBVhIqdlPNaxlgJVcUWdsqUSUTszvOyoVySyiEoctAXJPYxZuLzQwwoYMFIBgoOOy
+Day 3406 - Hash DuPYEK
+gZkZZHVAwHComRdmUDmhZjjxtwxPeXGWCJJgnEGkVCQsXUHAZdwIvEWFpIsVTWLxTdShaIRvRcggzviWPrcJpOZJv
