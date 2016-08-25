@@ -1,2 +1,2 @@
-Day 3403 - Hash CVpyQB
-nBFyzipaJBvvXfUbnYgTfyIwtRQreegacWWKfzvynjAKvbBniIGLStISdzAaRqByDwdRsjg
+Day 3403 - Hash sptADt
+ZptQhqGAPqtOgSwbOycxLQkYFGStyFHKNQAtNrdVdYd
