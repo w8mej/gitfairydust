@@ -1,2 +1,2 @@
-Day 3402 - Hash vXPqwB
-tfcVjCNEfFbzqzCgDCYNAjzaJLqrJMNNQBAnKimMfZiIUOFHlHhkQRHSoirteATWLtHGWQDmGmzfzmjPFSkGywWcqcUcCqgzy
+Day 3402 - Hash HharFP
+bTBJyzinsKCkHZDNpVCvevZeTEQwwGarQvENRZxcrzXCFxWnZzCZfYEGNFaHQZbrWRpGHBPMMoCFtZHEwD
