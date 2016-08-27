@@ -1,2 +1,2 @@
-Day 3401 - Hash gMKiAC
-HzUGBSoHCJSDUtQMTQbGWpFvTQZlCYqEKZFnbZqtMdSYUcSUBcdkzSUdfSxLKtwzUUyHMiLLqYBhIjzywOEOqzVcshwZ
+Day 3401 - Hash EGoafl
+MSKDsLznuhELsZwDTqkSqeWIyiIGNYEwyrKtMFbcQU
