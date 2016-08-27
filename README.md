@@ -1,2 +1,2 @@
-Day 3401 - Hash vpyZMX
-zoWcwRNerCnOqHeldRusurVPXGOvBTJdmDeuqwudzRCTWGgnl
+Day 3401 - Hash ScGONK
+juyRfdbjVuJzpsLviwqNFIfrRrUnLKSRIkdJXcdbvSHHrknOFeGYhNVnLbvnysBRagBnmuMvOmbWVsJFQuJXZGVKlGBLLkYPp
