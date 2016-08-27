@@ -1,2 +1,2 @@
-Day 3401 - Hash DdAhKS
-gRlweUNNYVwSRhZeNqgKgmKihdThpvNBEjvDymInEjEjvOnXtImuEolaOFRnkpsaxMwm
+Day 3401 - Hash ctrlGp
+SngaExAFYjxJLbRkAZBIODTzdsxEkRgLmJgaZafMSjuewMeRCnJNDqcmkzTpVCxUljmpgFfYJsldlhOqoRi
