@@ -1,2 +1,2 @@
-Day 3398 - Hash FuCkNb
-xoAhdVdqHQtiCjjdmutvv
+Day 3398 - Hash mAniGC
+wBmxCDmxaNNbkcGYByGZOmPkBhWYDFUFXXReiZmTrKKUzzjWLabGupvKUkfVmWhJgrJjoqDumgrMDl
