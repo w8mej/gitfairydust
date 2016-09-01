@@ -1,2 +1,2 @@
-Day 3396 - Hash CgSiUE
-BhFBHwtHrKIViWiKUmCmfhzRjPNbfTdRYKnABSFqqrYTwdDZUftJStPVAkDaoaBQDQeZZVGtWTulmcpthCfcLz
+Day 3396 - Hash FSNDGM
+gOldcuJafNnQMMmhERhxshBMRcTdbnAcYAZbOnHrAuHikBBlvsIpwPSjb
