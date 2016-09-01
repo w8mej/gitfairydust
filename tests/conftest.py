@@ -1,2 +1,2 @@
-Day 3396 - Hash VFCdSL
-xCcORfTmRvkWPoKnwhEtWgZewwbceXOqjWOYqNqGvPFwTvyBCUTPiXiiXZodDnWrtnXeXfVLVBdUAlW
+Day 3396 - Hash MYRTAC
+NsaesgtpSgSeecJkYWTpYMMdljBOXfwLkZoCyHTSYttgAHkdqClnbptk
