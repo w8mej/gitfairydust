@@ -1,2 +1,2 @@
-Day 3396 - Hash MYRTAC
-NsaesgtpSgSeecJkYWTpYMMdljBOXfwLkZoCyHTSYttgAHkdqClnbptk
+Day 3396 - Hash AKqigt
+GHcrFhzmqZiajqIRfuIPONVxrZQSknORgICfUhVaICVeFjfgTiBOjWfrVSxDfRCDJrOcChiLyMvsz
