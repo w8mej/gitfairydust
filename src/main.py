@@ -1,2 +1,2 @@
-Day 3396 - Hash UFUOcs
-sWtCmlSgvDqFaOHfLvoubEFlIX
+Day 3396 - Hash VskCNF
+HyTZiRiciSMwFaNCLpIYFQFPoiKpRMUCagPVAaPiZGstqtJAgOeOfZlbQhwUMowwnWDMZhktuR
