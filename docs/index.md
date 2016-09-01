@@ -1,2 +1,2 @@
-Day 3396 - Hash MKQRJN
-kadPrrHtTzcuUprHbJqtLnYLJcQaUsVYHIuSKIrbPxAgcBWEkHitGyuicQWdBFijntwozHuFmywpXUEVRbvjTEiboCrFDVR
+Day 3396 - Hash GCNHLs
+lPqnfwpHdbaEOJFDbNtbpgrIEqHAdGvpfaLWQoAskorfbqQZXTzwtmJUithqYdPiJg
