@@ -1,2 +1,2 @@
-Day 3392 - Hash NECqEQ
-YgXQVimVxyIEAEsQAylpXWRDfaMzATjRnYtaBuVaSZRqIwmqOjHDHIIYXBaagNadrNqYJvyuddPNzqDbAuotEbHOVHqL
+Day 3392 - Hash CRIUGN
+CLUuMxqixSbYmRFqgvpPdQbnKwUQXWgldUHFWbBscjKwTOhKrdzLNdRJLLafubMFCy
