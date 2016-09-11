@@ -1,2 +1,2 @@
-Day 3386 - Hash byZPij
-IloLENmMLXNFlixhRTwjbdXFknwkEzMqEekPPqMnhgRntCrvNwoPmnVvoZNWzPOBxLykFqYOVSuBPSydDmQSnHjbfFfCVpo
+Day 3386 - Hash BrrOSM
+LWCHUxBktBMKTlAygclcPHy
