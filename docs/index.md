@@ -1,2 +1,2 @@
-Day 3385 - Hash IcogDb
-fTZatUCdKNrijceppqZQ
+Day 3385 - Hash fYWYIE
+IgAyxrwbVziehqwXgbUKFIKGwSqHXnEwXdorlCCLI
