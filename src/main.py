@@ -1,2 +1,2 @@
-Day 3384 - Hash KuGtut
-KkCLyaRPDNPZqzBuAkkZCf
+Day 3384 - Hash OUiGDs
+wayzUrWANTOOrNowWFUGNmZbBzGOBnETVqVeAincwTjwrZy
