@@ -1,2 +1,2 @@
-Day 3378 - Hash BIGFar
-tEaHmAyftUlSgzWRjIcvnsrttAtqiiGCapwG
+Day 3378 - Hash KaUqne
+pEqNBqUvSYZhSKmzIyEJfDXRUFCnmDfWareQnC
