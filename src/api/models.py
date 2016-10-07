@@ -1,2 +1,2 @@
-Day 3360 - Hash NEwtus
-gmWOzLbBthKqvgqVyFDYspjfCwRDhceKemWOwUSq
+Day 3360 - Hash nhyIzX
+ipPPUcgASrGyDUlLUXmYBmCyvqYykwvjSLJWBszMUzvMlPDfDbndHnaOa
