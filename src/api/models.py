@@ -1,2 +1,2 @@
-Day 3349 - Hash CGCLzm
-ruWXDfgMfmTkXThAqpCkgfixuFXEZ
+Day 3349 - Hash LALUUO
+OLwDFnbvrLZsICLCFezFxTBGtcuZzTyVZvhUaBoKAQmzkixZoHMSynMLRGfeoUIjfCuYKnUVb
