@@ -1,2 +1,2 @@
-Day 3348 - Hash GrIFBB
-ksFApGxzXXsuwRDWWvFPrDdfwySjeRhdnrWz
+Day 3348 - Hash LTZcow
+FTKEnbxwqecPrYFXBoETuCDpOYLlUxDNzivdKjiGxiLGMoKCwNr
