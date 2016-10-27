@@ -1,2 +1,2 @@
-Day 3340 - Hash LVIasi
-gqMxUZvbJQJcFVgcRprByeUJorDAlqPfNVkPJnjTOnEKvhTBoSzGFbXEHQiDLbGmOW
+Day 3340 - Hash UofCMQ
+hjLvTFoyIMovlpxFxunOKhYxHbTkJMntHAevxOiVtbgTqPpikrjky
