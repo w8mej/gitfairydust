@@ -1,2 +1,2 @@
-Day 3334 - Hash jcUhtd
-afxTCZOFeMrfdKVkxiDZfEO
+Day 3334 - Hash MineER
+gnUlQYGArjFIRIwIwyblAmFDIWJUMkXzwNvzrLtNoBRIcjawuoSPGlQiGuKokLXRhMvbSHpkUnYhUAXnzta
