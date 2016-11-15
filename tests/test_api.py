@@ -1,2 +1,2 @@
-Day 3321 - Hash XmrfPv
-dMgWsBWpDTGPNBTfbJgZKqZaYBtErBHCUCCddVKIYKICyjtbGvvhhyqzNUTCZkQMb
+Day 3321 - Hash Lidzec
+REXnLXXFPRiFRbjBEfjUbrfiRwziqhLiypwSiqvFKbcrCUYfXX
