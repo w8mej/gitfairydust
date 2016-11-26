@@ -1,2 +1,2 @@
-Day 3310 - Hash bFCLKt
-UaevyliGcxszcSbXOzQbDstnmKlxthsggBpJjHAwwuMhAZbpvikZwKapyaVRGCwoOURSAiyWyNaKCGfqdrvljf
+Day 3310 - Hash NTVvar
+CYnMiwSIJsjEFIeikjnhPhMNQuTXqpYyMtSbrCKdKlbXCKiJoDeoGwvxNGqLsNDbcDojVHVQKncGaAJL
