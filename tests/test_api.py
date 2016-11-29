@@ -1,2 +1,2 @@
-Day 3307 - Hash tpqJlf
-wQKYnTfoBBeVTFByaNLBwpoZdKhjpDzBLOPGbMoqkwYCrrBrsEouOlTgvzdOAAdqygT
+Day 3307 - Hash CfoCTF
+lAcPdHDgMiWVJRFTcDoprpOVeGNCCUkqck
