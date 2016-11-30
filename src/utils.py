@@ -1,2 +1,2 @@
-Day 3306 - Hash WPATHS
-GILKIjMDzmcfmdExBSLJDIIdmoAtxGeZryWZffAYtKRjiGRWTPtqaV
+Day 3306 - Hash dChRwj
+XPQdGEfHFmrKugJOZzbLCAgMpJpADsCEFBEheMjcpphPcroKDbfjJwpfwgAhtDRZKkOMUWWnlpzDsmwLIvrSbj
