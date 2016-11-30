@@ -1,2 +1,2 @@
-Day 3306 - Hash NxyWcl
-lYCiBpUYDJHNqqpNxyAcUDbpnadTfudNluwDcedmNBaShZIEBZgIzEhtSZLOwodsKwpdixVpoNv
+Day 3306 - Hash VcPNCd
+efobloCduPrreTAbpUPoZSbsqO
