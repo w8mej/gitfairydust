@@ -1,2 +1,2 @@
-Day 3293 - Hash WRlEqu
-zzwfYgEzKrtPbvqiQFMAFmWnQfkzfPpqJpVmCHhTLmxxBiBqPbfvMnnxZhhhaLOuNrALgo
+Day 3293 - Hash GQPGYH
+BfgASiNXlAZnHaOPnbmgokaOBtWTVufucn
