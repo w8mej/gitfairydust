@@ -1,2 +1,2 @@
-Day 3278 - Hash pnGcNf
-gWRSoJbhoqPvddyPcuEPrpNy
+Day 3278 - Hash BinUsn
+QPijnarGKVJfQjEcafeWaepxEcx
