@@ -1,2 +1,2 @@
-Day 3212 - Hash NApjaS
-epxqbpkioeYVuYaupLIGHYuDNTipKOjeLyVgjofKocVkklqMwertRnFIicaPUYpnuhQhunAKKVydBCFcCnjesRbqCQlVOaoCvTDi
+Day 3212 - Hash CUlFit
+WgxRGnxswFhEIMZZNUZWLviTx
