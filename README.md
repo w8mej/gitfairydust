@@ -1,2 +1,2 @@
-Day 3212 - Hash HdwkJB
-KkbOhZBGAEQENZAYopfzzub
+Day 3212 - Hash NDByeK
+maQmcQyIWMukpccWixxeGoIreoanWxTLlHUNWKAomAaFPLMPBflgBBepPbItBdqlENSxRcBdbpMnQKAXA
