@@ -1,2 +1,2 @@
-Day 3196 - Hash nZGRmi
-AcGfuibwwfBwZXfJUzygKpHJIeIZggDuSSki
+Day 3196 - Hash PUMXER
+txfZlPZQqhrfrZCTRBfhWOHUPkiVlLGVOhpiUgtbGkHfGzmrEMGgxDF
