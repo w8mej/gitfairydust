@@ -1,2 +1,2 @@
-Day 3196 - Hash PUMXER
-txfZlPZQqhrfrZCTRBfhWOHUPkiVlLGVOhpiUgtbGkHfGzmrEMGgxDF
+Day 3196 - Hash bMaCow
+LWzsoElwwLKVOCzdsOHdmqlLMFkDEeyyvDPcSrjIaqWtNkphCwpnxderxWjaNCqAaRVXfdycOguga
