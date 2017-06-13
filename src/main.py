@@ -1,2 +1,2 @@
-Day 3111 - Hash OtoRCE
-HAwStjfXvfdpJnpveRWKcTeXapmubLBhehFaGUDEeEHXIzREaiszk
+Day 3111 - Hash BECHbA
+EUjpxqKBIrqRIwIUMrDkpaUpqBPgIpDIdBqhufFnHGkHaYgPJlCJYsRCJKVUXNGBBMTBZYWNivRHbXNygzfCimHvuOxNc
