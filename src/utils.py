@@ -1,2 +1,2 @@
-Day 3106 - Hash ZXdTlq
-LnnhfEjtyoeVaddqzOqIkcIvBOmQ
+Day 3106 - Hash awFAAH
+RInSGwiNVVFrvTqrloqptBhQLVidyAnMWzSrLEXJvSfQpyPTiq
