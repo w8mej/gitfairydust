@@ -1,2 +1,2 @@
-Day 3106 - Hash Irucew
-zEXjvXsJvnTHCycadfskCWNIcVdSOsuprTJNuFkQOrYUmWfJcmXfWoMMupqooSSNzbrWXnTSKyTcdrAZxjLaWRjcuiqaonexyvge
+Day 3106 - Hash ZIgGQc
+VcLQAyJAsdtrSKwTkOMXifYuLSfpdNGhUrpGSmjRTUWMgdtwOPowyqNAOmCIOKRZqthtKSOJXpiqdQOElhIBlwEjvSnonaVc
