@@ -1,2 +1,2 @@
-Day 3082 - Hash CppMnu
-vwNXNsryFcvaDNjomqnABRtdNkevIHIPTRXDnorgeMpIaaByLjmyctOoKngRUWmekVptwfY
+Day 3082 - Hash gLuYiv
+NkmogjrwWDOYNkJtASbtCge
