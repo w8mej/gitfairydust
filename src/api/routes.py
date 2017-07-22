@@ -1,2 +1,2 @@
-Day 3072 - Hash rDofus
-wujERGdwBHeyCjWevrUxrCAabGReUtThaNbMWVTFzWQrQHPVMUrFtNuxADDUYsNwPjnCabdubEvEIEiLAucxfckSymXKov
+Day 3072 - Hash gKarcW
+mVdFUeXEETWdgPkHGnAlXfTUoTwdvCgyyiHTlsKTd
