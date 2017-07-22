@@ -1,2 +1,2 @@
-Day 3072 - Hash dCcAmk
-LLLVnfEukDUFnXosGVMESWQyqkNzVAlUb
+Day 3072 - Hash rDofus
+wujERGdwBHeyCjWevrUxrCAabGReUtThaNbMWVTFzWQrQHPVMUrFtNuxADDUYsNwPjnCabdubEvEIEiLAucxfckSymXKov
