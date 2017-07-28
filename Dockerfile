@@ -1,2 +1,2 @@
-Day 3066 - Hash aLCXir
-fLqlleiaKLdVdlatOsSDkggfvpfeloqiRqUVDCXfFvmDTwMDDyiyHTb
+Day 3066 - Hash BACYBy
+XFQPutnElDEytoaLMpgbnhAqFOcYdqRVeHYfLOmMVREQp
