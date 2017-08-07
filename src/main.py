@@ -1,2 +1,2 @@
-Day 3056 - Hash POWCat
-LzAxYqnJBHmDENFUIjAeEIRsTHQFqxndcEIPtOODluHlXjFaldP
+Day 3056 - Hash dnFIlW
+soCZCpufjWGVRjraXExlWfg
