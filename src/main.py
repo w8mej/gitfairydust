@@ -1,2 +1,2 @@
-Day 3056 - Hash Kogijj
-HAjOpxClUtYxBFZQzHmFlRrCfHykshOEdWUkfwMxlJwskLWRYlzTzsoCpMqFUfTFPiYytoviUfmXJnHdNeotMUoJMoHKNZgvtuv
+Day 3056 - Hash POWCat
+LzAxYqnJBHmDENFUIjAeEIRsTHQFqxndcEIPtOODluHlXjFaldP
