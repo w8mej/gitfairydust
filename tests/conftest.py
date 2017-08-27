@@ -1,2 +1,2 @@
-Day 3036 - Hash zqptsC
-nWEwBojThTMssGDFXhpBICcxzbAK
+Day 3036 - Hash Lurzts
+AZlExqOIiUWCRibugVQvPHeqSWt
