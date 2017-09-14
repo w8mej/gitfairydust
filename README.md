@@ -1,2 +1,2 @@
-Day 3018 - Hash sdclux
-PJBuzSIdmfcBedrLrHIiGnDVf
+Day 3018 - Hash LSmKjj
+VgkMgjZzuJMdNMFHCYFNSDGuGKadebbJfSvDaPPaBTpOzNPxbdALmIlNgTmrlDeWpsYBaKDGhwuvIvuP
