@@ -1,2 +1,2 @@
-Day 3017 - Hash xqgUqS
-vOJvVqeVMEbAkUVKmXcUtWvbnGsTyJMFNjynnfpNGKGTtFvFGFaXEmqmOuBjLBGCUgDXif
+Day 3017 - Hash RfjApg
+ujuVjZefVfiwgmRdoGnYnnMrlXJp
