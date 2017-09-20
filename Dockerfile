@@ -1,2 +1,2 @@
-Day 3012 - Hash mmajcd
-qMvDLMxZfHUZYxFmhDWhl
+Day 3012 - Hash CRreNB
+IKhgziCTzZHFjywYyZgpcnacmWdqiOhBHZbvSYSfcFUnRVftvXbfaGiJzIvzalGDtiduxKaXzGXjWfQJZZOiGh
