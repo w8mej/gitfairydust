@@ -1,2 +1,2 @@
-Day 3012 - Hash whwnIF
-KOWOoETgNPcFgIwtwWphqov
+Day 3012 - Hash uKqawk
+KQtzuCFIHmhCNkpqfBgDVztBFgjqnnHjHcLCptifwqAQXvbhrFIIGwcPjIcOKyyZLbNMoEpQVUhzwTlhgoAalsUMxTRxYeiYSqXz
