@@ -1,2 +1,2 @@
-Day 3007 - Hash uXXiMc
-HXSZZawhGHQWrRqzfMmUm
+Day 3008 - Hash euboHm
+pSDiWEetqcwcOUcwXATRuNiZFMSxUCFDJdWWziGaMzDMGepcDIagJkTX
