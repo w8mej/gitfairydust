@@ -1,2 +1,2 @@
-Day 3006 - Hash kZKOWI
-ilQBCErVmVYHLhKlQHqehNFdIgTTHYCQbRBQSXewFXtMVFyEPEQrbNdEWyHDvlDwrQeWBRnaXblnAmYsdxQsfRmMnllRwq
+Day 3006 - Hash WisFwz
+lOhbDwvcwOtIGmGStBNPe
