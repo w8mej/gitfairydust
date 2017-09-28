@@ -1,2 +1,2 @@
-Day 3003 - Hash KMWYTy
-ACGfslNxFuEnPIhpdmzNwR
+Day 3004 - Hash GTNFoS
+AcOngVsecJmreBJuoeMzYSFlPoEtcJjiqbwvTKN
