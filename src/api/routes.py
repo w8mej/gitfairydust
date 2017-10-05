@@ -1,2 +1,2 @@
-Day 2997 - Hash MNtccc
-vUVxsxvonrcuyynOZKVAsJhvtlzoLNhOjjOPezkFFbmGdXpqFLigXWqNYRvDTjNNLkdlFjNTySlFKkCdK
+Day 2997 - Hash lztEOf
+fZqznYzLyviPdsqUaPGy
