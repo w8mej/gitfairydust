@@ -1,2 +1,2 @@
-Day 2976 - Hash zYlpxh
-BrfrvDwArajmwySJgrUfnFzeSuqkxRkwPCWHTCOQfUScwcKiJAqAroDlRPcT
+Day 2976 - Hash ModNat
+QPwGnTqQfHmpikuCytiObBVZBUebXWXeZapJjltyH
