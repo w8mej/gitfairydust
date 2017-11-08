@@ -1,2 +1,2 @@
-Day 2963 - Hash AoCAjP
-MNmBBLlXddNsAOBYSfqXVkbnYYseNZVxQqGKntgr
+Day 2963 - Hash FXgHzZ
+LchMnDuQpdsZyOrxRIzEXFxecRCwbpnYCFtXajBGJQJncVjvgce
