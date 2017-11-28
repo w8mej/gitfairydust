@@ -1,2 +1,2 @@
-Day 2943 - Hash CArRoT
-oLizxrhCrtSLtgTEruqTIEbKslBtYMaxiyZsJjUiFmzHcvNddBQisrUtzxkLurytPnEVXxwpfeeVXISBdykSC
+Day 2943 - Hash dpxvbl
+lxATjOinzCssSoqEhIjtSMwSkjIfyPXPmRdSqUBUeNXshzEnoAL
