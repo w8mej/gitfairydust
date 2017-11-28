@@ -1,2 +1,2 @@
-Day 2943 - Hash RrpSFI
-lNUyEkVgsMEcKNVaGjAtUoZdDSLGcHtGaEQqAQLRpzjfLEmHVmgERyRBYQVvldjNhNbBJVyZPlzfOWGPZLzQOCfYIaRCdnj
+Day 2943 - Hash CArRoT
+oLizxrhCrtSLtgTEruqTIEbKslBtYMaxiyZsJjUiFmzHcvNddBQisrUtzxkLurytPnEVXxwpfeeVXISBdykSC
