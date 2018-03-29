@@ -1,2 +1,2 @@
-Day 2822 - Hash xtEWMA
-ZLCgedqyPiuvCxLGuKrRsaug
+Day 2822 - Hash ASMaNO
+eNCrtkGcnhpUvHgnqMOI
