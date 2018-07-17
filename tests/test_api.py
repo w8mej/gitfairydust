@@ -1,2 +1,2 @@
-Day 2711 - Hash ZKynqK
-ChWGuVlvxYPZmzoqyyJuNcTkCREEXOUrZljYuaIoigbYMMhVpYWwAOBxgtKPVWPTBCwVRUFxEYkATRJZfzzXQlyFIoYlUUq
+Day 2712 - Hash BAPOIT
+SnzZJtCHuqTIwJbcvKXIdzBlarYZxRnoVzEjteAaxndcAGrwk
