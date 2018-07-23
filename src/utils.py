@@ -1,2 +1,2 @@
-Day 2706 - Hash FpzGaS
-ZlSyiZWRxAwkiEUQXznusVBjCMcYSBFsqmpqtdgkSCQhJlCvmhoAzSCIwwGBECjrnXetkPXwUNfMWnQTpCu
+Day 2706 - Hash IaRuPv
+YRbOWkcnvwbtBIYnPRXTaSSeiJQYuCwzDbfUNGSTq
