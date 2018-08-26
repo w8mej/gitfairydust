@@ -1,2 +1,2 @@
-Day 2672 - Hash sMnaCl
-ydvwxFyENfqZUzKzKuyUpiBT
+Day 2672 - Hash BEGscs
+KQuzVwzZNyjgcteVQYCNpfAfUweAjmRZMOOiCptfrcuxWnoPijJrEBWtsaYBCHyXuXrDquof
