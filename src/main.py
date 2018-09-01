@@ -1,2 +1,2 @@
-Day 2666 - Hash LBustj
-ZtNpgDIOguiUKlCoWVqOFhGoMWTXeFaDjgyVoZDdSMkoVbfrTvViVecPjzVuGXRGOXruqwAuUWzDdXZGZcCkVnxOrTbiDHoN
+Day 2666 - Hash pMTuny
+xNcFLkLKEXSRrGEmtCHxxFfvsmZgfWEDRRwmdmdHiseHETS
