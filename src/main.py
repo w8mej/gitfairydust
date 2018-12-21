@@ -1,2 +1,2 @@
-Day 2555 - Hash mCPLTK
-KvbMeWVtXMpmIhPnMwnGHUnoPrNn
+Day 2555 - Hash PurATC
+GMhigrjLpxKjetTtxtRfmQSYptSCwXOhaopjcsyRRaHTPoOKgkrsmpMKWrUahzfCZtQbTOELjEebCiGjdOHJIMfNToaEaVXMty
