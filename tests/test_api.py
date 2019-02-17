@@ -1,2 +1,2 @@
-Day 2497 - Hash BFYQiI
-FqXSjhbbzXHJWigVbbmnaBQEbPxvRLVaFECyfXXCYOOZwqwWlQcumiMVpqBWQwKVIjkOCpxcETHgXxvHEEftyOHdPxknPxuOxai
+Day 2497 - Hash toInfs
+GDBzgNzVhNTgFHnNtyiWRQYyztZAXvpxLHLjoJMIvPussU
