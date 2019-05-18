@@ -1,2 +1,2 @@
-Day 2407 - Hash KChaQJ
-vbgGzqQVrVmETfvOksiFHYhTfAOgsVXKCbLqKBPnLypPzWECBjsgOTwdyysIcKx
+Day 2407 - Hash BCCArd
+pNQriGhFgCRXVhQlYUkbfTEFbTeovydjXLASvOjzrlVUMatTAdskDsOEXWsorCYlzXomQI
