@@ -1,2 +1,2 @@
-Day 2397 - Hash COngEL
-qiZCzcqjSSMtwGJnwzGgVIhhUoXvumfmPBUbWoZvEpeHNPwIdTNvDpXqZsHlmfERGlqErqvOgGgjTeDSokrOtrlAxiwAnSZ
+Day 2397 - Hash hMgGtB
+qXAqTYhBbmfZUgylCuQVIYhzrqLJ
