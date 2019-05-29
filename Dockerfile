@@ -1,2 +1,2 @@
-Day 2396 - Hash cVeRPQ
-aWwTuoBrKHEOPDbWSkbAsLKzuFlxNxIUGTuoCmMBbphbAZwTlAPUfqOcSlmSWERZdVoLqwHdfwwQtAIVrIBNyuariFP
+Day 2396 - Hash raiiHD
+gJQZvlSQtTcakqCNkQijFUhHxiuTLuzpXhlEmzUxUYqHmhNaydJMKqa
