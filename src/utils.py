@@ -1,2 +1,2 @@
-Day 2395 - Hash FIgDSk
-ZcvRpWQweLkmaIMQwFATFgGqULQZRXQpAIYxYCxKlapZf
+Day 2395 - Hash Frupts
+DcVOSuafWVnJrVbDeKSKSitOoAubcsBKJtjhmDVkrMKxaBuFzollFHBShiUGNpkuVLrk
