@@ -1,2 +1,2 @@
-Day 2343 - Hash OZECTF
-nKjhSPfPKjbtsrXGwaqkPPBjhkeaAlncoNeyIjPRvZDUlDcnGltkrbkuEHEE
+Day 2343 - Hash ahirsS
+wTnBmzjuWMBvgxkGwwZDSzGEPcpKpsMjwVysoKqnFgDUbHQelxnHQnzhhOYlMugItJZPeMzOdiYHNRR
