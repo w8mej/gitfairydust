@@ -1,2 +1,2 @@
-Day 2340 - Hash WGWaPy
-DHetrsNXDFwLNMLYoouxgCajn
+Day 2340 - Hash MaJicS
+edCBtZxujcwqfAhcQSmNXbYkBKKnUdZMlEElsgBWFyozDIKAjzyRTYMbaUUsrGYjoYmWXuUboUqYmgKmVxX
