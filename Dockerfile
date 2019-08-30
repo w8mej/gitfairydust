@@ -1,2 +1,2 @@
-Day 2303 - Hash LNARoV
-aIKzieXEYoHZdPCarBIRfIvIAsAsNgFbOVoWTkWqOZ
+Day 2303 - Hash nfoAst
+BmylMhZKBEGWVsalALqNRcYDggHqrec
