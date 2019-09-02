@@ -1,2 +1,2 @@
-Day 2300 - Hash TmDcTb
-oySGKcUlLrMiVKMWPkjVTccMspJuGEjHeJGxbKAPQnXWqaaHnKKXpKjEKiLqHWqlaFWAGOvg
+Day 2300 - Hash Rither
+shIROhyeyMfAaysPobBeDpenGBkzPpTgWBDxeqePHilBjQru
