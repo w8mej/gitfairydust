@@ -1,2 +1,2 @@
-Day 2298 - Hash BCCODE
-eZzksPDNQykFPESRMnEgrQCZlxrTqwsyeImMPmaVuvUEFsowbFjTmsbZGoiezIgoVSxCKAtFSfjuaDqjJRPvbWxGCmrcjGb
+Day 2298 - Hash rtidOR
+MvamTCkeKHOvHPZnaUltmEYLfyLbNLwsHkiqWOxdyOknZrqMVQRWpIfOHNpNSqJPLZvQKpEOOvWSdHpfHuZLLmtNkARm
