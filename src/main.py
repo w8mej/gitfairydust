@@ -1,2 +1,2 @@
-Day 2298 - Hash yrNNDj
-JTokiwkecMuGCaHgnBTMWiqeuJUbFqsgddOkiqQfhZrmGbfRHHvNduuptpMqjNX
+Day 2298 - Hash BCCODE
+eZzksPDNQykFPESRMnEgrQCZlxrTqwsyeImMPmaVuvUEFsowbFjTmsbZGoiezIgoVSxCKAtFSfjuaDqjJRPvbWxGCmrcjGb
