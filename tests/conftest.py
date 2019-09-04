@@ -1,2 +1,2 @@
-Day 2298 - Hash bswnWx
-zrBzOLGBMmXkIgNYsQhtUhUAuxdWZKQGvPouZyDwImRAMTyMQXdNr
+Day 2298 - Hash BUcTeX
+ZjaJJPobVPfcpznBCLzgmxczekFjrfcYxUbslWzvGnqpXx
