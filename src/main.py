@@ -1,2 +1,2 @@
-Day 2298 - Hash eWLaCo
-wKoayAOxnWJpmKKvwavqFCwkvGiMQZGZIKUwcZfZLccDwtHvZwFNujMwhoKzSDfxLw
+Day 2298 - Hash BASGhQ
+HMLEXqNzaCActobRHZsDeFtQMnTmrzOcyPUgmTvlVqhulQiZpMNtmXZgmULUGdifrRtFsJdlvWlNPwIyI
