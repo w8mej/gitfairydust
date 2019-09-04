@@ -1,2 +1,2 @@
-Day 2298 - Hash rhTgLK
-nzqpDDqqQCTKBMFZmDRFODwAqNCpdozRknatFVgNwvaEv
+Day 2298 - Hash GoamAe
+OfferFXhVODPJzTWGSqAJzecOXDTeeMZhwAlqdnXqdsIDwjYTFBFWFhvBmRFuggeWmN
