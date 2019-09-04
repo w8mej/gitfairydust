@@ -1,2 +1,2 @@
-Day 2298 - Hash OablST
-HSAUHcNOoBPnPlILyTSuAaaviVfQlcGjiBdpesNUsKXnispTmNRmvtNuzKXTlvB
+Day 2298 - Hash JCynoN
+YvCYUldoyORsAYUNJPJFPDhG
