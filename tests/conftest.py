@@ -1,2 +1,2 @@
-Day 2297 - Hash bNZOoC
-xJXrsJnYXOftBAaCbrwwSVYxkqFIvmoVVdWKFEkyOPhsOpOjHNYawokR
+Day 2298 - Hash ZWGrLN
+QItMTYoRDwLbTbwqvzCEMBChjJGDzkLxdZVgHYziuN
