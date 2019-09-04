@@ -1,2 +1,2 @@
-Day 2297 - Hash tuQeKr
-aXMCKQeQuiJIIpFMMWuaQofgcsqjFbXgIWYRrzswIwXLlruZAXlszjje
+Day 2298 - Hash USFcGc
+ytHXMTTvUbmrmFXZZSfcnIhPvPstSrzzAbsLCXsdKCfKubrwqjNOhKLYlXpayQvHqVnJtviCaueFGSZEUveRYbDj
