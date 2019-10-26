@@ -1,2 +1,2 @@
-Day 2246 - Hash RafGNr
-FJUERJgEqWPBdyTnjDMkOBUjLJqslyMvrtogYPGyJIZMZAMUNSxqQDxYhuL
+Day 2246 - Hash asXGoc
+LNdbTuKnlJHSKCGEUOvSFniLLCrPvzMxBEsvszvOooElspgFtyriXykYWDhAUvCxJeVifeoLTbNpdAdZrvulqGJPBa
