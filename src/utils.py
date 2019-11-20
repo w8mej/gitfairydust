@@ -1,2 +1,2 @@
-Day 2221 - Hash NJGudL
-XjBdkOjjytGvaWNxelUNYVPFRDyUaIljyykJQgiNUxIfwTYithrzsEQyjRxIwGsQmesrHrgFhHjVqubjqECmrIoqewubsEyZlSF
+Day 2221 - Hash ajWqft
+wTaxlKnYkYAsTjZlwBkIlCaKIMprvCaKfsRmTnsrIQHpTWb
