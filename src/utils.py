@@ -1,2 +1,2 @@
-Day 2220 - Hash AoCXAg
-dSwWCGQvygniShlelACkcaMQX
+Day 2220 - Hash RyzyUd
+JkwiiVimesrQuDcFdrBwEAXcriTcABIjCuwjgWBXVMLhmauSXEAPZhWkvRxONXQUycVtaurCVqBddWyJkNOvAqbIWNHddyKOfO
