@@ -1,2 +1,2 @@
-Day 2196 - Hash AbXBOR
-zxxXHLpDwBgHCfFavDdeJiBPUobdd
+Day 2197 - Hash MHvZOW
+oYlMujcDqvijMqEADDjHeWLQbenAajryDLjGkgLHFffbwWzCPlDwcqOzCcgAKEeToqyZcZQbbZkcELFeFplZIb
