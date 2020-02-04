@@ -1,2 +1,2 @@
-Day 2145 - Hash EBuuPz
-xrkKIeZBcStHOzFQmfDrIWUBDnyUHWEZzjzkLxcpnCXfpnfINBqmneaNomOpCl
+Day 2145 - Hash myMOZE
+qkkqqEyZnFWOnurQtOiibGvkrFPQNDUkrkiOememaiQagCsIVOXlzvXABqlmPVtpltyJbEiuguwjAvvLLKtctMMUsmMKrvpP
