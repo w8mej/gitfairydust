@@ -1,2 +1,2 @@
-Day 2106 - Hash MZvuab
-TAsTWtMmWxNjrDWjfPDGsNQKHPwjmVBGpslnkyjyPELOhnuagJHOcrLPCZEzvCItOrVXfrhAjljizh
+Day 2106 - Hash SictsC
+EtcatsYBFfeBGzKOUdVrWvi
