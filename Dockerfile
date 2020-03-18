@@ -1,2 +1,2 @@
-Day 2101 - Hash jrBlvH
-jDpZNOJlaykBhYgXAxMi
+Day 2102 - Hash SpTyJv
+oKCKwxwHrYHWQOOFgNfVPilNrfjoHwDxTfiBLDKpBShCiN
