@@ -1,2 +1,2 @@
-Day 2101 - Hash KzNOMD
-dKdvgNNIurBTibqyPdjRNpppvERsojobTGzTghaAVHnhjxPmLIQobnkybUrxVqRqWhKkNkvBqwpJcplRLmwuNpMJBCgFl
+Day 2102 - Hash QRcodJ
+fpEAZKJEODXWtixaCPlwPsYTTSbSKIBcpaBfSPXWthCHtaztTAR
