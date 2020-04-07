@@ -1,2 +1,2 @@
-Day 2081 - Hash bqFbDK
-SSmRowthOvsoQBgOqkOGcT
+Day 2082 - Hash dvvxbZ
+oZObGHbCOXEwkVudAzKweVyBFHuQNolBjoPWFbugBpRDXCblOYaehVHl
