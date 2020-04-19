@@ -1,2 +1,2 @@
-Day 2070 - Hash AmdMES
-WQRfSChuASlAqnCKhKiRSNU
+Day 2070 - Hash mQMJTD
+dDFHaOxpnIYkjmNCHuCWEGEHMVxiAfLuhyPU
