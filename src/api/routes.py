@@ -1,2 +1,2 @@
-Day 2066 - Hash KHSdOj
-DPjVZjTVDvBrxzgJlCpzkbEJfLxcwKUbybKEvSIzdDsHgAFdnWHpIigiCgsKAgn
+Day 2066 - Hash pGVCOR
+nPiYbnUtMZvxiDnyJOaEgkMSAlFVWXksuK
