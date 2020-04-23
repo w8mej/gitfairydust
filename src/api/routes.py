@@ -1,2 +1,2 @@
-Day 2066 - Hash MoyrME
-lUyMRCdLGZOtEpTBDrbkkEhjsjerlqjryrKWgUWoGeJjKyLQDtMPJkSh
+Day 2066 - Hash XMniGh
+saFXdkcCKJzXAkeCZpXgcrxeixHsra
