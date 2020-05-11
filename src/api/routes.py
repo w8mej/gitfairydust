@@ -1,2 +1,2 @@
-Day 2048 - Hash mBazPZ
-nRSPwFZdrNexviKsXXJuYFAbuoWPZJBpYpCXtAVBmLqc
+Day 2048 - Hash rWdULz
+ZKdyDJQxLpEJIWGorbdxemTHpmfMepyvSxOEQqOGNOHDAcKNQKlyeaZUhFRxAShvud
