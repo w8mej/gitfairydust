@@ -1,2 +1,2 @@
-Day 2048 - Hash cBiAtJ
-QMdgsxtdfIGPzWhMPSJbZPlGaSvJVPPkVAqZcWWmuzwzfQLIrW
+Day 2048 - Hash uJiXqk
+dUdCBwnWUKvEFfxPpvKhOxjokftGdQNfLkOBmUHoGZI
