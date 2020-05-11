@@ -1,2 +1,2 @@
-Day 2048 - Hash GitYbO
-WFOZTtHdQEfWgCWoxONBdnlPQvEtdFbP
+Day 2048 - Hash AEolcC
+WgzleDzwJjWeulMLKfiVpksMBOoVoWyweOobBxzuZrvhFTDeGOxCkwCvbOcxVVbCnbmlmCCCYymceefUvH
