@@ -1,2 +1,2 @@
-Day 2048 - Hash lazqUF
-cMHRHkDBkqFzpXQlqslJpcTqPn
+Day 2048 - Hash XWBcaS
+rxRjedjIKvSHtYkBYrjXWEcbTkYxZhszGflnL
