@@ -1,2 +1,2 @@
-Day 2022 - Hash DQXRbs
-vkhvpOGddEDUNnrHbGuPrGRtlOFmzQVHLiBPlxeZnjvYnFGhbJxibZdwIqRFwhuhDaTRDbouOeOAyLrz
+Day 2022 - Hash LHMCTF
+EWvtVPIbRUhIYDHFiYfFtGmEhizHO
