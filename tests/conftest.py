@@ -1,2 +1,2 @@
-Day 2021 - Hash fxFThJ
-rAkYCGGhPKvVYfziEQctGheInQOvTgmeklvzHrSNijjiBRulvlupOpoLZHyydccNqNdyuRJrft
+Day 2022 - Hash dUrdsK
+BXniKeOZfCnypGkiUWSPpuJZvaDHetCLLLBclsPXVM
