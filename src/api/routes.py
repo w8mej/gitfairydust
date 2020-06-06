@@ -1,2 +1,2 @@
-Day 2021 - Hash zBbYnl
-dSpXkKMsJAHSuJjwWyaUMWoLwBwrAORLUPeqKbhWGtqrAYuqxRpDh
+Day 2022 - Hash CCHWtp
+nZIDxMjxcNfntTueMfyiYQgbNIJhvlXkvASkErJxgALVQVnmoYIpYCeaGxqpNJhTvREFgcBDbnzvUHSXpLDdmfyAComj
