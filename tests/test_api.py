@@ -1,2 +1,2 @@
-Day 2022 - Hash NDQZRJ
-SjRboHTzggZrzPNiPGrGijjRgreYLbrYQwsiPPTkxDBXiKAgAxxCqFDuyMAslJnpGAcaOakAvHdrbQAXkMzUiWIwhTjCnbnKy
+Day 2022 - Hash AFVCwu
+XEzVlqwFXXhclJRVfHJSIJFVXZgkHfdtkmYvBPLQRRTtvAylhSbQGSTqszsGeyv
