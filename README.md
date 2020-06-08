@@ -1,2 +1,2 @@
-Day 2020 - Hash aZnjzs
-GliFwZitdJWgEAmstKuhGfnrjaIveCzKGySCehHUdksQcANAWHXjgKVybjrWJwBtYWRGdVKvKHhhUtpvrooySGGQmfI
+Day 2020 - Hash BaKCxZ
+KZTynHdyDaaQZSiKIygzzEzYBoYWOfYLAvZFpNeL
