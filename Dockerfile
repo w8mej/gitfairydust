@@ -1,2 +1,2 @@
-Day 2019 - Hash GsTJkB
-qxRcQSZjBgWjsIUSQuUneeXgROYEFYQFUOWqJWelkQgibCXCfLaHMxdgkxUFnDaORATyPZVQfLtprPqCFKnllAJGNXgeFyZosUl
+Day 2020 - Hash PfwhUG
+YvDqmdKDQtYRoiLGQfObPkVFOSOLHPDwBplxLHs
