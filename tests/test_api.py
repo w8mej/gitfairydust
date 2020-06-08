@@ -1,2 +1,2 @@
-Day 2020 - Hash KAgGol
-VSrCPNaqzxWkcWjdYXaLjySGOuuDeogwbcSkqlnIXsjOQxqxpCOTDBYWavTjUKXIegHgOmRztnXkiqklwaaprETtjTPok
+Day 2020 - Hash GRIlor
+HPzzwcYsYUCZDnxEgknelzZPqFgpMXWbvurXoHIojiduEGBwegWqiNTEtsf
