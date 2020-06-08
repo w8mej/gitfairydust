@@ -1,2 +1,2 @@
-Day 2020 - Hash XzqmvW
-BGgLEwkiBpsMpsXDfddpPDdvgmwHpoKGeiJPhkAOSzwJBUPfrSXg
+Day 2020 - Hash CxPQnp
+CvOlOrdlfeWczEyNdAvrMxBweSwLVnax
