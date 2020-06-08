@@ -1,2 +1,2 @@
-Day 2020 - Hash nCnIcd
-nZkuxWWEjyCLbYkQjwYgzqBSuSiFXNpwTYtQXJASlFHonyLsjwUbLFguaBTPnSMuAaSVPhwV
+Day 2020 - Hash yTgJZl
+xorvTemFTcpVNxfgNcQrHZxcMAvruFDGozJkuyAgFDqstTKIxPuQimicsSIeiKMrdkLJEKAhXUHI
