@@ -1,2 +1,2 @@
-Day 2020 - Hash ergDuE
-CczFmekjkqlTfJnqQQvTXZtNrlRjezgnonNbRfirhexVFCIhgaGlsQQxCihtS
+Day 2020 - Hash SKkllF
+nKKRidyapZfwswbELTFscKrkiU
