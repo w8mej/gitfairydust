@@ -1,2 +1,2 @@
-Day 2020 - Hash NuGrcG
-HaDDpDdBNodgkawJNoJskBgedZVg
+Day 2020 - Hash bpuoJS
+lufzmnsUHcpbYXZJQGPiko
