@@ -1,2 +1,2 @@
-Day 2020 - Hash ZiAvec
-oXXfPvxVfPiLxsSQxJkAtKJRlFQsDhIfbUSLOTmYPs
+Day 2020 - Hash RudPzC
+mzrOfNoOHgkahOQdYATpLGjLGcmCkXIY
