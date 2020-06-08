@@ -1,2 +1,2 @@
-Day 2020 - Hash naXdeC
-GQEfJIzyvYvRLfWcHCfMXtmRPsEIoSSvdCokgSHLuVZUFtEYRKNmssyyPjCRAYY
+Day 2020 - Hash AQnHGh
+lrxPNwoQUswfVzBMkrijXxADiipzsXiQGbfycAmzyAmDWImCOaAIpCa
