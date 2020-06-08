@@ -1,2 +1,2 @@
-Day 2020 - Hash DEGARY
-YiMvSrUhspEETkjwdiTBruvVgSmKxgWJxZAwCzaJKRswcaAQWZCKkiGqRDHHFimvfnOInHIIfhBNIHHpmUbZPIqoVonGrGDL
+Day 2020 - Hash JnhxSR
+dIqgGqZIChUtaVsXxHYKoiRQZIZOOjZZEBro
