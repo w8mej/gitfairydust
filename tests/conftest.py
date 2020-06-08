@@ -1,2 +1,2 @@
-Day 2019 - Hash XPMHjv
-BYtwZBIrzvzScBRRnxjgkfXzJmpwJbzwXBWXtwsXxxmihCPuSmVMbUFEsssMtADgZyPtpNZbPNKaZDUErgDteeNhgEoslhXm
+Day 2020 - Hash gCCzwY
+XQByoZoUMNlMsLDDPfgm
