@@ -1,2 +1,2 @@
-Day 2020 - Hash msDuRL
-VeeFRKNlhnyLzOfJtFeCUFqALtcojClQJelwyyCFTZnndvQwOUcZWysIbEwzLyQEbyqeZgEuDzTftCpJGDuSATHLfSiPvITUVIR
+Day 2020 - Hash sGXygT
+PUyazfFPzvQBiIkpSMJCiqtNVcpAPjjBsZ
