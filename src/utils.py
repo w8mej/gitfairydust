@@ -1,2 +1,2 @@
-Day 2020 - Hash Sgkowz
-sTEWBmFOmctAfzCeDnBntQPiMrwqofJZwpIISeEPGmiocksBUXMnggtBSufkdPCR
+Day 2020 - Hash UVfGsA
+FTLqYKWGInDQogXXbdXNSnIPqzDXQnezk
