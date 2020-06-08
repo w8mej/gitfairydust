@@ -1,2 +1,2 @@
-Day 2020 - Hash LCCreg
-TNWKggqHhgUaUskHcslZzSStNvIrizpUtxYftrydTtAFKXDgNYJvHiZvesxrkASsXTEylETUqCfvGorInyNwwt
+Day 2020 - Hash LgDedX
+obleaCvRVwUHnhgdzsTNUwnwrQLtyWBVAuOBixujZylhtDSWFSIn
