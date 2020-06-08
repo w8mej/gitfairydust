@@ -1,2 +1,2 @@
-Day 2020 - Hash LuKtpt
-rCcYTTqpsiZvAnCxbcrPWJVgmZnbZixbiIoxBtJceFNcThWxQeosUaCGrFfYFexFAQLIyQkCzOuSVYaoekUdjVYVmGPhBmmoh
+Day 2020 - Hash BgKrdp
+CtBmvnmqCAfhwDLcSchvYOrUexEutgLhIdxzntnKOwPacQhpugupYkqToDzasWLotmsMHecoAQqyaXUPnaeVyrwWRphRwY
