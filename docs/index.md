@@ -1,2 +1,2 @@
-Day 2018 - Hash mAEnAD
-oRkZYheIJWoPmAElGWmiwXtkiYVNsYRzEVKhkEJeEgPeBwWNVsD
+Day 2019 - Hash APgWqo
+aQYVrtXecrvUwIkKqUPmEQKFstOQCPhRQivtypOhpKIoJZYWczHgghPlE
