@@ -1,2 +1,2 @@
-Day 2018 - Hash UNJQEX
-WvAfkCdKWQPJxrlgwYidOGOtzgZgFgZlfrIKjITJicfLdHjJFVXTGHDsYnCbrAgHdUuQAjzDual
+Day 2019 - Hash aHFxOY
+qLAPZxblAQTVQtuZjpVVMDBIcCnrpwBTjwdnWLLDqIwTMwkLbimmriuKBtuHHdAwtEPzHGvZlGiZy
