@@ -1,2 +1,2 @@
-Day 2018 - Hash YgdxLB
-zsKfAEoqjFunQadWMbbDtAnTsEegSPfzQegIpziQoIjfQgREBLZADySAqJfGxZUKIQhNkomZkqwxGZaFvVqZsAieeUDiYexsn
+Day 2018 - Hash gNJxby
+bYdzrYfGNyQJYrAKwUmuzcPlgaHifYeKdbu
