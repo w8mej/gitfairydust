@@ -1,2 +1,2 @@
-Day 2018 - Hash Rcicst
-HXpdLBOrgeGtmJZcyLrBCXlhryDTPPZUEvxNCTbUQRaLkNaZvnnOvYWAyEqYNVfsXfutBbOZnz
+Day 2018 - Hash HhpRGu
+wydYErOSxSePqBtQYVkahepdFvqMxhdeWcSYbrqRyKXqwpUxmmuQhzspLMXKHTfZ
