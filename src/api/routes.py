@@ -1,2 +1,2 @@
-Day 2018 - Hash iAdVoP
-OusIiCAvpEagiwLPcYCf
+Day 2018 - Hash RufaCs
+UXltStzpCbzQAtWggETOoZsmTEJtvX
