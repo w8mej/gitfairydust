@@ -1,2 +1,2 @@
-Day 2018 - Hash HFSZHT
-xsqUQEIqTkeLnuWmvNoIGkACoChwTZMrPqTddohYUBPnbOofPwmQP
+Day 2018 - Hash UjirqY
+uEqPdtgSEBBQJXsAmKBEjEpldKSRAUkjDQycx
