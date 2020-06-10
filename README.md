@@ -1,2 +1,2 @@
-Day 2018 - Hash okwZzT
-JTtQLZRpTzfERgkMGdHKXFShRbiwmilxWOYXcQviRUvHuAhQZzrSXR
+Day 2018 - Hash SdADGn
+qKFWFYAXnXyYfEkuYTIaSoXpibgNAXXL
