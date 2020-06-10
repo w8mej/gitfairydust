@@ -1,2 +1,2 @@
-Day 2017 - Hash ZArNrW
-phTFFoJlOcDvzzmNvYBztzuBTneiseQLsHOJwZGkwhtnkkJaUYQDRlwDmZIvOuOXkAIIJjUhvsiVYtOyZNxAzstdjqQAaLK
+Day 2018 - Hash OQkjTS
+RFWUbgEuEmptIfAFiTttCGzAmmiIuwlygiknCWqkRerlFsQDRcEvUzLEuyIeRbWRnvwFiDvsOPVeasPGrE
