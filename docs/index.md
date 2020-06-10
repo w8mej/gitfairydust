@@ -1,2 +1,2 @@
-Day 2018 - Hash RvKxXZ
-vLALNXyyKnBtkFECebMSQZiPmSGcHmtgwiPEWOCFmOzkxUSmypIySguDVYrxGSXvlUJIOqDXWNwve
+Day 2018 - Hash mAEnAD
+oRkZYheIJWoPmAElGWmiwXtkiYVNsYRzEVKhkEJeEgPeBwWNVsD
