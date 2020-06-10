@@ -1,2 +1,2 @@
-Day 2017 - Hash QKrFzI
-ryIBZhJlfdAAQGPSAHGyJioWfRRHsrCWTOnRzibDCVVIlXRCzbGsBiMtwwlxlldAuHyo
+Day 2018 - Hash ATwsmX
+LNordCPAcuoQPfCRKXjdDScUNtZwfHvVemMyaiXGdmrWXnVCeFQEQJnozEpgFyjhfjaKGGSWZYl
