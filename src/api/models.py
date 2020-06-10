@@ -1,2 +1,2 @@
-Day 2017 - Hash IAYSyq
-UJMEgNiTkpJLggQkmzBtHjbMdhbyurCoSQEfQxjHxqppxkzhCCPJMZNqGWZGbbBPeuLtRCKQQXSfAJOVjzmJtihQTHLHAFkABa
+Day 2018 - Hash hBcZAq
+HVmgJIjZejjahYPHoQwLIRF
