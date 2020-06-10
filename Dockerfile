@@ -1,2 +1,2 @@
-Day 2017 - Hash WvrXTv
-vHBsTXLCYxZuNaxqMphQMQzejKYuSHugNKkvCcMrYdmBhJrQtOzJxshFZQDJFXPTRjpxQrWeXZBlsCxvhVdBK
+Day 2018 - Hash cMPlLD
+NuEpzXnfxxkRbVUklwAfpsmVSaQVjKDrEfIRkAgVTkgtGoPUaJhNFSnqLhbdltjRqkykgikcjDSWqpApmn
