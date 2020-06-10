@@ -1,2 +1,2 @@
-Day 2017 - Hash VHOldu
-rwkUMjrTjDRSLIuKbVhlDhtharZcVJwCuveMhBmmjXUFOab
+Day 2018 - Hash uKkihG
+nYZlXhCsWkWfLgLQMMbqxpUYwQBKEtAwkBNuGlJNFafgSSgEiYgaGMDfKysliQusEd
