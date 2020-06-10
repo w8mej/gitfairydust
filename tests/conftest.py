@@ -1,2 +1,2 @@
-Day 2018 - Hash FXzZLP
-MEPWXmjPNyrSWAqBktOFxBRxBSoHyMZqtMtivnnAlCLgCMjRSwXJhLbVpwFPbaPGPFLJ
+Day 2018 - Hash algVgw
+UeogWrvkEaoSuthKSCmlzmXrliHqypAurFZfOwmkaFXejsJeUTOeDREi
