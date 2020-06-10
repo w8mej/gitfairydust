@@ -1,2 +1,2 @@
-Day 2018 - Hash aERZdB
-CZkYdGusLckTEqlyGypiwRGLV
+Day 2018 - Hash xKGBPU
+cywgjjQBbZoWiRnZacvyZt
