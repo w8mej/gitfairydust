@@ -1,2 +1,2 @@
-Day 2017 - Hash WurvFa
-zghpNKhxfEypzRxwctcuUUFHpvuKIvCQEhJITRIcbtaVZ
+Day 2018 - Hash gkVZoR
+MIUGmoNTYjycMHKJmlbpNrVBqKesVQZHvpsrIdshBviNJuDysHvDtJJdAbVOruiE
