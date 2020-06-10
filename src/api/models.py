@@ -1,2 +1,2 @@
-Day 2018 - Hash LNufCf
-rtzJdlowyxCSoGnyVxjwTZnrffrX
+Day 2018 - Hash yFixvR
+pFygdTNFbWCAIQSMLbkYniyCQMck
