@@ -1,2 +1,2 @@
-Day 2017 - Hash nozvFv
-VAuDvLmuUUsHgOZocxAFOgusEPqEehlhAXjisGeOhVQUZuvGCaPEWJR
+Day 2018 - Hash qvWZDN
+QzDJrqdWvecCfbBqCfEAnHtNXLlCtbpYmqSBDRXsMQRfodUXezkJpjAncMmVLxNEWbRVuRUzDrcYLuSVluqtGZLMipIfV
