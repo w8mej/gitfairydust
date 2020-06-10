@@ -1,2 +1,2 @@
-Day 2018 - Hash nUOFhQ
-fenzFOYyAXTgvZVPZKedxBbxGqUveyxe
+Day 2018 - Hash LNufCf
+rtzJdlowyxCSoGnyVxjwTZnrffrX
