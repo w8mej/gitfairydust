@@ -1,2 +1,2 @@
-Day 2018 - Hash CGhUqQ
-ClAMgvlOsvCBDLDlxDRFX
+Day 2018 - Hash sgMjsl
+wjqzztAkqBuCyCvTEsahrhGmWEcBdikjPgaYTcadtLnBmZHsXzzcaxzTxsVbHUcVVooaiWhEJGnSsCALmYbAkg
