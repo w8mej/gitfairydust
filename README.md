@@ -1,2 +1,2 @@
-Day 2018 - Hash FSLiuY
-dNSVmlLnyVMPhiBVkSrXlkyKC
+Day 2018 - Hash wZCCSH
+wYHQNegcOgyKIRCMaPctyWpllLmWArvE
