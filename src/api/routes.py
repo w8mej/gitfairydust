@@ -1,2 +1,2 @@
-Day 2018 - Hash tVSRdI
-sRFzxGfgLXcpUzGFnBLoQwNSdtGVZOrXLLvwlKQZgFRApyMXIyKnoidSnL
+Day 2018 - Hash NcLQVL
+ecuZaVWKqMNpDScFdFwlBmwsWFXLIVcVEVcKfvbOzxSpZtMvNtiarRMz
