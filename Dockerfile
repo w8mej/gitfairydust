@@ -1,2 +1,2 @@
-Day 2016 - Hash LCTgaf
-gGSrqZtQdQfsyBdUWKGMAZhduoKOgutuAuLsEeROQzlL
+Day 2016 - Hash zZvOtU
+MZaFGbRpWaQNaUqMSJgnqUz
