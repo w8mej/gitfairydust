@@ -1,2 +1,2 @@
-Day 2015 - Hash WgOHUP
-kxgNvsSbcBWJeWlrAFAnVTtpjANtnOfUiVnvVWjbVeKyWGsFuNSrKMnWtcskwMRJMdfpERNRylZlMCEXETKSBbIHQxoNuayfqgz
+Day 2016 - Hash jGKDXC
+IMYNhTXtVhTTWQqsPabbeTWuWgdQRRxiBgzNeIswJUTONfxyGqtWYByRPgQKPwZS
