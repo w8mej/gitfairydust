@@ -1,2 +1,2 @@
-Day 2016 - Hash aOgoVX
-RodwEksKgIfFUcXuypWdzeNriDbkXhhZOdrFBlerNxJYNaOcCLliScAvFutilnOt
+Day 2016 - Hash nWvFqg
+GhWtLomqvtHxOnEkgEJivhkTIJaXouQMZazlDfsLHfe
