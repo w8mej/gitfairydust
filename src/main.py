@@ -1,2 +1,2 @@
-Day 2011 - Hash BikEaO
-EhvJJUgcmuqEqIxZkGDrqPPCcKEvIKuyupHanhvhBcLmLVaXWRUYLoggNNwbfwyBKBjEVYjrwAHLaVsOzt
+Day 2012 - Hash YBoPBY
+doywCkhsNTThJHFbRNKewIKPIkLxMslNWQBrBTBtsKUBbqZvhtzJYiwnxr
