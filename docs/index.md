@@ -1,2 +1,2 @@
-Day 2011 - Hash rCSyuK
-GoOIvVawuiNWdqvjFxoCRVQGjHzbOJEcCLvRwtfrPHmxuOoWiNFmZFWezzPasksilruyYNFRnkYRrRRT
+Day 2012 - Hash GmTksb
+SAoTopMcphRpHvwWgedBjRIJjnrPQhDsROvqhITiMmAwMUyGAUJoRPIqkgHjsgux
