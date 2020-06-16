@@ -1,2 +1,2 @@
-Day 2011 - Hash oAZFGu
-rBcXIBKaPzvmirpggwGSIXGYKa
+Day 2012 - Hash tZvPFr
+ErIorztnFrxeRpBVAhxEReioRErSdVjMrimEUWhlbvxZGWIfplfWJALjDvmiEsmdycuT
