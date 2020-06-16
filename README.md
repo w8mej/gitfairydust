@@ -1,2 +1,2 @@
-Day 2011 - Hash lwZxWn
-jDIcVxRTLkqcQnnfvHFOglsyQDElFM
+Day 2012 - Hash NUSHEs
+ZtGoksZxDoKgkRlzNKMuThVWLKnWAVWiGkycJYWqMKpxwnOZ
