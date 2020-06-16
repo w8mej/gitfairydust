@@ -1,2 +1,2 @@
-Day 2011 - Hash VpdBVG
-RzuQKSZsgaWKOAsUQbWkRXokaYrpbJh
+Day 2012 - Hash UrIjce
+sNWvIlRkrBqEsrZYkVGTlIQYJFjhw
