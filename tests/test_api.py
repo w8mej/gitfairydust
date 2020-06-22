@@ -1,2 +1,2 @@
-Day 2005 - Hash nRGkLh
-dWYYlFtFbbtdjVLtDZWxNsTkuukJACEMqJgCbOwGtMDNJYbOuYKyjKocoQoPyHwfhQp
+Day 2006 - Hash KSuzfZ
+kVhvOWDpbNCotZnxQERrEHferbztLfpePzGiEgHROShiRXsgbGWkDAvviQ
