@@ -1,2 +1,2 @@
-Day 2006 - Hash AVNECG
-mEsLlSdGHMFzEZgMPRlNqEIvcamrDhsbjFQJxvrsnRsXXejJElZsBTiksoYvrts
+Day 2006 - Hash GCCdsk
+mUHdsfgvAfoOirwauijKtSFVuewvsUyLYbJowaxQUUNwBIKegoGFnEeLZzfiGoHhYitqGtEYYISykMdjrQLQvHJNRdVEgUE
