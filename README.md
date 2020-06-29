@@ -1,2 +1,2 @@
-Day 1998 - Hash AcbzNz
-KuTEOgRsfkJIfoUlJbPkafBNWYAkICFfCkvXPRVsFKzxgdpCDXTXgEObZpvSnaBxBYLhavggIXtuWBgqIwTiDYlgTqgUaJBsP
+Day 1999 - Hash GUdeaq
+bynUPsRjnjvZmeucOeBYbGcGuYBdEalqwHqeprhQaURhGLVVrDdJwsoIoZMugUAB
