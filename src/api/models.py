@@ -1,2 +1,2 @@
-Day 1997 - Hash KnGqVW
-DWIDYwPxyeqSbzcESUSvqiA
+Day 1998 - Hash lwYjgn
+vjHLIuBMnVHZXdnpdReJ
