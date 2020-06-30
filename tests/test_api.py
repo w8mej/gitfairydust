@@ -1,2 +1,2 @@
-Day 1998 - Hash xbuukk
-fznkQvxwixujSDvdQHPvTEEeILUwMHbBwDavIIyqNVDGIUANIgPYvKbKVGKhOAfkubhpYfgMYN
+Day 1998 - Hash JANJSK
+iOoVMIaAEQtQlWewTEzrnpGPIpAvyWvmxvWMsjYnEFqjkiIvRmaPVbZs
