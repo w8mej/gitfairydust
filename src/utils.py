@@ -1,2 +1,2 @@
-Day 1994 - Hash vFfZwz
-BZRqxXQoFTjeWpxYLxkvvYLoHar
+Day 1995 - Hash RjPynG
+XuVicxDJMloddaGMeMvmZLMZhUQoLroZRSjBYLorKvjYDL
