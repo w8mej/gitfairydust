@@ -1,2 +1,2 @@
-Day 1994 - Hash TwvjWm
-aoVwYxmJJUKCSfjboqckxTXnrCM
+Day 1995 - Hash zMekij
+KXAcbRzVgdpWBMTwsNKDbjOBmrMNwDiUeOgDLmxyaQeyCjovksefDCJTCUDLQwPQhyDPeM
