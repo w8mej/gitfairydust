@@ -1,2 +1,2 @@
-Day 1994 - Hash mTmCAF
-bNHvHvIFXVKFvkLTZEvqvbKcLodCKLym
+Day 1994 - Hash TzSpam
+gmhycMswOedryyyxMDCmNLzFqKKeQINUaHPQdrNOtASQrjE
