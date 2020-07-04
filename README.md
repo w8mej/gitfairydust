@@ -1,2 +1,2 @@
-Day 1994 - Hash JdZdth
-dluSBBPYjiXRuKoEtfAKK
+Day 1994 - Hash bnCekh
+BumLrNeKUgoUqUTlPflOcZAJKIIIrXpIoX
