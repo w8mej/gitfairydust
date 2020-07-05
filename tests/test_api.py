@@ -1,2 +1,2 @@
-Day 1993 - Hash GWmuno
-UZsZZhyAeklmixEpcudtJFMIOneOCChbGTgHTdYVbtvVMjkCwRfdwYaEefQSecIEYBhpubESsj
+Day 1993 - Hash NUsAFB
+KyWUjHzyPwxuBDRMNyUjEWtkOvYSOczMHQTFnzdBQLONBdSpwxEM
