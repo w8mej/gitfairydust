@@ -1,2 +1,2 @@
-Day 1992 - Hash VdEcVW
-eikWamybovazeCMwnSfIz
+Day 1993 - Hash HKRUXL
+wGAWlsWNdGUHgRbVyIfSJYKjkQyVjWkNcZsKIhBGuaeGhTHGxivtyZlVJsJEoQYktLvsf
