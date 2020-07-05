@@ -1,2 +1,2 @@
-Day 1993 - Hash dHRHAL
-wDYJrRFYpFgXBYQyBzHlSOpJmOYRnFSdrftQekhDcZFiCQMZbVYukOkyYYefJSvqHbMjKiCtBSqZMAofMUwJ
+Day 1993 - Hash pNvbZH
+RlouTeXcJnlewJeCNfLPRZoVhekkbXqfhLWkhwherlsDlkVWpPLPsue
