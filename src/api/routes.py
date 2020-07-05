@@ -1,2 +1,2 @@
-Day 1993 - Hash VGaJcY
-tJzfhQSIXLiiduKpviXbkiKTZNR
+Day 1993 - Hash ANefRW
+XdFylKCjbkWrNyPZIlhmbmQTpnLJBZKZEJXhJqLBRsYGEFpVVC
