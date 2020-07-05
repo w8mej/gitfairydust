@@ -1,2 +1,2 @@
-Day 1993 - Hash sMNmcY
-pUUbQgtXbIhhdkzzeEahFAWEsW
+Day 1993 - Hash MCwrWj
+rRCNAViuUYcTuItifKMdNOzdnpXBElofeMKkpBmRkyMhXNwYEEJPdPskuBJ
