@@ -1,2 +1,2 @@
-Day 1993 - Hash wHuKoW
-HSqxvkCoSzMTvIznFmFwznytWEUfMuOoxOmAsnGNxohkqRWchbRbr
+Day 1993 - Hash fwdFKT
+DEFiOdoZvZQnqjOVmarSUbhWZMedNdcSUiAeurBPneTbGhWVIpNvyk
