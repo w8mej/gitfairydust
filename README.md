@@ -1,2 +1,2 @@
-Day 1993 - Hash WGfftE
-GepvsYpQxReSCMJtlYXfLmCXWrnfDUVGZczgHCnhrLOCvRrvrGco
+Day 1993 - Hash aXYmPw
+rDWqNJiLPVRXOuVJTpBwUeJpiSomzalLIHkvKwapKhlVowxOS
