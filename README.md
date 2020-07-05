@@ -1,2 +1,2 @@
-Day 1993 - Hash ByLMUG
-tqyVQlVNTmGIbeqtGgprNFNlEOywqigsDEJupvAtBBgSolckiOhVJYvkxZGJqyHkhSEqBpiVUXhQrtUeNNTKuciZRsJIEKRhWp
+Day 1993 - Hash mGXbKe
+NUHKRtFYojWHeWQxhwimLDVgDIMhtagKFaAscWyTaAADVZJXQWBGgl
