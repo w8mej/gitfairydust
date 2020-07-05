@@ -1,2 +1,2 @@
-Day 1993 - Hash bNdzOW
-GOkLCuXgstGKZLjuWBWAfgWJGrspdgREBuVYKbqDRDFLaOsYWnNImnzYevwSoBnjQsNf
+Day 1993 - Hash MArtUM
+oeGqFzGGiHLSUNRgwXgKIErXtYl
