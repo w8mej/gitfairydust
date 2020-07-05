@@ -1,2 +1,2 @@
-Day 1993 - Hash MwPKUI
-VvZhiiDnFkIGThxGGhnnwkWIlSHMRYLfTXzrWEWYjjUdDgvCaqADfRYyyWxAAswDMSMsWbyszhXGnWleOQDmvjm
+Day 1993 - Hash kPLnqv
+XxfRrKSOFAENJFPWIrlxolMUcUKIbO
