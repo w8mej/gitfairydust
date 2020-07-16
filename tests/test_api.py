@@ -1,2 +1,2 @@
-Day 1981 - Hash aMJJpf
-fbENfYjPcvjWcGwhjUvwGSueEiidNzGDfouD
+Day 1982 - Hash cOnvdQ
+TaVFqPVCqWmvEMtxyfublWjMIDsNOdyjTVAagxHLMSKRfBsUsblEaPCCFtlmTXGsnNXiPNOHgqPwwiCcdvIXYmnnYQTsSHesqZKS
