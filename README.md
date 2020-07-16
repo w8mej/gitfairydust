@@ -1,2 +1,2 @@
-Day 1981 - Hash dvlvqE
-aPMFMJUOSgXHrbZVJFAKudFTnHhnjHMpyYSFZnRYcvuESUdGfNErNIKwxuJLBVcP
+Day 1982 - Hash HwmqAm
+oIlnXpnsJCzoefqFElUsvONsFvJQhiJclZlZHnASRKkoHrNaABgKLOEoUIsKkwVBAxtpXsdBY
