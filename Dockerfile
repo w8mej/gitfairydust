@@ -1,2 +1,2 @@
-Day 1981 - Hash NcgbJO
-sKxNateLtfmVdEHqcFbkmMncRGglqFuevJytTIaHAcEqXaccWOghLnImmsSPusNYsptwFKEFmsGLP
+Day 1982 - Hash scskxu
+BSzWGcbghQYkolrzVcgBVRojAMIkEffRXwEEbhTdqycnIhKwamqDwRSDbnROododIiJodGUOOysxnRCOUoxvjWINttY
