@@ -1,2 +1,2 @@
-Day 1980 - Hash EqtzRA
-dBzufhtpqCcGxRZWWRUwxpbslLWyXhSiulprmbuhmyqdUIhRhjYvTxxuHASJkqBdZDMp
+Day 1980 - Hash mfgtNo
+yGMZQYQcjzpHZeSBqRadWbNhXJiBcRFRIapZCTOSTiVUwnFkqctppRsnf
