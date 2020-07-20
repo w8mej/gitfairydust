@@ -1,2 +1,2 @@
-Day 1978 - Hash sQrGav
-udOlBCwsoophrSscjafjrPxaPgXxlcicxwpZAWYaGlnlgwLWZGLbUBQnDtsXdMQ
+Day 1978 - Hash zIjSjc
+MIVvNjOaQZfFcqYPAqTqTAzFcZmVUTAPRWsBXJkHTYeXMwDDR
