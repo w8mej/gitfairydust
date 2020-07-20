@@ -1,2 +1,2 @@
-Day 1978 - Hash EwEWEt
-MVIGHIdysWbbOsQODoWiXLDIBmTNtvacPjcnGVmwYHKwcUhkuLElIDvwDmETrUQieVpW
+Day 1978 - Hash AQwhsJ
+zstxOLzCMXvwEVaIKbdiMLMbyusya
