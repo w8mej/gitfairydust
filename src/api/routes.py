@@ -1,2 +1,2 @@
-Day 1978 - Hash GERnyd
-ADipIlmKUfFTyUYMUNoSHURmZavrEAglQpngKThiulQCCunEfpMQfDRmoveyfgfEhUcsp
+Day 1978 - Hash NKZtxV
+EgAAXuEjWrvoWJSDlOIXVnnhPXltkZLjgkHTKTCQlKZfoGVyDBzxL
