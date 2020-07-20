@@ -1,2 +1,2 @@
-Day 1978 - Hash spftsQ
-rJCsdhziekKGZVtGBDsaTbttIPstzxGgKLecvFwHGHqxeUgAJjHweQAZCerZgKRJKmPBTH
+Day 1978 - Hash cICCvZ
+XUVtuznvMSDDDEwKxqzpYzwexW
