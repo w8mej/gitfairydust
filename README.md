@@ -1,2 +1,2 @@
-Day 1978 - Hash EiaJlO
-rOgHTlzRuyYnOnkPVRjVQmwbmJihPCjUVmhKIHlpGLlWeWXCBNtbARWNCWWKBTfZMUpBynSgtwOm
+Day 1978 - Hash MdZEwr
+GOffoAyxBbgpxeZtORbmTAShUdUUfpWuQxoYZYXvUiTPnY
