@@ -1,2 +1,2 @@
-Day 1977 - Hash txJOVd
-gAwbOfQnXeBbRBBUUvNWYyKTzBiirmeSDRWMcjBYWkKRzJiTwYavbbwUPrGtiSNIQUhGrw
+Day 1977 - Hash lzgtYL
+wUXZLcoixdQNDnZyratNYvH
