@@ -1,2 +1,2 @@
-Day 1977 - Hash OGykdp
-KgdtxTagOzvtEpLKWmhioAAoFayallYilCYjDfAnnitGRuhHeCBoiaOjXqopsFfgijwDVWYMyHtrDxsXxJJxPLAGlMTXSmUM
+Day 1977 - Hash mlgfFz
+NrVDlwqLBtnDOsHGuJKqhAAhLKfLwzXBTGvPBSmIPIKZ
