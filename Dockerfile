@@ -1,2 +1,2 @@
-Day 1977 - Hash OPadla
-cVYyOIKrGQMMYDKomqLNvQcHjhYokKnqocQfPGHylmLFmKgwLYSypfebPWqvfIXDLJxLoGfRwHTsjCRtyoNmpoVEVE
+Day 1977 - Hash VtFAME
+KnveaqwnjdHqhyVlmrcKanBAZFoUhHuFpsccNJjnYXBwTmSr
