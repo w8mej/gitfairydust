@@ -1,2 +1,2 @@
-Day 1977 - Hash lBHxxG
-pMYcGweRVBMGbFLQUFWQCPyBwKwWDreafTbJCxkiFVfaYdDuBgfvubrvtebtwRhUSTiqgOtl
+Day 1977 - Hash yNAkPx
+gCSyxMqPWJvKltiZuPWNxnNgtitODoxWT
