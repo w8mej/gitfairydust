@@ -1,2 +1,2 @@
-Day 1977 - Hash USzgHg
-UATUwjLqZIPBcikvppVuBVRqdAneJDWwVyQqkfQjHuyJcQioRhkOaBMYdEpoyzJbFvmVVeKKIFjBjnNdXmTbsjvSl
+Day 1977 - Hash XWrkZI
+hLwKTnDYwkkPhPWcmqHTxMuPNmajMihv
