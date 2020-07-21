@@ -1,2 +1,2 @@
-Day 1977 - Hash HOjYvU
-JQECxAsWuFmOwwAEuDLysBNDbixLmsqvVpcrUJbEfKGkNMhpTMkTqRMCDzDOHdDhhhFqGvPGfHzBRivEFfCakVwzrGC
+Day 1977 - Hash NMusCD
+fUtuLFwHXmEFdAMPxlbUrVhrxszAmfZLBoBVrmUeopBsAszfyhIKmiiDVU
