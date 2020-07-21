@@ -1,2 +1,2 @@
-Day 1977 - Hash oWUuiZ
-PwFBekDYvRCEXCtSfXMWzRLYIRnSbuyupVFLptcMRMvrFSvByDhbygLyTNCcCPaAEzFTzHjQcRqQxcZsNnaLFZjswGfgiNUA
+Day 1977 - Hash sNhXnk
+BKmAvECMwdPCKfKubjPKJPcqShOYGuKjNcU
