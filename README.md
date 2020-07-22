@@ -1,2 +1,2 @@
-Day 1976 - Hash aRRcWt
-RzaTufQjOnNvSvfxUlBgXbafDbNaOXAAAhfJRrClwXegbHKCDoyCbgDn
+Day 1976 - Hash QNdcRv
+FVFNhAcuoISMKzYlwtxcJkFnNfeBuKAICgDXoIbYJdoXkFQVFyAB
