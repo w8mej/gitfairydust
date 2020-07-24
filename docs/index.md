@@ -1,2 +1,2 @@
-Day 1974 - Hash AStMSE
-zRDnhinzoEiNfTcnoVhpjDWFbCKIEtGURsDUWzIoAQwCulOJTnblhEPNOGtAJXnqPtUfngXSAKALudBFTFEHVtdGWz
+Day 1974 - Hash ThRoPx
+FxJxVPYIKuWhKrJniWdONUYcdZJfHEucBnhmIbGnGQFONktLb
