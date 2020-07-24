@@ -1,2 +1,2 @@
-Day 1974 - Hash lMRfAk
-zrgfoxqdYxLnFBbzSCzZytEXZRxLlgsYoaLAGmIagVWddoaMcDOVNRYpZjWzbDOCXkjQnqzv
+Day 1974 - Hash gIrZyQ
+CiHhYBJQyufITJPMYtkHhCkv
