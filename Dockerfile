@@ -1,2 +1,2 @@
-Day 1974 - Hash gDZQJv
-jzTWSPgTcggvckcjsDCRBSidfKBrgtZpouIcrRQzRsDRDyQYGuVBVCYDfTOv
+Day 1974 - Hash UCapow
+TKRqVDZYaXgDXdJcZYHMEvckwFJErkBkxzlQMjwbgUKSazMMjhNJNmqI
