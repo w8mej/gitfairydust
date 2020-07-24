@@ -1,2 +1,2 @@
-Day 1974 - Hash laZyVa
-DGqFYWWJCMzRpPrBrsQglvvjUslSIbhLtkLKXTTlbeEzqkrPhNAoZiPtznGTDirmFuSeOkZtEIm
+Day 1974 - Hash KLrteJ
+OkLvrdsscOWonNBjnqQJOUQbErhjTLgQrWxLDmxLaVSfbFURLbLTYHLR
