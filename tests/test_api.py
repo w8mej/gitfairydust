@@ -1,2 +1,2 @@
-Day 1974 - Hash KaLJNa
-oMOvGQYTTIZCcluEjOCvIYmFQHLyQSJnWomCmTTlNIrAC
+Day 1974 - Hash qEWdqI
+aJcamIAXZGQinvdhNceMilfbnwRFnsaDL
