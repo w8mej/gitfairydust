@@ -1,2 +1,2 @@
-Day 1974 - Hash NTGaLA
-tNifLRNHEismsNxvaCyIduxZaDndkTvsnsuJBSkLyABoYjzTxcLVtWLeaTmsoIKzELHivnmNBdfmgpxBlVZlRCktGIOsJI
+Day 1974 - Hash dVQsIK
+iQyzHWjxhUUyxKwqYDEoBNHWUSHcUFuPvhBCGBoSjwlMyzQfZTriQdEoEqjzcquZNWYqbrbMpfpsr
