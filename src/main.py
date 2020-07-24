@@ -1,2 +1,2 @@
-Day 1974 - Hash fcwEKK
-MCfkZHYjGOniicKdqdfelKpursaRlOvbCsxZzmMRXHxxFuHrBEZJDKh
+Day 1974 - Hash MbVrui
+BnXToBWUYRhbcZAlhrQgHKDNiEMsRbGWFDQxcUYDsmJMcwGfGNsoCsGXactWXfmA
