@@ -1,2 +1,2 @@
-Day 1974 - Hash FxIwEW
-odCgByKDyhdmoltYRxbdUtGjzkObXeidEFLcMNyPFAyxxViGAstlTiTAHTZ
+Day 1974 - Hash KTViCz
+FgmdTlqYJzwjmaIRKxXMuDMJzPZRjpjtCJLeLvU
