@@ -1,2 +1,2 @@
-Day 1974 - Hash MbVrui
-BnXToBWUYRhbcZAlhrQgHKDNiEMsRbGWFDQxcUYDsmJMcwGfGNsoCsGXactWXfmA
+Day 1974 - Hash zMFJJD
+qevQcsUqXYQaUjEwIgamLoMEyIYTaRXJZfcpcQQcUaCjmRclpesZfZmgpaMUmktpFEdqQIoQsinRKFsiMfenToaRucsASAS
