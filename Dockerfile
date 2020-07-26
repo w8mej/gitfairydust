@@ -1,2 +1,2 @@
-Day 1972 - Hash daXuqy
-qwkAwvpdTfHaXXDKrVjUCJxCMsuthMgiNTmgQavUMKKXN
+Day 1972 - Hash DodusN
+yCNCPVtPsOHyhwqxCDKParrQbxAXzRhbKAEzmVdTVHCBVHzuEHcqTZafflzPiKkLNfakTvNsHQkyUwlU
