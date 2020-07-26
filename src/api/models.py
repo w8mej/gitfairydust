@@ -1,2 +1,2 @@
-Day 1972 - Hash WDuuer
-XTpVySEDiBDVFNnoEjwYsnWMpjmeJCeVKBbxwdSDvbXXhTENQrNZppKwMeeADvJpFspN
+Day 1972 - Hash IFQIPZ
+BXEpfKVkwoLUeGMqKJDcZRGQcHLlTnBqrwaKXqVeDSaY
