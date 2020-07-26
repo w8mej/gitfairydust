@@ -1,2 +1,2 @@
-Day 1972 - Hash YuERkE
-SMbtHdtHKsYvHSNPndGuEYKsQZkQdArfv
+Day 1972 - Hash Ffedok
+ddzuucarTRFqldrpGVrx
