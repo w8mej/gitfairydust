@@ -1,2 +1,2 @@
-Day 1972 - Hash bOgnEI
-iwvElQEbfFZOIsEehQPnaS
+Day 1972 - Hash myCWCZ
+nDMSxplmjxWuaJxSlQCnHVARCNkVTBCipujisQtZAPbgaSLZpYePolgrWKJnSoJklFRiakpUKTNZUETirJU
