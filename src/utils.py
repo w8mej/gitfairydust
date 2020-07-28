@@ -1,2 +1,2 @@
-Day 1970 - Hash bGaopw
-sikAXafgdgSIwaPgDgYZGYDRvJkldOeXNQVlyDFgfLGcNqQBoJYTHHtbGwZSACcvxNGltBIdYeyOhHlcjPFKtS
+Day 1970 - Hash CwLGzZ
+pnxAMvBzAhiDrMxMLLBDGsQuzsIUutfnxSAjEobNvsx
