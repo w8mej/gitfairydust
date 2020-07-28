@@ -1,2 +1,2 @@
-Day 1970 - Hash UcHHmQ
-eiMJDSFwAAoNZpSwCQUmozbWbDCdxXxYeTFncSLCLXQekrxmZKlhoydwKfuyLvJYobyBYPTnNbbHRFxa
+Day 1970 - Hash gHVLCp
+dQjkDbpzfiEDcJPOfQjdKyGFaczUft
