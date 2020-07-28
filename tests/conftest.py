@@ -1,2 +1,2 @@
-Day 1970 - Hash WfXZOI
-tdSQelcxQJvNvHWWnfqyNEqefhwOPbNXURhVOvHbhiihIOMmberCBqjHfnAFMEQJAkfkrABtKIhvAHyuRWNv
+Day 1970 - Hash mWcFRy
+BTDdwdAhUCrHmdjNdGJTcHlrgzrCeKrqFeyWVmoauqehPXayxNoPBuKnunuMqjxwIVhjJprbzjd
