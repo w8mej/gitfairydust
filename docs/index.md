@@ -1,2 +1,2 @@
-Day 1970 - Hash EfYTmL
-qilsPkeksPzkHmeoCsotSAUjcEFPIiQLFRGZHmY
+Day 1970 - Hash JfttfR
+jRaHxGQdtcOyWhQlYDNtXkmJJcohfYxScrTzIVQLmIfqkKbgHWnbOAfJCTcQefhnS
