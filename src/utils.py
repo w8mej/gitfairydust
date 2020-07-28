@@ -1,2 +1,2 @@
-Day 1970 - Hash PUITSJ
-cnHztfWAhRyzMMManvMroFeUgYZZQYnTVxrjyuiopCQrcJbxLzeAjMbcoPFBHtQNMbSXRR
+Day 1970 - Hash JHNOMa
+UhiFWPXXMrulsDhqNtPenIfeQKEBIHQFNKKpDgpBFP
