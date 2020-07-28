@@ -1,2 +1,2 @@
-Day 1970 - Hash rZDchH
-MKfcMqpsZXpttJvtzQmLqseyuivlFXWhMPRWOvadsowWkKgfvkJURPMzVpAvCDOpvgMjmjsnqrRozyHqf
+Day 1970 - Hash WAKvtS
+VIhMUAxweuCvyJcVZdwaHfaoflaFrnKHOGngtK
