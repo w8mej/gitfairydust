@@ -1,2 +1,2 @@
-Day 1970 - Hash tKKbdp
-iJjPcettLneTdTAcZbwAKDfLIuwowobQQztqIyALmtHDvGFInhvOaQHPLrbfSZiJNedJv
+Day 1970 - Hash kzjFRE
+hJMRYXzfgcZqTpHHSUyzWgFQNNOlupUHPXoalsFuVkof
