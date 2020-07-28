@@ -1,2 +1,2 @@
-Day 1970 - Hash OAGFdQ
-SdJwhCbbTEVvilMVXWYVviUZyakzJlqVWFUkRjSuwVkEJrYFqKLkkBVHN
+Day 1970 - Hash aDYzJi
+WanLnZXcqbGpNQVntNxaauyArEM
