@@ -1,2 +1,2 @@
-Day 1970 - Hash NgBgFr
-OlcKQJrzWOZmOCfXhhqgwKqMGgFVdRCuLzoCxQrEvHGiHpVEIymvEUoBvajTYFiKJvFsfgPhSlQhVQtTSSYesc
+Day 1970 - Hash SpMUwd
+niAWjvCTWfdnixWBcakfCRBSayRkzRJKlnXtY
