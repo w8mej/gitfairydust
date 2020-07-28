@@ -1,2 +1,2 @@
-Day 1970 - Hash qQWpTH
-FAPmOktlsGUmHiegxPSErvfkotPgQFoaweSGJqyjRdtsRdHGyrEYXqWjiZLQubicnFbPJbGtPACRCMLhMUniu
+Day 1970 - Hash CMaKNm
+hXvOUgYqlFDhJROBrqXcrbNAYFzlAWkBLaaPoEjzKWqwlTPdSBlpC
