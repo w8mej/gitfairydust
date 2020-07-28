@@ -1,2 +1,2 @@
-Day 1970 - Hash ABruQQ
-InXwbcKKDaHPLnyHKlOWIQHZUO
+Day 1970 - Hash dWIcnr
+snubueHFXKjReECYiRfHiWJBiXaDaHBQ
