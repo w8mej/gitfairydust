@@ -1,2 +1,2 @@
-Day 1970 - Hash wuvXKw
-rDSAotbvXyuiKNpecWifGFYLqVJAiylkRaNwwHirROSrBwKodyUoqlxKl
+Day 1970 - Hash qTBEOh
+tRBiYHiURhvkDJMwVnkauPRGGGvjJPlyDnyzLtzliDnxVyDaxTWeTRzOIqzrPMJibnWEuXOnjM
