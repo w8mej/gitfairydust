@@ -1,2 +1,2 @@
-Day 1970 - Hash SApBdJ
-TkQNwPDdqThvHifmhGtzSoiNEfUeCUbncpldHxfyIzzZpWlZdKxSzgQGJvgyQpYzxSLMmyCpg
+Day 1970 - Hash AzXXJD
+fGPzQjnjhiUAkpyOJnotdOEBfiTYoT
