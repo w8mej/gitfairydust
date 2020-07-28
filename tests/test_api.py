@@ -1,2 +1,2 @@
-Day 1970 - Hash AyoYas
-nhSeJYfYRqsHuaPTsKZRcYqRymCLwNSYARDaTRgSBIPnHLYLTRlRFJqiyBgamOseDJfFmtbJMzfMPvLLLKbnuAHJUAZGSMNF
+Day 1970 - Hash ekaNSK
+DARaFawZFRmfmIrbdAeeVqyNwnuKajXtQIMCKAbbsPS
