@@ -1,2 +1,2 @@
-Day 1970 - Hash ekaNSK
-DARaFawZFRmfmIrbdAeeVqyNwnuKajXtQIMCKAbbsPS
+Day 1970 - Hash OvYBYN
+yhwIFquURBoxEUsXzCfCnAdFTHK
