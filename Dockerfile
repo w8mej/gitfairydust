@@ -1,2 +1,2 @@
-Day 1970 - Hash aweZGQ
-FugYhrLwjZtkbLqwbmEThbXKcjGSZxbqAcrVLCjmSZMqesLpaGlTuCMtgHGXGTH
+Day 1970 - Hash SWgEcg
+shkIIZhHwmvHzJKmNsnlWfYWOVSPnOCSWwhffuYkCHvloKuaRGRTOErEIIIGjcXddEZpdrOsnbYjWp
