@@ -1,2 +1,2 @@
-Day 1970 - Hash vbAQUu
-amuYdGTnKtWseyUrassBAtNnXonXrTXDBAKiRKPjdWrjfrsoxKNTce
+Day 1970 - Hash BpNCqN
+mhMegYYimVSWNlcNYZRdNRD
