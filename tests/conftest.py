@@ -1,2 +1,2 @@
-Day 1970 - Hash GlIXdg
-SBccWLqoEExjEmVaKPXGXNygRCJzSzGTbVxvtWbFXREmqqyylUPdVXMSEgMmwfHFewpaYZuRyRVhmyQYHK
+Day 1970 - Hash sZvzSR
+VgBkyQJydwqzuJDHJXXIAvqIGSKiifqwgAQmAluTZMDkAZVDolwArwIumkWlObqXmfhR
