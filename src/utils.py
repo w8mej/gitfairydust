@@ -1,2 +1,2 @@
-Day 1970 - Hash tuIYct
-wjEvDNKjqdGavdiCXTjpEtuBIRRWMPBrGKgBieNxlCNSwZLnINZXqapFEmOtXzGbeFWOHuaffakUtkWuHDevNwPAeWp
+Day 1970 - Hash qvIVPK
+HnDPCxqUGYFOmdesWofQqlMucFsNsWGCHJylzapxzZFWQdFTTHHooIcjxJJUYD
