@@ -1,2 +1,2 @@
-Day 1970 - Hash mWcFRy
-BTDdwdAhUCrHmdjNdGJTcHlrgzrCeKrqFeyWVmoauqehPXayxNoPBuKnunuMqjxwIVhjJprbzjd
+Day 1970 - Hash OOLGUa
+NFrwGjQlxUrFuRXmpdxmBwEjogZhJQMKpAL
