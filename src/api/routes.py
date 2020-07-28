@@ -1,2 +1,2 @@
-Day 1970 - Hash UBwaTa
-HiGrTqrUAEzxvBlpsefRpekBCIQWxPNZmPdTjFgGtkJPuJihRA
+Day 1970 - Hash ABruQQ
+InXwbcKKDaHPLnyHKlOWIQHZUO
