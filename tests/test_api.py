@@ -1,2 +1,2 @@
-Day 1970 - Hash UCqaYE
-imlZMuKwWDqHzeVuszlRoNTMoDFBOCkAlVudZTP
+Day 1970 - Hash ptahKs
+kbJmyUvlKrOQsPGVlDxU
