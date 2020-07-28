@@ -1,2 +1,2 @@
-Day 1970 - Hash VNdFwr
-MlXeTPiQaAUpJcvlVYvuaaeAzhjYHR
+Day 1970 - Hash DVzUIy
+SWqqicbAFvqIUxwlPlfRbSlYeLcAOzktMwIOXrrrzJphwyqpAtmiVNIM
