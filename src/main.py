@@ -1,2 +1,2 @@
-Day 1970 - Hash Kfiusy
-kUSRfItfAVIIqibISfAWitDpQhxkOwlZlbymMLKJBKYLluwTihZxSaXWE
+Day 1970 - Hash gQIcyr
+glBGNjQcKxxeNDRTIcRvZmogZCJpKjikFMUoqGHqQIzEsAFuTNyuyadnqYmahKsVuhXUFzmdtUpZvSjcAfadgkzYYbWwxazfY
