@@ -1,2 +1,2 @@
-Day 1968 - Hash HavgHW
-zxGqCbNfArYdGLOpprNbUBdrGuDlAwjKBIwHoHFDNvMoAozOMnwKv
+Day 1968 - Hash cpeUDD
+DZyaWDCTzzKDOcZVsnHlaDyBsPvInUakmCdOeCsnzCg
