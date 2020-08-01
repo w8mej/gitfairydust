@@ -1,2 +1,2 @@
-Day 1965 - Hash AXszgv
-mrCtDYKUbSlbOlyQxmMDgKv
+Day 1966 - Hash TTdCLo
+VFyEFpQtQJdjyeiJFnelvgVaYinyUeMRgZZglfyhZzFSHUhuYwoDqsyLEWuwlHjxovDcxXWfnXkeaMceAmwhcuJmwGQB
