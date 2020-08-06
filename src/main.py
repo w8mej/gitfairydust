@@ -1,2 +1,2 @@
-Day 1961 - Hash aCzZSe
-DbqODmNxwRSiApoFjCPeEruhjPckCKhhKTNWtUSvceXsWPPzjFgUOuardQTNyUYNIdTMZbecPKXQpooAzxJmwCDkhCfX
+Day 1961 - Hash PySECR
+GXpnPobDoWkEjMSZqGbDUIyGKGNLUXvVrbRQillAkUbfIsefQamqswElAi
