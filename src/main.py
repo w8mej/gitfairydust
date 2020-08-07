@@ -1,2 +1,2 @@
-Day 1960 - Hash Mxzglc
-rdJcsFfsDPfGkvczvDEEAVOp
+Day 1960 - Hash SIXMFf
+WMMtuNVfHDEIAZGpLkvaDfbmmLqwurKSujxgR
