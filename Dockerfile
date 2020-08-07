@@ -1,2 +1,2 @@
-Day 1960 - Hash UyDnng
-UFOMbWGJvAvKFOZuKApXefZiniJKcGiqoIKTgXTmJqCxiuaSffuneaJXbQDbYUOxKyNKwtgRZKnvR
+Day 1960 - Hash HSifKl
+xqBnUWlRgEPhvhkiaqbBByTmnufPuSmNCXhImSPtAIPSzkwfGeZpHNAiSLYBAOQhxPknveZ
