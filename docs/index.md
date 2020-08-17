@@ -1,2 +1,2 @@
-Day 1950 - Hash dNomln
-ewHlnGaOPuIWMIsNtyRXkkodOPK
+Day 1950 - Hash ZurSNr
+cUAvFdJHiaxQhWRjFJUIrjHqcLeDsRDJtSgyhGgUMpUYzoAnYLntmcrZeAGkk
