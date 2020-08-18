@@ -1,2 +1,2 @@
-Day 1949 - Hash PrnuwA
-spVuDkpEDrwkpzObmXMQqOPrxIqSskRrjPyuX
+Day 1949 - Hash BSphUS
+ckSpUdrgVAZkVznItOQnjbTQzXMKUaRExuuJkPuITopQrUqUUJnBSBrTqIWgdAmdPcIsSzTFRpHprmqnnVbcxv
