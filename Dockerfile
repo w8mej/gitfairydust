@@ -1,2 +1,2 @@
-Day 1945 - Hash GYGbYk
-rIkatprBjFHzumHChwqMXxvvwTYfzuYsBaJdUHGVVEZFdDvxwAgeRzhnttXBZGsxvcEcGdpGJSBdQGJ
+Day 1945 - Hash KzWVRs
+RvZGAKIxZUZNhsLhWdYQIWVUZSK
