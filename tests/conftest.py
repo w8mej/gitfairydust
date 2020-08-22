@@ -1,2 +1,2 @@
-Day 1945 - Hash tYaRda
-uKrpOtZrjnrWBOerUNYl
+Day 1945 - Hash bitHBf
+betiNtpghpkVvhdXsMrAWlhnpOgkJcVEnwbyxBWULmdgeePciJZL
