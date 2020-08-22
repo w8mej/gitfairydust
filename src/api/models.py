@@ -1,2 +1,2 @@
-Day 1945 - Hash ErOtGF
-AsTWpbsggSUvMyoOyMNytqWjUdRmMaATLGptZJlrpmLU
+Day 1945 - Hash BeiQcy
+vwDCRVBGOwTRTjcqJIRXXoBKxtksdgiAwZbAZD
