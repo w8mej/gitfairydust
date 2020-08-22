@@ -1,2 +1,2 @@
-Day 1945 - Hash pTyipZ
-cvTWDmrbnuDMnDPoIFDQekTtLCkttjsiYTdodGxKOwtjDgEPaiywKvMgeHDcdrYeFLGncaTqIQybfhvD
+Day 1945 - Hash KxBnsq
+QUkcFLfGHpFOMVvCTFnQPiYQgfUYyambCFiVUPpMZZZiu
