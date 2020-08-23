@@ -1,2 +1,2 @@
-Day 1944 - Hash aiBqwi
-IgFJcUwYlzWxnzOGsOEvMaRKiVjN
+Day 1944 - Hash WUrgHs
+jJGgeZwLvtozRBChyJeRrdhikSLhOJcdlfQLrDPScLFTAxnzG
