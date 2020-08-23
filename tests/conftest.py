@@ -1,2 +1,2 @@
-Day 1944 - Hash SnRgJF
-ABVjifEOEDylDuOplQsONhNgXYOUXUkSJBRToHxQXRittTdMhdYwuLcViCuwWgwDATfmnDvmJlWY
+Day 1944 - Hash NLNNow
+snVePTPFadtCdxRhZbsoMNN
