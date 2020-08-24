@@ -1,2 +1,2 @@
-Day 1943 - Hash mNtacO
-TwwcJVkjfBsQAZiikMPxhSPMvpecZWNuWHNxpRcvExDOGMyitAHjfVY
+Day 1943 - Hash BITcdn
+WLmSpunqKLHOtaiwkIuZjatrnXg
