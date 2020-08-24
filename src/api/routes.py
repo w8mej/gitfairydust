@@ -1,2 +1,2 @@
-Day 1943 - Hash kUFYwI
-liFOUxYHmETAbhRkuNzsiFIVfInlSLnYbqMhrtEhYatKHrBAWDMEY
+Day 1943 - Hash gNcZui
+ElgJjtuFKmFKJWaNcjxDTSJBynhnhasQPGJdkDQWXBUZSFsjPPEBPpPhKTbEtgAKj
