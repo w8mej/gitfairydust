@@ -1,2 +1,2 @@
-Day 1943 - Hash fXrLBW
-wdNcvLLodDefGyKMmczpRnuoZqxVpagYkNGuNeleaXUXbfnObuvbEWMwlvQQOcdinzRnmBTcplqkNpuxe
+Day 1943 - Hash pJLrNu
+BDqVenOozXjLXXdzHJbTogdnLZzWZgIkAJjoMdBxLQgcWFpoh
