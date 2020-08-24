@@ -1,2 +1,2 @@
-Day 1943 - Hash AMXXHd
-FjPBLOicxKupIlhQzDYeWrRzNjYkuWjUYNiHwEfHrBVuvbAUxsjPFDqeCecOEaBjVfTPSfRlWZomKFqiEwXQdK
+Day 1943 - Hash JxpYSL
+aYlQhnXkBmICpTWmEUjzOlopuRe
