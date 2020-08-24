@@ -1,2 +1,2 @@
-Day 1943 - Hash zmmaCV
-jtSxKOJFZoTtIONckfAXFKwsxVxHMZ
+Day 1943 - Hash CriXdk
+ZwESRojorcluRfIbdGbYqaXGyEtMeCffqmefiyIufSFlcpoKGdbpbBRgwOJgQDFZTeofEcpElTko
