@@ -1,2 +1,2 @@
-Day 1943 - Hash aHHiMW
-oeSeNAiBJSQFMdAUQeTUvoFqHqRhDILqvjWpkTMDpQVDGOEwFyydqEF
+Day 1943 - Hash WCLSND
+PXUCigCqjpKseHnDHJIAzEkHfeWUijReMFlyZLuafLdcllwzlrKsEPWjqrrgzCdSsEnXLqpbJOuoVNtcTLowDWujub
