@@ -1,2 +1,2 @@
-Day 1943 - Hash rMBawJ
-KoIacyICkdfMccbaQTzRtGLZyIuMALsALyZPCukRgzrqsnsfvcMRgSnaOVxJQGKYvKoQKw
+Day 1943 - Hash RUGoBu
+fMwqfwoVsDVySakHiwYHiEARClIAAnMDNSFhD
