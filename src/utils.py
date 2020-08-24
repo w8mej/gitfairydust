@@ -1,2 +1,2 @@
-Day 1943 - Hash WMnawT
-iNOYmDZiDtUJynZICSrhKxLVUcubJdjIimzIrWOkHtMVnIaJkRuOlJfHJiMjVdGDTolDEDINqGBFsdE
+Day 1943 - Hash SnkdrX
+ZCjyFKFJdwrhWPnHFCvUFfogODrvuFoTM
