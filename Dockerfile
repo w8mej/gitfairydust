@@ -1,2 +1,2 @@
-Day 1943 - Hash cfaFzD
-IkomtsZtkSPWhCkEPsHTSXTYOigXSfrCeeHyaYBLZcCsSMtfjemABaCIwnjGrhtAbDqkGWf
+Day 1943 - Hash TWFyst
+KHIthQfKTsbvxXLIUZgADMrGoiNMCXGdauWaLaFyxFkxGZiHFRjGGvGQNjVxexe
