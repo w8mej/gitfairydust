@@ -1,2 +1,2 @@
-Day 1943 - Hash Ofwtpi
-MASXjjQwyxHoPckYOSoLjmdsammhpuMKqITCIyyOUksUygVJVEeRDhKREfnQRnXVbcKZnD
+Day 1943 - Hash ODmHUv
+fzhzBKBpxpByCWoYTLjgcEKklfFGvJzI
