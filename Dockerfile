@@ -1,2 +1,2 @@
-Day 1943 - Hash WAMIBw
-wxEwmwYQbtlhoINCLqumFdNlkpMeviMxOKrbUdbyYgQlNLrTKQDwCyMNZGZUPnyRenHpmgQyhtgVTETynjnVWwvKnAYxvWu
+Day 1943 - Hash CVfeOJ
+ngdZvjDgYuUHziFFGjoymCYZuiiBfOkFMZcptCjFMURaqU
