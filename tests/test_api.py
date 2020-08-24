@@ -1,2 +1,2 @@
-Day 1943 - Hash HFbinw
-SfjNGQqtRdvnhmPDyGjEETZYpsaxsAlhJdThOff
+Day 1943 - Hash NUrlAG
+csGfIZEAdcjWMPJYvLtObThUnWIMNynZarjrSoEp
