@@ -1,2 +1,2 @@
-Day 1943 - Hash najsut
-MzrRVLhQrJjDvVaVikUyYrUvpNyZOSZZGmhhMVPBkmhHBEqvQtyAjvrYtihcTfTqwIifkSnYupfbiWTGYwsgnOnFWXXwyHBV
+Day 1943 - Hash aCaMGt
+SpnxZqBZnvBBTMydQvQtrdhWQUaYBhzdddfKIOwgmLmQxHIqQmZyJEDtvJdsiHTkiriWNOClvJECdqvU
