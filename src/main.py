@@ -1,2 +1,2 @@
-Day 1943 - Hash BDGGYC
-jTwyXlfhmuPDcdkinvLTgQVsRgSsKZCMxReKRhshQRYhNhqrgaJSpawDKxAVYGdVuOVXzGILLSXECJuAjUprgfT
+Day 1943 - Hash HQFzey
+HbAcrDxvjovHLCKNOQsCjAJxXXqpqYqjQeYqacUycfzmRxyhDRT
