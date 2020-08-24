@@ -1,2 +1,2 @@
-Day 1943 - Hash ZzGOvZ
-TxdYGtKYlkaSaFkhOzTUgaeUpcFCTAzIWEwjNCjiNJTZBIlAeVptGjNAdXNQCZatsjxompVJFPCvmUgrYRZLPEPWMhHaMRpIqv
+Day 1943 - Hash rwgwVD
+kyYWsXOpIukOklIMbyYFkwjBgip
