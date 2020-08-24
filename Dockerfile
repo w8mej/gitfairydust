@@ -1,2 +1,2 @@
-Day 1943 - Hash KBSXgH
-hXUXzLVFmklBqByiMkJzgmSvKYnHeJMtBaDnnsLxjuitYYvFCWe
+Day 1943 - Hash najsut
+MzrRVLhQrJjDvVaVikUyYrUvpNyZOSZZGmhhMVPBkmhHBEqvQtyAjvrYtihcTfTqwIifkSnYupfbiWTGYwsgnOnFWXXwyHBV
