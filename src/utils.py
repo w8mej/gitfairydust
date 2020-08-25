@@ -1,2 +1,2 @@
-Day 1942 - Hash UNJisu
-qOjcAhgQCGhLHCjYuGrkFHvyKaJVCguZlOsVLgqncRjwWSbFgtHXZnhalsgVuxiecjthDFU
+Day 1942 - Hash MYyOxW
+npbICWlLlCLWCUlDxnFXLbgOgQLBjbnccbHRetVzyzCfHJOiKTVovRhqpIBnlKvYsBgj
