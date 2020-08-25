@@ -1,2 +1,2 @@
-Day 1942 - Hash OiLFMY
-WyEEMgGoqmYIgzoBDBcSzeMpqJLWdvKjaWeHYGwfOmTvNtVEqTQoIXICruWKUZWleanQaMomXGRJpysMNqqbsOilENdGEW
+Day 1942 - Hash kWQWKb
+nWmJQtQbvvLqiSoPATMNEDyLfbrEKQyqVGICzbHhFirDPoIoh
