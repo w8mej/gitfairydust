@@ -1,2 +1,2 @@
-Day 1942 - Hash wnCBEl
-WrpqkZlcVfEENoEzPqyyRvUmSWnrMDNBbEEBpEWPWLByIvhWmjAIJecFbgIxKFSEyluqnakIdm
+Day 1942 - Hash ZnBHHi
+FxFnxyJXjqHezTRUAPKBUtUTCJSzFBWRZoIBkcHjEdjCLzCWgnZwR
