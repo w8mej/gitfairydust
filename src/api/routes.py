@@ -1,2 +1,2 @@
-Day 1942 - Hash zPNUVN
-UmoBcKANJKFiwtjuotZayRtUEeoCecncKJKJbUEwTlClKuuSrnEiav
+Day 1942 - Hash uLXFSr
+RyrjumRObbrSCSveYGPxjQjGZjmfOzVeBlSeOavkjzCEZupGEyLUKdIvfmvsxySoPul
