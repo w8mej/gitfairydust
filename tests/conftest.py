@@ -1,2 +1,2 @@
-Day 1942 - Hash QACKMN
-ZWYJpeuMbVMFMdoUNPmVwrlRqjTXjgQRcEWGQILChwCKgaqqLwuEkTFeuixhqwicgEyMaWNDz
+Day 1942 - Hash hshLyy
+MaHeghHYKopQRyyHDAZnSuMYtGYVZjLlEhVCPTuHBkwXStBtYWxzLVKTLmJiNvgaHcJQwoXKZqfQpLdnamPUrEthYlRKXITeba
