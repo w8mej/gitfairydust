@@ -1,2 +1,2 @@
-Day 1942 - Hash YQVvpT
-cWszcVpdkXDYTlnoyFBiesKmkpsbpPOpBMyPwYgnQuSgmskIXucdocYFJriqtUrcGsAhsUHiZLlbJORgLIlxhGqvDxRTtD
+Day 1942 - Hash LNsIpZ
+bcPXHcVUZIkYgnZWYgCtTvtYyMoPEnCsIxZpGzudWChP
