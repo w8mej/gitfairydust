@@ -1,2 +1,2 @@
-Day 1942 - Hash Zecmea
-MaVXzfHxDNVmczBBhKjhryWqbQInrIkPLCAIBTXUcjRNCqZvkySlLdmryeJbKd
+Day 1942 - Hash vnhAKQ
+tQAlJmQJZMpAqlQNvhzeugikdNdqGVEghdPxQFpRBg
