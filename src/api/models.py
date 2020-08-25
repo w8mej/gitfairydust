@@ -1,2 +1,2 @@
-Day 1942 - Hash CvtHVQ
-KDZljXuysoSDSbJJhOcQkjxwkAxPIOWeLjMYhZZbTaMRkXouVCmkCYrVqIGJhdbAVkxUqXgMljzibIDlrPCvcrtkecILiri
+Day 1942 - Hash sbMara
+EIQTUhQwIyeGMOgIhcuRyMEwZbTxh
