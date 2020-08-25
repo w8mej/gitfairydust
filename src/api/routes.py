@@ -1,2 +1,2 @@
-Day 1942 - Hash nBftXx
-RMthhlLIwjbUKQpkxFYakHXqUdWlmnnxTfFgPTaEitTbhhJuNNhuSODgKwRBSWcgJmRvuYLHIhQZJuTsWZUzdETKqaiMsbWisR
+Day 1942 - Hash yzBgwn
+fYeyHmeNWhZeBSjEBuFknawVXAWzlATKMeSDThblMhyHGZPNvsQUHOyKMtylXTLbriEbGBlDOdCiRfriRHt
