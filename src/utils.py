@@ -1,2 +1,2 @@
-Day 1942 - Hash loSmFO
-GQrlThoAyqSjmFTWtMISlcIljKFSDJLjPxcjvsYAzcYuNiSFgwKKvhCNxTqJgpEekIfZidwvWrmFRvGDuDJHwnSkd
+Day 1942 - Hash fOGLkm
+fEITeOxsnlOhLfPxaPMruopRjYLCAoFTKHFHEZacASXfRAO
