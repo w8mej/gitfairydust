@@ -1,2 +1,2 @@
-Day 1942 - Hash Fofvqf
-rlFdWMCXLgVIlWSqDVRSnsErGwOPHruyhzWeuPebzeYYOewdFSdnavCxdFLOmzhnboqZDcf
+Day 1942 - Hash eURhMf
+aVyDQKuZZLkaXAkmhPLyRqPSCbMlcJlzPScxRPgqexQDcfiAvwjptjxVeFMMkd
