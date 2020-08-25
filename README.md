@@ -1,2 +1,2 @@
-Day 1942 - Hash xKPFHT
-RxZCKWuAlrMdGnDKLJiisBYfrJNMoLalILOr
+Day 1942 - Hash VGcCTL
+VvWHpIpyNoZfRyhpumaRsCxHz
