@@ -1,2 +1,2 @@
-Day 1942 - Hash vHGvEv
-HVesvDXljFmjmSkhrjTwxLuJAYZxz
+Day 1942 - Hash KAVIbU
+lCWyMBKmuteDImsqBBtWfnpcfsXgLkuCpVkmtdqRKx
