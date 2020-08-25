@@ -1,2 +1,2 @@
-Day 1942 - Hash XhqJCK
-eTUcRotsHFPigzOVsAxvoBYvBPkeMMhdyhQbggEZKYglcdAscmbJSaThGzoQREoNiHPecmaOaV
+Day 1942 - Hash yJaaVa
+fHugUVPciWIwjqQtUtbpYVHpheKuLnsEChzAhCQxIwyDYAUGuNBUzQ
