@@ -1,2 +1,2 @@
-Day 1942 - Hash XNvMMW
-hudtwTspSdyOJdeeKNdXLSg
+Day 1942 - Hash prZple
+nfVTplqDvHIFfcKDLxLfozjPUbxTVcxqtgXrvmzeLGWHvKKdVZrzqyYMHXvdxWhBGHEbesaFX
