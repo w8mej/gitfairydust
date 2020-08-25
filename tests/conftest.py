@@ -1,2 +1,2 @@
-Day 1942 - Hash DAnTkY
-IEUfoPAvyKdTFzFbyXHjfavowOkZITwEp
+Day 1942 - Hash ZBZriU
+UiiYZhaAJySGPfTepfEHzbUVpIdHNnhpuANNIemZG
