@@ -1,2 +1,2 @@
-Day 1942 - Hash ndTohw
-nmVGRcLhFarLpzBrMkHIskwQ
+Day 1942 - Hash GXiifY
+YavogGEDfUcOvesMEbmTEIXCOvnzjCJHDvpbxPHSwAvNOQrbulcZfaXLNoXXiRpnEEJjyEuSdBszVEqtOfZTxlSbF
