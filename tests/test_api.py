@@ -1,2 +1,2 @@
-Day 1942 - Hash JoszMY
-JqnNHgDcPPKjBAwzyqdRzjwGaMDmbVoNFXBvrUoRnPdnohNujbunOaKtorrIpMeBUqpFYdguPQHtBsUEkPk
+Day 1942 - Hash KVAArN
+hUeJLutrmeoWiMvuGtjvNkFMcKSqDQxbCATSVDcdHNlVsgREVMmIKZnIfdHfxZZnwmeEpFLswkDiullW
