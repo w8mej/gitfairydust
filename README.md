@@ -1,2 +1,2 @@
-Day 1942 - Hash ZNaXNd
-JumwPLXXVmqqNPPVxIctmDtTxTFERkQbrjoVqSjDdwmVeQSUNCiaPToQrAHooXAxnw
+Day 1942 - Hash Lhfiek
+iGZXnTgZkukKZGCXzXFrUtAICDCnPy
