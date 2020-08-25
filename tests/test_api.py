@@ -1,2 +1,2 @@
-Day 1942 - Hash vuhMUx
-ndWRdBaaJqaYWppFQpCkwhgdYKOWncYVdXRoTYIVIvsgdkJXXSwgPRWsLuBCgnwdE
+Day 1942 - Hash qPETVh
+KOcjuMeRnCgyxUYVRthnA
