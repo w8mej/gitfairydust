@@ -1,2 +1,2 @@
-Day 1942 - Hash krgLGQ
-SIMDjAoiGeDyTfgBtnUvlMigVotnOzRfHHVRmwhMFTjjgKFWHeySAXpsOMbZqVtyzhrMVsOHxElfpsMtwkHcT
+Day 1942 - Hash VLOfrY
+CcVRtrrsOMchMPiaVbXDhgtoJcLJBaKjuEtyvDdwKMjR
