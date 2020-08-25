@@ -1,2 +1,2 @@
-Day 1942 - Hash HkWckV
-gUzlIWIjNkbWDoPjRWWSbTeXZXMAHyUkcoJrnvEwlZOmsvWWZcjymduJzQiwTFTDswMTx
+Day 1942 - Hash pZUxWW
+MMHJZeixZneuCmoATsCxfjnHmnFqqjiHuPWAvlfuCjsphJYmxGDqpxrT
