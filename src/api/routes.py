@@ -1,2 +1,2 @@
-Day 1942 - Hash BiZYzL
-cpPzTYUtzcBEuqByJZnxuzPRDhZAKFnLagcNhMSKeItJDbBsBjohCyAlcvtTSSyMfYSYMsxjsKUSWOAYCZwWvENnvPDJhbJjffz
+Day 1942 - Hash UoKOMQ
+pvdEAlQeYfRyfJZhmohQvMjTewZNkQGIsvPRpTqVryuFZNdzrFIzbqKARHvuwBqzLMQIOjgGhRPBpqpTOgyvTKxN
