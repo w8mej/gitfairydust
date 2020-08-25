@@ -1,2 +1,2 @@
-Day 1942 - Hash WFzkct
-NhybmNiuxLfzlcGmCSHUHUVpRxrfghvlPpIWfqjheGRWEbCpdonZdOIHEKJFqOHhSIYtJgUtSxTPmPTYnleWuDEjawuYdzxsC
+Day 1942 - Hash MdcWMs
+kXpZaKQohbyRGjgoIlTEIBAVzqjhnrvRhiFKpkEtqucxZNFcxTHDBuGpnddfdjNcnWhzLykVarvfbQNInckKdEFWgrnitOw
