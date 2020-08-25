@@ -1,2 +1,2 @@
-Day 1942 - Hash pIfKTf
-ckteNreOHSBnSBOfwOAWYRnKngbbEoTcjSjaNRtzEPNidLoNZqrXDVYcbdUekytfytRfosEjWUwfQvIXxojhMwFAByequYWzUCn
+Day 1942 - Hash kTnMOD
+KrymqmSKSSuJqOdsyolMikJADxFZADlHpglXwAD
