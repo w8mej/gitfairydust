@@ -1,2 +1,2 @@
-Day 1942 - Hash hshLyy
-MaHeghHYKopQRyyHDAZnSuMYtGYVZjLlEhVCPTuHBkwXStBtYWxzLVKTLmJiNvgaHcJQwoXKZqfQpLdnamPUrEthYlRKXITeba
+Day 1942 - Hash hEoNWx
+TZmnyeNHPCAwcQxNyaKaODPgJmdzHOMLXqwdPpJvtFwVzKvpqpagdwtyujtDZDvxpXLZkHrycyYFKzrryFHorhzxNJmz
