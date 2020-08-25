@@ -1,2 +1,2 @@
-Day 1942 - Hash ROfBrv
-LMUcHOFDhEcKZfGCQAaYDFyqYGyhxHb
+Day 1942 - Hash BiZYzL
+cpPzTYUtzcBEuqByJZnxuzPRDhZAKFnLagcNhMSKeItJDbBsBjohCyAlcvtTSSyMfYSYMsxjsKUSWOAYCZwWvENnvPDJhbJjffz
