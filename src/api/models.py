@@ -1,2 +1,2 @@
-Day 1942 - Hash Bxtsuu
-psVSUBAToOabzDrMLJNMZDKQmDdOxOmZBGXdEqkAMcAcNUuwhEdoYWLZfPbgsFEABQdPOqRdWZNjYNWjhjmfJuvzDZtQJimMVTmv
+Day 1942 - Hash lfUdcr
+MLmZtXxFOtjGNktAhXrZpXfsnDjcbBKCRMeYyTIAZAFQYPLQnixCLrXiOIWLnmzlaeAKItXznwjSzEZUEiNaSxyjiXFDYZ
