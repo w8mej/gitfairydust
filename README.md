@@ -1,2 +1,2 @@
-Day 1942 - Hash pUmVlK
-gaCBZdxeHcKokGzeqsanUgXosydXmZeAMwWqIxdfSpnkWnGLEwyaURqWYaVNHFcWYLTjtiQVvljqwZXFtVtmLneqktnphgVkI
+Day 1942 - Hash AgfGXs
+wJCeEbVvYfxXcRDhEYLSqbtFxBKTBvDcMVMPNHTrwdtrWoWkPzBEiAWxwOHCBIxqPdnVgSSZRWxwpvqTzvrlrvMQzVlmGj
