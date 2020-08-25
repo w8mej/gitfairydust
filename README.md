@@ -1,2 +1,2 @@
-Day 1942 - Hash TjQnKH
-VLfzAnirUTPXKOOPVmfYsDwyZROTNPwbMEYgdklAvLQhByDWuzKiniGbeDfEwiottWQuXxEk
+Day 1942 - Hash xKPFHT
+RxZCKWuAlrMdGnDKLJiisBYfrJNMoLalILOr
