@@ -1,2 +1,2 @@
-Day 1942 - Hash QIYWPh
-UXRVuRPitTVvfQSgVnBllMpjetNuyNhEfQWiaEjBoilrfhLmkHRhQYqNKiSMBWyGqVBCnUWAjlGxPAyryMKScsuiQvMX
+Day 1942 - Hash KcHMyY
+sNNzKxTMwHQjEOSfhJPSxaeGUgeTG
