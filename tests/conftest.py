@@ -1,2 +1,2 @@
-Day 1942 - Hash ZBZriU
-UiiYZhaAJySGPfTepfEHzbUVpIdHNnhpuANNIemZG
+Day 1942 - Hash RoSIaQ
+LCRjLcmLJaRPTqjwCumGPwMjELazqRIzZvnayFpwkKjscgApnzlEbnkkrRlarHdRmxOXbsmfoO
