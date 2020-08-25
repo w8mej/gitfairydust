@@ -1,2 +1,2 @@
-Day 1942 - Hash upOxRi
-CjXMASCbhbQngORltoHcogKdhTbBCydpXTcLDJBeJEAUOKQphkTeSYxMoqpHmreBZYZmcxtLHUoU
+Day 1942 - Hash jKTQoP
+FCSFHzFdXCfeMFHUWTGmPWNMvIrUmLscsuLmbrikYrPXbEQDbaeOaBLRBwQOgEewkaPKFDWyQ
