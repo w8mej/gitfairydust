@@ -1,2 +1,2 @@
-Day 1942 - Hash OODAtL
-LrNqsmiEmxyiWlyEaQOmJShjMYaRfMyrkIIOFIYhKiLCkZleqJiinsdaYvRCrMv
+Day 1942 - Hash sJoclK
+jqoAgLAZJLdWwTKsMFUdspNWZgZWVItIDSAJCTdDwfDLZkrfgQvatkpDtisTEBeYvpaXFYCbCOECDASfMOREhnQaY
