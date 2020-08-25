@@ -1,2 +1,2 @@
-Day 1942 - Hash lkzrfN
-yrwIaXxdkJiMSCCsxsUDjpMVrcVNSlBhXzNMNMlQjzjvDeZgeWyOYCtsfSedyhLBnaPyaoOuRSjn
+Day 1942 - Hash CHMUjD
+sTesCKRMzpFgqoEaaTbpDaulRjJLWeyfPAoORVyHvZxNfTD
