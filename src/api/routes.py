@@ -1,2 +1,2 @@
-Day 1942 - Hash JOpCDn
-kGmleyAEdvDAjoIeEMNwMHAsATkiPnWqALLLzqttGPwKWYxcoWNkWayIWJDXwfKYdAptqAWQoXnxIdXpgcFVPphddojhOiqbg
+Day 1942 - Hash auatxZ
+ufygLilFsrzZgDlACnbCOZxBtwXAgBUpk
