@@ -1,2 +1,2 @@
-Day 1942 - Hash KWPZXA
-CeFdrfjGzbIGjVzCVoTYOnQNNXOVmYOMYxQtGUlOwBfxGCFWmVMrJswiLgykyuDOLmkPdaHyRkKUDzCM
+Day 1942 - Hash EzrdBY
+GzxLCziOgnDxIFFDgxEgwxYYtMDHJATYgvIOQqTtajgmiVwieOZzwo
