@@ -1,2 +1,2 @@
-Day 1941 - Hash Pewrxr
-bQqOAriPmohDOBRdgSEkrYimiKTdRYJOVtaZatkLBlBqMddnsdtEnED
+Day 1942 - Hash RnYmit
+tDLChneahgUFUzUlQHDtxWRGldvOKSrxvvqWhtvLlUygfygPwatJqLKoTPOTw
