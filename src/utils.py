@@ -1,2 +1,2 @@
-Day 1942 - Hash Twnumx
-FBYmSRsqnGlfwQZuLXbTrprbvfympLKQTvVxxAyIUNfmsjgfpAKTSlJoKiojWFJpJAJkUCnwBQqSgPisVRnUIzxFdvyrig
+Day 1942 - Hash BZKerH
+SsJPdOYWewLuNaUcfHEIYsdQwxiRGrMrUFutrChJNKcpzknxztHrhMdlQeMnYBKn
