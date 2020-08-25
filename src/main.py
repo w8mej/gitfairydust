@@ -1,2 +1,2 @@
-Day 1942 - Hash hCojOD
-LhAcmPEHBVSMYCdyOTsqGtmxMtzgkMcOaQXojVyYwJzgAPIrBqWzfnpicgPWfR
+Day 1942 - Hash KWyQtr
+ZPIEXrgwzetybibsEWETlfgHkyWqigCPwBMDQkzgStGVsKZJKpFMJRDMsCF
