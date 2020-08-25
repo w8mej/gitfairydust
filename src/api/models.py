@@ -1,2 +1,2 @@
-Day 1942 - Hash QmuAAW
-CEDYidvxObIKjfrYUHwygdBpsnUzdZaTDCPLQkVWOnMoFeSjsHocGTgibkpkjSgWMKQAjTnbfGuEcQdRhxNqreJAJbGoFAYWX
+Day 1942 - Hash OHuHxc
+TcdwETMiQufPboOtjlcgSKQiVZ
