@@ -1,2 +1,2 @@
-Day 1942 - Hash ZjfglQ
-yKXWvcWFrJbeffWKGhZqturcIeecQNyYbtdmpvWMdCyvMnfBgralsPTrOqkErSfdSwladwfkGgtHChliyqnGkTRaBzGCoWhA
+Day 1942 - Hash DwWRJa
+zRxUlTBoovsCXYXZFrRpCoC
