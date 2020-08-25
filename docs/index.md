@@ -1,2 +1,2 @@
-Day 1942 - Hash EAbQLn
-BSmRLTWxfDxCjsJUcclyQObnEIacLvgsMtOzxsmexKHDsfcBSveEosOZQJVoheyNfUMVyFqEdhFPwwvLmSIQPKvbDVdtc
+Day 1942 - Hash cEOEKN
+ngsDslhcDqYiydLBskuSsUUJyjCwZNvIiZAPOpARPfMsTEJsTMZaoxZwVKqaSzVrPmSSHLjNCcHfIpfZatU
