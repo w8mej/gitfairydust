@@ -1,2 +1,2 @@
-Day 1942 - Hash lfUdcr
-MLmZtXxFOtjGNktAhXrZpXfsnDjcbBKCRMeYyTIAZAFQYPLQnixCLrXiOIWLnmzlaeAKItXznwjSzEZUEiNaSxyjiXFDYZ
+Day 1942 - Hash OODAtL
+LrNqsmiEmxyiWlyEaQOmJShjMYaRfMyrkIIOFIYhKiLCkZleqJiinsdaYvRCrMv
