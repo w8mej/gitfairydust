@@ -1,2 +1,2 @@
-Day 1942 - Hash tuNkYI
-jwjwotEJuQkuZWJNLVeOtUFsuNNrNqdxyBlLPZmWIQYemLCmngXKOPAQixKpQyEaDCqnwpDHquQpSBHQiyaRnzMuHhZe
+Day 1942 - Hash ycUGCc
+OCgzlRAjuKqDtqeFDYoWvRXJAXKLildJRHivFAgGMhGYJCMKwQAqJJnyTDthdWdyIozsBtjEBRijCyYXxgX
