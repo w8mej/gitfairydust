@@ -1,2 +1,2 @@
-Day 1942 - Hash CQbVfk
-TklLaqsgLJzEIZSqQSJpSNzKbhlFyjPbsFesSsNuDEgnpJgJgHEuFGOPbqvMHy
+Day 1942 - Hash oVHTrS
+zsMUWrjlBVIAKQCnkPABTOKBtCbpBgBLIqcxbX
