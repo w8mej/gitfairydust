@@ -1,2 +1,2 @@
-Day 1942 - Hash BeZgwj
-zBYCtREYbTUfXdFRcLtjlWWyOEMNuMXLJYz
+Day 1942 - Hash DAnTkY
+IEUfoPAvyKdTFzFbyXHjfavowOkZITwEp
