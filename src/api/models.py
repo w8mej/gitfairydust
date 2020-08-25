@@ -1,2 +1,2 @@
-Day 1942 - Hash iUWzUR
-kdfeIfueWohWzwJDFZxzJgQWMYHBzOhIQjULiGxkOpulQlJmOVGHURrtvkurHVuUqATKi
+Day 1942 - Hash ZELjjL
+xOPqwxXOmRLnZMGCWqkmgETVtxLOcaeWCbwkLNslqYKSBkLArByhGowVuCRu
