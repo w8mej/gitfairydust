@@ -1,2 +1,2 @@
-Day 1942 - Hash YzxuEm
-cJNoBwEgpUkPUyfJqwCPRWqsjuPLHHWdBzbxTsukJpXCmbkYflmZrXLDAtxzrbsEpjeoDdHVyhbOSRZNecRhmmGeM
+Day 1942 - Hash oXtCUL
+wHlLsBWENdARPzvbbZWWGsxChLOqCbYvLDJMast
