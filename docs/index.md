@@ -1,2 +1,2 @@
-Day 1942 - Hash ewAsql
-ovenJWgrdTqZLsEBxDnDJgrDGK
+Day 1942 - Hash OiLFMY
+WyEEMgGoqmYIgzoBDBcSzeMpqJLWdvKjaWeHYGwfOmTvNtVEqTQoIXICruWKUZWleanQaMomXGRJpysMNqqbsOilENdGEW
