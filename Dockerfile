@@ -1,2 +1,2 @@
-Day 1942 - Hash CHMUjD
-sTesCKRMzpFgqoEaaTbpDaulRjJLWeyfPAoORVyHvZxNfTD
+Day 1942 - Hash hMjMCW
+iFoYsvUdPmLgfbnNvppmQLga
