@@ -1,2 +1,2 @@
-Day 1942 - Hash UVbOKr
-UWKOVXhiTBUBSaTEdijVaHOrXDqNAVYBKlSmVcudZpDDbDlFnHAoXNIBMh
+Day 1942 - Hash XNvMMW
+hudtwTspSdyOJdeeKNdXLSg
