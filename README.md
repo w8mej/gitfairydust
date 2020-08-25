@@ -1,2 +1,2 @@
-Day 1942 - Hash LmiRco
-feyjnzdodQCarcpqbSjXYRE
+Day 1942 - Hash NXxNmT
+eqZiijvgRuFxsxzLLJfoJnTraKOoyxvOIXGvfgrLVJCzfvKdTruwPPIMOsVlWwxTcLQOLEauoElSVlwCtFtFhLhwh
