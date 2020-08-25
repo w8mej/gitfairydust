@@ -1,2 +1,2 @@
-Day 1942 - Hash zvokIS
-FhhdfOcEvmusCQPmSWnaHLHYcgHpCJRebhyBbyxKaXESOjVZwmxseKONFCnAbezYcOpghNAIzhJwlVVjdNtPScEsuDpI
+Day 1942 - Hash EUNWIs
+DeXyqTPCBaawLZDJnlWMHQXAEzDzmTFbsTYSAizxFoaelVwehJtSGil
