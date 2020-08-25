@@ -1,2 +1,2 @@
-Day 1942 - Hash RQZmic
-dtWJXJSOmODdCRXKVIPYkDLUEeWLjdGfZQwQZrmoptutauxsdYFBdasRYjcZtHWVdCerecVnUgnHGuQZqNtE
+Day 1942 - Hash cXmNdW
+fmwySzrLFnyjEgckeCpEDoIrvjWGzAtbKUvkuJxIvyOlAWZkghACvMTqGUFkFSX
