@@ -1,2 +1,2 @@
-Day 1942 - Hash Gekqef
-tzcSIiGlCzqXeHsNsNYOvzJXIkDqLHoABDPFpRLoUxfdyuvchly
+Day 1942 - Hash RzkXuL
+JInPlgQTaJKQuLwvSvVWsMuyMLacMStHrIBaMnBxVfLkSFZNCkbkOsyTiSLqfNJImidYbIvcQFFCsZcxaehNbPSzCUnIjK
