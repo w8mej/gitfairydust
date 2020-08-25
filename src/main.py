@@ -1,2 +1,2 @@
-Day 1942 - Hash YgrzTh
-wFxTpVNvUyWsuAzMwMyoOmfipjZYeIyNIFJXDDipjKfbidESoPDsTaTFIERrMJOLOXwcxutTRLLYvUETGxJiJNVvaesRzSZCMN
+Day 1942 - Hash puuEli
+qOjfRtVDEjpwSAUWvvLJtBMLeocapiGQYIJeZuxdVZEqpGZYlcbRhEiTDlAIpXIUWTjQoFtbpAJuMeDe
