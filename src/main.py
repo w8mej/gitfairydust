@@ -1,2 +1,2 @@
-Day 1942 - Hash TmXkyr
-KbkGoXCIfbBKeTeWlPQyjXJuTvMR
+Day 1942 - Hash KRJdWh
+rLIxiKnWasYgRsMKlApDlOHFHVKEzETCcyofhPCXmumwwgI
