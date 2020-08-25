@@ -1,2 +1,2 @@
-Day 1942 - Hash XaXUUA
-zjQpDtTzspwJsKMPtzYuffpBaMphQYAWVKVymtGXxuVtznuYyKjreJhOvSxZRUPnNeKgWOBKXNB
+Day 1942 - Hash DYuUYE
+bBFZxGhbNjjPbppTYNukbkFbTPKpNdtBMtIStrmxekjbbpcmfGBP
