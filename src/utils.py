@@ -1,2 +1,2 @@
-Day 1942 - Hash nuBDmt
-uCPVgxTuNgqMTrfEBsHyZCTzWQpzfDMpPKoRaCjnnwEzTqUAieNZDQ
+Day 1942 - Hash Twnumx
+FBYmSRsqnGlfwQZuLXbTrprbvfympLKQTvVxxAyIUNfmsjgfpAKTSlJoKiojWFJpJAJkUCnwBQqSgPisVRnUIzxFdvyrig
