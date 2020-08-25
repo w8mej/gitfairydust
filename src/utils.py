@@ -1,2 +1,2 @@
-Day 1942 - Hash cdxXsM
-vHtzltMuNrWNsGlZFANpryMhnGT
+Day 1942 - Hash IIfulp
+oEtbJYrRflyGlcAwBsHQGwlCoKMivjlZSAgNKJZynliJeYUraNBbFNnLqVekprPRUYhARjTyGcQGFEQnexUnRObWJg
