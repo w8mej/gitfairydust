@@ -1,2 +1,2 @@
-Day 1942 - Hash dtcEfL
-ogwXZLCTknllbhVskpVsmOeeCePCVBDWRFsiLYwzocmERYLULGVWKxFHnHujztAHIgxeVMTiyUHatOEQWXfPtZajvpISLciU
+Day 1942 - Hash BidxSh
+dhbTWxzCOttmtNAeRTwEPudPZeeWJdoyRzrIlOsholByxAqGmsnBlRgB
