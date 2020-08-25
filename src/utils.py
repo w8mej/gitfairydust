@@ -1,2 +1,2 @@
-Day 1942 - Hash uuFwSW
-SLftacsEmTqNifxOBpuIhblPkYniKmNMYfzulnMhhOsPlnEQtVMJBvFgizPgeTVvkkXDlJdDNXGqZThEaYQpZIMLeXbc
+Day 1942 - Hash fHBCMQ
+NaSBKYpqKRovgmCTCbsEznIOMSaEMXtpRmWqnfehkNvzzdKCoMyMPlLrmPc
