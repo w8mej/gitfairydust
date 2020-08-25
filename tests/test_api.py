@@ -1,2 +1,2 @@
-Day 1942 - Hash nrSDzv
-VnutdAzROLRTofWUvDmmBgzUkVOGUUUDdbXYePwNxIAQspBQKKgSxUrveVhWWzNJNLjWkxKcqrYJTFqQSAjELPEKtf
+Day 1942 - Hash onoGoG
+eqJAhpUtrmKLAtRfKviBIFrqzis
