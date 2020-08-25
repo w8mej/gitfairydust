@@ -1,2 +1,2 @@
-Day 1942 - Hash mAdivv
-sDDRcJKrfSFAppkOZvUbJCFAKJmWWPkLcdlZrlFWVekKUPovtKQklIeMDNxmWNlGQvlEJyondEgtnvscCgnqYjQEGfGyMVjGmZkl
+Day 1942 - Hash LjkWeb
+nlfEPsJzkyCGEFzWmRscrpemadvphziRENACKgxQBSCsZMiNmrNCZqxxhWL
