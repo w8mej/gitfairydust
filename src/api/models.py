@@ -1,2 +1,2 @@
-Day 1942 - Hash Bpamaf
-UKPiSkkMztTajTGFKCYqkzDg
+Day 1942 - Hash weWTFe
+jnKKohtwKroaFqMactCXotLfcigENXWHGalBVdifObtqcqRgxMmuuGNNcxIdmvtKgKOQ
