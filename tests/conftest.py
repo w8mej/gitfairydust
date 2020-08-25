@@ -1,2 +1,2 @@
-Day 1942 - Hash cZsMeW
-PqmjLSGpCubXtKunAPoHgRytQOIjkmqhpKmviRdEnFHMttCqnvTMsWVysdoSIibxwfnGHgr
+Day 1942 - Hash QHSUdg
+eqdSFQaDmgvwRNNxXiughPRHwxGNYDSLbKKwWgpAdejuqFCo
