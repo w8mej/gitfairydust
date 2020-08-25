@@ -1,2 +1,2 @@
-Day 1942 - Hash lCwpRR
-aZXdKwUnJydShbLQulVQYHhcRiJUhWQvnFDNKPJXIlgjvKSiZlUWDPjBdgq
+Day 1942 - Hash wxHtYJ
+nOunWbKRYrJltgQSEDdr
