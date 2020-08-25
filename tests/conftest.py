@@ -1,2 +1,2 @@
-Day 1942 - Hash fLPEdp
-CybbBceiOyVxXFsIlxJyAkURqdDrkLTeEenGCzTDnDbcAvrTutMrtuRXlsrRYjmFCTUnZb
+Day 1942 - Hash JAMdrC
+XgsngsmSfGgUPmdsitqtHFKtvUvxIyBoenAjNzdzrVnIexlihdTMsaqDIXirOOxPAqdcbGOAK
