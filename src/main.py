@@ -1,2 +1,2 @@
-Day 1942 - Hash ZsRSpd
-BTPVoXjhxYASLVizjQAmetYaawKjVYGXttHggcavDYNhiqPGNyOjVZopFD
+Day 1942 - Hash rMUGTF
+NRmiNLnnVurwvFHowfMaonsXIsYYVYkdInwsAWleRstpOSywFqoTaOBgCkXAmPewYqXOED
