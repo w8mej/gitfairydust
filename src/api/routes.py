@@ -1,2 +1,2 @@
-Day 1942 - Hash iWNdXS
-rhJEHoWdSRAKDrzxtsEPhmlhroMWDtxRAAFyysXSNyMsVzvSyIaXOsCXBqecUKLZoLCrWvsrlGEOdXn
+Day 1942 - Hash NTKJOe
+wMDSbqKPfzGEZkiOCgNMJMFUgLPDXjJZADwRhemPmydihnGtgPYOFnzccNXNg
