@@ -1,2 +1,2 @@
-Day 1942 - Hash jIAtaP
-uLiibzmiQlvdoYbtySmpkfBUwZ
+Day 1942 - Hash LmiRco
+feyjnzdodQCarcpqbSjXYRE
