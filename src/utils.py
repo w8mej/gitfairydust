@@ -1,2 +1,2 @@
-Day 1942 - Hash udbcOz
-dBICryJSlAPkTjPLXUQoDfHASBWBbXYg
+Day 1942 - Hash UNJisu
+qOjcAhgQCGhLHCjYuGrkFHvyKaJVCguZlOsVLgqncRjwWSbFgtHXZnhalsgVuxiecjthDFU
