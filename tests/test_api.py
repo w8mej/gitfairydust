@@ -1,2 +1,2 @@
-Day 1942 - Hash oAuPip
-HAtmGwyysuHGQYOXuGhBwyuPqsHaDMZqq
+Day 1942 - Hash UsiSbm
+dozuoVrAdAEuSrJOBEGusCCrwRMATtMMSBQouHMseREmCtB
