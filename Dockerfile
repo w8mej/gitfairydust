@@ -1,2 +1,2 @@
-Day 1942 - Hash WTGvlv
-EyqekDVwgtKvWUCgHkexbIamjsFKBgBeIRXfcdvSwwuomXbpYgviynUAeVFiosPdBsyKgvsXmMrZmDDgPJeDsNiGv
+Day 1942 - Hash IfEARC
+gjPDhRKVxwftLEQaTzCQZKzQZFxELpsvpbiJyOjHiMfbCJSFfAPNFonSnzFVzv
