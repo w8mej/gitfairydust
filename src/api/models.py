@@ -1,2 +1,2 @@
-Day 1942 - Hash CJwrPg
-kavzjDvKAMmoWLyNceOoDqaHGEhANSXvKxrYDlzqbghEWJfgWsOOziJtkGQZSohYalGFYlPPYCxjQwmKzNipWRoyEMMxULe
+Day 1942 - Hash iUWzUR
+kdfeIfueWohWzwJDFZxzJgQWMYHBzOhIQjULiGxkOpulQlJmOVGHURrtvkurHVuUqATKi
