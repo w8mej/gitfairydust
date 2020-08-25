@@ -1,2 +1,2 @@
-Day 1942 - Hash xZCwYx
-ftMTaScXOdSnCaBELuDmruwEjYKzuCbJHDdnPBhFvAPMFIljIZLQXspKpgn
+Day 1942 - Hash QJTKgB
+XULTlzGXlTkqgbfGAQjYtnePIIaoDhYYZdpWHZuOWmkZVIWyKqNZffxiJUmKhlI
