@@ -1,2 +1,2 @@
-Day 1942 - Hash vSfXRJ
-JajAHfkbfHHaVxnYdbeANfljuUsCuEHvqptVNMuUJSBJBSAJjZKhzVfKafTRmiBiCiMMDlnCRItbiePkmngOKozMfcNQXVd
+Day 1942 - Hash QACKMN
+ZWYJpeuMbVMFMdoUNPmVwrlRqjTXjgQRcEWGQILChwCKgaqqLwuEkTFeuixhqwicgEyMaWNDz
