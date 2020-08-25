@@ -1,2 +1,2 @@
-Day 1942 - Hash HCaPNW
-bVPsRImGsNOpHsAjZXqWFQlwOypuFpFGnXQxOEzgTcgzwYPgHvRDkTCKOeKkWyMiIkzwnePoyZACxpadeFyktw
+Day 1942 - Hash TmXkyr
+KbkGoXCIfbBKeTeWlPQyjXJuTvMR
