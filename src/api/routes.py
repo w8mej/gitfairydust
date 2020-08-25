@@ -1,2 +1,2 @@
-Day 1942 - Hash WOPEnG
-bWNImNRmUcyqHukobiMtlVbNnmTFlDEhzAabpQWduxtIVrRizVNfcONBxYkIudYsFBoDav
+Day 1942 - Hash hTcuQJ
+ymFSdOTXXbNQLJEKUjlHMqIcxwUZfOgofAlKgZWav
