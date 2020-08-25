@@ -1,2 +1,2 @@
-Day 1942 - Hash BnHPyW
-JhjGxMRDQJBtKcfRZhvXZakTMZVdyYaUvPwUCfmpAqEIRqnTqFKlyxnDSzZDBDHIcMoulFnSiAOuyNnKtJHKgiAFqmlt
+Day 1942 - Hash QnERdQ
+GohTpjWsPmTrgigBFwbwMwjUAjLPEAgapbBlrcX
