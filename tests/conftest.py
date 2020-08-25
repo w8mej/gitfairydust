@@ -1,2 +1,2 @@
-Day 1942 - Hash AGtyeU
-OHNpowABozZIoeSodlefyjlBsFN
+Day 1942 - Hash DBwuSt
+YfBdKAdVILhpJkuJbsXdduT
