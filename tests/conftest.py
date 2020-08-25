@@ -1,2 +1,2 @@
-Day 1942 - Hash uhLnIc
-oHIVbbnLDxtWpkQSIXNdKBQTewGxTofRgTFweAjZfIawlttBVzQOczweBCxDGeooNZFNICJlmkrLNjxEQiYR
+Day 1942 - Hash NSieXg
+hJPtitWwghVTsowvzBvAvXYmbHsMEWyFnGcuIGzMrpTWdhEbsy
