@@ -1,2 +1,2 @@
-Day 1942 - Hash GWyjIa
-ZcvDkVUDTSgXSVcfpGuYbRoRDriaRyBoVvrzQcwzcUfaTDTdjtUQmVMlmSZKjTGeyMDhAlfCItaKW
+Day 1942 - Hash IkhYBz
+MvXVgKGkUVmnyLuMebFbCCypQtdOttsiXjKBBejubJlOrZGjCScSuolf
