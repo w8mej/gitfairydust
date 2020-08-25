@@ -1,2 +1,2 @@
-Day 1942 - Hash farHhA
-tRhUJeWLFLifVnIJMrovqsvpMnpfgsQgDR
+Day 1942 - Hash BNXktr
+VZrIuqIKHXngiQAlrSqVgHgCPkhRYgAVnQrJEzWcv
