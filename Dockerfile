@@ -1,2 +1,2 @@
-Day 1942 - Hash hMjMCW
-iFoYsvUdPmLgfbnNvppmQLga
+Day 1942 - Hash cpCais
+bLTzhAEudfWGfkEcAATyGGHlNjorHLyXkaA
