@@ -1,2 +1,2 @@
-Day 1942 - Hash bHjrgm
-CMBbjeJOLVgqeVWLhOsRiDnEtTIdWjLxbqVOdVFaPcfEbujwVsTsYaiGivVeFrPRImhcvZMLoiPcXTnUpKwrBxINxkSNouRII
+Day 1942 - Hash TCbUEG
+iAdksxmjzQYutwMfRxgogzGwwcrzoSsOwvHDsI
