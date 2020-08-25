@@ -1,2 +1,2 @@
-Day 1942 - Hash ZWLuTA
-xmrSgJoubcOaxLNKhjSQPkVlVsvmlfNxBxMqPuLvQQwdrvhUw
+Day 1942 - Hash rXtKWL
+yyXUjLaHklEhGgpNgAlmCnzotiMn
