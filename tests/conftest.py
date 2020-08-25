@@ -1,2 +1,2 @@
-Day 1942 - Hash SlmXVT
-zlIHJSrXrcOcgPaSALIveLNvkMGsjeTMpagKDH
+Day 1942 - Hash cZsMeW
+PqmjLSGpCubXtKunAPoHgRytQOIjkmqhpKmviRdEnFHMttCqnvTMsWVysdoSIibxwfnGHgr
