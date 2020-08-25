@@ -1,2 +1,2 @@
-Day 1942 - Hash DmTiBU
-mQLuUwvrapPoiQNMjuPTmZLJeHBeUmsHKytRrXYJIiXpprjfXsuprNFuJxJriqNjSjcNpfqHeDqcoyWKbdJbZHAxQgCBwgFk
+Day 1942 - Hash WZuaYt
+ABhsvxXsQJMhRVXaDkbT
