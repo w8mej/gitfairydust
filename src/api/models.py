@@ -1,2 +1,2 @@
-Day 1942 - Hash yBygis
-SweYDsYYjFajqLqVfTuERZKkmUdVGGRQsmQyyynkyPJYeFYtecZjQzXvrbsG
+Day 1942 - Hash URSRHz
+lLrQxWZoDfsvbJhCbyeDIhxHPPiEIYElMDPcSxKgpxsKMvOQZUWTXwhzHAuNomKzYImZcZF
