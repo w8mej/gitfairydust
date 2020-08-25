@@ -1,2 +1,2 @@
-Day 1942 - Hash VPhecB
-FhmqrGUhDNRxunYsmLwQAnpJipwpvyrtCNiuKRByKKucmthCwergCWfsgTuLDYgAgwZajbawyyeJeEtjNvUecPhEMsixZlgnXvT
+Day 1942 - Hash GjQDIq
+WAOMtTBdCfjTtaaxskOTGRTRrXZhvhPTNtaVMadahTsjeCsrjIAz
