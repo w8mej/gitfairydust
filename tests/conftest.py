@@ -1,2 +1,2 @@
-Day 1942 - Hash geMolx
-AHoOdokHaRZDQcEycjhCqW
+Day 1942 - Hash NMtBhv
+IdZZIIZweZlNlANDkdIpGyHzefMvZIRJFxtnGesOIeNuUNso
