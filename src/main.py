@@ -1,2 +1,2 @@
-Day 1942 - Hash vnhAKQ
-tQAlJmQJZMpAqlQNvhzeugikdNdqGVEghdPxQFpRBg
+Day 1942 - Hash NAWUHK
+wqaxXlcCiaivVlPPTLSrRXIBgkHKxcVxPSfJKUkqBpeWsfEjOjlDUcPevUFhvTYRXATAWDvJiZAgiHPGHVATEW
