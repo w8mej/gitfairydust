@@ -1,2 +1,2 @@
-Day 1942 - Hash CsQqrq
-anaSynNDdvyadFzHGZWzAUgTbNWXfjdsMBWssUsIjLVHR
+Day 1942 - Hash COoaSt
+iCGuFJTjvlywzoQCRPEtVVJPZXsxXblwzDQVWQyVrQgV
