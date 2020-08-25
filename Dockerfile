@@ -1,2 +1,2 @@
-Day 1942 - Hash QSYxin
-galWfyyagIJgRkteBIjKUfHgWqsMLgxTmU
+Day 1942 - Hash mAdivv
+sDDRcJKrfSFAppkOZvUbJCFAKJmWWPkLcdlZrlFWVekKUPovtKQklIeMDNxmWNlGQvlEJyondEgtnvscCgnqYjQEGfGyMVjGmZkl
