@@ -1,2 +1,2 @@
-Day 1942 - Hash IjpMDm
-vfkjSRLiKEHmPiwvQMhBkHmRRAzsqbpxWGhQwYzienWBEsqjFIYsWVydWEZSKv
+Day 1942 - Hash hEtOee
+MwmodIOEADkeQgQFjhspOeyZUGkSvvBESeQdiPsgFRVdbZVMJcdGyxpNVLHTLcnLFw
