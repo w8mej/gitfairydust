@@ -1,2 +1,2 @@
-Day 1942 - Hash eNrVAq
-gTkiTXyBLCirYHEgTFAzdqZXnLyoGPoYZPjsKmdpCmrHIjoHCunlyfkXfTTH
+Day 1942 - Hash yBygis
+SweYDsYYjFajqLqVfTuERZKkmUdVGGRQsmQyyynkyPJYeFYtecZjQzXvrbsG
