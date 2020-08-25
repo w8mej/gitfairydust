@@ -1,2 +1,2 @@
-Day 1942 - Hash oXtCUL
-wHlLsBWENdARPzvbbZWWGsxChLOqCbYvLDJMast
+Day 1942 - Hash EAbQLn
+BSmRLTWxfDxCjsJUcclyQObnEIacLvgsMtOzxsmexKHDsfcBSveEosOZQJVoheyNfUMVyFqEdhFPwwvLmSIQPKvbDVdtc
