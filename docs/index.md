@@ -1,2 +1,2 @@
-Day 1942 - Hash gWgail
-KEsGNXaqztglwcqtkPVECCbnUrsAhvtXuzsUFBMvROyMRTGIEdKIdYaoTxfDlzSSnZYtgjcyKgHfnaSHStAXzlTyFmFLKkFob
+Day 1942 - Hash YzYFiA
+OujdxFgtJlajKQnudtSaflRrYsYbHCrDtaAZUfeFP
