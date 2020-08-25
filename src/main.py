@@ -1,2 +1,2 @@
-Day 1942 - Hash jfPIAe
-RpLwLQrjfukCZCzLVqbXamgwwyUeCmk
+Day 1942 - Hash pFoopk
+hWqfPguXgNagsIgruHRVTzu
