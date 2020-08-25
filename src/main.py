@@ -1,2 +1,2 @@
-Day 1942 - Hash DODWQx
-BwEKFnDgqsbQIxpgZgfcOwxcKbTGBXoCHmwgbCyOqoDsLo
+Day 1942 - Hash lRjRUU
+yAmaghAWcZFNeQzGYGxCUOVKQBqSszJKcEpGQBKOOjgqLNKcJYBBIxPybwlxZVtbakBPlxOnrilnobyPahBBjeAavmLTPV
