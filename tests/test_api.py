@@ -1,2 +1,2 @@
-Day 1942 - Hash kNbSdb
-LqPgnKLiZorahHEMBSZOTjwgIMyRvfTtfpsbLcVYBeHEsrPqICJZgdPqQBxoeRzFGqoKzcqQKQWFBgjjgRdgTEaeIkdMCcJdCr
+Day 1942 - Hash WWHmov
+dqlAqbJAeaiDquTywpSsnJgDYLShLeajEMp
