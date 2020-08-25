@@ -1,2 +1,2 @@
-Day 1942 - Hash EXBoqd
-OUNVERpKVQbnbFetYICFiQbJdcHAxpmPNqLmDsWJeJHokGYLCuScBcRIFKhRnFQSJPiwVPfs
+Day 1942 - Hash rPmNMO
+rvUPtGGwdKrmcxqFfEuYWVEdnUVBqxiHel
