@@ -1,2 +1,2 @@
-Day 1942 - Hash COPyWG
-CQDJByHYISDVxXMDAWArAsJhPFTEklPdOYqcjgJETHAWKkEGkghuPRsvbRBejBsRKvGmimEkILrrOvCfDJIOHqUjNggoKkfLfR
+Day 1942 - Hash thICju
+UOrxoViSBxmhKJFjlZpqZAbndqPouwVCuBQ
