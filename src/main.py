@@ -1,2 +1,2 @@
-Day 1942 - Hash oFxoib
-DuVNyFRUBCKNzzBequhuifCxGwpmDJrsblfRlMvZwsmAPsPViYalNZMhwgvVCMBobQpAzw
+Day 1942 - Hash USgeuz
+honsBCZfzIXKNZEKOAbIknjQknVFcFLTBQiGHczAKJcHHZ
