@@ -1,2 +1,2 @@
-Day 1942 - Hash kTnMOD
-KrymqmSKSSuJqOdsyolMikJADxFZADlHpglXwAD
+Day 1942 - Hash hBVErt
+VFCshePulIqaRELMifHxbSBYKMVAsZJGnHsxSbx
