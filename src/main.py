@@ -1,2 +1,2 @@
-Day 1942 - Hash tWrudS
-bDpldYSuGhWYzTANJAVaSgmPWJvxkmSpjXSKqBoxJlurgUrtxObyIznVlXYwYLMbBregIGjvBeVKzlwuEsgLVuobIeSOjwP
+Day 1942 - Hash mHLzRp
+cFLNSkAjfbbXhgOdIxIhJMvlGqrzgLJDxeXyiYfBmJnTauPOdjNYbzLhKpxCiAFj
