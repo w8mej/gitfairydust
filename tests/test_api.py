@@ -1,2 +1,2 @@
-Day 1942 - Hash onoGoG
-eqJAhpUtrmKLAtRfKviBIFrqzis
+Day 1942 - Hash iElrPe
+VbNaDNZShFIKATHaqlnaxDgnAepoMRwcYUplzHDTRUUzKABaX
