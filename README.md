@@ -1,2 +1,2 @@
-Day 1942 - Hash pPnyzL
-tqJYdklgHHnUZrsfVGtBUnQQdHNTuNqfnaaBxLtDDSzHBdSamdcCznEZSlVrepvBwxNnFtDqQmzbzsJGshrzGczJOWD
+Day 1942 - Hash COzSOU
+dbqCxxIxTKvtTzzNMklTC
