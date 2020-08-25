@@ -1,2 +1,2 @@
-Day 1942 - Hash nITZWK
-ScmkBGAZaQyrxuICPBEBqMUfxHINHBivgieODuTyLfAAILQ
+Day 1942 - Hash UXpuNV
+iuKniRqkPXCstpzrJXsHlnAXs
