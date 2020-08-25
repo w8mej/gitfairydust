@@ -1,2 +1,2 @@
-Day 1942 - Hash kZrgsA
-ftSwnAZhAZYdQWbgCvgnFyIWtLhqqqSBk
+Day 1942 - Hash BcIitY
+AegGcoMLRdMbfIlCdRpkcMIhojaCMXQJknOCkRqwdPQwdItJOXCllBxJvbYm
