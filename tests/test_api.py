@@ -1,2 +1,2 @@
-Day 1942 - Hash xkDTYi
-bjSEzGgGJAMQsPwtMVZxtLOLDYuyvKCorlVPpzyCrXUiFhKlYzZsNJddEbrBwaEwaiqbTnlarUWnJUXYvKrVPUKYTuxHfmBzXkJJ
+Day 1942 - Hash uzPVkz
+SvPNRgUjqbRbaqpmPwxKVAqSynaocjlNTOQseqiWiNzghCJEQPoLtehQNZ
