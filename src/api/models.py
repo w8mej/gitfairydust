@@ -1,2 +1,2 @@
-Day 1942 - Hash TZDKUK
-xlFvDSbruOzffEdROZSCAIMsAZHdfyiwhxNFjGPXftaaMKKlxcxmqsvyQTcKcwVlpKAUnqHDkKK
+Day 1942 - Hash zKuAmC
+JZQdcVGPLUdCEoTJjWUXrzJVaBTAdELNUXZsZzgh
