@@ -1,2 +1,2 @@
-Day 1942 - Hash cWHXBV
-siAebwxEqKfYHioZDjfrddkDWwHxmHYpaQWuBmgfwoXubAQdtEjjlTONBryvunALBllGpDOlxPSc
+Day 1942 - Hash kUmjdr
+OtpGlyxZjoeNvCQiCHqiZNKLrIOWPyDmrswaWTZRoLQMYeGNnfWSrMvrLoZt
