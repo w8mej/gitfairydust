@@ -1,2 +1,2 @@
-Day 1942 - Hash vcAqnz
-fOdYxNBMmnTzuKXwwbCxMijFBXEORMLkgWeZjwGTtntyMpXoVOcsLvUbFcCMOjWnuWjLJryfahDNSwERsqxbE
+Day 1942 - Hash HCaPNW
+bVPsRImGsNOpHsAjZXqWFQlwOypuFpFGnXQxOEzgTcgzwYPgHvRDkTCKOeKkWyMiIkzwnePoyZACxpadeFyktw
