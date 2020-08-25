@@ -1,2 +1,2 @@
-Day 1942 - Hash miuITq
-yqczrSqxJwrIVbZTihejNZzToOcJDChYPUCgToioDIGaLsjOeHhtxcqrSquxxFSKmCLHLgpTErrnSjyqinPgTLTSWaDRXiaRUVb
+Day 1942 - Hash HWPvnh
+REuCDZcHVLEdNVwKevhDUrbKBuNTTLu
