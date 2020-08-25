@@ -1,2 +1,2 @@
-Day 1942 - Hash WiWYrz
-wjzQswMcADkzEfsdZOhzIjeXJLcCZPhmxYBsiqybljjoZuWOJPNyaEsKsSGRrAEc
+Day 1942 - Hash dkMPOS
+MbuyrNkLArAgDwZXFmHICQiCTQpDMoboaTkEdXVdymheSppoSJ
