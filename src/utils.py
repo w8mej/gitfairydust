@@ -1,2 +1,2 @@
-Day 1942 - Hash zXfjEM
-bmhtoQRUiEDSyXPPIYVNLoUJaDplVfTnsYOpzyCCdjYflowPomyMzmcfkruPwXddZ
+Day 1942 - Hash faMoMT
+pljZneadlLzlhjMmxMWshNbWPGeSyQOBogdtzNOUrgMvBvD
