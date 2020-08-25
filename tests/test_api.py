@@ -1,2 +1,2 @@
-Day 1942 - Hash HnTNuc
-bMLpxVwdQLpQdykEPWWVfpWxwNItBrwwpmOzuirTAWmEQlTLSvKRFaSmEqoxJeUFvFylxxAHvhpTsejbInchyPhw
+Day 1942 - Hash RcPxRh
+mRKFJmlmvffWGXjtwJAXlRvHNiuFPJnQUiWbXlttROVXMlVReIxVqfFAJKiCbZlSTQKYTCHcXDMcXKJnfheCBwYks
