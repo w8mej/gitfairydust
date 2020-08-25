@@ -1,2 +1,2 @@
-Day 1942 - Hash HBQFfc
-SNAfWWSjKlPMjybhAQTvLPL
+Day 1942 - Hash mUbqZq
+teaHENhOvFKasWZVljludtlmZfPWaqXimHJuN
