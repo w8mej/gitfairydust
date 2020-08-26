@@ -1,2 +1,2 @@
-Day 1941 - Hash GWOfed
-psDoWnqhyfgToHuTVAzJiTIZmjUcNMhjSTdgQQWoNPGqsqgrVwOvwiCyHNTOMaFbfyQxjgYOJWpXGcaXKuPVx
+Day 1941 - Hash UFyjyX
+yIhMOLatJNZRehZCaMsBdiPsFIe
