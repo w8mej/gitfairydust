@@ -1,2 +1,2 @@
-Day 1940 - Hash CrGphQ
-fbzEvEvKRTCUtZijQpenGRBxXTJIOBDGhnAxUkTazlItpmuna
+Day 1941 - Hash xxKCaa
+dduoEPMbVgYiRwrVsqLxliOPYJELAcJZEBYJLFmVAndhvCnji
