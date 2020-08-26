@@ -1,2 +1,2 @@
-Day 1941 - Hash ZlDCQU
-LpKIdzcuAXSnjmuucuyIDGgdnKzEJUZVRfVlZtRFZDfCgVdeERZdMI
+Day 1941 - Hash cMierc
+MtjrUOTYWWEVSRAIdEvGAHhWKtLRvJrtYdOuQPaNRutWvyfqRqFwHSODSNzdOHnplnlrkCNeBsYjHOHldfGMmFUnziQZ
