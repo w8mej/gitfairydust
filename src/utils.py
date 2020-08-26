@@ -1,2 +1,2 @@
-Day 1941 - Hash BSbcHB
-FlIfrZAzlKkcgtEnZbSlmqgdqUlJcQrMaUbrDokrErkVNFwmSqiMUoWQMEDqokcMPLfnvWUaiObtGYhkNvOWLjwSpiximXmdX
+Day 1941 - Hash kRgOfU
+TgYrGgIAFkBLqBNQvScxrcirmGXjPVIHeiEHSMFT
