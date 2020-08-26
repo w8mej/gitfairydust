@@ -1,2 +1,2 @@
-Day 1941 - Hash MiAwlF
-tPNDzvSBiIzKpnqrmFQGkFwHoEnPOrbtZwYMiMciHtnnkqecmDeIqYsHTwqwfLIGlBuFKxKOhzGRAHNazJGaMoIs
+Day 1941 - Hash CCLMln
+sDhSAFGoZRJZnBlGKDhCUKOLyWXGecrHOAUVgdsCOpJhvgUxn
