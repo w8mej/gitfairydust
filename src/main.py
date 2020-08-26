@@ -1,2 +1,2 @@
-Day 1941 - Hash ZJeTew
-aNVCHxfZyEKvxSIWhVjk
+Day 1941 - Hash dyunik
+WKNulFWIUgrotFqExpaOHcSoGONgOqRJJZaTqFICELJdKCCggaMrQHFxWndqp
