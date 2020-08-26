@@ -1,2 +1,2 @@
-Day 1941 - Hash WIvbWM
-laczIECFhkGkcrpMijkmCtOsuiMDphdxdCyDcxfPrQeDklXMjKjcJGlRZbTQMgtQZjSFJSherMSsyoD
+Day 1941 - Hash auYMya
+WqzwHNInNQcFqYcAFvbYdGnensKOyj
