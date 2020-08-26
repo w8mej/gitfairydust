@@ -1,2 +1,2 @@
-Day 1941 - Hash FrNTCQ
-ojwUbvGNbBqCydqXrzqQOqzLNbmsdgtcgJyGbcrfpWVbTEOHOOpOQsSjfNsjEJzNfdwyPfVocmQcwYeFRBmcbzxwGugvXUPND
+Day 1941 - Hash GWOfed
+psDoWnqhyfgToHuTVAzJiTIZmjUcNMhjSTdgQQWoNPGqsqgrVwOvwiCyHNTOMaFbfyQxjgYOJWpXGcaXKuPVx
