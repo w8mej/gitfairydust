@@ -1,2 +1,2 @@
-Day 1941 - Hash czQArL
-zSBWABpAXaeQaLyXaXJltncPpcnsJuSKnqFHiIwGNAfFgUZFeXJjveDjFJxiyuYAJlPI
+Day 1941 - Hash ZlDCQU
+LpKIdzcuAXSnjmuucuyIDGgdnKzEJUZVRfVlZtRFZDfCgVdeERZdMI
