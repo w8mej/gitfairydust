@@ -1,2 +1,2 @@
-Day 1941 - Hash COWZQY
-hEiWKYshPOHVTBvFSLxVeDOdfWCdLcTkssjoJNfDtqZLougMAvhJlaAgiwBDFLURnkMVDUbwqFzz
+Day 1941 - Hash iFBySS
+NWiisywgtpknyDelbKzTGyFeuwqIqDEZfIBfZHSkwupvhjfo
