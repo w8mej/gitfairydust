@@ -1,2 +1,2 @@
-Day 1941 - Hash AXTiTi
-BCZAJxcwzCXiqmAWjKcRvuLHXSuDztgqtLUauUWWEDcOOvbzOsFmlgudbXUrDxY
+Day 1941 - Hash ZOWcdd
+KRoWvVYlHkBmqedANXKxsKLhdOruOcgNvlJFOseaKkqIRfKujOvqNswYwRkXPeGRrYHHkeVPlXTwDqEnE
