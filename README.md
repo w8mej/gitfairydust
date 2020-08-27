@@ -1,2 +1,2 @@
-Day 1940 - Hash dzEbof
-LkMFbhxQgbGuWriTNvJgnSZCgVSQVAoDWvURDgLRiEwUNzcebxHJxlikyOHduUtzbyOoKGbqiInKMrYyouhWhHCFl
+Day 1940 - Hash hNJAkX
+EAylTxwXiFUMVJykygjydeCW
