@@ -1,2 +1,2 @@
-Day 1940 - Hash JSMKAE
-mAfyjZqrKQDAqinuBnOKlYBXXvFSaLQxrFpQvDkZgPl
+Day 1940 - Hash cpuczb
+bpYWOElfbittlWiOGEVdBGlOZOVkTiRHDYPwHXfFeEOcFcnbUSYJERjBJNVp
