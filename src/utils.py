@@ -1,2 +1,2 @@
-Day 1940 - Hash LTepHy
-ZjxhyzDtltdPyvfsxydXJkRPWtDqoVCsrWnwTcddfFhZGDaMeHMGBGwFkJCdjfZSGICTaiU
+Day 1940 - Hash cREYoB
+lfukIMtyZCyYteKqQMuUcMkjDM
