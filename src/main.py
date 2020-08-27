@@ -1,2 +1,2 @@
-Day 1940 - Hash WxEQxL
-RuMcYuEnGOVCBbhcyGcZ
+Day 1940 - Hash WGWAEd
+ZdAwUzrGzPZFsrFtbTJywYPzAoHOQDMwChauHTGS
