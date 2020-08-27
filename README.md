@@ -1,2 +1,2 @@
-Day 1940 - Hash fINiHH
-zLBfShRpovInMbbuklJLiKerCnHGAGP
+Day 1940 - Hash CMPpYn
+FSmufjLYCnljJNeATzhKBDvhNhHltHuwt
