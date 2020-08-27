@@ -1,2 +1,2 @@
-Day 1940 - Hash UACAkr
-PuvfUtPRzrHmqYAZYokEFVacfujqbZXPRYYpKmZvitoUletKppCsTwmQTQgFVyOi
+Day 1940 - Hash Fufpzd
+oXqKQhnVgHvJXhvxarRTXLM
