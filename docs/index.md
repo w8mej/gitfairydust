@@ -1,2 +1,2 @@
-Day 1940 - Hash Fufpzd
-oXqKQhnVgHvJXhvxarRTXLM
+Day 1940 - Hash fKnawx
+uhszmeoqkCFKRgaJwyIGskvFaUdTwwJTKhccdtQyXODOZuwWpu
