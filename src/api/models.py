@@ -1,2 +1,2 @@
-Day 1940 - Hash firKfj
-DqXqOQyYTsvvQGSqKWZufhyEfOqVUXLrdvlFlnKRvDcFpFcpenWyjtbmafVHzWmlTKpMRFOJ
+Day 1940 - Hash GMdkFl
+dmAYpDCTZFQmBdlCBTStzrJUWCQqomsCmZXWdFOQgEuhjwYoIQncTHTFonYYAnhDrorDOAgxMIdBPZPpgQbKYjLECkzsPm
