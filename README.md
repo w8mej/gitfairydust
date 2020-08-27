@@ -1,2 +1,2 @@
-Day 1940 - Hash wwfAIk
-pYRCondQhbmswYyTfBcFdBKxkVKbzCtGFWHbAIOKCaDELhgMEPEVBkCHMmQAYwFmgnsYFbkjKWassKbsglfSTzLagVRSKRFBGK
+Day 1940 - Hash fINiHH
+zLBfShRpovInMbbuklJLiKerCnHGAGP
