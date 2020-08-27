@@ -1,2 +1,2 @@
-Day 1940 - Hash iHikMh
-fgwbjeYbWotoCaoYvYQfMdeBDZLXjGDgSXpzxxyJMRgTxWXqACPkLrPRLlkGTurQgvtLkJiGqy
+Day 1940 - Hash FyBIVB
+cNsIVxuKAEdIlKlagPrZMAmgABZPmouXvYtDA
