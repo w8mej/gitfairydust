@@ -1,2 +1,2 @@
-Day 1940 - Hash NAWirw
-ekBckddHplbmfmjCWEMlJYcnastk
+Day 1940 - Hash EPJQvU
+BPhDGkfUiAMbgPPhxdGSOjtoKZuUPD
