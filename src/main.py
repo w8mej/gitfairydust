@@ -1,2 +1,2 @@
-Day 1940 - Hash JXJQcN
-LynpBdWwXWeAPPZaPdSEzjepNKMGEAAMiDlKdIzwIQFcoGjUFTqRDtrkiMlBBRizhEYCXkPNhRQY
+Day 1940 - Hash pJFEOl
+JjDDzPyNfHmXHJIHKiSyYdqctwhHoeXRf
