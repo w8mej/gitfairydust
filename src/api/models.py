@@ -1,2 +1,2 @@
-Day 1940 - Hash GMdkFl
-dmAYpDCTZFQmBdlCBTStzrJUWCQqomsCmZXWdFOQgEuhjwYoIQncTHTFonYYAnhDrorDOAgxMIdBPZPpgQbKYjLECkzsPm
+Day 1940 - Hash ZcDmbD
+VEiycjLxepXvPQoZCHGCqzckYqMMgWhzQXHkXpDSDVPnwIHpEMNwYdgGh
