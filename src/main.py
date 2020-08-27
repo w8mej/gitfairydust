@@ -1,2 +1,2 @@
-Day 1940 - Hash cpuczb
-bpYWOElfbittlWiOGEVdBGlOZOVkTiRHDYPwHXfFeEOcFcnbUSYJERjBJNVp
+Day 1940 - Hash OROzXZ
+XGObyzthoPiqqwJEADteAzVoVRAphGfRsoaOvBBPeVEovnMFkyovGYdPcGNXPlsbSCegErNpMvVjlGgaiEIIhj
