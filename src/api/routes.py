@@ -1,2 +1,2 @@
-Day 1940 - Hash ozLRcO
-SnIzAmjSencUMhRznoRfSolOvZgzQwNfbLFiBREeRvmHULWfOWQuvVcXRDaDN
+Day 1940 - Hash LHecTV
+eitMfOuGSzXzzoOfCHdHCBPHPYnFFbjLJlyvIqKjWzreTiehzbiSYdWQohHmxUneWRvjanJnxAWzgOTBsYJAsoB
