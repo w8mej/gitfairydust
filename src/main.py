@@ -1,2 +1,2 @@
-Day 1940 - Hash WvsWUv
-pzZwvIAntCyfpFtpFcWtqbgvMoggmIFPfQxAskunEPdsVIntSKQCRCpkBymidCpNnilkJiYjnCKEYRqUgqaAXiUjngyotvYVtsG
+Day 1940 - Hash JSMKAE
+mAfyjZqrKQDAqinuBnOKlYBXXvFSaLQxrFpQvDkZgPl
