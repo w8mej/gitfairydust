@@ -1,2 +1,2 @@
-Day 1940 - Hash yJzqpL
-MKzRTWLNiHcGsgpWPGqAiqYsuOrdBkAkfOpLsyYgkxpkDryPlmADLnfnxBbNtzZIHLRpMUlQCnWAYeizMCMyCtayqfbbzcBsfL
+Day 1940 - Hash nWKQAi
+ZbQWMhaezTVVIGbgVqqegiSxrSQfjIiguXGoHlMflOYFKSvZQC
