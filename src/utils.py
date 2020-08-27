@@ -1,2 +1,2 @@
-Day 1940 - Hash snarbK
-GGGgthPWXpppytBRobmPthGemMOYehGYGaMfLUZgLBuDc
+Day 1940 - Hash LTepHy
+ZjxhyzDtltdPyvfsxydXJkRPWtDqoVCsrWnwTcddfFhZGDaMeHMGBGwFkJCdjfZSGICTaiU
