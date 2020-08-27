@@ -1,2 +1,2 @@
-Day 1940 - Hash IHnYaX
-iHgOEJdmEPCEHjVWgmSVXNVcstbOAuBBFvCubNaZIxlDsZoxheAtLcFFbAyPadyEHBQtMhPeIapWzlYDaaGdhHUPxLXvklhGCFo
+Day 1940 - Hash kSUfPV
+NLybSsUvMAAKGQrAlCZCcnCnIxQCmCBKj
