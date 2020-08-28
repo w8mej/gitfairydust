@@ -1,2 +1,2 @@
-Day 1939 - Hash znzmEF
-IgKTALVrkCNfIBnsenNpAZxfFyuREDhdezPMspdAwcqeuFDbrWvqIKSVuJQpoVqkoIdfCfIYTUyXQXevWVej
+Day 1939 - Hash AfIKXX
+EOJsKqneIpyxZhEuKnsASXEJTvmamVzCYpbWthEgpkZEAjgsXTpyGZIZynJbDVqmiMMGOUJuOrDYseQKDVOV
