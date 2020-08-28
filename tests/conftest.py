@@ -1,2 +1,2 @@
-Day 1939 - Hash vGyced
-gAfGHLGrzOGSzXnbpQdokKZPzaVnjLFHnWztuJtAZYgdIWwCjNGPQeokacBnFJrcjEfcuJqEGWGiLZAXHeZNHxNlkZCioHC
+Day 1939 - Hash CGETGW
+pKjtODFCNsIPBOTYDUsKxOmkNgzxqeBKIhvhwDMQjCaANhlsLPkZLYrPErEXZjLlmdyEYgiRNJ
