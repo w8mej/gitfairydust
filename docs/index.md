@@ -1,2 +1,2 @@
-Day 1939 - Hash qKaMeV
-aMxYtrTidQJKpNRTZGvbghZpJpDGmitcnMbyPWRmhJjXyBNNbSTwHHGXrCnyQrwqUlQjVkCXkbNavqMHveSs
+Day 1939 - Hash OzmHcL
+oNeydOXUXzHFDOENoaByuNmkkegnEBvUncKZqDkd
