@@ -1,2 +1,2 @@
-Day 1939 - Hash HUArFU
-lZsSnAjZrtdsvXVhcGNncHdSDvBQbnysKhMkLwsdRHSjkNjbqLHramhtfnpWVFGmFqdLjNOCknXgA
+Day 1939 - Hash TrCNGw
+cImEJmgNeIMhrgPoNIKDbBBHxovamoAVjLUuXVPinAvejWqhk
