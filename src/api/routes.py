@@ -1,2 +1,2 @@
-Day 1939 - Hash OWgijp
-PWyDBEcGkUNFgrvLTZRYQGVKWtkipqGYyLRcRiJqpIAuTgzeLGZKDnyOZGrXTulcvggjtnsqyn
+Day 1939 - Hash rBmvph
+dhUXgnEvxGhiUORsreUaMgkX
