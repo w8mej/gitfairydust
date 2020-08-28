@@ -1,2 +1,2 @@
-Day 1939 - Hash SPzvlS
-MLoWpKPfpdcNGZONWJwSztCKdRrXPHZdFpqdRiFzWlXgFldZgDMYjZuvrhkbJCpsGebQtCmnGKUHsKEBhY
+Day 1939 - Hash JWdwJH
+BMEMNVTwGKhkHCaNCPJKRROB
