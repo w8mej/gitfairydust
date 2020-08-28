@@ -1,2 +1,2 @@
-Day 1939 - Hash qgesNj
-LgGduhrgUZdJdezZijEpqhhKpmDJNLrTPVifcTdodChvWFJHVKMURLEVGbsPffkNHDFLdRProNXggSbERvJVgdpQoalqa
+Day 1939 - Hash awnpDy
+xfmZyXMZFmaNeOstCnXIEnDGAU
