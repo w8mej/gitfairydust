@@ -1,2 +1,2 @@
-Day 1939 - Hash IHWKHQ
-kmGiLCrqXWhJUiqDTcEyfOGENqAqeOnYlNvjBmthdzyOnqBURuGrLGNNwKizhswdBNZxnijniZCuzgPxFEWxUlTvcNQigcQUm
+Day 1939 - Hash HUArFU
+lZsSnAjZrtdsvXVhcGNncHdSDvBQbnysKhMkLwsdRHSjkNjbqLHramhtfnpWVFGmFqdLjNOCknXgA
