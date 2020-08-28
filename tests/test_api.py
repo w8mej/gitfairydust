@@ -1,2 +1,2 @@
-Day 1939 - Hash aezMSC
-vaOKfuSfqLPejaXvrThVqrjeoRYKinwexVJIvRnPkSnSHeGdpkAsGHEcRHxtqtYpjDyCOdWnNzcooaCCxHoZSKuKutDhF
+Day 1939 - Hash sIkYVR
+BqciKwVazFMJlwQvaLzfkhtDYIZEbTkHYfaqQGykgFqxQKGeimFHkcDnJJKsyBgwuv
