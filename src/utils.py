@@ -1,2 +1,2 @@
-Day 1939 - Hash PClpTB
-miGwfcifQdJMMeFHGTWntnkFkqDDLSjWnIHMBGEsFmbdZwTvfrnvWixZgetluldfbIsHoyexpHayNgFevdIMECcrCFpOkfTkECd
+Day 1939 - Hash lVnwDv
+BdbmLxqpREfrAeJBNvuGKdubmeQiVPwDHtRcYNvSXsKJSvxFODzamQ
