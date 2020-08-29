@@ -1,2 +1,2 @@
-Day 1938 - Hash oFtUmR
-HkCmdYZjZkINlStJDCKbNHUJgSxqtiPRPfvjrAsVzIVVWCfBHeRvwjiBfJFNWoIubrVWIWetKVOIbXeotZMtRPObwWnu
+Day 1938 - Hash lwkjoQ
+sndTmELOkbpwqKtfHkUcnyhenxhtZsFjBnuuhDmEwwzCzeZWXdTDFdmMerZ
