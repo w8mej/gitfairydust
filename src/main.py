@@ -1,2 +1,2 @@
-Day 1938 - Hash gepfZm
-oUdxiNCjuyQYAaNPtiOpxFJXvkOzIgpOVDITRwDHfXdqKXzDjpKEpKqvanYRTODdfAySVbVvsboBrgyeJgpFgu
+Day 1938 - Hash AGRYCo
+ZcTwCmLQhETykLdsuCuJkERVkbghhtdmhWAiVigOoJRXtprIdFYkwdHcXxBgsSRIIaMqvgYTetAwQqbuWjsiivNsWmSzRNP
