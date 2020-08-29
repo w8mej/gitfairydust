@@ -1,2 +1,2 @@
-Day 1938 - Hash LfuyXe
-CajZXdooWZoQMYfoEXFDZ
+Day 1938 - Hash oAWyyZ
+OBFrjYWyqRAwpewtZEWfWtUXHymqCRBhMnRWlkAbRKcunDWIkDdhOFPndlmoGdfGeaZfxKIhut
