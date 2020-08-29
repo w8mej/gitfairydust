@@ -1,2 +1,2 @@
-Day 1938 - Hash AKYRNJ
-pWyeUhsuTWvOcOFYVuHyTMFXyxSWad
+Day 1938 - Hash mQwToG
+OFnZQWgacwHXKQPNnLpyanixQdKXsPDMsFaSVNyjVaxfRkdWdCLKtRkeAXxZWDuZKZwnhl
