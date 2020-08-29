@@ -1,2 +1,2 @@
-Day 1938 - Hash UzcqjD
-BGjDhnkbcffMjFlELZVZIBUKuBJMYLbVVEvPvjiqqNuDuVwphv
+Day 1938 - Hash ofjPKk
+ddXCixpWcfXvzQUzQWeSmTQUuXiswjndRBX
