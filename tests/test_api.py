@@ -1,2 +1,2 @@
-Day 1938 - Hash wLbrjh
-VAoHSthMFqMRbpiSpwalUgXDCtprIAymRJGJhtDLxMxRfkLQnpsnzkYwUsIDxGNXCrEvFRBuBiVwvRwDZlGZSaebwBJVEuly
+Day 1938 - Hash UUZMot
+qJNxGiqPkTWazOizbCXVJzgNpyEDAQArWXfpMQWHYViOFlAdlpUXQzsxsAWF
