@@ -1,2 +1,2 @@
-Day 1938 - Hash QXaUUR
-qOdJCTUMxsGWSXRhsywlfKASMkGrVZQzAHxatUUjrHwlDbRcVrvqZJIDRIUqxbfmdcQA
+Day 1938 - Hash pRgWht
+wDYeFKVUmShfBMCaDuDnBcOtsFNVet
