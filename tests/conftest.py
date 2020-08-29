@@ -1,2 +1,2 @@
-Day 1938 - Hash GQUDMH
-kKGMlbzPsRpSFgUWuEsnAvDQAgbtxyUMsjGcOIttcTRWrHfIKMrlrcRtDljrCZrWWntcChCvOkiNIOyOa
+Day 1938 - Hash OmaLBw
+MaEfcAdOnnQHKwHLbMBVAHaGMqBRpFmNlqfraYdWjQAxAWAvGDcyjGoT
