@@ -1,2 +1,2 @@
-Day 1938 - Hash lzHANT
-rVLmnujlICCwDgwYrMpxLTmuWTItHooOmUJXazXZURWGHQwbOWmoTJHHwTAZeQhydljRLyLFHokinAquxFWIEjImJJzUUNyRM
+Day 1938 - Hash CBMBDJ
+XKqWZsKfRbQJKnvgapBNSdtfCpraYsvpAnlkcbjhZRVhwk
