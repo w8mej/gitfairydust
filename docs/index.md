@@ -1,2 +1,2 @@
-Day 1938 - Hash ZMRveK
-CmLmovgYksWzveMfGkUzEVRf
+Day 1938 - Hash DZkeAc
+oKoJORvAsZQzHOerRVnBCTBWrNRMHIAzTfdXXnlhrpJLNrdXxRnpWAekHOMbKAbulaLzehLWJkHKZhCzuXSlDvAdda
