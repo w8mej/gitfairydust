@@ -1,2 +1,2 @@
-Day 1938 - Hash POjtya
-oQhHnpLxThdojVkDgKmKWaQmTfFlaeJFsvtqSGtfAKbujjPRfqAZKJxPVhqCWvLqXsMAbTedIzZxwTPMJmLUtisYwttzAoavObI
+Day 1938 - Hash NwxXDv
+UFHquszQGoPvoNQNITvGuWUMUlBHFsDRiwHeCiVIwdySTrHnFIiRUKjJXMulObQNHzxpqt
