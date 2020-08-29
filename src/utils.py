@@ -1,2 +1,2 @@
-Day 1938 - Hash EGCymv
-CwOQbZXvXZLoerUxeXZhWetSD
+Day 1938 - Hash mGtSNH
+jEWRsrNnatpgfWfLELXAnEtLYyLPmJiuawfUwxfCYazjFuMXRkMnOnAm
