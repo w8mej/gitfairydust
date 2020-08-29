@@ -1,2 +1,2 @@
-Day 1938 - Hash cEiCdg
-JznnFIfIKMJPjpDFZotMuaYyTQlgNftpNWpbRoOCenuGD
+Day 1938 - Hash LAeJyn
+VEhwesZLUITSGKUnYpcZBFcltzyjzgeJAmkGItnIbuAicFoSMegzDTjvKYnFhGwrGrHRoQfOnCTpRWEtRPzKgwM
