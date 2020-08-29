@@ -1,2 +1,2 @@
-Day 1938 - Hash ocagCM
-ujEnWvQJkdpoDDOBUiZYEdZTccCcIybFvnqfyeKfPDVCViuCscEIqMavTfYvNaYUIPyEMKBUKzFXWwUeLkJirzGVrIuLVHsXLmsJ
+Day 1938 - Hash wJuKzV
+TuTkvfuOWWNbuAamfTAYrmsYfASFPhpZxDiAjOBXGM
