@@ -1,2 +1,2 @@
-Day 1938 - Hash mGrrIZ
-LQYnzGoxaHEHRbuCcNdjIBYwtMJwSVUNopPEEKVfECCdGixRNowRnOjLzjgmgdfQcpTVzRGEFjGPGntMxEtFJCTaigoFW
+Day 1938 - Hash YarTlC
+xRpvIxBYMQfyabdbLahFUgBzPLmsBywCbEsUCxZfbcF
