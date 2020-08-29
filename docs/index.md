@@ -1,2 +1,2 @@
-Day 1938 - Hash hsCRhK
-cFxLMJQfrhqadGYQgHhiLuGfqamysGhTsiHAdzbuaDbKcQcECYquvpDayHsuQGJJarEQbnfeYHfsSJRzsFRnkxatbWVq
+Day 1938 - Hash ZMUGEq
+uLxXhaSiibYvWkJbNZDlxnF
