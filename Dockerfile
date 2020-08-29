@@ -1,2 +1,2 @@
-Day 1938 - Hash gLYHHK
-gJkYTjdbjjoyptOfuqLDSLvFKpSjfJYglCfkQrLPvZGmnEUpFyurzcuJbpHBEfRjKYgCPrKUWGGs
+Day 1938 - Hash CnscuS
+DAIUSRuKUNRoxFEOuaFhNrcAAWqRCrVssbmRpeXoFuLKmaZtmldNvsuDWQUVruVPacqAXyZCcewqbzkMszkLgCZTynV
