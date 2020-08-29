@@ -1,2 +1,2 @@
-Day 1938 - Hash lwkjoQ
-sndTmELOkbpwqKtfHkUcnyhenxhtZsFjBnuuhDmEwwzCzeZWXdTDFdmMerZ
+Day 1938 - Hash KBWrYt
+BVWQfunVMdIQOfxPjmIQWSuEXEPro
