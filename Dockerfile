@@ -1,2 +1,2 @@
-Day 1938 - Hash dGnDcy
-zEdMUKhnByHONFlTPUOLgcZsVOuIfpUYKEmNGyKiWdjTPZdmlsNAHzPVLBafVVzPzpOfOicOmsERsSYmIxgMPTXwFDKzm
+Day 1938 - Hash PNUqxt
+jhJupUttoahaVQYphrLyGjtGslHDICraUsCJrWtbaEiWqvYIvKCTSkhlwfeth
