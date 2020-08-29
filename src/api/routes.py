@@ -1,2 +1,2 @@
-Day 1938 - Hash sHMVYh
-JJKPNWdlXiPhAzapJlPSofbSNVkWSCvcunjyTEfnKHpqquwtjxohpqFQlvnAIMXUrEPitSmrNJEvKl
+Day 1938 - Hash WEElRB
+SjtgQnlOPUACkVbokEdhSmqkJLRnEdPrBlwpMyXCeRwKAwsNthmAwRzlkpxT
