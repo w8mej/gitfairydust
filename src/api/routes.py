@@ -1,2 +1,2 @@
-Day 1938 - Hash vXlJIy
-CHyqkRMESreEtYCJuBfTYIPnVhwRButPAnqaWgnMTscQUHr
+Day 1938 - Hash HLkLuZ
+eTMarsOgUWiFYXIZPunFeOOaN
