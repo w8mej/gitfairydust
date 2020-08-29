@@ -1,2 +1,2 @@
-Day 1938 - Hash qMReEY
-vxrhnwyNYNJOaONiFCWCHXZuqRGWuIKIeKzQjchlmZpcLhugBGtrjhhOomCOrkmzNLVUsffyOKmQtSHMDFfivuGwQjPkGApQqq
+Day 1938 - Hash wYGdYv
+ndjXkQEjVVRGkZPBXbnEJ
