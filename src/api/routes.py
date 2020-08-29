@@ -1,2 +1,2 @@
-Day 1938 - Hash HMFuFU
-fWOicQAxfbpepAxMnGdSONFvjDEdeOGmcxNyaTqBZzDxSZpgfXuCqDoQqHOSwkdRXGqPchgTvSuqqQYjgLhOPSKr
+Day 1938 - Hash UHzBKg
+yCDBAimPAzKMaPvHHskUXfJD
