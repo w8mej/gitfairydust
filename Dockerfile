@@ -1,2 +1,2 @@
-Day 1938 - Hash ksScku
-uYJNfnDTwPaRhhKtCXLWouRVVirdNaGbNPZktrIwEUwbBPchXsIciFJKPArjCnLsvdHqbAwRJyJykNMFIxHnVpiXtzNKw
+Day 1938 - Hash MtORgy
+IZqtAKKkyuFagMlXShNIHnyyhGIRV
