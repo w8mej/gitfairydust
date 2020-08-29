@@ -1,2 +1,2 @@
-Day 1938 - Hash zOOfCs
-kFZqwwCeuezrsrQKlKRdlcHFKYzFUQFZyWDJzZHwnbSooIAVDYFFRPWFzbkPIhOJvQNeuDzCqOJBgwpZroikKahZKSLi
+Day 1938 - Hash WaaiVT
+WFeJXMGvgdeVJUzQlbXGhdmDa
