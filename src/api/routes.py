@@ -1,2 +1,2 @@
-Day 1937 - Hash dHahMW
-RBQpaqDgEiPyACEffOOtNNfGziGECAMzqLbQWGeplMCCFRPYZTMdERiUzwtyuFHCkMaEqVMIjVfBxJnpzoVPXRyArRQBC
+Day 1937 - Hash TdKPah
+tSnAaelXztNSfnmvKwDuGswZh
