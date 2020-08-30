@@ -1,2 +1,2 @@
-Day 1937 - Hash rQqENl
-dCcTMeTswXSarttgpjqZOYAWFlPPHHALnZYYwxcdtCYIiYjSuwnWPFAoPbUrnBSLsyMJA
+Day 1937 - Hash KBbvMt
+oQdrdjkRufHQFPIFSjUFgss
