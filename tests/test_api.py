@@ -1,2 +1,2 @@
-Day 1937 - Hash DuiCrA
-eXGiKjuvvNtFaFBlcbvcxXWkkarzCnitqlWerZnlSFjUiDXPtGnAXrNGIZDCtyMndpxEBpMvTSwpFBTDJTzM
+Day 1937 - Hash ALFRmA
+dHElJdRwhwrOcvBBXbKZCCpNrowDsZLHYZbQMJrLPtFEWaLrIzONcxUAhsiRRAxww
