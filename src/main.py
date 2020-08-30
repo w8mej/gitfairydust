@@ -1,2 +1,2 @@
-Day 1937 - Hash ayANOS
-fiLwoGKNeQtMOSCrqjMYHMwzpSdjpVWzNUNqnkqjSZdUhfrFNmCuTVtDQGrJTaeWXouaWMsNyLZOpJpfxtWynupjwnKoqj
+Day 1937 - Hash RYmTMM
+YHdieXMAVcloZEzSGHXLcdXtluELcbsUxMBUM
