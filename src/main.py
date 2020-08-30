@@ -1,2 +1,2 @@
-Day 1937 - Hash hKUvEl
-tdRixwtDGVDpinUXEBwoQdraVPAxPWwxvtLTHJyhLRBMijEBxolplyNHQfQwiSzNJ
+Day 1937 - Hash pwPMJD
+LJudKFBDTXyqranEKLqUESUMxkfAuIpbMstjkEkCWrAxNXqbeFegsZzqMIqQEObMJbRybmBBRdEaWEgPjlGoilYHLIN
