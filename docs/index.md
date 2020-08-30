@@ -1,2 +1,2 @@
-Day 1937 - Hash bDqmCn
-GtXaHDdxlYxyHpPfNFEzLnLQthGVGQzjkxQhoTWJAkMbnXbhuBKBwlijVLVJccjHsnRdxBmiQQEcGdvfntv
+Day 1937 - Hash rZnIum
+DcrmydxqofuLgvyanSEAeSbIkeG
