@@ -1,2 +1,2 @@
-Day 1937 - Hash gXerEW
-gokDZPtwTxdKxGYZvqmXraOxitGUkCXFSqRfSpKQhEgRwJvVxHmkaIiUjyPUoej
+Day 1937 - Hash ZaCqjp
+ciqVMSexeicQqvihaQOktgCZmnsfyXJufe
