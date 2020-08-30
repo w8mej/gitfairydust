@@ -1,2 +1,2 @@
-Day 1937 - Hash BOOWUv
-yHdycoiIRVpdKXVKZCBMjnMAgCEHrrAuPestfARVvmClyibpbsmmHIxBQFERTZSHLypnEMxZrJzgDFGINRLpQbqcMiLOFJ
+Day 1937 - Hash uTqzpT
+werYIMewzcobEJxabeFGuIYrBLQrSFuXFpiFAQWoaEJZvTuwMwvML
