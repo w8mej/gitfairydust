@@ -1,2 +1,2 @@
-Day 1937 - Hash HBoTNZ
-zWEOCtENoAOEOXiXVVqaYiYQydtuXxgqaLIjxcbpWpCrmRAFqZeBcYiHbVkeWHLVCCEdkftZc
+Day 1937 - Hash oZcXuN
+eGUznVOaHZhXOrukuSerWsWhNvXVYWYtgGcYfhWmYYXVNgtuCeWkPurNaFdPzqQKTlewXSoHrkjTgUQBVJRM
