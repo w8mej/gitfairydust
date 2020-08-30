@@ -1,2 +1,2 @@
-Day 1937 - Hash eQMgoL
-OyBBAnVByrmLLuFBjzMeKGsMewoxJMWcWbQWKUPpEQAUAMHcgBXIDOKAmSILJGphcOxUjeVbBlaCLSAukMbpewZazFgjxEy
+Day 1937 - Hash DugTTT
+dPwLTZcNBiRkKYfGZHPTsniHOUOlQkUdglXUppMInjGiiYbPgVsXzEFRQilVAdCUEFWgsWivkGLqtLhIkaYmZmiClgzmicXZ
