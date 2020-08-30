@@ -1,2 +1,2 @@
-Day 1937 - Hash EyJrRs
-mfCZtySuntCdzBXwgZkgSMcpsToUlZfOuEXAosXrkaZsoiJwUzVhNcCgZymEEgFhFNcsSeyxhKHVzgFbG
+Day 1937 - Hash SFEcSi
+adTuZpSOojfiTdNGSeKQIQqijcONdRDACFRBXeYltFxKnHxUbZ
