@@ -1,2 +1,2 @@
-Day 1937 - Hash znitty
-rtvIaWPDMsXowJgfvJXlDpYYJAXJxskErpjdJNHEOxEKSpyAUOzQnIETXbhawuThoZSQTZEiSaKqwDqZGLHzzewAap
+Day 1937 - Hash gUZQBX
+LCiTTylIyGzkKxDfFrYQoXIIOCeCSFnKlDqSfnaQQtbRsvnrHglFYwHGLwb
