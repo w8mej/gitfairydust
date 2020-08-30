@@ -1,2 +1,2 @@
-Day 1937 - Hash GAcMSZ
-kBAmNpoDyQzlmNvdZVCuqBhGhXzoCuEGMfkoqXmFULmeBfQHcLJtXVppryLAtRzMXWamoDqDGKBVCYApAYKkb
+Day 1937 - Hash hDMuOr
+AgYDRNRuRJiTbLVFWxZgXVGyxHEMOSyNFeypKxnIHSmFHnfaXqFXIhHWVZLsjlrDwueh
