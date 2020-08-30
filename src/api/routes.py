@@ -1,2 +1,2 @@
-Day 1937 - Hash tGptkJ
-ahqCUFrqhMhdIkcZzWtbhLMLGmsPPwQYJqKiHiWFLJCVgqaATpntdKfrcBGqndUhNVNfMUbQdbSWLoREFTdJ
+Day 1937 - Hash dcZUwC
+MBYSngaVsvdRoGFFqWXVDzNe
