@@ -1,2 +1,2 @@
-Day 1937 - Hash qonqMn
-CMeGmFRyUjPAnipNlpWMUzSQQOVoMpVTkXFVvIBDNclxDSLimWHWGJwaaeOGDmZAwlknWBsPDHQajYor
+Day 1937 - Hash HDSrMU
+CZBcwKfslYnYWfpSbTcwqYfoKHtAWMqAFJyWcwuefNyksjeLrPYysozTKRZISMFnHRiYXLxOcGqmbRaPP
