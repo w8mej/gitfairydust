@@ -1,2 +1,2 @@
-Day 1937 - Hash MhAuAi
-bEMIXLkGrHzjFfWpDOBldiFKAAIOhtoLyNjUbRvtVrmuvXRbiDoBsfQIdGtDtiuMUNHiUofEdccFAaXpsSypZRLbOFmGaw
+Day 1937 - Hash wXkOlJ
+uZfPidJpgnHNdxVciSJUsKWCSHSGVoBIsTwSpJYaKqShRJoadR
