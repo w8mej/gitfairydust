@@ -1,2 +1,2 @@
-Day 1937 - Hash HMnCxn
-bBDvgdaLxqBCumlJlLOjeJTVQtTxWRdkuWuyHzQOfAhaOuwEr
+Day 1937 - Hash DuiCrA
+eXGiKjuvvNtFaFBlcbvcxXWkkarzCnitqlWerZnlSFjUiDXPtGnAXrNGIZDCtyMndpxEBpMvTSwpFBTDJTzM
