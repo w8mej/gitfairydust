@@ -1,2 +1,2 @@
-Day 1937 - Hash gcwgtq
-pRbbVjdGLMYLroLWppFzWHCQuWFHFicSjSgiG
+Day 1937 - Hash znitty
+rtvIaWPDMsXowJgfvJXlDpYYJAXJxskErpjdJNHEOxEKSpyAUOzQnIETXbhawuThoZSQTZEiSaKqwDqZGLHzzewAap
