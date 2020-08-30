@@ -1,2 +1,2 @@
-Day 1937 - Hash nCjLTi
-kjacgglEniFfrYLBYUclUtpDqsYtrEuUVAKDoHVpGlEvELLfWSSVDmEOWQfXKxLfUgKePssHslYzKlOqjdq
+Day 1937 - Hash sUttIt
+KdhMYKcGHzMdSASACnDIYiVUMHpWXeeUkRCfH
