@@ -1,2 +1,2 @@
-Day 1937 - Hash SiXgrZ
-sAbdQhqcuFvbVOqjbGOzRMhNeNxWHZXiCRmOGqkPqhNdoVajEhxCHJVsroPXBlRTBfzAoTIluiKJLkwZAZeZZXqZIrZNSFb
+Day 1937 - Hash bkwrnc
+iJXcYMBmhjkxPZwybUFRMgXuWzUFJrzCLRIuQVqUCpzBhYUdkQLXiOWmfWpPoDEJZvUoIsqqVd
