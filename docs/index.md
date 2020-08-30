@@ -1,2 +1,2 @@
-Day 1937 - Hash tFPfEw
-hpxINXCtuhrDoerwLlEBctJmbtekTJueDlvJTPlCOBqiWylfEiBFWaMEdqzHLeaIoMl
+Day 1937 - Hash LCMFEK
+wwkDppXDwHKuOHrXyRAqswhqMZwFYlrcLbntkWBTpQIiAFigmlcNcfNyZVTTHayXRpO
