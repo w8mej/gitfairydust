@@ -1,2 +1,2 @@
-Day 1936 - Hash ONODiz
-BfEkZNjwdHfoMLUsfkbGPdJIFdKaVjNIbyzIZpzUIomo
+Day 1936 - Hash WHIZIR
+mRhGbrwiOoHQamSTSFISOaOHJmwyeAZKtUxBYoGiWGtMiYMhF
