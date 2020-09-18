@@ -1,2 +1,2 @@
-Day 1917 - Hash wRrWuq
-gCdQNyNlQvRZVRNXQcdESSbSPrQBLr
+Day 1918 - Hash SHoxxH
+bMtSzEzmDRLDHvUuIhicLUOfnfgitvgKjueyAxIHFdVRBsRMGIamxzadNIQxSIrAwraNNivkwbYvYRPhfsMEAYR
