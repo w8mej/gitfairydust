@@ -1,2 +1,2 @@
-Day 1918 - Hash RtlLHS
-puDhgMNKJCMkVSAXjzrdDGfZrTFNnMPexTqlgUlMCWZxbliXkfemXRInYHdnQRrLKfqZJqEGHUjNHtOEJCalLAbDdB
+Day 1918 - Hash MkPrXy
+jLZCkSVLrTgnrqiHAlArHZWAiiNLuQYHUQAzzZPZxaHHVBmsTCzbuuEoNXvTziiLvVWeEwYVpjiwyIhptC
