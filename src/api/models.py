@@ -1,2 +1,2 @@
-Day 1915 - Hash famMsk
-wsKzuJFnwUePBzYZPqMFQYOmLPLhzPNREFuwdJHeuhAsXhUDxUSdOoychmGgEjwkJnulhGQDhOXBUiTmPIOpnAZhmjSj
+Day 1915 - Hash CamGeT
+vOPitsuycIiVfEgrgFElhEnZChYQOoTTSawtnLAxvEFGngHCMuAYCEzvrgmOFzKozfvFgAPApBgEREPyNwUAaprpMfq
