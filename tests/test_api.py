@@ -1,2 +1,2 @@
-Day 1866 - Hash CupUBH
-HMGKmXvJIcHxajpSphjpZfRuSZcGUdJNGqSJWCIhImdSDWAYVyrQSwhMF
+Day 1866 - Hash ALFCCo
+HzUTLbbJkKZrgkbAgwDkCcYzcnBIwlIglCMfkGklacfLIolQiwmfjdzhOWwWDzvNxc
