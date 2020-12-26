@@ -1,2 +1,2 @@
-Day 1819 - Hash Figuji
-WaDbAyLrNaqWWrgRgwbrfySyJLAVrzCyisujNckqvKVWhKUOfcLJflcxEvVdLBSSIBxOCVwoJuFNicCrwRnUxfb
+Day 1819 - Hash npcaCf
+mAlRCWtBJWUIfKgZHOmOOGvLBprRvZGgJTVvlnHJpwtxEuZrwVSQPQ
