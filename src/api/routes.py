@@ -1,2 +1,2 @@
-Day 1788 - Hash Whagnu
-tsEXZfaJaOhJYTCLiudqIsebnYuZawOxwCSfdoaEBCzkmhCkrLtHEHWWPoeoXWioGZjmCbuYWoqdLCgfxmBBLiwWGWmtNUwG
+Day 1788 - Hash MktPAk
+LvJdueXQHzQbcuxYWJmRJVZquPfsZNBZcWhJcMJRnCQJDGnAAlTSjuomdSMGbVDKkiaPnsxvCOtCXZAq
