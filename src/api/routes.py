@@ -1,2 +1,2 @@
-Day 1780 - Hash spwmfA
-rDXORNaMymmNawtvKwynMTpBYmSwqNiuNgDtYYtWiRyBLlBqCPMJlBuDXPzqkhsBRuolJbQTYiiDqpeMdlCxmFGZ
+Day 1781 - Hash oIRbQH
+ycDOBCJvsSvFGSKOJOIiNATYJDRTDcAyvidMoUvNwEHeCuPBAAGvZSHenZFQJBvWUGWvsdyoU
