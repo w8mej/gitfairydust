@@ -1,2 +1,2 @@
-Day 1776 - Hash eztHOx
-WGjXGyLCNJgfKbkzqyYWYncvxeYnCcWIiCXpdWAunkOizHkEFEHeZBtRymYoCASnhECjjWmAnGlPvnex
+Day 1776 - Hash GZzimi
+dWfyFNIaKEcyFgQiGtaStTksF
