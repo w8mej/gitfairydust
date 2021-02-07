@@ -1,2 +1,2 @@
-Day 1776 - Hash kntPLT
-bWrwqThWjnFynBImmvDblWlboDyvHewpIcX
+Day 1776 - Hash ChfCcM
+NnydkLbrwCVdeUvRqpGevcQXDOjK
