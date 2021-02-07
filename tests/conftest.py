@@ -1,2 +1,2 @@
-Day 1776 - Hash Ztyqzl
-ALnYSDchdlFrpGBhifbpyDTdVnkFsRTDpXaxdwdWfiODpcIAmDSjWdKVMcgToZQT
+Day 1776 - Hash RZChhM
+uyZgPTVFQKZzBBcjYxLO
