@@ -1,2 +1,2 @@
-Day 1776 - Hash SVWZcg
-vzJwrofHVpphwFSrYPAlDfAktCqHmCrVDDzvtRYZwlxeWYcaAkrpZkVoksiUcIyU
+Day 1776 - Hash xuEtoR
+HKAvmFlSqfWVivJlQhvuDRy
