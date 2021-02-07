@@ -1,2 +1,2 @@
-Day 1776 - Hash TGiWZD
-VJBvwhTjRDnPuqWKVjudchelviPwgoQpacSiqgTGcbUjzsfQCysQzCPwRxCJsZBRUdrOV
+Day 1776 - Hash cGlFpi
+kbfHxKSifTiJHmcdoxCAMvqmIwSjKZVEzpBbNXLN
