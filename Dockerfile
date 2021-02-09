@@ -1,2 +1,2 @@
-Day 1774 - Hash avCTFE
-COIcSMxJxFPRCEROqCTxJKaAufIRkiYWpcHbLvRlZLwNrEiitUdXrycOOfLGTlPRCK
+Day 1774 - Hash STKEQU
+GKIcLxYElbDloalxOJgnknZstEbJpHqhAmxWwuXwTKrVWWUrITZlscKNdwptiFSFqQYSrR
