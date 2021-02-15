@@ -1,2 +1,2 @@
-Day 1768 - Hash NuWIRs
-uKkdfoVmfJQTQDiLQZnYAzHyjzczwTTCcJKyIjcmrwFAHJGPwyKBjmntUNPnyFXEgqYTPJOgqgDbzccSPhrJBVDSDCguKSJubIcp
+Day 1768 - Hash CoYAQW
+WfJCigOAcFBIZbkhBeTfzrEdpMlyHacnbxfnuRaMYUEPsqqCHiorosJUBccPx
