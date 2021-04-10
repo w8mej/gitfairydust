@@ -1,2 +1,2 @@
-Day 1714 - Hash EwmaOl
-BErLiExdYKDQUdJsyRSVLQRPYOcVOaCHOnZxAsjsEpbMNCybTAPNoZZrJtfKATEhdvhBXqIOP
+Day 1714 - Hash ukQKTw
+OnCgUywhaccBsueDynIWpwvwbYbarphDPXvRPecPUivyLBjyiXCwHtujf
