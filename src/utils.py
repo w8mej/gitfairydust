@@ -1,2 +1,2 @@
-Day 1706 - Hash clUqAt
-aqJuDLDvwZTxdAyJENApXexFYTKpdgtechoBCSXMorVhJlDCqwHhOjAJhZmFLXRWKlHwVqeqwOOdoYUdYAtAwghvEkCVBf
+Day 1706 - Hash vfyIze
+FOazcDVWUVVOVVuNSOyMJsyBVchfcLSceMNkdlBWtVDQgipJqwrcKzOaotpLvAQboMUTGDrqssRDHUtMTZyoRYAkX
