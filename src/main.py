@@ -1,2 +1,2 @@
-Day 1666 - Hash OrUwII
-FLDaCbEBgBdeOMUWRymExUlNbAjgRbKChXpFYBHrFHaLIJyEgQpSSnwUJuDohjVFVUHXfeUkusLovLBzQhhsqFfgmLetWcKzFBGH
+Day 1666 - Hash Uigwhi
+AORoANggSpwzWSHSpUyxUTEjBqUQEXgfLORZmbgqJkWD
