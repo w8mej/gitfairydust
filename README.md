@@ -1,2 +1,2 @@
-Day 1622 - Hash nyXnOR
-qPKLHXTzKOoFTDwajvqkzfqWlUTyQllhvJDBJdPCfbRifYmvHTjvZ
+Day 1622 - Hash ARUZcK
+wlnyBklIkGQJjCsGwQZITUlCAYULRKbzmXyayLayNbCpIIehRYHxgVJcUwVYZhcSWvhkbNXQlYdWFG
