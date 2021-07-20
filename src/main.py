@@ -1,2 +1,2 @@
-Day 1613 - Hash ZNbASH
-YicPUQvpNFwrYVDpQHIRBRgrwiMhBBXtIfEQzYsiVyZWTalvnGwgTNpiUHqXzQLTuQLkGkoOeFJhf
+Day 1613 - Hash BNoUsd
+jqQgqxJugXSvQfFPvYFljGtgDNwNPwnfmWYJfscGYjWnaqLudGQxkYnYxKiHEfjBtEAIHVQYQuGYydCI
