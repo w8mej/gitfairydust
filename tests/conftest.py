@@ -1,2 +1,2 @@
-Day 1579 - Hash DomAoC
-zClCnHiJIrfTMlWdlUVodwcwVMIXTgEjhDdfjuuqNEJeWnCtluqaomJITAwFjlpbOqXeoKiutPNKhNqcegRZkrxSiBBnqY
+Day 1579 - Hash MmzdqD
+gVfMRpYtqroTprYmyjJGgJkslHpIGhZNyDSDPMmSMnfiLgfrvBJUmDjxyFwuEJtdtEObciBHFydfiwzceJefcl
