@@ -1,2 +1,2 @@
-Day 1578 - Hash EnrzUz
-LqphbPrTmWGXLpOvYqsoClhUdcHpSJrPPLjmJotQaOMVykkCjtOtaOtoc
+Day 1578 - Hash AoCIND
+xwHWMGYvjMrBILMDQcPwMlTHedWqbqYGzYYwtRoZurFotvcuqIagk
