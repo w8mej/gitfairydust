@@ -1,2 +1,2 @@
-Day 1578 - Hash AoCIND
-xwHWMGYvjMrBILMDQcPwMlTHedWqbqYGzYYwtRoZurFotvcuqIagk
+Day 1578 - Hash dxUhKD
+RApbSJmsGsfEIuMiHboDVLbsuXibLFgxZUGfrCkgGmdaNmjZWbSBnsyMsGQJTLpJoU
