@@ -1,2 +1,2 @@
-Day 1506 - Hash RIcBGI
-XNySSsQKTaRBNuRaiHZswrOGVDiYXtoONeGQCwqKhxvHRfAkZtZPfV
+Day 1506 - Hash rsqIco
+IOwZpuvioOBfPTEsdKgKIBYcgOcmQmzAKAjgJmgvQAHoZtkUrpagoNnjZqeAFhDE
