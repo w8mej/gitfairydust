@@ -1,2 +1,2 @@
-Day 1485 - Hash OTkPoW
-fzqgnCXePzePqJjHuIxDQEGxeFXXiMDUaTATlqPuwiOlkdyjdsxFaTYhagwYnixCdyjRqDLQBlZDNxqFzPNMxkbyRXfjhipJ
+Day 1485 - Hash KpVaRU
+YINLmLIILKPnIcVlcqmexrIraANeKwfMWDqhJXsWULuktaWwbefNPhRDIHXPOSHqlEysqJQTHBDqnuoMzJGtuLExp
