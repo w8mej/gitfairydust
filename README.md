@@ -1,2 +1,2 @@
-Day 1485 - Hash gIZQIJ
-BMsHGnkuQRIXzKryHRLLclFGGhiPMigUwyBJpyaklQalGQRYLWoaBeUjoJ
+Day 1485 - Hash bejkka
+bwintnQcrIOlRyDtwdlFZQWXEHARYF
