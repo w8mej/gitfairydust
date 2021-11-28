@@ -1,2 +1,2 @@
-Day 1482 - Hash iXsDoW
-xRjxomNThVrHuvpMVmuJKtoGnUzFpNBkvGkIdBbbXjAhGeLCtLgxURuhusdIURHohZ
+Day 1482 - Hash AugTLD
+yQoXBHkhNNiiRZCDVKTHl
