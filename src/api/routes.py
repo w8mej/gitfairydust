@@ -1,2 +1,2 @@
-Day 1482 - Hash ByLOSA
-gSDwKCPgYLxaWjCmXHoYsZhaUDwJZqJTezj
+Day 1482 - Hash UKARXH
+kvbLGAUOtRGNixMSElkSffQFOOAJdoVKWgJcdyqexOgxOhJuRMfQncNxZvXIuNghsdIqCnAcDHDKjdfoLJCuIgHgAchTSqi
