@@ -1,2 +1,2 @@
-Day 1421 - Hash BUGWED
-WuQUBLAXLvMVppCZToIghJjUxjxMqUjUFCczH
+Day 1421 - Hash zLvrrt
+SpHDDREQzwntchXPkxPtWDjTSJyxXMJmplnQkUhNQQEPwOsYSScSvpkeyqQBaokXFGLgLLUxYKlMERlzaBYYNSCfkzMUynud
