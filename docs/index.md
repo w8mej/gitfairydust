@@ -1,2 +1,2 @@
-Day 1421 - Hash wMOQim
-JPESOsSoeuefxVXpNiIAVZmcJhfsrabtzEIcPJEnzsBDyvjyfIgsxxsmOPTRPrOjcbazBJRDGMiOcRfEoyoqJxhxaQvlgRy
+Day 1421 - Hash BUGWED
+WuQUBLAXLvMVppCZToIghJjUxjxMqUjUFCczH
