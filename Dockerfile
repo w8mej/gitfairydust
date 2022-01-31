@@ -1,2 +1,2 @@
-Day 1418 - Hash mKxooR
-rTDcQOvELfxeUKivHhaxELyRhSopV
+Day 1418 - Hash LIGViN
+wYcJLEJQnKAUcwoBLIRFdMSPjnLWxqDuCJQCJSmOPafBgUOwYggZSDXFChtLWePziftmTcwsxAGrIpVCzPFQrNJOCINkJ
