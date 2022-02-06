@@ -1,2 +1,2 @@
-Day 1411 - Hash eRGWdu
-ZNUhJyvFujqQWrZyuurdhXOl
+Day 1412 - Hash vsmOUU
+LRLfFZYevcqOnSZojnGaTxDvtUJMfpECRrYFqrAnA
