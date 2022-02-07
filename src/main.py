@@ -1,2 +1,2 @@
-Day 1411 - Hash SyOMPS
-WxROujoPFQhkgHJaCBRIQdDsGqnMbabsmIYaHlIkcfzLxKVrVjdeRWYIgQWEVc
+Day 1411 - Hash BmagNu
+IjOajijoCssFSPLaETJHCctRHkxxbvwkGOTPj
