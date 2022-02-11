@@ -1,2 +1,2 @@
-Day 1407 - Hash BvLscX
-GmlCarhYdQTnnHYImIrNKspwoVmhWlBUwyFIhdSJmQSagzbKStgwoXbYstIZRSFq
+Day 1407 - Hash ltoNOT
+RosiYvUXhOqmasHHswmTfJOXzJHAvgbyTCoSTtoKqTtgKDPvCKcmSENqVEqwjJU
