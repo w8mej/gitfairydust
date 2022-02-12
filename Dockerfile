@@ -1,2 +1,2 @@
-Day 1406 - Hash OMyXOP
-FcnqtDosEfxNhUeWuxYfLXhFmVPLBzjOgBofOoFfjdka
+Day 1406 - Hash LTCYMa
+kaVyewlpsHNzrLTIEuZFPIQMTJXEYuDmcRatxJKRvTeS
