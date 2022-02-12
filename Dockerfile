@@ -1,2 +1,2 @@
-Day 1406 - Hash GAsZoC
-ndhoTcASZhehmFPNsDKeXKOIqrqBTFSCoAbqGwvbggravONhgjvdWIsPHEomPGNScSuPupKagotSWuVsV
+Day 1406 - Hash ewWMRT
+tCyWEpgssehUjESMQmLR
