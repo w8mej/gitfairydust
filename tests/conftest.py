@@ -1,2 +1,2 @@
-Day 1405 - Hash YJYSTT
-sTmCVCpKZbsIOwvYnTazNDovjLxSLQfmPYHVECItioXOpZCVTxnTtSlbIxYKbvdMZznGchZiXwfTfzNGNgteuZAgMotiHovyvPvp
+Day 1405 - Hash dicBWT
+nVCcdEAftyIkMSfRUxshVUjukICEPBkcJAWRgRTBgmnwclUlFBywNU
