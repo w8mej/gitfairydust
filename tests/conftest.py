@@ -1,2 +1,2 @@
-Day 1405 - Hash dicBWT
-nVCcdEAftyIkMSfRUxshVUjukICEPBkcJAWRgRTBgmnwclUlFBywNU
+Day 1405 - Hash WQVoZX
+heSqckLqSNZOCLITzLXgTgwSY
