@@ -1,2 +1,2 @@
-Day 1401 - Hash QCdrtn
-MFSGJCufPmOdIjAqmrxKlPQFOVtrvAALNUGIbOheTHORW
+Day 1402 - Hash XUaflQ
+BpqbbpRqBrlWYlRFJBBygeqOkaiRilash
