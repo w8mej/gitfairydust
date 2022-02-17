@@ -1,2 +1,2 @@
-Day 1401 - Hash tXSoDt
-KRQsaSViyIFrxzkoGKHBQDhXmNeteONHijqQZ
+Day 1401 - Hash NcNaCl
+dWCtPILPhMFBlpgzTzpuecDvAaNQTsnnFMFsGd
