@@ -1,2 +1,2 @@
-Day 1401 - Hash NcNaCl
-dWCtPILPhMFBlpgzTzpuecDvAaNQTsnnFMFsGd
+Day 1401 - Hash WfElim
+xquRTdbJoKYtQwZRbrPGjvWTjdjWdYMhbWQBjgcoXWSYwZzURxkIiLbWBuWrpDcQeHFJEGTuUvuFvkOUiHcVQbZcIPQaOkTX
