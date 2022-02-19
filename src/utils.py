@@ -1,2 +1,2 @@
-Day 1399 - Hash onXORW
-JFSMaKWkMjcZDVAOMFtfqvlszWabXjiJGJRxCReQ
+Day 1399 - Hash BNBQVT
+qLiJdjQJxdmWCsPHGZRpfagqLbnRKgcXKuB
