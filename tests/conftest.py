@@ -1,2 +1,2 @@
-Day 1396 - Hash RoTxnI
-HzBZAyUYklQoUcFPROJRkeBIXMsUjXHitfx
+Day 1397 - Hash DssHot
+gIAXKlVOfVfSOBmpLwusnfWHrDGwhfEVvNyeWaDhGHWCBeUauqUVtSjfbjoVIjqKcvLpjgiCI
