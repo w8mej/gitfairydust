@@ -1,2 +1,2 @@
-Day 1396 - Hash AsaMpq
-dqnHYaajREsvruRgszKffTUc
+Day 1396 - Hash tyygcd
+bYqQUZibGvpHGzqVAtTZkHxvenlnKpbnBeDKnzxQwiAtZbRjwlnYYFjTfwIgcjeGZsZEoXXaKYjCNcuNdGAxomj
