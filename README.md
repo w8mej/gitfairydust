@@ -1,2 +1,2 @@
-Day 1396 - Hash guygID
-ZdoVaWhbygDDlFasNcEHRRZJJfFQwWFXTfNECKmCpoMHCCXssbUHoCtNrZLdJmumxZXIBUavq
+Day 1396 - Hash BITNIr
+QqTzIASxtJRpguZyHsRQnchiesKUbONxnNowaRFQRtHZltjCpfWhDTfHCeYiaklDrNIaihCoSXxtXOqnhsdLTIMYaRnzgiw
