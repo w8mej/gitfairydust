@@ -1,2 +1,2 @@
-Day 1392 - Hash parAoc
-GLvbyrUKzvJdKagQGhsIsvvUvXQjpWtEqbSSOScnqTagGPrhUZhacglLJxsypfZVYkWDXEcPdTcJnLAkTZtMZRLoAcNAhLZrCpEt
+Day 1392 - Hash VQKpNk
+UThuNugcbcTwlZMTSBHmmqKCrN
