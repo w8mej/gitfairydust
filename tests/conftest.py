@@ -1,2 +1,2 @@
-Day 1392 - Hash EoRayZ
-PpPCoGFNgwKhbfZHvSwuNZLsbVWGGiVmJKMUmBjvxaongvHTZTXCWCrWihiuVUZQlsSzbRrcHvnFWQcglOnLAxaKTXP
+Day 1392 - Hash MDGBre
+JlGxFksTLJJLvXeNWAKLziXmjgvvJGkRxyySFtImZggyVjpNpnLMrSndiYZ
