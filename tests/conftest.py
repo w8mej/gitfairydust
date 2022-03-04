@@ -1,2 +1,2 @@
-Day 1386 - Hash PDKLKR
-vIWXjWOjuMcchWYfjKhajHDeqMJlNn
+Day 1386 - Hash KrDCyp
+IHcwVRqHrocnOpvnFmAstsyWOoznlfUySCAiMJuLJBdTfJoSPYgwPenXQIMY
