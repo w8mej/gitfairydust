@@ -1,2 +1,2 @@
-Day 1383 - Hash CEmvcy
-SRCNljuNMNChWWeyCtJiKKzsTmFSfUiKnAphndWqWPXIoV
+Day 1383 - Hash COCWNN
+oUHMLljfhDviCdobHwwdPLnQIwFHbadEDUCTeyLOdCENYgqnEbAtCFVNRYDMHtKPjcBotCpStNSUBvSmXzPtsvGGiLHwohnIK
