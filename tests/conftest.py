@@ -1,2 +1,2 @@
-Day 1380 - Hash ERZAdI
-GJqpSPBJxuqNsdiCuaDGxeMoy
+Day 1380 - Hash VThyGW
+AwbdTBQJHeeIqGcPPGlVqBATyjBfmBLvxqXjtxhCOVecAtbJNCQfNW
