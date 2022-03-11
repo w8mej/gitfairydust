@@ -1,2 +1,2 @@
-Day 1379 - Hash Tycwim
-iMeSsmbrugOibPaFHaEqzPBgfGPeDdpiKEZXRIDqDqsjOLZfNfudZMSSrslrtPeuj
+Day 1379 - Hash OMnKNu
+NPOViUwXjKMSVfqWzXXHYBmztRJblnNAKqcnlzvKsuYyS
