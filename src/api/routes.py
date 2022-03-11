@@ -1,2 +1,2 @@
-Day 1379 - Hash GsoSeR
-UpsFwmtxyqiBiTRZvIlUSbIxCfcoTXXfJTSBFNdMEDNaAnZhLCkudATAdxkLRapJfycgJEn
+Day 1379 - Hash WEGOUP
+KDaIuiCqfzPSPZOAeEurhHNtSRGGlHgcmFZEiryZpnxaEDiLVVgwKQxVTXpWICtWSPpZdojDhdhtoOqEUcAAFxobSVQyHGAhqZZ
