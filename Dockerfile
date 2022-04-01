@@ -1,2 +1,2 @@
-Day 1358 - Hash OTTMOY
-elfaYIslGikdNzDnzZVpBgVlpRTliooEaxecqEplBaDQKKBFQqQaVgehleNszHGR
+Day 1358 - Hash NKUOAK
+fIUksHQllgYIFZFsldJEDRMYIyWDRinemidkqmVEDAjJgKhdDpmHTRLGnRrkNPNXyHg
