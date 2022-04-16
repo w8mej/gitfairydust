@@ -1,2 +1,2 @@
-Day 1343 - Hash aKhBDL
-mPKyttOtASfTZIeFsMsvhGRnfGCzZgYVlEjqcjCWL
+Day 1343 - Hash LDuyog
+busaEnsmhJaJfEcgxwwCIChKpWDtkyHnkONXugwxyBYKQxCLoLvKtavmGWpuOUyIdWpsD
