@@ -1,2 +1,2 @@
-Day 1343 - Hash Yktkys
-UVHAsSiSDcgQtPMokqxizZuZAHHxadndGCYRllhlegzGPnLmVcxPfieFDlg
+Day 1343 - Hash ARHeTW
+cwzgJdZSolqrbOiwTTsnWigYWFUnBxuZSIbGcSBeFmSpZmShhtWyLFWqNCJ
