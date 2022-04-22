@@ -1,2 +1,2 @@
-Day 1337 - Hash hftHDd
-eNXQmetjUjjzSCpGPYejvJIjIHaHCPSwaBzdkBjkJyWyOsHAQpBCvZMPBKUVtWvLpYKPkefUny
+Day 1337 - Hash Toihoq
+faGLzVZpDJZhYKYHLkuWjlnviiqlZaWKroI
