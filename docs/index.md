@@ -1,2 +1,2 @@
-Day 1337 - Hash loUDOs
-eryAJvgdYJsJLLrdWkJLUQttEIEDFESobvHqtYptPLAVcVsbuXNDujvUWVSEaQWmvViTfemTeJCt
+Day 1337 - Hash MOSFIU
+PmnwMrTPmmLMdEFgDBUzqkYalCdPZiHKKfbP
