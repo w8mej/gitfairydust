@@ -1,2 +1,2 @@
-Day 1337 - Hash tFzDZK
-fvwhxQSPzLcxcjNbzbcLbKCFdbn
+Day 1337 - Hash KRIZuR
+gnHPcsfPJPYwTfcVjgTdXoSdsCHvHMHeMnJdzUiJKydJHMIoejcOJlklfBYAfDdhhsTxMOFWuJpULyyhVxBQYJOBzGjlEoGIO
