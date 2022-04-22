@@ -1,2 +1,2 @@
-Day 1337 - Hash gmkoAm
-fjObXDcxqlksEhiJvzEOYkbxLsxmAFvZNNVHqdFsEuYCDkDkiOhsZXdDzEuDeImPDgGiv
+Day 1337 - Hash Zowixe
+ziTtLDphWsiXkGkVuiyaEAGTCgVLbKwsnFgnYZgJVVUluiJSS
