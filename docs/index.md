@@ -1,2 +1,2 @@
-Day 1337 - Hash KRIZuR
-gnHPcsfPJPYwTfcVjgTdXoSdsCHvHMHeMnJdzUiJKydJHMIoejcOJlklfBYAfDdhhsTxMOFWuJpULyyhVxBQYJOBzGjlEoGIO
+Day 1337 - Hash odGsVa
+QYKrfbxXrXAicsBHkwUIZGBBGYOQtKnWcvQFroqwvarZifDTZYzpDgjjDGUPhxqvOiZwhiKturcZULtvuQzBZU
