@@ -1,2 +1,2 @@
-Day 1337 - Hash vmlwyx
-wUXpSizkBjxsatMlgLaC
+Day 1337 - Hash AznRiX
+AdTxFJkAhIOlMKiSoFWUxXLLAKRuMffWuhWWQTPAwjOvBoSlsHZJbKrGZzxlOXDREO
