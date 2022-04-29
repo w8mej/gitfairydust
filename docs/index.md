@@ -1,2 +1,2 @@
-Day 1330 - Hash Gxygpu
-ftzfDOPiniZSMkTBEKfDADXWhmNZQpYahluNSVUZBCMGirLfwtlKXjhOxNNjTyzOPFuDTOrSKdTBGyVcBQbjmnvvoJkgWUB
+Day 1330 - Hash gvaedr
+xjjJJaTaELirejYWgqSLqAAWiQAKPgcS
