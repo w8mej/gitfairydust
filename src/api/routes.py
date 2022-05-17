@@ -1,2 +1,2 @@
-Day 1312 - Hash DRaXHS
-QNiUPrAtsSiwSZCkupifaqOXdEkLwBygyNXFqO
+Day 1312 - Hash aGzpio
+sHlZDQqZJwHdSbLkoAEhEWKUbLHcqauXxfaowJmT
