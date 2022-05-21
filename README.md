@@ -1,2 +1,2 @@
-Day 1308 - Hash Rciykj
-zifSHDwtfSaPcQHJhaPoTACyoCIHzoxVfwbiIWYvnvZZZSCTNdNMrtLhHgbdAKxZCTYDyfeQXlDRDPUDUmReq
+Day 1308 - Hash Amegdy
+HpKCROhpJiLsxWEBLIUayjKrxZOBeDagfYEKjdtbzTXSZ
