@@ -1,2 +1,2 @@
-Day 1308 - Hash LZTUAs
-uhoFqoBHlTKbgcmltNHjDwrVdOgQSAOYJDMWLjrBYUfMGEQTYroo
+Day 1308 - Hash BWVBDD
+FOOosTbecFuqshwIttrry
