@@ -1,2 +1,2 @@
-Day 1292 - Hash crdltv
-ZWixjgPVDoYSrcndjZNSZSkudCzv
+Day 1293 - Hash EgRyTV
+CRceMRDWRtMoNFGrJSzJpgrfyUUoQzMToUwPBkuKcjUPlzWUcKUTOlI
