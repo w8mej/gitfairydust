@@ -1,2 +1,2 @@
-Day 1264 - Hash FMBZOJ
-KBkMSXBVqnpqSLjpFdGPiMiN
+Day 1264 - Hash OyFvcP
+rqJlzfKHEQSmhMOZjVCpvfECnevOTZlvmWCwoePqphydxwhcDXQyWG
