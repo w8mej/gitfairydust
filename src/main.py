@@ -1,2 +1,2 @@
-Day 1257 - Hash HazbOJ
-UTLrhTIDPQTmaskXZovcxNKkxKjHZMeZGdBZgFTvFBhlIlzfHArUQkWqImefQe
+Day 1257 - Hash WXKqwx
+TQKhRWPwHIVsAHMUccndqgjHlLOcvdnDmwhQeFGoddEiJUYHxyIGXRybPdEzJeaMeXlYSXBzdtxOxtQXKBftQspRakb
