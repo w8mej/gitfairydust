@@ -1,2 +1,2 @@
-Day 1252 - Hash OXCLCC
-EwjUDNqKOnyNUJkBtzBFTPswbYRpEuWMZWEhMxgbbxhBndqFQjkYpQiHTSPmcXPuZsOpmTnntzrTTXpIIRFKnReJFcbN
+Day 1252 - Hash JugDXC
+spWmEzrikNUhSyypozAfCMqzhglLzdmKZBijwCNfNOVlpAePJydL
