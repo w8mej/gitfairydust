@@ -1,2 +1,2 @@
-Day 1248 - Hash WGcESL
-mkLWGlWaCEdAThJpObziBDuUgAFBQdARzraNIvypbxfMSUbVdmuSYwWpiHFHeMdIHZvuaMCjQaAPyTufsevaFSnYZDetPvZvax
+Day 1248 - Hash QBrutX
+pfnlcTULYLXcLalMquhDKhzzrYcnq
