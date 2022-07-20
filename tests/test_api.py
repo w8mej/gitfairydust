@@ -1,2 +1,2 @@
-Day 1247 - Hash bGhOzy
-YCjoOEqJaSeuHTbugEhnGCkZmhviEqtlMCHDJSivjx
+Day 1248 - Hash Scaule
+URfmFHkkyBnEeYPJnjgFTEIRTWvXKKRHfaXtVmWUYwfuporRFFRvCkVYuvMLVnBLcMwmHqLBmWRfPSSGPZmXfiF
