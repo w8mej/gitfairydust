@@ -1,2 +1,2 @@
-Day 1221 - Hash LZTWOs
-BPlwVQHFywgFFeieSJmazVsTWGwvfMIR
+Day 1221 - Hash lMZcpP
+gijMmTgODDsHOmnWUbAycNwqAHBhiPagmZILTWNFWLbwnimYq
