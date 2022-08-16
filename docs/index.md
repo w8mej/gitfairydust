@@ -1,2 +1,2 @@
-Day 1221 - Hash UKaBFT
-WZqomCNhGJbVdpJEkVTseThOMgVWknzawXLkUnobyrWHLqPFKrEfPThGZBrIIzUuQWRRobVTmEPtVFmnBgqbiPrDHK
+Day 1221 - Hash usEiVx
+cvaFmIBzNQbnaWJkFtYnQmpWjrvgnRTZHpeSQKcRPwvMliiIJrrbNOXZTWqFG
