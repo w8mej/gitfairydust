@@ -1,2 +1,2 @@
-Day 1217 - Hash daDFXf
-kuRPKyzyqQCptQkdOSBSylaL
+Day 1218 - Hash wFEXzu
+BdeKYnkOaXJTIIVLvJExZqPkYWOoqjWGgJWSrDrfhlXjAGkLaAYXgQlrWuztnGrOgU
