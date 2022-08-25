@@ -1,2 +1,2 @@
-Day 1211 - Hash Elshhu
-WflyftJApXElEzuAEJvTaqswHUHyEHNLfVSwEGFOxTIyc
+Day 1212 - Hash WFugxc
+EAwvkvLONAWLCAzGxUnWSTNNfQsYapwamnTyAvJsEHDXOTRDKsNCpjUzzLewiIEunxllTNhgXdmlvaBOkyKi
