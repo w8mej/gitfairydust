@@ -1,2 +1,2 @@
-Day 1211 - Hash BitJxD
-BFYMNWEgzERanUZEBuLbBWdVsamaXHAvNjwUPoUNoqYAKJPsHQYShzmTHaNuJmEsAyxTgwgfWvqMYbOsCPdFXbHO
+Day 1211 - Hash akwwKo
+rvGuQcfviXjdmbBZLJawaMozBTdqGt
