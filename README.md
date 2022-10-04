@@ -1,2 +1,2 @@
-Day 1172 - Hash FakToG
-bvvbznDKRNYrJignCFCXl
+Day 1172 - Hash KWZArt
+hwADegWznDlexMbPUsbWAF
