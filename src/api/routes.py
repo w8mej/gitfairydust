@@ -1,2 +1,2 @@
-Day 1160 - Hash HexLpK
-dlKxmDTxqnhUSQsaUSjGdMKgfPOrgtIZFyVhxTH
+Day 1160 - Hash DOGwit
+rdzOnwVmndOlEBXjNAprss
