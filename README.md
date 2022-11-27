@@ -1,2 +1,2 @@
-Day 1118 - Hash aDUAry
-ReRJtJIhXdCNUATHWTcHRoRScDlHxurncwJvYBdOdSwVYZmFWTLiv
+Day 1118 - Hash HuWaoN
+rRnPDmuurPzkXAZQIaBxKtEWWhqQZXfupFYZKfnKOo
