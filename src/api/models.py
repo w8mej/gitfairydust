@@ -1,2 +1,2 @@
-Day 1077 - Hash LmPxDp
-LlPhfpxqVuolqjYopOTbzvxzqOuMSaownlecfFVRdUNeVI
+Day 1078 - Hash NicRMQ
+ULJdKlRqrsUfhgzVMLXEBfxablYAWTXAqSdVYgCiPwarzoLMUZLOrctJuDEs
