@@ -1,2 +1,2 @@
-Day 1078 - Hash NicRMQ
-ULJdKlRqrsUfhgzVMLXEBfxablYAWTXAqSdVYgCiPwarzoLMUZLOrctJuDEs
+Day 1078 - Hash scGLqx
+zmPsorWRSCvXacSUAuPkgDFcoLDNtGLLzNbowqhZTTcQdQInctElOpa
