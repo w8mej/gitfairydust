@@ -1,2 +1,2 @@
-Day 1078 - Hash XpAMaG
-RiHyTOrLpdpcuDaOngIEvNvuXVYflkNmAAoZprsjYoHqeYnxXLAEhRAnGoPTpHbDJAjxliguzYquVurQZvLfSYuZtqePOmlLeF
+Day 1078 - Hash LDConX
+KcpZYCwoPrKDBjADyOmfWCtsiGUGGCnwpQTiTuhXExQHZmFrFTeKTaKtKYNQrDUYPgdaZoEmnaFGahuyizPpgUwQAEHMS
