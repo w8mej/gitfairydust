@@ -1,2 +1,2 @@
-Day 1066 - Hash NEWKbf
-DoxBgKyknPueAFFXJyvJuwsNuPaJ
+Day 1066 - Hash aayvvW
+ojeHjsapfcSKOzcqWOtPbiogqxLePRQblpA
