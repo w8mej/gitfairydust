@@ -1,2 +1,2 @@
-Day 1066 - Hash cOonEw
-sZasDesSHFTUmXWrkUBMNDRkFUwsKvQmTAsGzehNZ
+Day 1066 - Hash wtsZOu
+XMXYazHhDrAptExVgRYpzFziuwmsgmDvndloWCwQpZMFBGfZpCYnKvXZNr
