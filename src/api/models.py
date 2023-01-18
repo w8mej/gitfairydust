@@ -1,2 +1,2 @@
-Day 1066 - Hash EjcNqt
-SaoJdgpxlqVHrMyKscIxHxD
+Day 1066 - Hash GFWGDS
+pfCjJGQAhUsSiIRrwlECJppxpLFKFXiJUjIAouTnZwSMFuvzThhDcKODilxTpSuVPHWexaYWTxbphpNaT
