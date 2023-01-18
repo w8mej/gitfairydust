@@ -1,2 +1,2 @@
-Day 1066 - Hash tWAnlx
-LdxFoodApsfCjubMQwtsaHtinzbanzNg
+Day 1066 - Hash LIXgnJ
+upzDgZbeysjBdsQwcOsVGTJNgrevr
