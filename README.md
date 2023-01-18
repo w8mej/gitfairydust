@@ -1,2 +1,2 @@
-Day 1066 - Hash NBNmOs
-YZxHzJHjttfQdAOgtnecdMTDK
+Day 1066 - Hash MMbATL
+cSgQRslEGfseQdDkqHAgRfpcXUpTlHhyubHdjwggcszKqOLrjPvYRPdZIcwzUoJjPPfETyJXrceliVYfTUiXXGdGKUIjnXPO
