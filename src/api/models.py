@@ -1,2 +1,2 @@
-Day 1066 - Hash mNOBoD
-cQKggYZagLhovncgDZKKXPaTFtQYPuMrUKumKdkKvvIedUzyVbMOTGRNDnlaVxax
+Day 1066 - Hash iuozHZ
+qnMpQaLrplrMgLzGMkjnxTlAeRTR
