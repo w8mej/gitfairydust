@@ -1,2 +1,2 @@
-Day 1060 - Hash NoHDRc
-mjpvaoXUXVsdMFTCZuffwXuBJSbTDcsvrDbqUJSftJOzvpwaEWhlFpo
+Day 1060 - Hash hTZVUZ
+BXaOIBXSinDwlPsxCAaAFbhwJQqyEOuGdDFxZJTPTAKfWoXNvxRyGoAUAcYrWeqP
