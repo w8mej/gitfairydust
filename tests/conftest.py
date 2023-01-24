@@ -1,2 +1,2 @@
-Day 1059 - Hash cpAwbS
-kQpgVjEsxoDiavZxfLqGeL
+Day 1060 - Hash wBisti
+ZNixofofMNmBZsnaRWbHc
