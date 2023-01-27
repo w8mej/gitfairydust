@@ -1,2 +1,2 @@
-Day 1057 - Hash uXWjLf
-LwIgByrdWjAQFbMQebzMKrRNzteDaoJhHLnsalcyE
+Day 1057 - Hash USDBGT
+fucCaRoFyILiKjjfniCzNcjPIEKgMnQoxiWznkQziInhgCJzkLSFqBaBUToJaDOydckBr
