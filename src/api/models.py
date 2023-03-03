@@ -1,2 +1,2 @@
-Day 1022 - Hash mcGuoA
-qnQyHAsctqLretmTjrsnDlJ
+Day 1022 - Hash SciDKW
+KpaBGaXHwaZuzNnSSbVcHPMtLMRehCShicScwzJiZdvSSivtqvGACwufJBkKlVIBncYfvcnyTACVIdaICEfkqM
