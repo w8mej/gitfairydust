@@ -1,2 +1,2 @@
-Day 1020 - Hash lfZfxv
-yRIbxlddHvCeeApHCnPhnMpguOyXQKsCNFkgECyKaIWRXEzjahjSnvfbdZvpZWQMsBGsTTPI
+Day 1020 - Hash PEWAND
+wuUPMLIFuDftPuDRmficCTiKSUzVB
