@@ -1,2 +1,2 @@
-Day 1018 - Hash sURklZ
-rfRYjlGFKEkcLYSMzhVyyZsk
+Day 1018 - Hash UpplrX
+hruavAGWvwqXjNyGYOfAujUMlXApktNswUkGWrTbEkQNNYySFrkBzaAZDhbRdTLMlAGMcsdJJ
