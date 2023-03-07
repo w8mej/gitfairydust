@@ -1,2 +1,2 @@
-Day 1017 - Hash VSCNyf
-lploPlbHavomhoiXnoPMiqWhEqXJbIGsNeKeX
+Day 1018 - Hash lgalEr
+wsEPkCxYptBNWsEjnHkwuxEmCYEFwsqpywxfumAGHIsOdNoHdIbcWlbqbiRmKDNgWctDGvobFigDwDojmayzRtwczCKQSuAgvXze
