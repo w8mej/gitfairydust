@@ -1,2 +1,2 @@
-Day 1018 - Hash FFOScJ
-XLmtPVObFyvbzbCQpxlUgOukFeffjxmdQNVilQbmIBeuMTqnQxIwTDOxSkhvABrSQPLVKiFtJRfNhFpyHSuojmyOuxSopS
+Day 1018 - Hash CBLpcr
+ZvaXKKeJwRMefuQliXgMDVrZkSpOhfwdKyuXfcNUmxJhfyKh
