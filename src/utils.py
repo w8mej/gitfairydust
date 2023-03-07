@@ -1,2 +1,2 @@
-Day 1018 - Hash JAThsO
-uxzcqfUgLaxdUgsWMBoANqVDwDbfTpwWI
+Day 1018 - Hash fbtwCx
+POnroQwHEVTsQTcFTKDanyy
