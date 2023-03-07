@@ -1,2 +1,2 @@
-Day 1018 - Hash dwqkAc
-CQPhnSywYZwLJRzjHNfWDspMUZZLRARBGCsAlmGDyHPFxEZEPnMfiJiVGjXdRGQUUwZowW
+Day 1018 - Hash APNCxx
+xCkcVOHyimEBGpFFnuBTIhmewximuSiIDpDkeYfHDzVpMeWTzDrNuDQtIwbuSdjFqNaBWfcXjrJadjDimmqAJhpdf
