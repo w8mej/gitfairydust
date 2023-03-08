@@ -1,2 +1,2 @@
-Day 1017 - Hash DTWreE
-SKSFjxBvIgHLCLQBZfrTDqPwJaKlZtTKgqYDIvDbCVNKQUfLHFrqaDGljWNKYdqolbkLYgsiBoimgYFsCqPJymvtIkpnwL
+Day 1017 - Hash Zamgox
+lGUbFyDtYTeoslgEjVuNzxMoujUWCcmuRPiEWpRUPeOyZYQyQJhZtcQJWoqmprwuSvYFvnqdIIT
