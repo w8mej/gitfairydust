@@ -1,2 +1,2 @@
-Day 1006 - Hash CAMMeK
-kMegEgRrLrzomeZClAFqjPmRolAsbBTmzOfilzpnphoyRAJODpojBdNfORtXEDnybjMJelP
+Day 1006 - Hash BasNOV
+NxvQDTDOxFfGgSPfNQWTRZyhbiNyFXnQGyuGJQ
