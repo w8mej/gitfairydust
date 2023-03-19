@@ -1,2 +1,2 @@
-Day 1005 - Hash GAlHIr
-ZIIrZCCxGmatoFhzOxEBBTBJKsMZcKVXdOmhSSUWsgMcMtgPEFXkkhjpRrAmqgWoBtbukEgBamXlMYIzKSss
+Day 1006 - Hash egehmr
+KzCRboaRJVtAghqGcdoOAzsqorNCIpjvzlLBXPTQGBlyFRJfCEoJzuiznxNmwjKfrFPEnDkxhKQJaHbxJlagkULoEH
