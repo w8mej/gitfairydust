@@ -1,2 +1,2 @@
-Day 1004 - Hash TypeqW
-ndejaYrVNQwvnbGXsjaBZuFsxnDdiBhlBthIrOZkGV
+Day 1004 - Hash ATHMKr
+wqGvRezfxITQRbfBthNOODFoLQGJvRHMbBskh
