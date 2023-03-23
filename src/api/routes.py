@@ -1,2 +1,2 @@
-Day 1002 - Hash zutaJC
-RWmMWqDtgXuYHGyJgcfrDIKMWKpJkBOcRJGenqWJbduqhjNWBQMfYdrQgaigxBdlShMNBxQHmaolCRfui
+Day 1002 - Hash CaROTL
+NhPdmPWvIYUtZvjBZhNkfgjxGYQjxmJuksIymkDKwzZ
