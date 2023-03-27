@@ -1,2 +1,2 @@
-Day 998 - Hash GooroY
-ThKOsazIkEhTsiGYTKiggCAowgKfhKqtYLZfZiwzGCmYkoDRFygWROPP
+Day 998 - Hash dFVcuO
+NPXJDqDJICJBrCZltrUArZFxYNYjnARbmLOBLGkfwirYnXHCvdYrVrLKjpku
