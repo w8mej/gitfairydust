@@ -1,2 +1,2 @@
-Day 998 - Hash nGofSs
-fOnBSQLlgSWnWzeAYDlGmgGcwyfsMUxIuxyOElakYXIsqkiFsQQXAgKHFuZEOIUpuVgWMcZGphjkgAqhMAmuNvyFqLNOd
+Day 998 - Hash dHPega
+fgEGCEsbKSmJLhziEzIiFvHgvCstwfgRpX
