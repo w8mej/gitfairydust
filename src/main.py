@@ -1,2 +1,2 @@
-Day 997 - Hash vRBWKR
-WdYtLDGTmrNqSZrCUlrhmgDljtgaGv
+Day 998 - Hash lCXGuY
+nfycLTyBosgyeFmOFlze
