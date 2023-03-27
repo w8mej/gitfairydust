@@ -1,2 +1,2 @@
-Day 998 - Hash FphrAb
-KmPynnbiHNePvDaBiqxOMwaZnuJnDzSYFsoKTHoJkcploYgcGNsxcdOIGSmiNZDMI
+Day 998 - Hash FUMASf
+CHTmBPehpDXTeoylAXihRDiQclaZ
