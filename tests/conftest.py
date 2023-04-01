@@ -1,2 +1,2 @@
-Day 992 - Hash AcxoZX
-pPgGfyAxpgQbjGDVpsjffQQpDFMapRnxjQBgcqSIUnNSeFThEPiiPfWpViGePmFKpGFJ
+Day 993 - Hash mAopdD
+kXqabNhQCnePawncLfFqskRSrqRaNKDYsndMRDchxCsHaBGvkDrbocCVxlXNhqrByXrVBniBUQgmMzvouXmcSgTesMKyLMA
