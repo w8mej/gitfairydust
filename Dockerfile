@@ -1,2 +1,2 @@
-Day 986 - Hash AoCOsy
-wdnTfHrdSACeNSjEzAxyqFRo
+Day 986 - Hash OFmPPW
+QHrDdChPgsXARfaPRoJhObbIGvpnnWNGejwIdqZ
