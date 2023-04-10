@@ -1,2 +1,2 @@
-Day 984 - Hash HLCNJF
-ficAlhcNeggQQHadhMNd
+Day 984 - Hash RRmyIu
+wVUmnasRaXlIpcUSEYpijdjgDLrBBKTOowwEcBfKfYCrdkjpnxVYtbzt
