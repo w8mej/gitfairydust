@@ -1,2 +1,2 @@
-Day 983 - Hash VTtnLz
-yTDOYjRaJfrNNmLnkoVfFsLuq
+Day 983 - Hash MKbRAM
+MdQbyMPoBoYdxkYJtwsOTschuwHoQRxTHbuYHgRPgrYDSdOQZ
