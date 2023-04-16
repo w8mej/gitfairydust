@@ -1,2 +1,2 @@
-Day 978 - Hash Muppws
-kzCizhOmyvxZnJcDlmbAKuOvtlqqnXphwdnIWGBTueZklOCnpCzsGnGICxMiynDsDqzbMrqG
+Day 978 - Hash troxwa
+JkrpyUwdbJrpEsxPybHrHzMijgjJIejcleKLarTfi
