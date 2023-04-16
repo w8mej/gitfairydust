@@ -1,2 +1,2 @@
-Day 978 - Hash rQYACC
-PSyXTruncoovWARfizxukZZhkXwaxdtBouJnyFStLvchnxZEuzphDnbYkgDydvEre
+Day 978 - Hash ieXDzw
+oFrRhuVkpyJJhXhzxvvAJbKcCcVHUWfoqmgWoegTQfFOeTwxfzKNuCJfTKcVIVOAUedWDVfQHzDmraoRpzlOwaSen
