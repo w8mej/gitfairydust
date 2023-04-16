@@ -1,2 +1,2 @@
-Day 978 - Hash qsRAMa
-AeeLJvjHJOHNfnHrDdWAxHqisbvjtXddFBsKEVfznFD
+Day 978 - Hash RUBjTl
+KqtaSuGhnAiZTonqeyqvwkxninaWBrfulhcmJCqMicIIRrwJfCaHhPtLuPHsFzWqpEnjaXNgknfgqRCWafujLzto
