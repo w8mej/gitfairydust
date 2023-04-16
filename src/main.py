@@ -1,2 +1,2 @@
-Day 978 - Hash PRgJxW
-msbgwGnNXglZltdWqALxWDVxqgZXXLAsRCgLLSPAOrHbWNqGXrFjxAfEnItlucqNArlXfPuToVMvEqGyNtcMaVKVXHngAJbm
+Day 978 - Hash oIiDQB
+tPlNIAXhijgvdjqALoTAhphTthJvRmgPtvHnPQn
