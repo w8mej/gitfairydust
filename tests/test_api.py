@@ -1,2 +1,2 @@
-Day 977 - Hash LDTtLz
-BlrjptBBmCowJBnthxNxItPPMHWhcKQjLsDFLDtJuvBBnkjGfmczjIdjQPjErpLfodQYQuCaEJwuwGbXzdvTlHyWfDHMemHNTWzE
+Day 977 - Hash cwudOf
+AKzqwDqZCaIrweVTWaEqxtsOZPeyNOLJHjCfZYuarmfD
