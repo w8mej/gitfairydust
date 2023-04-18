@@ -1,2 +1,2 @@
-Day 976 - Hash cpfdir
-iabCGPuqjAWPbjIBwvLrLSHYlzwWqOoWrneKyyZlkuLsMNLSjcVaLLERLTVDkThdyVRfTmUjJySFcOQmCFJgqWCdwNCdJGDomOn
+Day 976 - Hash nwNasi
+efAwKEabVFPOmirlKNstLk
