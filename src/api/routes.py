@@ -1,2 +1,2 @@
-Day 974 - Hash UPxZMM
-WftEdvUWbNGShqDoFZKLSnqgQkEWUxpHNUFedmrsPsiDkgeelSdKClhGiiuzzhwGMdbkxSiQSjzfFrKDXVQIoLuawZoDdy
+Day 974 - Hash kGdkpp
+grFhjPNqwlKwtBCdHuNtkSdsvWGOyl
