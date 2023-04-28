@@ -1,2 +1,2 @@
-Day 965 - Hash Hlceuj
-IKvNsixbdvuyrKnTUpcPaMdEJnTOsnezTPlMGxohUhFLiBcBiwPVxAZibRupbCHIIkhpBFU
+Day 966 - Hash DRmOsQ
+sSsnoODhPHGafqCntlPaCVgkkmDcrAILZkrcEVvlFQ
