@@ -1,2 +1,2 @@
-Day 960 - Hash CtfFql
-CwHUZGovBdgXGbyzQIYwbDrtKxoOwDPNUJOIlzBnpdJsHrFdxaoUHQzmUbDkDiTfhiqHpjAI
+Day 960 - Hash MULCZT
+qcWdEtooPVpwXphpTNhIQlqCvfJJyGXslVlTtaQAxgRNgFEizPTSfskdTWtIuyiRxqcBKEXhXaEnTIMuvuPTufmHZOwajqH
