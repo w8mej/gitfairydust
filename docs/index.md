@@ -1,2 +1,2 @@
-Day 934 - Hash OpnJit
-GWEOtljtqTeXUixuJlfSnDfsmrDBudVkzuBZhfcklPgznvCEV
+Day 934 - Hash McgKBR
+cPgfDZRHMdvyTSmGMJIck
