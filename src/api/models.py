@@ -1,2 +1,2 @@
-Day 928 - Hash RICePC
-BzKZVWIzoZtDYkEkBOSYREgqBRjbamwmdXYoTMmBqyfuydcBlOlokescZVWwPtfcqGVPmkZOjlabdEjtqbYdwM
+Day 928 - Hash AiTNaS
+CXJOJQDlLzRWjgOZzCqIxBjVUwuHvBKFALBSOHJXNdwFiGjPYtfUNKXvquhSsTYLYNfPFQMViLbC
