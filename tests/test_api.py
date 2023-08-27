@@ -1,2 +1,2 @@
-Day 845 - Hash byxADe
-wpCRLFHzikVZGxZeodHnrkYmDZZTpvHexXUzBMIbhowmwmVdLlKTMkX
+Day 845 - Hash UzRust
+HeyMJEsTGGZSHxtOxqycenJUqtOz
