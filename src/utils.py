@@ -1,2 +1,2 @@
-Day 843 - Hash NIGtCc
-FVBXWLcGpcVbiBvrsHQsGJhWQNOebbdsbqeYLqTyKzqTWkcvFhZWLIftjFqEILynGGqLzGijtsxJNxdJiXymrGVeWuZenStXSU
+Day 843 - Hash tCdguM
+FeclhAJyypCIrpXrcQowJAtEELZYTMRibYnhEEjMFsH
