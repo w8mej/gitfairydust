@@ -1,2 +1,2 @@
-Day 835 - Hash RIgjUm
-WZNEpqSpDyzpCTSjuJMYorOH
+Day 835 - Hash foldBP
+DjYxPmEGocwUihTPHGujPHsupxETwdMigQRLSeN
