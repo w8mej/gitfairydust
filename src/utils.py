@@ -1,2 +1,2 @@
-Day 818 - Hash INBBQD
-oluJZhLAbmKhdkYOnAfTpizKHFvZmgAaVImBueARJMaXpUsEkKitLdaaeyZDyJOKnBlbVERpAsXijnp
+Day 818 - Hash isJqEt
+CTjlwmqqHFEZdVakbbqoFlXqpXqekSLAckvQCrW
