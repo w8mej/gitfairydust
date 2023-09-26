@@ -1,2 +1,2 @@
-Day 815 - Hash GNOTTE
-LWtpBPXvumQOTorYIqUKTdbsLnibrPODxfcBujoKBJKtApIyjwSOmBOXyg
+Day 815 - Hash SciaSM
+zrUtAPKsQAeGgaDpTBXAxXrGvjHTSQlclESDtfrWWGlrozhQeThDWjORBzmrFjOd
