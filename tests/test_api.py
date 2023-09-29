@@ -1,2 +1,2 @@
-Day 812 - Hash yAUSPq
-kFbsiUozHDMNpTLmnpBSxrwKloGIfxBSgaFlOQbbeWoXcw
+Day 812 - Hash SScArC
+hOxXeEVgmvOAuizTgLNKHTWmoHeUaGanw
