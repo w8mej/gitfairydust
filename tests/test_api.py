@@ -1,2 +1,2 @@
-Day 804 - Hash akAlKH
-tzdFbWpIZhiXoJmDygLGVfxXshPoGpa
+Day 804 - Hash GoIsky
+BnHojSNPNjGXQMCMYYSRGoMDSVxBiQJnTNLOPDonSvgYQnfybHseFojVYUmtOylKXiWEeIiyE
