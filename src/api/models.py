@@ -1,2 +1,2 @@
-Day 795 - Hash gASECH
-IUqRLDSqCeruCpuzuCGTdHOy
+Day 795 - Hash manAYR
+YQbDQbPnNCJUdkPqDMVnuiQnWUd
