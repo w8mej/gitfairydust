@@ -1,2 +1,2 @@
-Day 794 - Hash wUVGoh
-kkXLqpeVUVIaijMTaJgzUxsDa
+Day 794 - Hash AsuLCS
+QNThzgXhnSQtSriEDbeoQkkHHaEAIrK
