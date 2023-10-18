@@ -1,2 +1,2 @@
-Day 793 - Hash harsRm
-yFBfIVLwIiaQAOqTtNAdDDWsSdHDgZgGcZxKDGjMqpJOxfNIwwqGFDfsWPqhNcWIBQWGwuUYLCFZdASZGDzTimlGaVD
+Day 793 - Hash rgbRaw
+TCDguuWCWuqnocXcecTRxzumcsvaMgciObjUAIsBLlOnODHlGkvlpCRnDePgCeSDwnOtuJzULjERHKHETBjReq
