@@ -1,2 +1,2 @@
-Day 788 - Hash WwruPT
-bnsSekGyAWTMhghadsWxKtqFYlHGgNVFnzNOLogdoxypBfhtERWsvoxQHRVJUI
+Day 789 - Hash KGuzig
+zsBAKQosmKtbHjvUTLgHhNNzEpfNvdDk
