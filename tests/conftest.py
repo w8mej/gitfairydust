@@ -1,2 +1,2 @@
-Day 786 - Hash NbSzns
-mGyUDHhjneWHRZbeqOucdpvtEDtft
+Day 786 - Hash KiRYUY
+aKXMioIVyNQCqJvhcenX
