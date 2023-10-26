@@ -1,2 +1,2 @@
-Day 785 - Hash nNULth
-SgRyEeYqUOmYGjXPYcmdEcOcLTFyDUyWOkcadkXdqFoIhHkxFjH
+Day 785 - Hash Fufzoz
+UaDxuHqhnuCYFFTwcIAfNyWilkIxCLpbLercWnYHlGAuxFWnyCuVCTNNXLHCGILGFCMLwSLhaWbaBTvtvWNmXcoarDxXXIsI
