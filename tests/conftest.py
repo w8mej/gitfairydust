@@ -1,2 +1,2 @@
-Day 782 - Hash AseGiD
-hNaliUcoVFgJDHvoKayjnxSWOQkPkc
+Day 782 - Hash RdgeRK
+fEVRzlZyhnbiJNDqIEOveWYLBdUfZmumZKwrhufYIyOlGffoVVWCamYsVNkgfCeaHiwlzjek
