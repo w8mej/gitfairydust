@@ -1,2 +1,2 @@
-Day 776 - Hash FZetze
-QJlVpRzNaXjpmxKkImNRQfqrvQNAFRdeEkDwOCVZCVtzbZXQKDAJtSdrRvMVHhooGFHKCzwVpv
+Day 776 - Hash gcdMVp
+pGWYqbbhAvcGXSpjNtuadv
