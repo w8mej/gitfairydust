@@ -1,2 +1,2 @@
-Day 776 - Hash gcdMVp
-pGWYqbbhAvcGXSpjNtuadv
+Day 776 - Hash wuMrkC
+jtoqdMxRWpirTBProBFwnGFCXtdoPJsqzdvaibiyJZOcsYaccsHwPkiUgPEtcFuzrsuPFxccmTITlpmSFVQW
