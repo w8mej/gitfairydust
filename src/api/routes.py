@@ -1,2 +1,2 @@
-Day 771 - Hash Clooze
-BuetzBJBPgKpNEAEZHrTweOtCFAGDakCSqFFmfqPDKSdAsaEXIzjtRHUO
+Day 771 - Hash QNqkYR
+ZRAxyDrFUYLsRZRYiFHakSgr
