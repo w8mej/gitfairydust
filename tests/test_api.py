@@ -1,2 +1,2 @@
-Day 766 - Hash crusBL
-nnxfLDGnXVFvujrufWCVylmgQiQaFzKjxtlFGYFaQGwmRnPlIkhzqKBNDiJRsaOuVuhFCdSz
+Day 767 - Hash SEPHor
+fZNzlSpXjTJMnCzOJBfzFpasRPUmWpUPASQHMCfNzky
