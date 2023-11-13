@@ -1,2 +1,2 @@
-Day 767 - Hash MuTLCG
-uGOXpOpZBULefzxUDGRwaJtCiNnpkuNjZSR
+Day 767 - Hash nGOoml
+rQQntiiywpgiocSqBlLvT
