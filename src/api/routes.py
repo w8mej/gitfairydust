@@ -1,2 +1,2 @@
-Day 766 - Hash sTGdYV
-tDPvAHNAWEBYkcTidTMGGriGQUGSDrFVDroqGHEkMMDKezjNLJeONdiazIKVKYPyoCkNrkonPU
+Day 766 - Hash Artyth
+aDnLNMUmrvMjkOGXHgyiNEbNMbXYTERXU
