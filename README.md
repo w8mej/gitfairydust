@@ -1,2 +1,2 @@
-Day 766 - Hash newmLw
-PkzejXvbdKAZTGJdnyatFXnOrXCsWyforZrGhWHnyLEUKAXRNhVsfeIyhJwWbnEHgJtYMdLEnLISFZuJfHE
+Day 766 - Hash ECNRYs
+TNPfdKJKLmpjZqPjOuVnefJXuobDPiJgFErPYAaYgKLRAEOHmXhstcwYXZhBJmITAwvivxE
