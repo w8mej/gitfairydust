@@ -1,2 +1,2 @@
-Day 765 - Hash rBNZLB
-lWFdrCvYqUdcukPdkAeVb
+Day 766 - Hash LyaEYr
+gLtgvdslzEhOFNxzcMcvHQilyZoJSqL
