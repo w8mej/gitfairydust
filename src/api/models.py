@@ -1,2 +1,2 @@
-Day 765 - Hash vggCDL
-sPRNPFsJyeCeQFcivtloGzfvdSjDUmuHFFncsgFxUeCKaRFUPuywIUsZsJXRBJPMGcZrMZKKEUhrhiFRAdsC
+Day 766 - Hash CHUZNO
+AbMGObxhdwYtNxFbNQLnsVuSdqoCRGUxXftQZQaQnuogQKzZNEhX
