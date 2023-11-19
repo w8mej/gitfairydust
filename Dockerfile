@@ -1,2 +1,2 @@
-Day 761 - Hash KeiZeS
-XTRhuNSRifzsCgxVIRidfhXgqmhxzZFxLOGmVEGqnieqwkgpsmegttYpwUkFIgaLDlEfg
+Day 761 - Hash wgbuGM
+DfMtEFoXhmpWpxFTBswMqkoNHlAI
