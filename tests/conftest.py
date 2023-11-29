@@ -1,2 +1,2 @@
-Day 751 - Hash nbXmGL
-xaZVUlCajjgzpcTGjBzqPeggRqyyIMcFlWtNTapZqoBuUQHVxRRSrorttBwMfLhJsprVzbGrWNluWdHNGwjnrcNMAzfxVsciZvW
+Day 751 - Hash burzha
+ZYCUAxKKFprNXHOYUdRfiFnRDLmcVhkZxAZXzqznLwhXMkdZgx
