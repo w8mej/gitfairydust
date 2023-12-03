@@ -1,2 +1,2 @@
-Day 747 - Hash gdoReJ
-ogTLLDDcfkHkihpirHndZzo
+Day 747 - Hash HSPuLz
+sECjIfUblqEroHtnnoLxqxPGclQtZLsNOMDIdiqAPSAGiNGvaWgFIVQ
