@@ -1,2 +1,2 @@
-Day 718 - Hash OngljS
-KQOQhurSmagmNcixCGyukPhbtzgkrB
+Day 718 - Hash FMqiez
+uBsdMFxmaXgINGvJmqDRaVwNsKlilWGgfVdHo
