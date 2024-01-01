@@ -1,2 +1,2 @@
-Day 718 - Hash oZyIBC
-knLLZqdoPgMtxbjaeEdptPfElyCma
+Day 718 - Hash LsScrj
+OwopgaOZKANWrDFyUWpKBKFPFErIT
