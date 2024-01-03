@@ -1,2 +1,2 @@
-Day 716 - Hash COFiEr
-HYtWBCsVoEhLADfnUwEmqqFxIjEmcsoCLIDCBGAtnXrkjMthpbDyGCoVCSCtPylHSTaoxKpSzyfQEYbkrxtUXJUruKylaqLtUa
+Day 716 - Hash WgzPwh
+zpafeFDQsKezBOBpGfnZMBIPRotFVVe
