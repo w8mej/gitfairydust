@@ -1,2 +1,2 @@
-Day 712 - Hash erlFno
-ovZdqhfAVkuINnNndoWhcpoKKXGLiPTbWOSxooaKKsfyA
+Day 712 - Hash LTBlue
+NcLEmWYpumlqJuOscCAQjNDlaiYTVwQuVbtWfZCzLeCFyvICG
