@@ -1,2 +1,2 @@
-Day 712 - Hash NeADap
-SlZFvZWFoBYzdOMUSEBhEmIzNLpfXhfoMFGBgtxVGgGNImfeuVtLCbYZsZeUgBgl
+Day 712 - Hash qLoqIY
+bZRdIpvdABzporJvUdAIlshXqurVLFJi
