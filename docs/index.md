@@ -1,2 +1,2 @@
-Day 712 - Hash LTBlue
-NcLEmWYpumlqJuOscCAQjNDlaiYTVwQuVbtWfZCzLeCFyvICG
+Day 712 - Hash NeADap
+SlZFvZWFoBYzdOMUSEBhEmIzNLpfXhfoMFGBgtxVGgGNImfeuVtLCbYZsZeUgBgl
