@@ -1,2 +1,2 @@
-Day 710 - Hash brBCom
-jAUXjfLFpZcOBQJeqzgtyPjYjYLUSdhgjyMCjvdKgZuzwvD
+Day 710 - Hash Amufsc
+wRILffScdiYwJaPAGrvbdxdWnHXgSxuVhZPqOJTAeuqizdWIUKwHBCnKLxuedDmfUvgwYAHHOHfyfJZONasiZ
