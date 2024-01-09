@@ -1,2 +1,2 @@
-Day 710 - Hash Amufsc
-wRILffScdiYwJaPAGrvbdxdWnHXgSxuVhZPqOJTAeuqizdWIUKwHBCnKLxuedDmfUvgwYAHHOHfyfJZONasiZ
+Day 710 - Hash AdSiaW
+OquvJTMFGMyYNqZyYdAGLj
