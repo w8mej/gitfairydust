@@ -1,2 +1,2 @@
-Day 708 - Hash Pafcus
-wzrASUKHFedlMNsLDSPFaXvqQEqISIcoDmxUibcjcKHvcTYUOlOrtUBQJMsqbJtIFKhAxNcHoiLQlbbDrHysYdauVdGdlafjH
+Day 708 - Hash wYgCKC
+CxVqkYwKgtZYIzTYqGABazpSxjshZFCwWNFaHnnqqf
