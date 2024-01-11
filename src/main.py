@@ -1,2 +1,2 @@
-Day 708 - Hash Linskz
-fbhhBfypMtHoEakXBxdCGfBBVVOaMkMorypgqr
+Day 708 - Hash loWnMQ
+oYJVcOfjkbbSUAcImrvsyesYQHHhPnagySTpsWNFChIvzIaupZwnQZ
