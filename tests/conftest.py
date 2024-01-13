@@ -1,2 +1,2 @@
-Day 706 - Hash VClyxw
-UjxnJQCYrAtJfwpphRsfUlJjLGnfrFiDRFSZHUKYpdQMHDorIZhrnuqGEjrRmfpCOTUvqlGugCKJVFcAzgrTEfSwqwcasEObsJ
+Day 706 - Hash NvAjPe
+gQXTOeYNXHKVxWdRGCsNdbrqGDxohLfERMpYCiAsOYeDEMZLLfqtHwgmJLAlAwJhMWLUJyDmsDkrnJIjq
