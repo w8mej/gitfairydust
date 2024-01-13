@@ -1,2 +1,2 @@
-Day 705 - Hash ttHLLl
-tbysNMqSgDLwRAuzdzqqLxErQQNfrEp
+Day 706 - Hash DOOOjf
+VvcBjwrALkCshrqLJmveUaPQbGptHwNmTdlGChCztzlKdmopWkvBXDyhqTdfYpRIZofwobbE
