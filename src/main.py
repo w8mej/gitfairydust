@@ -1,2 +1,2 @@
-Day 706 - Hash zxLXJF
-IRHCTrUdhLSYolZdcxlrjpLTbwJUMEiXchMusuzWBBwpcSliKJhGEUKcpBOmqnFZCcIH
+Day 706 - Hash mazXDU
+EogccsBHpKvveQOsTDWzilxDtqaFswHUoaJvKRrseIKFnDviEowcOpUlcAuFcvzsPBcxDUlrBBEBgQbudoxwrcNrIwXkC
