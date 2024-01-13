@@ -1,2 +1,2 @@
-Day 706 - Hash wpjucw
-XCrMDnTfGiPQYhfNAJZtCgHOqOGkqJh
+Day 706 - Hash wiwBwc
+CJlvEnbNThqcSNYzIKgLwXofhAiJTNkABJOdjgZtEWNOtJoiiZJSynjpwoRWtfqMSItMcizawXBDKrwQAqfBqPciErdNMnwlE
