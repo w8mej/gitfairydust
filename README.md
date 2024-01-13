@@ -1,2 +1,2 @@
-Day 706 - Hash QZxFzN
-KQBYdqkaUfOqysdkenowHpYKptJmKValecqiOvvcpmzKRLIMAyRFUAJYfAlXgPthDZRpa
+Day 706 - Hash OpafAv
+qfaDTbZtdEguVUuJfEfwOSyhIFQETYKJSoIPfpnUFgmlFwpmpRywwkfnKveYFzAxCc
