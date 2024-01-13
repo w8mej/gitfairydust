@@ -1,2 +1,2 @@
-Day 706 - Hash cCJgEG
-WBbbCSPEvfMXjcoyFLgAyjvSIxBgfOrHohDfxMFoepnleUaiuUeFrSPonZJ
+Day 706 - Hash rtcxNY
+BImLTSPIMjtZjVCcFwmnEaSkiegJ
