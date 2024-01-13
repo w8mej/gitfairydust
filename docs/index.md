@@ -1,2 +1,2 @@
-Day 706 - Hash SGIpSC
-NyPkkTTIgFnLwreCgXIKpKSSeJqGTXZqfKIOpKYTAHKNieeSQpJKfcXyrcearGZigribLb
+Day 706 - Hash UJRUKE
+teVbEfZYJTZOrJVRlLABsoWLeWMePcFJUxkvvWQWbZAzpptBOG
