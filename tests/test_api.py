@@ -1,2 +1,2 @@
-Day 706 - Hash WMPGCl
-tBHEBoJxFurSeriFsSPjSRlZcIWs
+Day 706 - Hash BXCTFX
+FBodqqaOKjizXNSpDwGTjkFCEYUteTIZQYznaMoySaVSVbEKIivArOVVHTJUWenboXuSbrwsgHIGt
