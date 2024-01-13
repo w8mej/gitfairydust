@@ -1,2 +1,2 @@
-Day 706 - Hash VaccIa
-DDjQQbOBlUEsYoKpiAlcBxkcLtXFecqQsrkMvGYnSaJVWzdrnAbZPfjkESXRblJMKaXwzLzuQTvDhlGXiRuRSnjiNvOqRhWBh
+Day 706 - Hash NJmHQh
+ndikkpfEwuOuGdoEeUKunBiKjwFYtqSilLbOBJvefaoCkRTVDkmlhrvEQIvlGkzFafdmYSYZUWUM
