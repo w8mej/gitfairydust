@@ -1,2 +1,2 @@
-Day 706 - Hash SXRSmZ
-vwZyLMfUxxXicrMvzKVFGuVIdwwhAVuapNxMCjsDdisaZOwefWcxO
+Day 706 - Hash koUqSy
+oecfoSzXHsMHgUArOqXPdraOaxxQAwFxEDYDbFkzzZAABvIMgRQKW
