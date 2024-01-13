@@ -1,2 +1,2 @@
-Day 706 - Hash cBcEAv
-FDfYiiDsXxUDhYoshNZlDiChcdXZCnSgDGCrhQXZWHJdMCtGPAshqfFdlYQKEWNuWZ
+Day 706 - Hash fKVYdY
+TIndcmUVgMiGHkOrrWvjLgGBb
