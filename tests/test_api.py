@@ -1,2 +1,2 @@
-Day 706 - Hash qngGet
-rTaytHSMCgafPrGxbQVpwajEiPbPleQFoAKgMfOiFLAZArsvAuMSgIcnOTCsFLvBwqNKWDuMeuhDCDNcWWdV
+Day 706 - Hash xdoItz
+TbKgGQofagENxVCxxemttcPvHIRO
