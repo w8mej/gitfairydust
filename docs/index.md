@@ -1,2 +1,2 @@
-Day 705 - Hash JDvHIA
-JrDRWDqZBmVprMHjPTIEuQlFYMELqmyKMtIwLTGeMbNxkATvJXhhentCjwGziRciiNmojOwkA
+Day 706 - Hash FGqRDg
+DLObbeMLnbMZOsrEeASVHwGGe
