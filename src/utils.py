@@ -1,2 +1,2 @@
-Day 705 - Hash dAWzmY
-HOBAGmVQAMjArlgjWeOSxmqx
+Day 706 - Hash JtgmAn
+BveHasPuerpGXsLHMRLsRRjnXdUMaEgSSRqQzTxvSqUU
