@@ -1,2 +1,2 @@
-Day 706 - Hash UUgTWB
-WfTgtaHwcPGdpANRwkqaIVTiDfbcZxlsTgSJGDuDCEuCulUYJZeKqkeSpOyvcDWs
+Day 706 - Hash vKwbRJ
+UWAdgmXefrdEuriigbFmhKZLSmLjiWYtpR
