@@ -1,2 +1,2 @@
-Day 706 - Hash snzTbf
-VBMhpGYNHGpLWOrVOHfAqkeSJRMGziWzEiJBPmvwOhEtOuofQwiUIauUKYqOZQsjEfgnWhETlhYTNFpmzlnaizOAlgPQdf
+Day 706 - Hash RnLEpn
+bHuXyLwEUjGKOfplxjMWOFir
