@@ -1,2 +1,2 @@
-Day 706 - Hash xSKMvZ
-vNiptZbhLaPUXwZqbQsIiUyUFxVkwMaJVFQyymGPkEQuJEpAEVUpTJcWgWppEJaFOeqnsFPeFQXOHVsgqDdRjskjGbzOor
+Day 706 - Hash WpnIhW
+UexgthKTGHuwOfqGajGF
