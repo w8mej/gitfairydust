@@ -1,2 +1,2 @@
-Day 706 - Hash nTfkoW
-EZxqxejrDGQUXYsIemflOsJdavxwBweGWUCRDzGHAUtDnBdjEjgsLOSTzlbCqkWsUZoUUthlCpVTFiInUXrQGqMgLcbwsOevVvkQ
+Day 706 - Hash NCNquD
+OuMltMjkUCrnnYagWzZGbsMYou
