@@ -1,2 +1,2 @@
-Day 706 - Hash CwTQsq
-GuLiMxiwRbCuazZoMksgUoBqRStvFZMHaiNnEMFApDlFRhbDSUr
+Day 706 - Hash mCmKai
+wETtSeSqkotyAbHGSMTqlewNDWNtvxfIgVEVhfIXwMrEpALN
