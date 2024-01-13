@@ -1,2 +1,2 @@
-Day 706 - Hash YRaghs
-gdAdOJaJiGbfwtPTzMVspMpsGSnqaIvnJiaHsBBhxPcMnQZFEKCKrfmyhmnEGswPXRSTHIultfEWTTRxtaYCl
+Day 706 - Hash XvtkJA
+arNJggNzErQOCRixwFEDKA
