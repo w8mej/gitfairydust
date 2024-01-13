@@ -1,2 +1,2 @@
-Day 706 - Hash AdnQNF
-dWYuHwGEeAhsHRbUrfdDVybIHoARhRbAWshHbKgWjqGtCOcyPYmLQ
+Day 706 - Hash mQlVWp
+IwBmVDsdOhkZVeSNgGNGrSQbYPB
