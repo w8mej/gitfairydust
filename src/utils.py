@@ -1,2 +1,2 @@
-Day 706 - Hash xAovAv
-atpwmcHvOjyCshlwTqoAujVtgxQVDkLRZLZOBAJfHctSiLdxvYvdgNtfwBJYVEYaT
+Day 706 - Hash RAfzit
+QtCAYHSebQGDqifdTdgZKQCahGevJnK
