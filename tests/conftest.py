@@ -1,2 +1,2 @@
-Day 706 - Hash HTeQdD
-JMRJWhZwseXfWyvELoyBMKhyhVZJBVEGKeKZGoLPThZfuNpWpApTnhPlnLvbLFwKSPIAknmMabCpRlVSMFeFxleOCmOSTBrWpsj
+Day 706 - Hash rvVAXV
+rXWHZeLMoIpySTnEawGkiEKbsGX
