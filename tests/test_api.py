@@ -1,2 +1,2 @@
-Day 706 - Hash NuCKYT
-cxCWcdaVeCYWegLDNgLGYqiCAKNXtccKwZMs
+Day 706 - Hash HCXTza
+iApKxDjlYWThntiKEguJBBhOw
