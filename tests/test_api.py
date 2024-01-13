@@ -1,2 +1,2 @@
-Day 706 - Hash GYfuOF
-cJAaTkTNiGMokVNFkBhydGFMsgJFyJkUGjPSqoiTbhA
+Day 706 - Hash WMPGCl
+tBHEBoJxFurSeriFsSPjSRlZcIWs
