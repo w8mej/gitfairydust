@@ -1,2 +1,2 @@
-Day 706 - Hash lJEVzf
-pnFtZRNvpUTmVzJorKvzsacASwfnTOtr
+Day 706 - Hash IjOiYE
+quLwCZQsAwZhmpIDAzGnrjAYbpfeODFRYFCXzzqYjCLGSidNS
