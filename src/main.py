@@ -1,2 +1,2 @@
-Day 706 - Hash mazXDU
-EogccsBHpKvveQOsTDWzilxDtqaFswHUoaJvKRrseIKFnDviEowcOpUlcAuFcvzsPBcxDUlrBBEBgQbudoxwrcNrIwXkC
+Day 706 - Hash AWHdgs
+mocHSFVeSFQQbeFyCWEzKnkNPYDLaGUXyHmdaqGOqJnxBuqFdAxHUbycdgSNvpDkByKWqvVbdGSLvjWMRVerPxgwpfMGoax
