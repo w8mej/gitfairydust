@@ -1,2 +1,2 @@
-Day 706 - Hash putcAx
-ytHVuSGHwqSgRmDMZFuRXczIMsvYElazikeOqeftckLroKYJrOppyLBiUZHRgNQblKzz
+Day 706 - Hash ogZZWJ
+WXOBDtrLovNfiEImpmcuDshMshqtyeikBGkqBRWInewJjgzVgOdfnnYYaWfoxmqPMWlXFHjjNCpaIoDplwmBDwRqtt
