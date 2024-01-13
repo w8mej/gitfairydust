@@ -1,2 +1,2 @@
-Day 705 - Hash UaiAVW
-sUAlyBmukGjrzMrRsYgukURqpvSDiCBGAgjU
+Day 706 - Hash LppEFQ
+YRxwWFpyLrGgNjEMqxguymOTgZysNZVjZCeIMYWcRfMkuZykATMMEhhbtfaYLZzgPeATgwBEHREzxdASwCllE
