@@ -1,2 +1,2 @@
-Day 706 - Hash WSTGds
-xOlamIvFpaGXyfQeEFqRXqldSaBsPGyusGOAHwueckzrozDAxdhPtgBMlIhfGFFPFKLrbEqvKymkYIkmkfOhOJQwbms
+Day 706 - Hash hVbnOm
+QrIfIjPIgfPSMFXieeDbUzJGLdchPARu
