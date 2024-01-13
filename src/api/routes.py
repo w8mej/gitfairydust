@@ -1,2 +1,2 @@
-Day 706 - Hash GToCTg
-VGGWwaedYrhqAGqzFRkntnqzJteKTSoxvBbnjblLsfIMOmOumlIceDkAzJsAcVebHdyaBB
+Day 706 - Hash wpjucw
+XCrMDnTfGiPQYhfNAJZtCgHOqOGkqJh
