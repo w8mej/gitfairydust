@@ -1,2 +1,2 @@
-Day 706 - Hash YeQkAW
-YWXwUhAWEZcfloeqmVtehdvRn
+Day 706 - Hash ZMXjJz
+wxtYaDYmeOgIPVRFToIxSnLBsZKnwHcsIqLGuEXcJcMNhpDx
