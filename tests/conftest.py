@@ -1,2 +1,2 @@
-Day 705 - Hash jybBha
-VdMaXRBoHeLPehbIChncOSTxyHxLSJIVHWWdclr
+Day 706 - Hash HezcLE
+VGzXFDvCzYsCjLZVSqwyqOuhDMMOlfMYeYWvktmKZKbDZqJNVwtsSNIQGaRbOFJELJJoqhQALsoyrsqUQq
