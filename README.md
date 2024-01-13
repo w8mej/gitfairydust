@@ -1,2 +1,2 @@
-Day 705 - Hash TCCIal
-YvkOwgWlvfzLLlZpVvLbhdRLMELslbTcFtEGXxrcOVphDeFswHllslYQPcuNTGOEgykVPyFeYQEkZGIcph
+Day 706 - Hash LPwtur
+hoFPgQYkvNMAaIUfdNPCKosfSomi
