@@ -1,2 +1,2 @@
-Day 706 - Hash WIjziX
-fxKtrfqjSrsgpFEcesirAUXssX
+Day 706 - Hash gibMLr
+RDUPYSHukUJqGgqOnvDFJmAOHSBxjfNzekv
