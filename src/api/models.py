@@ -1,2 +1,2 @@
-Day 705 - Hash VgHbRM
-LXjaeOYuEwGGsOEoYOikQuGoOHbRFRfSLGtqKexsfKY
+Day 706 - Hash ypSgzz
+LmbLUCvVMFZJQSxPySdJkzSRbigaSQmwwWQVWMEIIyoThiumbZbYsCzaNuMJeKgPGbHh
