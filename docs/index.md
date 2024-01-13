@@ -1,2 +1,2 @@
-Day 706 - Hash RhXqSf
-VOIWYRFjuUorcQfTapXhQSLjVbIQCFTovYxqcVPuLgdYRzmYGkweGzgZfDcodxDrfzvgv
+Day 706 - Hash ooiiai
+kWmCkpdFtpmNkvyygaPPjCdSkXCQuBUYQEXpHjTpytVeArLjvIpdkkCgZxpgJLbFiLkjUXkhINhADShUIXNHMlJSZSO
