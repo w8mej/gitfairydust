@@ -1,2 +1,2 @@
-Day 706 - Hash CfIzCW
-LjtJShQymYEJMMeLXDgoMygIxRRSuuilkeqRVLoqiBlabREYUJFiJUKmOodRHDEYGMHqHpWpBBFymNNW
+Day 706 - Hash NmckAs
+INQxfntiPsGjKFpHqTmhgwjROuTwoskrQtJStUENXfWUh
