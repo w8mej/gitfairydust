@@ -1,2 +1,2 @@
-Day 706 - Hash lbMlqU
-NwruTMpMivAQhLBXLGELyCdhGmXgvKnDMvK
+Day 706 - Hash qngGet
+rTaytHSMCgafPrGxbQVpwajEiPbPleQFoAKgMfOiFLAZArsvAuMSgIcnOTCsFLvBwqNKWDuMeuhDCDNcWWdV
