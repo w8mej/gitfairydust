@@ -1,2 +1,2 @@
-Day 706 - Hash WiFDmK
-WpxBQBpWgruLVEZWCvGloMWIpqSClkvhLsqRnprMkQbMifIbabumnCkdVz
+Day 706 - Hash QuqrDy
+eJxFxRiTlyPDFMTxewYv
