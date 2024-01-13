@@ -1,2 +1,2 @@
-Day 706 - Hash fsFako
-ayJZrjrzMZmwcLApReXw
+Day 706 - Hash AiSqVl
+ukQuxERdxbBMpFZeCsGowGfVmQDbhLJpXpwDlZjWjsyOrRemasZYZebWXBKlNdDmrEvqFOUqdNpatEpvoXxJWvxshEYa
