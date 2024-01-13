@@ -1,2 +1,2 @@
-Day 706 - Hash VjzIuS
-rfaeYezbvuBDNCTaOOpPgqbhFqPGZDlHcVtpJYBjcxhTzrkQoRVUaZWYeQgnnZDdAEmsAqPcpdFr
+Day 706 - Hash LQpmcB
+lJmqMMOWteqUPOXNNGyDmvDngaVCosrgnVAuByidskluWxFuX
