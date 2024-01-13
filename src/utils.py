@@ -1,2 +1,2 @@
-Day 706 - Hash ERWZNm
-NfAtXdOrFfQSNHELucEHPhrXNBqQrZOvGdQUAYsexxZPPGrYfJnGpsYkQ
+Day 706 - Hash WCosCc
+UQByEgBuRSfxwxYGINvFSPMlcEOAJBvIVbSl
