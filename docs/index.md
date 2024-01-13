@@ -1,2 +1,2 @@
-Day 706 - Hash dFZwTr
-WxfctQCMITAyDhZIfOLqesMkwIgJCsJBkUBwKbSPeHqDfKgJ
+Day 706 - Hash vpJUNF
+PUmMNcixtENqYYGgdTERiLYs
