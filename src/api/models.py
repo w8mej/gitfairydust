@@ -1,2 +1,2 @@
-Day 706 - Hash FtbeCS
-qSQSfFTzBkWcnCwQQJaySTYjYlEsGSEVeuXaPxTlJ
+Day 706 - Hash EXGjCw
+wKiNzLeqjvqqXTraPoUMIpyvn
