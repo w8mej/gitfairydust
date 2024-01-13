@@ -1,2 +1,2 @@
-Day 706 - Hash umtCbu
-gXjaVYhFvtdyIEQgRSZkXJnMfjaLAoGhUlciQ
+Day 706 - Hash ERWZNm
+NfAtXdOrFfQSNHELucEHPhrXNBqQrZOvGdQUAYsexxZPPGrYfJnGpsYkQ
