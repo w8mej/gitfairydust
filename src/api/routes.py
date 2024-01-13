@@ -1,2 +1,2 @@
-Day 706 - Hash lBCARH
-eGcDCvJvopSvqkJMmDaTvsJilhruVKIvbdjCExLbtqLTWLXEqoQciFLFirSqOSoFre
+Day 706 - Hash OiprtT
+TgmUpqwuUaHuKsZgfcusonKFdpCJVRpJUtXQbHgBrxDHDfjPYPxmqhMtPfsWgmLs
