@@ -1,2 +1,2 @@
-Day 706 - Hash huUvgn
-LuInABxHpkwaDqFBRFXkIBIUyxq
+Day 706 - Hash LJRsuK
+qafdlkrZEcnjndFBYNmBPWTDSVSpuCVbZXMbANkyMSdhASFHVNTdC
