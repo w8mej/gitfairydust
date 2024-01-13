@@ -1,2 +1,2 @@
-Day 706 - Hash EArQMI
-oyoyYjrttBrkhZdNNXkUkLwXOBv
+Day 706 - Hash JQLejC
+wtYmLxWaQeCFuSzRZGYGngC
