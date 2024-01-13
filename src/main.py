@@ -1,2 +1,2 @@
-Day 706 - Hash MNRUCd
-lzzMbWIqBwecefYvSuNaIEgHdqGNWFSEROTmsJVPkhEiaMMlFa
+Day 706 - Hash YjiZMU
+gVxUBjjRsSdgEKxdMUZhPCRPIvHgTN
