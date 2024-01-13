@@ -1,2 +1,2 @@
-Day 706 - Hash wiwBwc
-CJlvEnbNThqcSNYzIKgLwXofhAiJTNkABJOdjgZtEWNOtJoiiZJSynjpwoRWtfqMSItMcizawXBDKrwQAqfBqPciErdNMnwlE
+Day 706 - Hash ftsjZw
+MPQVZBOZFpGstzZAgLzZcoIQiwoMoMckaDoPyRhkdLRkOSa
