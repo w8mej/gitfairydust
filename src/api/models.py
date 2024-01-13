@@ -1,2 +1,2 @@
-Day 706 - Hash svrhki
-hzFzaPgNSBoqfwpNkSZQsedjebBG
+Day 706 - Hash FtbeCS
+qSQSfFTzBkWcnCwQQJaySTYjYlEsGSEVeuXaPxTlJ
