@@ -1,2 +1,2 @@
-Day 706 - Hash pDSckw
-uKCNeNztpnSmHZKvaavyfirMqrqHFuUTdwdRkcixbkuJDRubigkBgwdKhXQuFR
+Day 706 - Hash WIjziX
+fxKtrfqjSrsgpFEcesirAUXssX
