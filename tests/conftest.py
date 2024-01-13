@@ -1,2 +1,2 @@
-Day 706 - Hash zGHcOS
-RlwgWBkjBikafvXZXUGwioconGPSqdRqTdjzBOXDCdcTKhCCNnegeF
+Day 706 - Hash VaccIa
+DDjQQbOBlUEsYoKpiAlcBxkcLtXFecqQsrkMvGYnSaJVWzdrnAbZPfjkESXRblJMKaXwzLzuQTvDhlGXiRuRSnjiNvOqRhWBh
