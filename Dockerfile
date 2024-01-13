@@ -1,2 +1,2 @@
-Day 706 - Hash OxiFmG
-muxRJuFvUMEEEQfpDoKWugIabjRDLWzksutWpHiqXohXEeeOOaWMRlFhLFnr
+Day 706 - Hash fsFako
+ayJZrjrzMZmwcLApReXw
