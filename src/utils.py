@@ -1,2 +1,2 @@
-Day 706 - Hash WCosCc
-UQByEgBuRSfxwxYGINvFSPMlcEOAJBvIVbSl
+Day 706 - Hash YRaghs
+gdAdOJaJiGbfwtPTzMVspMpsGSnqaIvnJiaHsBBhxPcMnQZFEKCKrfmyhmnEGswPXRSTHIultfEWTTRxtaYCl
