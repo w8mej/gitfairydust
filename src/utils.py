@@ -1,2 +1,2 @@
-Day 706 - Hash hvrjZn
-AccaOmwNgMvkOQPxYsbGXgWvHprxaKetrdxegZBhZpuMIKXUfUdiiOPMyoBiXvzAuvvc
+Day 706 - Hash oafNGT
+McrUCLnKauYztIsgLEDpdTTnmaYTIcRLazlGfnUe
