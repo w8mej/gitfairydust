@@ -1,2 +1,2 @@
-Day 706 - Hash pRxwzq
-pRLXylzVGVuxxEbaJOcPvkqukQsAmXpsYDCpaNSwkBfAnUAQbYqPtnkHhKZq
+Day 706 - Hash nvfIGL
+VVvIRvUCtRZGlDPDvqGSxQDhMVS
