@@ -1,2 +1,2 @@
-Day 706 - Hash OpafAv
-qfaDTbZtdEguVUuJfEfwOSyhIFQETYKJSoIPfpnUFgmlFwpmpRywwkfnKveYFzAxCc
+Day 706 - Hash SlhfVM
+ZoRVlyFubPzmZcSLkvkfludwBqXTFnPJpYuvyRWapZCwtdNzLHMZQUx
