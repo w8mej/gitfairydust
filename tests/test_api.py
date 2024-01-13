@@ -1,2 +1,2 @@
-Day 706 - Hash ARzikb
-CDJqgviNMmSEqCYKRkkAeJJsvKWTCiwAQkRSGNVQtKGXfecAgbEBjVLCHtnCYLEDetjlMGZauQuVxIIUzvIWgEruyTTqGWYZt
+Day 706 - Hash WmApCm
+BNCvPnLdhRYGJGxUoUVJLIWPqjtjIuMcAcadhsx
