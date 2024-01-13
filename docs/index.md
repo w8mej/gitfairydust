@@ -1,2 +1,2 @@
-Day 706 - Hash LKNYen
-EEHWBUTGsoadBURDGVssQWdBgBYBYUkTmxWzgzBuuSHXLXRhUTjcTAyOLGiyTnwMejpnhgdtUoofONarA
+Day 706 - Hash AMTwOx
+NxJyRZwrIgpDbQXuUbWhhAfxXMIUJmqrPWNlYAPLKUrOPSBKFYYxw
