@@ -1,2 +1,2 @@
-Day 706 - Hash fMStrg
-UlNJLtfHOksuRQnPLPBjTcM
+Day 706 - Hash pwnSRD
+zXjOPwVZrVYseSMXaoZCTEPMeqNVYBTxKAlGmELPbaMxNrTlKkdQFcj
