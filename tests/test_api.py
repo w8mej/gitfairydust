@@ -1,2 +1,2 @@
-Day 706 - Hash QQIzTX
-pKXyhDSQApoDUjmWvgbHZNQBeMwFRCafCCizFjVkdeahUkdqJaUnHHOTeXsNnJEVwFvaubWQOrANchXdSvY
+Day 706 - Hash NuCKYT
+cxCWcdaVeCYWegLDNgLGYqiCAKNXtccKwZMs
