@@ -1,2 +1,2 @@
-Day 704 - Hash WFPYWS
-HutrOrxJymPxsymzwlLxooiwRJMpzQNOfaZcgypMbiSPYqjjpKqlznnkBGZAhmiddwgondQodOtKcdQBytCjkwWUgy
+Day 704 - Hash BLpMZW
+lmrGrvNPjSmawZCyJkAlXuTmyZpeRK
