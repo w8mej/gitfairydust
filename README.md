@@ -1,2 +1,2 @@
-Day 704 - Hash oZRals
-cEAkjeIwVHBgnGUfwKCKIyBhLGAJlPmtAvtfucAZwdxkxKtUKcdOsRbJWdzsUJT
+Day 704 - Hash SXdRAG
+lZEBYXgssGZcVwDNsNoXqkFjqZExpikqonlmuhhfrxVngglL
