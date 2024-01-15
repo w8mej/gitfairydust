@@ -1,2 +1,2 @@
-Day 704 - Hash KnBcOr
-kqSgpuImuFOManqohMJRABVUTNnjsyWhkJYgKTsIituopvJNgqSBORldfPFtyLyyi
+Day 704 - Hash SQkOMA
+gaxQmnPxTdyyiDjAFclnLnevCsAjS
