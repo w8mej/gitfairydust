@@ -1,2 +1,2 @@
-Day 697 - Hash NykbGI
-mzRidIRseIvVMZNyTnBakgiAhefNkdmwyysLMbCHBihqZWFFrGLQYkqhrqfoyyAgciAgZDneMprayadOUWrrppAEdB
+Day 697 - Hash COLRDT
+rCYdrfZujltoDxebJDJwnOmxgAxzMQhKrVvAPxALOYrNipEdULoHxOJIQrUcRXZPZ
