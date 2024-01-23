@@ -1,2 +1,2 @@
-Day 695 - Hash nDepIR
-hBTpKKEoTxPYQBlTiVyaYByXAXFmBw
+Day 696 - Hash EduFty
+HmwIsnTIgZFdWPUwgdkXwCwWnuaqexERwrchfWCx
