@@ -1,2 +1,2 @@
-Day 688 - Hash WDnIPw
-jBZGQsLtkKAXgilzPrBNDnjsUfPKJERYMauQxWooQnZzcHSQAlldcHDWGZoIoyYHtXdtrHsrenDmWU
+Day 688 - Hash MNiCAs
+uBXJxnYkDrPdnJIpdhhDmGwRtnGCwWhhnPibBpIv
