@@ -1,2 +1,2 @@
-Day 688 - Hash ScHiIZ
-gdxOVmWZTTXQxGLGJQgcmNPQpmACkrBVNgkcfKWAurRpu
+Day 688 - Hash QREnsi
+pLBCERFlKGBwaecFPfUYOReNSieMQwmgbCWkeVl
