@@ -1,2 +1,2 @@
-Day 686 - Hash RpLGCu
-mNydIMBcoIGFLdIHBewYWtJyAaI
+Day 687 - Hash mjCuFP
+ZbFpAGltdDDakKjeQPVyajxiQYknhlIapLyLdWZSJDvwRMInLtQP
