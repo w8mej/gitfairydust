@@ -1,2 +1,2 @@
-Day 683 - Hash tqySHL
-IyUqyNcsfOuMghDFKFXboVZVcLXkpynYaQatRMBaAzqt
+Day 683 - Hash LCToSp
+JkeXtVregDlAKftFKCgmugKXOGuTjAGvVAWTXqLeQInkdeTXQNlRDtaWMJVMuvJKvFNhCGAdtOowhypgwG
