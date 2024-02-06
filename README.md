@@ -1,2 +1,2 @@
-Day 682 - Hash nBXWxg
-CHrEuVCZCQhKLMWMUTTSymhmLefBZDeiwbNKBAnOrmsyMBR
+Day 682 - Hash LNnHVM
+GlAqAvvKbgvYmNVgmaqvee
