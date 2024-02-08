@@ -1,2 +1,2 @@
-Day 679 - Hash kRUzLr
-GKOkFBXeaYmraVohldTWXA
+Day 680 - Hash vntPuE
+CrUsjJGFBxNXMSfMTEpJtGZSdnMurosCOKGio
