@@ -1,2 +1,2 @@
-Day 680 - Hash QScocD
-HFGMSqJDnXtLBaWhWPiVaNtLxsTCIPBtGxVuafMFsNJlJsUQaEpqmoExyGYsXkrdTfgtgcshgqtMsWQiWvHNGwE
+Day 680 - Hash fSRdEU
+EgONgDOVmLNoPgvJGtuflqRn
