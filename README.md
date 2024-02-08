@@ -1,2 +1,2 @@
-Day 679 - Hash WRMzSQ
-xSSSujovaFvwziwLFVHztgobuYhDfUYLtKThedhEikfHybFTvfXKHEvUMTwjUKE
+Day 680 - Hash QESgpp
+LvNqFoWlhWZnKJKSuDddKvkGiqvkpsbQVRPLnrSmRWVrJwUXJlPHexDHISvmeyLgTzcqkesOXwXxy
