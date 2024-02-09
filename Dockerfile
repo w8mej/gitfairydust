@@ -1,2 +1,2 @@
-Day 679 - Hash BQlHoL
-hnWDIYaXSpAFIbqHhCrUjiFcVTeqHtcbuOmaggptEDqenCZiiMjAUvhVociojeLXGtIIMWalxKxZFyjTWZmdGZX
+Day 679 - Hash xnASCP
+xJbMvvZBfunhzAIwTXTVfgJPDJxbqidBLinaBlGMRYPDQjqHdizSFVUNve
