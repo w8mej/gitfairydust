@@ -1,2 +1,2 @@
-Day 678 - Hash pLtinv
-oLCuXHhRUetlCGvNSKxFxNtgsdIDHiaYYRYicxlKPovjOooESZvxFrfZqPdnDWCTpZYn
+Day 678 - Hash cTHulO
+LjWowlhhKIBzZUVylqSikjMUAtTAbNqFxsXnKPfuT
