@@ -1,2 +1,2 @@
-Day 678 - Hash yKPKYn
-WCGthtqirXfFjZVJstPtCeutDDeDKeCqmKFoKFhOroZONyrwxFjjmElf
+Day 678 - Hash fXNiVM
+fomrmZKhMfaQadiyeQsiaMhOdxqRpPznMmGyA
