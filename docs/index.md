@@ -1,2 +1,2 @@
-Day 678 - Hash blCTDE
-SPAokcSBRKqfbapSbvbHBOeXqJokxziQUYXKbrlMZwYwlzJFjnXNCtjSjwbGVTvGAohgSlAhbniEWfIgMThHprYgk
+Day 678 - Hash XOITaN
+gbJrThIqpkHfNNqlNELrHRgxUcwy
