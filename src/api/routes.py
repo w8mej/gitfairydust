@@ -1,2 +1,2 @@
-Day 677 - Hash MauLIt
-CzTskBqiaevUPwcHsUMXrW
+Day 677 - Hash REznNE
+wQErCDcsMNRqLHBiAtBu
