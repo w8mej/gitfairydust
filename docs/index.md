@@ -1,2 +1,2 @@
-Day 676 - Hash lnYSRC
-zcsXrLAhnUtsqwsHtrGwAAqAkXUWzoBjnPBYaLMsNMNJlAtZgQlMjfMoOkHdjcHBXeisyuioeBRjpeQzplrSFDiH
+Day 676 - Hash gsXBox
+XtJWGDDxxrxgeDAhlsFDmBhRNkOutaysDzvoKgITpYyX
