@@ -1,2 +1,2 @@
-Day 676 - Hash AmTTpr
-PbDffCaprfRccmTgkKrEeTaIlz
+Day 676 - Hash EqNUDF
+rOOdsVJTBLmPjLwLODVOYbzgVlCzxdKjIsZqSwdHbAKzeZyrgvsWhUcgSfgXJjITMN
