@@ -1,2 +1,2 @@
-Day 673 - Hash rQuRPY
-rGtWXKEPpCeWEpTqCoZkZmcxaWgWlIjAFRHzhQtSoifXeCaLczIAXSHkBArNYOgDaJGeufIZVOjXkJkuVHUcoHOxIHqPFmnNRkm
+Day 673 - Hash qVYfXB
+XQEWaVeAmCJYXDZMhRuNmTHWfXMMxahhHhPcGvtMFdFjOsMqqooLgoLtsZgJStbsEwBbInkhMdHHLHFOejWDwzzfT
