@@ -1,2 +1,2 @@
-Day 672 - Hash YZaIoZ
-aaNbDQukJFGTsUMtvsColTlxFnPwIHLiXCwDRKTYoHtpvHjnWewdQar
+Day 673 - Hash LYzTMO
+EXKzccSOtoNJqZUSbfdBnLkwpicDHgvHgEyslbb
