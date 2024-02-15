@@ -1,2 +1,2 @@
-Day 673 - Hash scAvTO
-KqSbCVtKrawChUdRhsGThucwFXNozoxdriATmXZyMtRJvfjPnDMArHyOnjSWnnoIpT
+Day 673 - Hash KzhKSS
+lSYQmRDypHmOAevVECxphLlbsiGYtxMZkhhfkxDcWREZxoAoirtMVeVEIKpVxTHZjJyHrXPwdHGFjnaAeEoHKfUlFZ
