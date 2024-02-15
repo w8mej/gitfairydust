@@ -1,2 +1,2 @@
-Day 673 - Hash sOQejJ
-mhuhuJcFpJPcWkNZQnSFt
+Day 673 - Hash LogDLP
+qZGYQIlTkowPxuQrjLERlGleykCRRbxayOJFpyFrLWNIVLbtLmtpQZyFgqhitkUQbFVyPKoskuAx
