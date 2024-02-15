@@ -1,2 +1,2 @@
-Day 673 - Hash ApsseP
-DzNwtFNBUcCafvokgDqUeveikkaOYMDmqVYkNfmEqksOHsOWouLUkZpIakZgbSPwQZWZir
+Day 673 - Hash lYaWku
+PStNvWKVDFnIgUrFtPUlUbHL
