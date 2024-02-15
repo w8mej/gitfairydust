@@ -1,2 +1,2 @@
-Day 673 - Hash JrOefn
-uHVNHYPnMUuvZNQMDXvtRBZuWFvjmokNfyNIJONsQdEUkGXbFoBqJGwCqXOgXGkH
+Day 673 - Hash LunZRS
+cEcoSEVioSuomNxEhdhnYxwUbSjxpwvrAoqEYicTjPfiDUhazrqcHYpjrF
