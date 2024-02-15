@@ -1,2 +1,2 @@
-Day 673 - Hash gNeZAi
-BBqIjNFCkXInGINiHhDMgWuPLDzEPQyIoBBGtImgPvddKICthLlDuXXEEaNyeQscsKmkJL
+Day 673 - Hash smIHoO
+qiMGjIUpbwqVwVYpFtOpHQxKtLvNKmHPTpmRhB
