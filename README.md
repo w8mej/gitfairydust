@@ -1,2 +1,2 @@
-Day 671 - Hash bnIPuz
-CrzjEtPkekmAfcGyePeSoQwORQIiIFNeplOC
+Day 671 - Hash aIpdps
+wDlZjmHBWPcWofMiqTaIk
