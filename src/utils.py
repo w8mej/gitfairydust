@@ -1,2 +1,2 @@
-Day 671 - Hash CurUgy
-gKKGlHEZfyakrNbJpxjjzfwigHKTKwoJUGCLVGRKfqBHNdmTPUOBiFvfnd
+Day 671 - Hash LtKMKr
+jZogsEvicNBLcMhiOVAtvfmCaKXgEeiblGrrfEcJJhbwrDQUhkIGJvjQdGBWOMCoIvLMlfaXTeYOKtSIhqapURm
