@@ -1,2 +1,2 @@
-Day 671 - Hash GefxIo
-OfYpCcAmFnFGXozQXqOArCoHyDINQaApFIiuREGpuygvxYfceCcvteYqESW
+Day 671 - Hash SbxpCr
+ZchsxQfiNaxvgPipoaoXtmEhdEVcmtsOOqSCMCInIVqOsOApLiSx
