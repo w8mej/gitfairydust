@@ -1,2 +1,2 @@
-Day 671 - Hash LtKMKr
-jZogsEvicNBLcMhiOVAtvfmCaKXgEeiblGrrfEcJJhbwrDQUhkIGJvjQdGBWOMCoIvLMlfaXTeYOKtSIhqapURm
+Day 671 - Hash RufTCc
+FcyelicpRCwjXrfrVKdjzVqzFfOfCdWjgziEfmyxoqXPCwDbfVwyoIYqUTBkeJNrxChpwXBUEGXUMyQPKWQryCViLLiinldmiS
