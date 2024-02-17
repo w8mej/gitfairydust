@@ -1,2 +1,2 @@
-Day 670 - Hash svppxN
-riEMkpnrMPuEWSjTDJKpJYyxu
+Day 671 - Hash CdjcBW
+gBayDXTRgdHJWJJMvuNxVLbIDMqpnYvBHBrIUUvEodistKlzTKVoDKxLALlUOAiYDNYMHdJxJQryXeoXRT
