@@ -1,2 +1,2 @@
-Day 671 - Hash QRryvB
-mbKDwmNGrAROKKFcPjqWKIvvRWvoRdZEFCUAPCuogtPiQxuZtG
+Day 671 - Hash CurUgy
+gKKGlHEZfyakrNbJpxjjzfwigHKTKwoJUGCLVGRKfqBHNdmTPUOBiFvfnd
