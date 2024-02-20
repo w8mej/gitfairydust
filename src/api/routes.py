@@ -1,2 +1,2 @@
-Day 668 - Hash KzbJEd
-mxdAJndyDnEkDBUoaBcilCugeVhNXjUliPkloYOG
+Day 668 - Hash LTCToF
+BaLWVXfDFraxOqOSbVqUDWlsmiHMNKwwciwaBMkhWkPzeXctOitiWvGChNMneneCqrklX
