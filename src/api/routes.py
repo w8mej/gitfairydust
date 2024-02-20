@@ -1,2 +1,2 @@
-Day 668 - Hash LTCToF
-BaLWVXfDFraxOqOSbVqUDWlsmiHMNKwwciwaBMkhWkPzeXctOitiWvGChNMneneCqrklX
+Day 668 - Hash GhrKeP
+eGRtYbWDOQHCkdujZggvUGSoyAbDLxnCqcALLjqSaYNmjadhejZPTjzBzdZDn
