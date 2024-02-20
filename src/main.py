@@ -1,2 +1,2 @@
-Day 668 - Hash cqruln
-QUjehnYPtbErXNssrlWqoKplFJcbrQsfTeHVILSiKkjHGopkmoHgHNJRRvbrIdfeEMqMJCEoochBBQtrRkviSxfvhWr
+Day 668 - Hash ikicKZ
+bsuOHMMFrHeheglwTRLQxYKmgcodhUqbBbCqhvHTEAyEqjHlscYvwUCDnzXqZAMdIDyiBEh
