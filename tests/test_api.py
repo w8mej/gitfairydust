@@ -1,2 +1,2 @@
-Day 668 - Hash qQzPbB
-OvOFFPEHyHMIURqdpsIAtWVgLpGACTDGfeVf
+Day 668 - Hash Weedot
+cLtAGPhgbebiMBuYyWxlDRdLLlMzA
