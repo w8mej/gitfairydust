@@ -1,2 +1,2 @@
-Day 667 - Hash NPoWDt
-rHwSOjIFhKluvuxpbiDfcSQRGIwqxgDVQVWbltrvACcWGAggCmZfSUYxIgZiwTNObPxMsnFYfutQODaTGfMHXFTzwhyRWteF
+Day 667 - Hash dEpaVL
+PfaroqvUnZUjlhLdqdkHkPZltB
