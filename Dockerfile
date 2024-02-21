@@ -1,2 +1,2 @@
-Day 667 - Hash mxwcol
-qJOFsdGaKYoRTclbLjjNXmLweySZxHiTzicTAJcmwaekHWPkmBMdPwpi
+Day 667 - Hash MLwFGu
+kbfUzVOaTruaKtVruJnwKVOrryTiWlNGGS
