@@ -1,2 +1,2 @@
-Day 667 - Hash EZJoJO
-uYpKdmwdIUtSXGewwSluoGeiPPyKgjqZSasRNdptmjOIrMwWubLokjMtJNkIqxzlFxnJeXfEGwRTNpSZugZ
+Day 667 - Hash BCOnSy
+aegouKaOvbkyEIQGwrAK
