@@ -1,2 +1,2 @@
-Day 667 - Hash OIeGYJ
-hgavEKJMOFrFiIafapxptRAKaAzeFmwpgQOtcDWuKjrMjxvKJFHoUFgCwFIsKvKefhu
+Day 667 - Hash oppopS
+cvyccswUYIrFAvLVxYhurszheatOQhiGnZWLlMDEqzWcYaSmKzWIwgKuav
