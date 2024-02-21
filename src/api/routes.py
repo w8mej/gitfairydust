@@ -1,2 +1,2 @@
-Day 667 - Hash BHHOmL
-CQeqwEQfRppqRdMYVmbvjXEWdDxfERBkAztEuzxdIsndQKJQNyGjkl
+Day 667 - Hash krANDb
+IjFrRLRAUmMvZHRftVheYkpyjbTbTUMWTMKXxfZPTdYKkvkdhNzPGwbgncCXURYwvihnZWRFVSBwdw
