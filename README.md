@@ -1,2 +1,2 @@
-Day 667 - Hash Cgjmcs
-AqBUlvasAAMvBzaMafNMJCxpfQAVuLMmvFEyJoHGnGQEprHsVuakQjAUBFcVNCCSaQFxiJaYeNAeHBipPReZJKqkMNIilqmEhu
+Day 667 - Hash lmQuvr
+gixqOPyxpbzgYKOaQbtRzObCjiDffGvHgmRMwPfp
