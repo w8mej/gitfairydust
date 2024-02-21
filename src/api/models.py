@@ -1,2 +1,2 @@
-Day 667 - Hash lrnInT
-ALGvxqBsMxarMoEZEbCjNJWHXZyZNPYZVG
+Day 667 - Hash LlbqHX
+efccZSqpMQDJlmBsOzdR
