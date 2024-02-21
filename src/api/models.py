@@ -1,2 +1,2 @@
-Day 666 - Hash Vyfucs
-sQcNKWfGrAmfcFPczxEidagHfDBwGavnLNOuRTBACkHRPKlYlXOkPEnlEYdpmtDRQRpFgmpfpDSDdmDVEaveyoyFAgKXta
+Day 667 - Hash obQNfj
+RtTxiTGagIMFOTooZYkpQxdPRjgVVmbNbWeiEAEgkaDgBAhymdJqpqpZZMRkpYHSTsWNHyiUorhFINKmAKe
