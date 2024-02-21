@@ -1,2 +1,2 @@
-Day 667 - Hash RutGZO
-ELnKlWuAgNqNtykYTvJiAAqiNORbEyNtmJEqAa
+Day 667 - Hash lrnInT
+ALGvxqBsMxarMoEZEbCjNJWHXZyZNPYZVG
