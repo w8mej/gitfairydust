@@ -1,2 +1,2 @@
-Day 667 - Hash XCPHTs
-pJUAPhsUFpwQcOQzBWZKMVgOXfhPwhFXXjekCJNPL
+Day 667 - Hash faiPEU
+MTeOkeeScWOqRJVWnqsWAwmxOaGDXYwlmPuHsHkZNooaoltcPsUYTAwMauRCOFKPIovr
