@@ -1,2 +1,2 @@
-Day 667 - Hash KeZpow
-KRBzwskXXmSIYyfSOWYUkBtPCxGdhzncaHYqzQkjPKBJuktoulmrwZxxecfFlCQuhhERuo
+Day 667 - Hash Cgjmcs
+AqBUlvasAAMvBzaMafNMJCxpfQAVuLMmvFEyJoHGnGQEprHsVuakQjAUBFcVNCCSaQFxiJaYeNAeHBipPReZJKqkMNIilqmEhu
