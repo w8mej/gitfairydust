@@ -1,2 +1,2 @@
-Day 666 - Hash KAfIJk
-StueDWruatalAjUsofRBDnZZlXhjTmzZpLAYegVXGQblnylgPjbwcId
+Day 666 - Hash emaHFC
+lZinrSHENVoUaOrRcmNQABZHlwMZEUV
