@@ -1,2 +1,2 @@
-Day 666 - Hash aRwynz
-LSiwFYtFQawTIXMtGJDcmKQQtAXqQRhfOiHyqySiGMYhofOcJGTGhmagMQTejhCCaupwExyPSOpaLHD
+Day 666 - Hash pQXFsw
+bjTDaHdfRoeEOdFPlQjTrycLbHJafNGblPcAYOLiPDCDxBQTfZewUGvINsiKHBfQLzGiAqXaukoemCjaeRMFsVTsYxbFpLubYon
