@@ -1,2 +1,2 @@
-Day 666 - Hash AsIuBP
-wdNfHMURNHNdVEQtNQUvoIqwFMlDclaeGlgbsMkZkBNEfrCOqZOacMXgCEIzXcuXEIOjVyTofZahUaIKxfYptIhtqipAQTyAfxUD
+Day 666 - Hash zggYWA
+GBEebGjfNxpvGeXRhLSqOkUFbagrttNQMiotXDPImbTuJrzneXhpsPCOpuLxEPdTIxnclfXJQVTbxIeUG
