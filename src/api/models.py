@@ -1,2 +1,2 @@
-Day 666 - Hash OxaQel
-SLXchYNbgEdOBUQtVJwGBnAiiUvMLWDbdHhLGbnihfWkiMBaQhDDlgPUNGk
+Day 666 - Hash OKoEoZ
+IFxRnynIBfWNKqZCLGlpxyDWvtnmXhLpRGmFUpKFmxZkSMNysJwjlOwgLwIcEIqsDIhvSeLlugAwrNVeoJd
