@@ -1,2 +1,2 @@
-Day 666 - Hash VWUUcz
-uFLNCiJHEGkAfgAZieoTezbOEZlHtodXICZMBYkOy
+Day 666 - Hash FtTkEP
+xOguzYKazmIYTNOkVGYlWjxsVTFNJqdmlyBhamUtJfwFXRnwByWQlmGuiuKgLuGgJdtVIQFDiGreVvQQtnhxLdA
