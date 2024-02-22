@@ -1,2 +1,2 @@
-Day 666 - Hash bUWNFP
-RNODygvwaYYELmlXLIZuHAyiHaunvHvW
+Day 666 - Hash tcusVS
+kuCNvXjimHfHahAvUiZCNjKMIRIcbaNsXTBmwbBliYZ
