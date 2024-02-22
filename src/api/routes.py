@@ -1,2 +1,2 @@
-Day 666 - Hash liZNsY
-XvuXLivRLMYEPovCIogaeyYqYoIzXewzYnXzgu
+Day 666 - Hash ldYClQ
+NKpIpYgbamdLCiYgcKJBRXpPHqSLOzwzOsFmYJkjM
