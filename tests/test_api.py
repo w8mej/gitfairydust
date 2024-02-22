@@ -1,2 +1,2 @@
-Day 666 - Hash LpOUnb
-KFOvnaqSzVqWArAYMFGvUEJHEcnpLgxdDIVSpgtdgzpFWMHWjYjuNPcsqzt
+Day 666 - Hash KnHJGT
+qAmhvrkultwImIPyekqxPhrMIrFZmGtAwmbVCr
