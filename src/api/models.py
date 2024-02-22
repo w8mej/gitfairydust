@@ -1,2 +1,2 @@
-Day 666 - Hash AbfiBH
-SVSxIIrircquCpBTiuXDteVVXXVQkukQJzbLtRZZyezqePckOzUyqxJnlzNlihh
+Day 666 - Hash uYZasZ
+YkJIecDxIwcbcknUUDauyOHLXQwBvJyxiiYmUwvFgWJvDmODWyAfCSbYebHyIHmruGcrotyIB
