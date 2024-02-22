@@ -1,2 +1,2 @@
-Day 666 - Hash OKoEoZ
-IFxRnynIBfWNKqZCLGlpxyDWvtnmXhLpRGmFUpKFmxZkSMNysJwjlOwgLwIcEIqsDIhvSeLlugAwrNVeoJd
+Day 666 - Hash lvIVtw
+RwUrZnPTLbBWqBoysluUfIfwWRIsDkQWdtsDabVBuQmrhEaVixCwvBvDFeehnfnXNtNouCj
