@@ -1,2 +1,2 @@
-Day 666 - Hash GBGFTx
-qJEBTYlMvDpHzAbfvQIHDQOdVMMVCOshCHdboMJwmuweQMjKylUEbeV
+Day 666 - Hash NGcQka
+PNLvvvdjfSONadIKDPNSfSUbAjwQrhIwhSgCvIoSrZiRvaXHDxDMwECKIzBaYVIZJGsJKXsgUZWKjarFupqxe
