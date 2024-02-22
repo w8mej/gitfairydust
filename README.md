@@ -1,2 +1,2 @@
-Day 666 - Hash MOkIVr
-cmIEaYmJBLtGDewZdxPVlhdAYCXjItbnOVVAcVcUwIvQwiYSTtUTTpEjJkgiHnjOAxLjlLOzvwLdNpQztIhSyp
+Day 666 - Hash GjJENJ
+iERaftEGixPrvTDFIhkromgqlfYZEDo
