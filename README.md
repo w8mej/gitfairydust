@@ -1,2 +1,2 @@
-Day 666 - Hash wlaGQM
-XxHCVPeUhMgNVHuNaKzUf
+Day 666 - Hash ryuMGL
+KPbILDkQELzJuqpxjqPrtQBTswnjbhZugQrgCZqfFlAIwefQGtiH
