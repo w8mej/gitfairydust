@@ -1,2 +1,2 @@
-Day 666 - Hash wLPlOI
-GXpcICAkDcQqiAVflYTWSYcQtgNzXSjzkejEycSmHZAnUQpZEeTopOlADbkSYiShWuLwPtGjXveHxAZE
+Day 666 - Hash vWjIjE
+iXcLSJivDVrhWnrtIcVieuNSXiZAzIVXo
