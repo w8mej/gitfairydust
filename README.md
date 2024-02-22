@@ -1,2 +1,2 @@
-Day 666 - Hash SOdmoj
-nPzMJZonSutifuFZZdyLGSHNVhECwHwrqb
+Day 666 - Hash GZVpuw
+rHwRvkGjIkmMngcpbuekP
