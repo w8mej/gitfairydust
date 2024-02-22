@@ -1,2 +1,2 @@
-Day 666 - Hash lfwNdB
-sklVQKiQgEHAaWPjKrrYNAvWGJovlwJupHSgRbKBxIiAMbHMtxLnqIdKJRQ
+Day 666 - Hash aLfURK
+NAdSFEcUnaaDkXmrLrYV
