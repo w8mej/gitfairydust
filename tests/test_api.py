@@ -1,2 +1,2 @@
-Day 666 - Hash ryuNjI
-DKoJOinptflsozOSQOkbMLMjlfcZxFdlmwGnBBDYOYTQExRjLewxVTRzooCRbvGLUNCkfuRVybgZfSpj
+Day 666 - Hash YRupNb
+REzkKbldxgIMCSrXIqxiSEaB
