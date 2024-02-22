@@ -1,2 +1,2 @@
-Day 666 - Hash SghWSH
-HrzoQgfIDWVCrlZYBCOPeQGPxUVdbXXeOuaQBDpcNmTyrerzgNJbbqtqIdozqYEFNlxtY
+Day 666 - Hash LmegWv
+usmaIKJqndXzcYBjYUUZBWSehwdnjhHaPrtbuwcYqGxaumTUaaNRRnIBVvbaUcLKcDKdCRV
