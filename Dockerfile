@@ -1,2 +1,2 @@
-Day 666 - Hash jfFeif
-awzcFkvhXYrXvHqVhfOiWtgpaiQCaIRsUcSALNDWqEgfrvqfYsnwCnRjbKaPLbCyfMaglWxtRZ
+Day 666 - Hash QfMkQo
+zarqsWbsRgIYFttbZUngsWEnMJwPQbdbxgszKMFJvfbmGsECnIJIQQfWIOVqWBKgNfDhlUKW
