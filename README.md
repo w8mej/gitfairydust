@@ -1,2 +1,2 @@
-Day 666 - Hash MQKitD
-XKzDlJVdkCUIRjqMdnwRSLabOwGFpuRNJfFabBrSEeOqHXjZhcJbNTopeyUHVGkSjfyLnDHQr
+Day 666 - Hash UBfHVh
+uGxfmOtoyotZwvZoMTnPhYEyYkITkZxFJAVBHEbcKLIpNfiNc
