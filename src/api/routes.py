@@ -1,2 +1,2 @@
-Day 665 - Hash ALOsub
-SZqEtNGAovieBDiBDPuWzalDCyGpSiXQkGp
+Day 666 - Hash xTBVYW
+iDhOXkluEHgVFBrkOtFJShjkMUvWlfYSYaUbYnPXGdDVVawxulOExOmklgiyhBlpGXUsrFRwzMnWMFMZN
