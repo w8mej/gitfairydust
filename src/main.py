@@ -1,2 +1,2 @@
-Day 666 - Hash hhCsDl
-SyaMlqAGNzcvLaPFnahNaHdmsQmVFnbBhinvKRaoPpPJeUkNvmSUsjkQCWRsAcTNXyR
+Day 666 - Hash ZORKbu
+hzFKrEopgtxMzGqYApsyllTzDISiXwqePgyMTrXwcKPfpOtjqBlh
