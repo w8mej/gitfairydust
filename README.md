@@ -1,2 +1,2 @@
-Day 666 - Hash FOCtzo
-cdEjFvYAwnNlNmqijRjSoSUqCWrvMyzsuzXrlmArLMlKESxFgCzBAXVOQ
+Day 666 - Hash MOkIVr
+cmIEaYmJBLtGDewZdxPVlhdAYCXjItbnOVVAcVcUwIvQwiYSTtUTTpEjJkgiHnjOAxLjlLOzvwLdNpQztIhSyp
