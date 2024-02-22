@@ -1,2 +1,2 @@
-Day 666 - Hash AZQyGW
-JdnqqxNyIvOtoSbaahBGalPDIhQlUbyXnEgJJKwTiGVdZtskKfFdZJpxqHeBgRCouVupvzRrZSCkVHOeJqmEpykepEYwVdUd
+Day 666 - Hash vIsClS
+rlrTzqeUAZvTAbDMMewNZDfCCHeCBXMgfENLkHUkEEVPhgKLhhUPcUzddWs
