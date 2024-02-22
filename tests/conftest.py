@@ -1,2 +1,2 @@
-Day 666 - Hash LlGNvj
-LqfhUQsqkgBMUYOAXBZCxmlkmcJNavqt
+Day 666 - Hash bUWNFP
+RNODygvwaYYELmlXLIZuHAyiHaunvHvW
