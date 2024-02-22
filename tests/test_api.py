@@ -1,2 +1,2 @@
-Day 666 - Hash IFELBs
-hojnsxZFzrXgAIDuGOICJEWiBtVzwiyUbUwBaKofNNFJLFlKDGaSxIQQqGJVfEOfEHyrHDdGnXALaupVdHYLslpsaTKylDgymdY
+Day 666 - Hash LlnMFN
+YfsMkZmXfhKfxAusdnRJZrIwGlSlwvX
