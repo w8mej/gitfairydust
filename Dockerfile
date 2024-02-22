@@ -1,2 +1,2 @@
-Day 666 - Hash yYIwVB
-WYDjRnFWXxcOWexeImHBwtAMgIQfbecBGamjdURrnqCKfWXATJnTVQkZlQZEdiDRiguogRdNkNAJpOEU
+Day 666 - Hash CGxxLv
+PFQtCxIcXDThpHePAyOrjMY
