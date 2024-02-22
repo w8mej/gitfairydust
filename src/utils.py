@@ -1,2 +1,2 @@
-Day 666 - Hash trKNoZ
-ECSKbJLkoyHIFXvBGDGmiDoXDsZknwGuKkthYeHSDxjvHhbJcxsaAJQIfP
+Day 666 - Hash SFvYvS
+zeUThommKVqCgHDyiZaZHzcydIWdkWuVvFXYudMhLKgjAuNuDboKajSXnusuMmQEUkiQrPGHhDgxHLvaGyItTpeVXQLnaQqW
