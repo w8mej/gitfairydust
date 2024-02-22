@@ -1,2 +1,2 @@
-Day 666 - Hash suStrH
-keMghobpXMdEOnDItJCEJBTxQXaQzbniHLGJolmVUcSAsbPbHCtRNDaFRttJFnOOvgbUgojqDwcQPIjCptIhmZIXLHqlu
+Day 666 - Hash jfFeif
+awzcFkvhXYrXvHqVhfOiWtgpaiQCaIRsUcSALNDWqEgfrvqfYsnwCnRjbKaPLbCyfMaglWxtRZ
