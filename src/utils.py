@@ -1,2 +1,2 @@
-Day 666 - Hash ZRMEPN
-kLQgKrZliEQHNFpVNiXmgrxdYrDrlVBBhKUSxsQheHjYM
+Day 666 - Hash zeOPwr
+iXmGGchsjwuajJsWlAUkQJkJwWnPLXVxuzXyWHqRsLRwSa
