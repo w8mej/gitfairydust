@@ -1,2 +1,2 @@
-Day 666 - Hash aFHUJo
-cBlIXKxbeTybsXrpDfMIuDUmDrAaInrNXHEhMjVC
+Day 666 - Hash guGsPn
+FuRDfAXrxntoRmDIPTZzCJxkUaUcEB
