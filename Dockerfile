@@ -1,2 +1,2 @@
-Day 666 - Hash FNmwLj
-QGCuzmxxFnPbVlyjWVluRLJfyjKbdwylSGMGfxwnveIibUPgeLGhcKtyxjhZNwiLADpTWnjVqCmYnwlHHHepOfpjWGtw
+Day 666 - Hash DedVVh
+wjoRslmKyJYrsfqRsyMEFGonPKlGAYfMfuZIHKlyyvkVbHkaLZ
