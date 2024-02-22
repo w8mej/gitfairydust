@@ -1,2 +1,2 @@
-Day 666 - Hash GYvAug
-FpvHhctGauyZLujJtsdeHGdAhXpCJStkpoBmMJWwWTFScqEGSImWlUQWKbKdpeBwfVrhgPpfvhGOxWrcGmkHYJ
+Day 666 - Hash oMSmTD
+GOtFmyOVkJUtQjTvlaSHQ
