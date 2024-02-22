@@ -1,2 +1,2 @@
-Day 666 - Hash KcFuBS
-cRYgMvmUgmLLsDymtXhlAwkUEsYxQnltmSaLkRYRYHSiDJFFhxHYmiXUoZzeKahwJhOgFQOkGrNlW
+Day 666 - Hash aFHUJo
+cBlIXKxbeTybsXrpDfMIuDUmDrAaInrNXHEhMjVC
