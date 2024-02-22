@@ -1,2 +1,2 @@
-Day 666 - Hash WPtmiZ
-GNnKmAUTUysfjLwUVdpXzAyalRNhivtrCubnMqzWSaZuxwoBORRxRxgOqYvteSQW
+Day 666 - Hash qMknAk
+wQpKhEnGjOfnVyvAhFldkokhuXsCQMGlfnCUcFRzCvzVbGjGKivRDYNxHoxGBARfzsezsXqkOfRrHouXopPZywHqyNUdsxCCOUv
