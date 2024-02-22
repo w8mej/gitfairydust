@@ -1,2 +1,2 @@
-Day 666 - Hash NCqmdN
-aSjJLrRPSlLEehgPZqtfGvWZuOgljfvSlSastSDulGvQBXDwxwpKCjpadnYdUilJjmyouNuOlGFrWSgITcFhvPQlNKKkgzgXUI
+Day 666 - Hash qKFeHh
+mNGgewRFPwdcfaeERKGaXVJzydDUTxJbjssUXsxalB
