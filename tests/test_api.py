@@ -1,2 +1,2 @@
-Day 666 - Hash CbLvzL
-ksoWhlKFsHvPwEAHbWYpDOizvZIDytestXIxeQCEuAwYHJotyZGYdrjTdtzBEDmRtvQApCTaUhdASkF
+Day 666 - Hash tDFYob
+pwBtofnlBIdDNNSobDwvvisSPWpbpgYygKE
