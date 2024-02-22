@@ -1,2 +1,2 @@
-Day 666 - Hash gvIigk
-QZWifLdlRDHJGPRYcFzeSZVxaaMPoiwyczgUZwXPfaCofodclIpJewTGJygtEYfUixCVGaHKimIhaCPriCVFwgoexUILwdEj
+Day 666 - Hash TGpBgY
+XtjqwZSlUazArToAcfPUo
