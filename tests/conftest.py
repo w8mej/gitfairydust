@@ -1,2 +1,2 @@
-Day 666 - Hash ISDGci
-maiuEHMhvYXGtwhZfBmzMDAviLJYtuoxoIBZLKFAehwTWfSWt
+Day 666 - Hash CnSpan
+graMbNSEYpwePomCaXvwCWPSaUyXnftwrTonImsToOxgLsJrFZxflOxwfqeH
