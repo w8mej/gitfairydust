@@ -1,2 +1,2 @@
-Day 666 - Hash TMMIFA
-TqKcWeyHTKYKCMKWudhieXAKGTdUOPQKkSbKezOyFtuCgZFHpNPDNLvQcfDdIeNUFZyRDdugPHQvjeWQbidSpwFhwkGGmvPQYM
+Day 666 - Hash wLswmd
+QudEaXcQHnaGrlJVaorfJIupSGiThnqlafoutBcP
