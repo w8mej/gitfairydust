@@ -1,2 +1,2 @@
-Day 666 - Hash CqcMyy
-jDYeTGOqKKnlKPvQltKsksFfBfDuz
+Day 666 - Hash yCchGn
+dGfMPyQjkGdlypLyhURH
