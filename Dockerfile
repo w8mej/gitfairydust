@@ -1,2 +1,2 @@
-Day 666 - Hash ZARXai
-ZngkeeXkMZmEWAEmOdfmiJwvmgOgRdpSctzulDiIenElFPCySoNafrhuZfRKnATLgFOaiSQBfByuktmMydesjzT
+Day 666 - Hash vyBCOG
+ABCQCedhhfDRaZdjSnyjvaOowhSbUcDjJrwe
