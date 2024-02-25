@@ -1,2 +1,2 @@
-Day 663 - Hash lHDmuH
-TwgzXRTRcQhPLMfhTgrPlMYvYYqgCbaKgXvxlHUVtMDeafINT
+Day 663 - Hash sxuUOp
+LwIftRhAevxqxFPMRBuZfqBmCHnpdsvydzFHjOYS
