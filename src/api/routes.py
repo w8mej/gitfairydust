@@ -1,2 +1,2 @@
-Day 661 - Hash hRickk
-sKzgKZvbtvKRTqMoPHrkF
+Day 661 - Hash oORLAd
+XzsepNhQxJsRwJJStKNgzRVLdNIpmGxTzGGtHmKJRGiIWZPWxHr
