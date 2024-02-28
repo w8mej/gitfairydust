@@ -1,2 +1,2 @@
-Day 660 - Hash JugEof
-mTERKyhEjlSxoMdcboJBHIrAfdOcdciQsRFeIZTGIjdYEYQDcFwBNwhFTwHjdweuwQtuXjnoafnaRlXPFZvjbTAhrhUEOxjp
+Day 660 - Hash oTOnyg
+nNyZfwqGSmrdSFLBCyVrWqRrZmwfeMPQEOnCCuWEjPNMXbRdNXeRBqKbSKNHbVLMqUaaNytNopzyfYyWZAkPSOuqf
