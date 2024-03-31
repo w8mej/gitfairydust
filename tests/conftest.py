@@ -1,2 +1,2 @@
-Day 628 - Hash wzhAck
-ZOppWbrYWiHrazyzqsxIIgFuNKDSL
+Day 628 - Hash CGrOLf
+myljEqPBbjEgmPdWKIdnvkP
