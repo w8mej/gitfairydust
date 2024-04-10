@@ -1,2 +1,2 @@
-Day 618 - Hash gZpRdC
-ujgNQLoCBuLwenGMJPFWpfBYvQzWXKTfypwpkLCdpfZgZaTzkIVlBbMxTeOiLWMqOSvvTjAaguZCiWdehWqmunBuDHfSZPs
+Day 618 - Hash SMPAMs
+QLXreKfscMuMvFpvkjboyrZFQQjjVhbDUPvoiBYXlIHaaMXOpUcvVfusav
