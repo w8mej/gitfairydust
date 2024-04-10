@@ -1,2 +1,2 @@
-Day 618 - Hash RRrboU
-wAdnNzUmZtqlgLXcydDijCFrgXIGGztaHYqhxFUWQxFwNnWSBAPnAzggBqYmFaeTEJ
+Day 618 - Hash oneZaR
+ohnGJvqzjAkRpQjDcVrLnQIpkZDhgcUtEABMwukSuJcFMkzjqVgMeqpLgKzkOpaxntMsZ
