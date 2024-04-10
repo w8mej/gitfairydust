@@ -1,2 +1,2 @@
-Day 618 - Hash gNOiKs
-pIPWSFTuDlNjlidrEbxDCoATs
+Day 618 - Hash OGWVUK
+ISxyvzcYjOIwaxsCFrqSwzSFqkistRSUgpusYSeauHqtNQSpaMDWKcGSbltAztqeSYEQHbkNTJoRhiB
