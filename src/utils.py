@@ -1,2 +1,2 @@
-Day 618 - Hash xDRwob
-ESsORmVngUnimFQnpDeCeha
+Day 618 - Hash LNLzGz
+cSyqUsqZUsamMkKmlrLriQFodHuXCQyXZUCBhjukdswQWwlkueiHbw
