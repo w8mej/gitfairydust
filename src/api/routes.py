@@ -1,2 +1,2 @@
-Day 612 - Hash NWkcIF
-UZQcmemxhLfRsNlXHStwHMtaaKwVyTtmZvQTCDKISEmTTZTPwkxVeZBbJglIlcuomStTmRKBqMlEkKVfpBHCMwE
+Day 612 - Hash ffECGE
+IZnuFVSNXgqcEFcjSKewcOoljtLuPWxMGrvnTAswGqbJZdGDVDTwudg
