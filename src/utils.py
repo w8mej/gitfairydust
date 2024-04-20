@@ -1,2 +1,2 @@
-Day 608 - Hash luhJtG
-OuisvlPPzFHbTfEPhzWmFjbzXIxXnkQKTyYhpevR
+Day 608 - Hash IsOSlo
+uqMODDhhHGwpVJOWHoSMlcjCeljuMyDykHeCETzauTGeSsdnBBrZciNfJ
