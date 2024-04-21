@@ -1,2 +1,2 @@
-Day 607 - Hash GzFunc
-eYulaYhAOyhscFVIwoeHSmjTPvlZDujLamfKUezZaoLtqWM
+Day 607 - Hash ROJZoq
+OfqZEQngaAJbSrqRbdNvHEcSbrDlCH
