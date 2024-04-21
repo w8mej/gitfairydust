@@ -1,2 +1,2 @@
-Day 606 - Hash FoCDSs
-WMRUSxKsEbUjuUJKUMWnBvWjfPcMLdizrInKMsVy
+Day 607 - Hash LEWedg
+mbhjLqgghtUYCJqsPGdeYJoNzkidJKeAHLnwSeDOUHorajnrbwAcMrdAy
