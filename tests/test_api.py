@@ -1,2 +1,2 @@
-Day 606 - Hash GhEKHE
-cXYevVnbsGQfdtbKRHaMmOQsUmAtTkNsHJMwEeHYHUQmYLmmf
+Day 606 - Hash owIZnR
+MZvbnXDXkHvQiCFYaRMJMUlHsTgrnxrpYcI
