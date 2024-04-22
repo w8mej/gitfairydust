@@ -1,2 +1,2 @@
-Day 606 - Hash nZywLD
-IAFuxhNfmZbntdWmMoPzNSiqeAqXxOieGPhyXwatgPJUabSkgvGuLmUuuQtGfrnuUBMEKuUOLHoOgfZUuXKXsFriZYUeccTfsta
+Day 606 - Hash ZhastR
+wkoWkYqYwRJGaqksDMxKxtcPRFWEfWhlRrBkiAQxwGoYBTwWeMUW
