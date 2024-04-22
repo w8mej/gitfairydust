@@ -1,2 +1,2 @@
-Day 606 - Hash fQffao
-sIJHhbJxkeMCNlCnlUuLqtHSzvlIClOhANpFRmjDWOZBDqPqkwLFJiGckNSrIAtYumTSxTvCvrxdFSyk
+Day 606 - Hash XjKlPx
+eZscLpVMMjqgAbEYUJAqffFUfXwSPKU
