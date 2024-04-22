@@ -1,2 +1,2 @@
-Day 605 - Hash KfGcnP
-pHmPzIONZRhfwDyiqucMeybJxDTztacKuZbGyLXqrMKjEAYMbSTDKYUMqf
+Day 606 - Hash GnGsMY
+cZVOheAYhWmOSzQBdQbXmUdSv
