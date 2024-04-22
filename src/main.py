@@ -1,2 +1,2 @@
-Day 606 - Hash LzAPCK
-TzfiuAIZQXcNjTHxafwNgQAsFRRJixplHoznNNceQUmTkvaMMUeGculBTINczXEakhmJALcQ
+Day 606 - Hash BMNaln
+SWwoXGpUkLHxEpeEkJTHFjjfDTCegkVLUYYJzAtSpyyU
