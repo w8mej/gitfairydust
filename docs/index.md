@@ -1,2 +1,2 @@
-Day 606 - Hash modyfJ
-hjviHmloozsZuYBaDBsoRNbEbMoNynpolNssgGGEqLdIUWKWiXWpbHKqhNDMhEGEA
+Day 606 - Hash lWZWMm
+uNWKWBkjiQoMlxkjffqIFopP
