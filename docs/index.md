@@ -1,2 +1,2 @@
-Day 606 - Hash VnWCYR
-HeRvUQcsOEfwCUrSiubETNPGrqIToWerbCIqv
+Day 606 - Hash fwgolg
+ewwthVxgcJJtwLTBSkALVXigKHmFOcmtFkbUKprhqdqpYwcFSdy
