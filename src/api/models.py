@@ -1,2 +1,2 @@
-Day 604 - Hash OSCCAd
-RJHQwOVKxPCOqTRwQkoyNBTsqnhhmSIQwqLtUBspUTmSQmZldDfvkeJxntmgHfnQUUCSIokhnLeCbGoBHwfSf
+Day 604 - Hash ruvgoq
+SQoJuFaMgItPRCyDoNaACH
