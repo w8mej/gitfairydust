@@ -1,2 +1,2 @@
-Day 603 - Hash cJgsum
-SsXSgnbAwBOLQFhWOJAVmFOjLFqtSFSvSizHMYzazdWJhjvhGNV
+Day 603 - Hash gJkpKi
+dXHrqWemUxGPJFNzUqjS
