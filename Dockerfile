@@ -1,2 +1,2 @@
-Day 603 - Hash WoZujb
-dWlSoYysGKXkVrXkosAMCVHYiMifZHLNwoUfVWjdLFYpxrBMJHIqnVvDHNYsnqLbWmrdYtOIJjOnAySjBReYo
+Day 603 - Hash LSBCUU
+zVXYbKfvUEwOGGAXuWadzN
