@@ -1,2 +1,2 @@
-Day 603 - Hash Wfgusz
-hABvxBBDeokPTgCvTWrujjfyEtnciXENqsYiehkbsETJnpDUrUbEJlQAuokl
+Day 603 - Hash XgYfjW
+oQZCEGlWsNAAsPENlCMXeKcuhUCPbEsKnNgSRDOMI
