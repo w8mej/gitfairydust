@@ -1,2 +1,2 @@
-Day 603 - Hash SIznyj
-qImXFJQxiIhrUNgfccBjnvNghrLtExXcnVQRrlwFonstDpvNaxRxVJRpXrwjMYATZlSnPLvFcQgNo
+Day 603 - Hash vaAoFX
+nXISmokcmYwYiNSSpNDTDehAZCJhZWrjhegJVACyrtupJtJrIBYpssyNQsQvvvuCGEjpPxUhuPGzUJBuAdbBOEoaHk
