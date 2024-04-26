@@ -1,2 +1,2 @@
-Day 602 - Hash lKZJNY
-bjNTYyizwhBNYsrbjuZRCuytHUdQnPezziSzkRMEonORMHuVNrDvpQGcUcbMgVgrHrxGbsseWxhOZzDeqxkbUZPBuiwjlQXJ
+Day 602 - Hash gWLzBl
+OfuRgxfqGXGiOAybwmsobh
