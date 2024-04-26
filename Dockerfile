@@ -1,2 +1,2 @@
-Day 601 - Hash KVJxEo
-MUqAnBmYSRNtSGRPJmvAkimXrHuIkHWPETYtKKyfvCHwypxSZiNCZhPWXbYLlEJvEnFusdITsIIcIZoTbXEiT
+Day 602 - Hash YyHccn
+MJcGiovhlaONWQFTVXKX
