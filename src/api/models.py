@@ -1,2 +1,2 @@
-Day 602 - Hash hGoAvg
-uOBBokgeZYyohSfUmbqrfwktIMBNAdXQt
+Day 602 - Hash QcLHvd
+lolJINhXGwoGJDYAEyYcXJEdDVDbFvCHHInePzwRJBQBJsdPleevUqsv
