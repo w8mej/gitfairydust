@@ -1,2 +1,2 @@
-Day 602 - Hash dUcrtU
-yHSvkrRFHyiVcELfZiHaADJsmQzibbAXFfnwIe
+Day 602 - Hash mptCGs
+ZhZFKesrIcLPYmjBcrrfHKtiOQiJVOLpJIzmHxOqmwkKoYSR
