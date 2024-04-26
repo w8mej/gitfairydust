@@ -1,2 +1,2 @@
-Day 601 - Hash GtMZwS
-kTCcKluIeqqbPHNXkXYkmxrKXZnstyB
+Day 602 - Hash hLaCJj
+sdnkQoCKEnBtWkAqJDwtxgSQeuMuTRcAkYcGDsxlCyfmuqNRt
