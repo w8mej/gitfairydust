@@ -1,2 +1,2 @@
-Day 602 - Hash mJDRVE
-ByEpUqmXGzVhwTRcBZRkCuNSAgHVSCrZxXwFcOn
+Day 602 - Hash BegelE
+uuqjtOjpUuMdrjPcGoRRQIzISnhQJdeNvAsJYaFLqravWlXzDdHhmRJdoXfeLmGMeksXGUCEfARCMadSE
