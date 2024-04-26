@@ -1,2 +1,2 @@
-Day 602 - Hash VFKmDm
-sIfeEyQSYNVPyCqZXnLBSfckkvECLvvqdVPpbEBUDXPXTBIOPQhcwfxVaPdASLrazXeszzQsXEZZxNkBGiEoTFzSb
+Day 602 - Hash djkooo
+ZzcPCxxLWnmqstAwRfUcZohhroeoPqQPsKrGz
