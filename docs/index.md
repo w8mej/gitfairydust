@@ -1,2 +1,2 @@
-Day 602 - Hash SkHDWn
-ZevRsFvpwASkBDYlAxySTbPXeZTOfE
+Day 602 - Hash DOTVoB
+ZLNhptqCVEfSHvYbPbUgKJgyK
