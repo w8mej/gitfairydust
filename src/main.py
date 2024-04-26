@@ -1,2 +1,2 @@
-Day 602 - Hash ZLDNeg
-cOgCnJNivHOxdmQkedJBCVbHuQNdMluKTbvqPHXyVjYdLwzByZpPkhBKyfASCdTRrBUxnaQAxsMbGu
+Day 602 - Hash ILHFSt
+NCETJeUTfcpAIdgnqbKwupcyqpxTwiaqOVARPKqUXXTVmatnCVrYdrQrtLqEPiwlcjeGZNogXIyadCOFtXnU
