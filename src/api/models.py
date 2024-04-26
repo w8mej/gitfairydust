@@ -1,2 +1,2 @@
-Day 602 - Hash VoZEmC
-ntksxXOIimuKuOPJMjfhhllxvtzIqJwRdwzOvRYcPMMxMppbNjjtFvjr
+Day 602 - Hash OzArOz
+nKOGbQGOhMDQUTGhVoiuWahvGFGHgGfmmUgiJCPTTDgZxVNKMhgFcePeKZPeoIwXWgvgLoCkhTpzcXTsWzlJpI
