@@ -1,2 +1,2 @@
-Day 601 - Hash mgCYGY
-URIpPCmBPClGIBLHppxaIAGfdeBUguGckyoaNjKvENwuMyLMZpHGKETkLKiTFpVDRsUVojaNRPmpmzDLGEmuCQkHaNTnou
+Day 602 - Hash fhfPFS
+gtopTgpmeRTcrIKrDWbfJQuqjzEuniIwiyktfxrxPXsOaiqClNFZsnBhDDjUymK
