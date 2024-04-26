@@ -1,2 +1,2 @@
-Day 602 - Hash YoYzEp
-XMDNORGSVrSEIsmDMAvGErpkneLJIxopsyRCIWCxUhQlTdhseYxYDDdXgsGKgueNGcdJnpBWICR
+Day 602 - Hash SCQQiT
+cQHLIkFedmzUHrmveMILvyDIDeZivuKlypgbavCicqrxXWYX
