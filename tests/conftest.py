@@ -1,2 +1,2 @@
-Day 602 - Hash sGYpcA
-hAkCDiPKJfeHterJgtWIkQAGsHafpsGWcjClDMADvMsPdsVQJPqhluhbPkEFagyPgvk
+Day 602 - Hash wpcDxp
+MmiBmLpioCQmimbGyQaE
