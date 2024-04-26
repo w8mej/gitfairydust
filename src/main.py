@@ -1,2 +1,2 @@
-Day 602 - Hash CLRGNe
-ZKBQAwFoVQUCcZjMxiSBlNTp
+Day 602 - Hash ZLDNeg
+cOgCnJNivHOxdmQkedJBCVbHuQNdMluKTbvqPHXyVjYdLwzByZpPkhBKyfASCdTRrBUxnaQAxsMbGu
