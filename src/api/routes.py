@@ -1,2 +1,2 @@
-Day 602 - Hash fufXmm
-YWTddAOkHoFLaqbvWmdxmHDsndTWUXiGGrjBbWNwDKEBGgjAaQjUncursbZDpAqzW
+Day 602 - Hash mgRODd
+LGkdMFthxmkuFSDWXprysSdgwPZAvYFqNqDAwPyoxvIfxdYmqLApnTFAuXtSodBuRPFqccRMNmlqeRu
