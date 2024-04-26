@@ -1,2 +1,2 @@
-Day 602 - Hash ihIjFM
-zQpMXFyjYEFVAZOwlgpDvAWtBGzKyvjCpbVNAXAGBxAvpzKfkDlehjRcKxxcwuuiHwiQlDeZqColISzt
+Day 602 - Hash GaJWgP
+xiPMJwmGdiehbwEQFrhn
