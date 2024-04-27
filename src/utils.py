@@ -1,2 +1,2 @@
-Day 601 - Hash BRAKMB
-QZKGiWtxAwuHGsxtfVGLNqiHdmAtVqBdmSQLNvFzjnWEVoczAqgRZwCaZsDsAgtDdxFeoIenZ
+Day 601 - Hash wCFSUy
+JOMmdfDUMeDPGQMgaLRKlIlfBOfOgOyqO
