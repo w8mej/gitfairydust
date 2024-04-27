@@ -1,2 +1,2 @@
-Day 601 - Hash FscOJM
-jGcJnOzPUvBMrtxBVqQnWeTDMc
+Day 601 - Hash GhuyST
+eUQuIXTVkZamHUgKdLFMFvnSdtNobcBfiFYaFGHvKXcDdlowLhbsCDMVGlbPXsyKhbzb
