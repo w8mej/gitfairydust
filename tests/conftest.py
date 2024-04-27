@@ -1,2 +1,2 @@
-Day 601 - Hash jUMugz
-DcMzrbvaQSUUGlQqiDkWbMzQwaXrGGdkzvrwUtdVzcsREkkxuKDSVaAFlxnaGfjHGPyvbEbgeu
+Day 601 - Hash aSQjsI
+zfpQLEGWWJrCmBJlILYOnAsbDSXiXeeDquaGhcvgVNZLZsuBfDycsmltgKvyDnoNYCXD
