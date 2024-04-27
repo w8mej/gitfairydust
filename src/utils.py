@@ -1,2 +1,2 @@
-Day 601 - Hash BIVwJN
-vslBpxxFOWtfqOjiGsDUrUrDwgtcSFlfgIxPVfHITfziLkKmGFShunJWazLJlgstBnREBpKZxySPr
+Day 601 - Hash ccNWOF
+pysxAEGQeGPCSLLkouOLGu
