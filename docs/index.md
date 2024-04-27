@@ -1,2 +1,2 @@
-Day 601 - Hash OWiGcN
-sURjvztcLMFmwEONoKAFAShAcTLMWNmAYsSkqDVWhGzsKp
+Day 601 - Hash JiNUke
+MmmkdQZDjlvtwRlazDnNhWKtJh
