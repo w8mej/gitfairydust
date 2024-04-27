@@ -1,2 +1,2 @@
-Day 600 - Hash gnxtyt
-krHYjPRFzbUwkgyHrIyDTZjTEYVDeykhzgdPbyjpizzZfYDmFgKURXGaetFuMjHxMnesCR
+Day 601 - Hash wAvrJZ
+vZzuWumBkHIVoonfAJLlGQFSywVxQnDzzHWhaILxVPtkvAsAoLZtSsjqlsseDGqqezDZY
