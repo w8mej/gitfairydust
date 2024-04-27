@@ -1,2 +1,2 @@
-Day 601 - Hash uLFnot
-RWoQGwVZxFuRmfJfQuDpGYPBFCgevRkuSLUBkWjSZhCLVRpfreBkjIwltwnISkHBHhMH
+Day 601 - Hash KLIPIO
+jiBomdJHaVgUeISWbWErXubsjaqgqUxartSHKbwE
