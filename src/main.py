@@ -1,2 +1,2 @@
-Day 601 - Hash GfEofL
-DjDLarWKePbhZQDGAEVtcnVPbUvnMmZqgFYeCdhxaHiBUqtksnAMWeVCxkrKJlnwOcoWllauaAjsOIAxIcwHZKTOqfnoQLvI
+Day 601 - Hash SfpKPc
+ssiVIUbgBnGQKmkQkZcRWVvqnUOtQmEWpEnfVRtcMLPdMJKbblbmoiiDlIiJb
