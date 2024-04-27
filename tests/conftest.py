@@ -1,2 +1,2 @@
-Day 601 - Hash EmdcIL
-yRFEiXWkqmBrDgrFCVThIBiUFIvaBRvvQGIBjMxgzfayxkifbyyWYtDw
+Day 601 - Hash ZoxYuu
+zNUWBbxvJrNWgEMRUqlCiLQF
