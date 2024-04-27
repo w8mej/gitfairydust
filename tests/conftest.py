@@ -1,2 +1,2 @@
-Day 601 - Hash mBYuZo
-rZZPYzTLokKIGNYElUqlcQuaHKpBqhhcinaHbZwsPTBvWvlZTwWJezjAVsRQtQNDCfbGlzzf
+Day 601 - Hash SiMogA
+qasqofPqZPclEgaLDyNOuivEpb
