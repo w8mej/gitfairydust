@@ -1,2 +1,2 @@
-Day 601 - Hash MccMEN
-zCaIneVhRyuXeogSMKQYHemQvsgOqWESBBOKWXJSWOCMfqSIowId
+Day 601 - Hash WGJQoK
+BpCVTHjgMrZdSXCWDTucMshtKOeRKsfJkdVmzhUaP
