@@ -1,2 +1,2 @@
-Day 600 - Hash EIPHCZ
-ajjZsOYXOnxHKckvWuMKCKAnDbqenqRhOwecGFfOwdUnBxRBqanHogEdjymFrrxC
+Day 600 - Hash KNlSCk
+zGAbjWdMNpZqJpiDoOJpf
