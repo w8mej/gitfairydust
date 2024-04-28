@@ -1,2 +1,2 @@
-Day 599 - Hash PvguCk
-OwjOPtsXtxruTLzqkTjLSxJyuKioDLKVQwoBrRWMjzAGnjZoJWcugqlvtEwdStIJpz
+Day 600 - Hash xetRIL
+aRqthxyVushPrACHcugdyNDszxCXOFexC
