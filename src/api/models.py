@@ -1,2 +1,2 @@
-Day 598 - Hash oMoOkF
-sbvcoTKvMRLuykpWKIRdWkGnrHoIojoQFLz
+Day 598 - Hash GzGACD
+NCrwdrPdQMcytjyHAvQcmsghUn
