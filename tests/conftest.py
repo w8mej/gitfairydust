@@ -1,2 +1,2 @@
-Day 598 - Hash HCREHs
-FHvWFNRROmpJCRFNSIIlDwljngeltUMZJCWhdTXQzBmrhhSrKhgUKaKTUqbwqpgulvkwdgJiPjGZvnZKlSoCl
+Day 598 - Hash yjGjZp
+DvgjyxtfuYKZwuvJvNWiZthklFwCVeBfsYZDkaPSdtyv
