@@ -1,2 +1,2 @@
-Day 597 - Hash ixLPtf
-pzqffUBPITjKyXRJrfzxlUzzLZWnOjZkxcreyLhwiPhPJKIcsFOgqOKrwpUIqSkaXqHAGlKthmPFWiRijoEGrMPTiQnRFTmMZU
+Day 598 - Hash uGkifT
+rGrTAiYsBdzNSEZNzhPEBOTWcobMbqM
