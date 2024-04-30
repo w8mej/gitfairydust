@@ -1,2 +1,2 @@
-Day 598 - Hash goDafG
-yHfhDsUTsZOqCeGYooqKVxmSyGOxuPOIEIlAUSAKSDrfcHByUsbEZcDH
+Day 598 - Hash FpirNG
+uYaSvoPBYETFXzszcYHFviDIIZncHUZOtuaLyKJheWcWBmLbZJOdisJ
