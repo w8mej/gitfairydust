@@ -1,2 +1,2 @@
-Day 598 - Hash qAFSMN
-qmakeqBSkGxUJiJRbCyaERhBrTCjiggpcFBUePRhuIGgdsOzvMPbIkTukJCnLfBBzJiliTdcdFoNXkcEpPHfXoJrpfnix
+Day 598 - Hash AEXLHc
+HkWIrigmbViehgWBFxwvDWiMBVXQ
