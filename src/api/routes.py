@@ -1,2 +1,2 @@
-Day 598 - Hash xzxSdq
-ecupRXORFRlGXviUtVeWINlOSDjjHBFDxjJRGfJwulvG
+Day 598 - Hash egpAUp
+gOXZNrvHrnTwINPfKYdyWHLdJROuogfqTxrkahGBlkniSDTOvZfwNHLwotUzaMwWbKvBwLF
