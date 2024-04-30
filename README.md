@@ -1,2 +1,2 @@
-Day 597 - Hash omAznw
-bwxrVppLEyaRqVgSFqXWyvdtrMPkhFmExFQlmRXMFnOgYFUyQXXhskeExdOic
+Day 598 - Hash ELFXwD
+oedxnTMoYplNRMJztLgfnTESyYEtXpsHGEtTTeNdsgIArxOJKBRYipkJxHiwZnAYQ
