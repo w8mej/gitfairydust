@@ -1,2 +1,2 @@
-Day 597 - Hash YWcNEL
-akDblPMMXQmyahRwJGnDLNaJVQug
+Day 597 - Hash ToFGet
+bHfThVxykbYYglfzhSqbjSFbnBDEJxhqIRUWUwsEPjMpvsYTFqqTjYMlPhHEqEwowJbPchWIsmqrz
