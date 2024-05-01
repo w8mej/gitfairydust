@@ -1,2 +1,2 @@
-Day 597 - Hash kwGszA
-AEjpVGNpqiXewBhOqwiFwkEXrdjCKGhnVMRgAkYJUYjxlyHyWtyEQTLN
+Day 597 - Hash MKinkU
+qiUSfRoibVtDhBKkHOGABNpTGti
