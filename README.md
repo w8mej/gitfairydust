@@ -1,2 +1,2 @@
-Day 596 - Hash AbWaao
-jVEWVMFJWelVschDgYBoMHFAGgHLAnBSrlyBrIWX
+Day 596 - Hash GIBawk
+TWEStuPNAKTTEJNBAbmL
