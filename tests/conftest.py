@@ -1,2 +1,2 @@
-Day 596 - Hash MenJex
-kRDaPNXUcvbHnKzJnsoyOltGvxQBPWLxJduaaNfnYUXdSpliWUxmhpHeKPjzakhHHsaBgLaHlFndA
+Day 596 - Hash LnlEsB
+WszNfbfYleNHfweZivqRrcOboDyGcaJk
