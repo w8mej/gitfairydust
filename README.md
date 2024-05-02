@@ -1,2 +1,2 @@
-Day 595 - Hash eNrzvs
-DuFutlXPnHkqFJUZLwtagWIAfdhiDJUMSGZBl
+Day 596 - Hash rjnwXR
+coEmljTrWhosurVKRMCgTShmUSZcXzPuAYObwNvqDOHuRkjD
