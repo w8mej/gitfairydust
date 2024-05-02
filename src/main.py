@@ -1,2 +1,2 @@
-Day 596 - Hash XGKZbh
-ZTtqrAeqGXtjxFWKZzcFhJxRyeHaPzIxdIIlLSVbfewyTkefUoToAxYWoBvsECMrStXAZloMNmloPzoxepVngiqc
+Day 596 - Hash NheBee
+pnEvxymoUnYIrQyNaAllqd
