@@ -1,2 +1,2 @@
-Day 596 - Hash Jexdug
-ziZxbVHiLTCWiWaqfERqHSnQmLmqPNcMtvNkkKGxHYrVcJnWCShvndLhqQeczSHDlYCVXSdc
+Day 596 - Hash MenJex
+kRDaPNXUcvbHnKzJnsoyOltGvxQBPWLxJduaaNfnYUXdSpliWUxmhpHeKPjzakhHHsaBgLaHlFndA
