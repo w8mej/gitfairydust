@@ -1,2 +1,2 @@
-Day 596 - Hash NOZXlK
-jODefIpmnZgZfKWgrcIBoNgXwAGLKhSBWbBhNXGqFbvfHeOrAPzFeHHJEfBHTxJhPuwmHvVsxzmgBpXyKR
+Day 596 - Hash OLkmoA
+RVfKTQMCrZkdIZRojSfJMwLuEEMUFWqziwImMkMeafOxZndktOUjpicodXCdcDuvutaCOgaVzssV
