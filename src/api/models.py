@@ -1,2 +1,2 @@
-Day 596 - Hash zNbggv
-ZklqmZHXDTsASSeQXgrWhcnsNtQjAGQjUlXeTjhIZNinnHleeJYlfcOAvhDprcDGFydTeGwweVGDbBBBtRqWvIZFOXrlBOPONua
+Day 596 - Hash weyUwj
+LUTrEIoyUpPhRmzhSDvZAZCrysTJwKofWsEVSWBVamfithHfFKviXRfZHWtCsVKPVLfvUwsimknXhak
