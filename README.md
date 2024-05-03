@@ -1,2 +1,2 @@
-Day 595 - Hash wzPtMX
-SxnWlKYekWCVQuZfTpWtueUvQQeXRCzyeiDFSwuNCNKrBZgWEBrqzCDqmoBqcXsqrAUlcUKMKmtyJ
+Day 595 - Hash OKcwng
+rXaMxNyNbLNfnOqyvZoFkq
