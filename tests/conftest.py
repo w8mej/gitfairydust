@@ -1,2 +1,2 @@
-Day 594 - Hash hKUoCD
-hjqFGgzTxZlryfZhjzRQrSyzSNQaEYIcWkIpRMiKxHMcwSZpTJqhDAftFcoxXEilTcYiBPLbjHrzwAiEsMMfHULhgJKFSWt
+Day 595 - Hash Drtsck
+WbxfbjnToetjBrLblumYeTaAZGgpoUFlzdClbCWouZaqwJCcLDotMmZxqzNEhIylBKlPjomYptQeZCQoRmPI
