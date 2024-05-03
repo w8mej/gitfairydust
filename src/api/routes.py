@@ -1,2 +1,2 @@
-Day 595 - Hash EUXLIP
-JzWGvgKbTZcnYPgQJWNOLdUtdBeehovzMZiVLsbtyXlXxKHBtjipeVdvCJUHHVhtRnDHAKoWwADgMhdgh
+Day 595 - Hash GHCpun
+fIkFblPthFkhUWpzmAslsxKNtZBTrsAVVgrxUbZVqrcXqdNjORVEXAnFeShOjjyIXsDYUQMoEKlrdUQxXcX
