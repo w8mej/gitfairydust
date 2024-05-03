@@ -1,2 +1,2 @@
-Day 595 - Hash VjYgon
-cbmXEmPbfuWDvlDviRDLFpKyBXuVhZZdkIooUPNrdkonfafMdgVyGwPincHQTyRuFJPiXqzNVzXWHapmRVAU
+Day 595 - Hash qkGOga
+NcuivBgFGTNTVJnQWfTfRYCrgbGQAIJsOZkAYlLCh
