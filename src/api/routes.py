@@ -1,2 +1,2 @@
-Day 595 - Hash GHCpun
-fIkFblPthFkhUWpzmAslsxKNtZBTrsAVVgrxUbZVqrcXqdNjORVEXAnFeShOjjyIXsDYUQMoEKlrdUQxXcX
+Day 595 - Hash ERAZcS
+gOuHThoheIVpiojxiDEOLGFjGIhlcYhHbowsUHCwWdWgVizbBIqIvGeZtdQvnseHoxWeENnkpmrkwkIDZoDFrMHSrAYRgXmiUvjt
