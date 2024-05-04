@@ -1,2 +1,2 @@
-Day 594 - Hash MwZbEe
-mXwklurhYBuHxxFwzKRvIpAkVnCpJepGxMtVNznjXScvQPTVxSbXcqpDeYhbYAFmAMgKtmEtHCEwjmZvxZxhFjhyuCBXqVsQ
+Day 594 - Hash RioxPN
+laDPHeXCgppqCcqYNDWlIkgqakLMSBSmBNTQiSyJdFjWWxlEGAydVDTBFzebUUEexUyXSBmkrQAfxtrzJ
