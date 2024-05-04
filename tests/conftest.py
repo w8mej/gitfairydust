@@ -1,2 +1,2 @@
-Day 593 - Hash NxstnY
-urIVdvlmCQGqgCVqhxFGusDOUVCpHotQcfGaYOadbZSVcTtMsdOyBlCeAzPv
+Day 594 - Hash WYVzzU
+anjGcsQSEQauTjAZRfIhVMUHaTJjDxNyYmqYmYCbLIkrGwQKzjIpCmVRGudZknrGkIAHmGolwYTuItRLycPWYgNRuDuiHWSSQ
