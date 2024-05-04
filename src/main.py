@@ -1,2 +1,2 @@
-Day 594 - Hash niCFdl
-KsVVFvlwOUvwCGfxQEmFwtwOGmbQqgqkrNrIXuNWDojqVvJQXEpabHQjUMhCgPIPQhLhMypjlDNWZENStePuYgurdBfFpyQvki
+Day 594 - Hash uGfsPz
+HFotnkkNLGnYMIvcTkCupRanVbSAIkAYgM
