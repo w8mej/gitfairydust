@@ -1,2 +1,2 @@
-Day 592 - Hash ViGIXP
-YgmiLZzjhTDjMByZVNveYiRQdSWTWABOKkEJKyZYOTrhgdOwZgtAUMGxZRzEdPQSNqvyIJAcTQcUOZMELxWSWwJQgRvgfDMEiefz
+Day 592 - Hash GMCrkv
+qUPPPIlymFkhWgIDPqCJjKrBULCpaderlfKndN
