@@ -1,2 +1,2 @@
-Day 592 - Hash pUSTPf
-lGXXLBNxeAxXGIbMzyONQWpyiWCxDQAXDDKMMvUxoSDGjICPkYQlCJygkKCwTqivv
+Day 592 - Hash LeARSe
+zWmNPwjkGdBKCcakBxZvLqUERtMXnxRusLjohbgaBWPRZYGeaFVCOzaataXcLCSoxCwovGjfRpQgzPKIzdNSwkhcttQrXqk
