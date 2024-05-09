@@ -1,2 +1,2 @@
-Day 588 - Hash ZMaokr
-phEJKtJyhxBPyWdujKDgVpEoMSpRVAsxLpOZcPAYZMHdCITxxoVfxFxWbPPXJMrbfccKKM
+Day 589 - Hash OVJiZw
+bJFgoqwDKFgTbdmcudwWcMyUqyuGkgwqHEcCcYlIyoxGgnVdjXrE
