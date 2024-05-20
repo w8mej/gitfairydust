@@ -1,2 +1,2 @@
-Day 578 - Hash MUgdDa
-jhVzoBhwnIEAXQAbgKagwrDabAbjDMMVyNaNabyQMSobsyNssJaPPYUjeEXOOsBgdKdWxVlJdeTK
+Day 578 - Hash lCOWhH
+HMvavEyPigrcNlPaBaRWIfRBhknqqiJUCLciXMRUPMqDybNLwBdLSXDKuNSsqNGskHgqDJbSSMZzKFJKIGGXBiT
