@@ -1,2 +1,2 @@
-Day 577 - Hash KoKNaY
-ZFsNYOuVCsGUkEquBxUESVdTorNBlLXPjVnhYQptogjmAAMLYDCLvaJDQvPaKjNbXGLDRG
+Day 577 - Hash skAZuL
+cjQwwxzGnHaPPLVWXJUYTlL
