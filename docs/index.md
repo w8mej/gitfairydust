@@ -1,2 +1,2 @@
-Day 576 - Hash BCNLZQ
-oMgsDSUyFYtVToqbgOoqwkuvTOPVcANqSVJoxxHXCySrphrWYcYEQjIIJhR
+Day 576 - Hash cXaXwg
+tpGOLkAvWUNhnvgmzAWOdVrKSMxZYWLEclhGJxJSVIgDXNiyVAiG
