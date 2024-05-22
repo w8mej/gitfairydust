@@ -1,2 +1,2 @@
-Day 576 - Hash EFGuCC
-NWWRRooJvXDlfhYzAttRRfGOzVhjOWdyolgVWSexoHxDcpHTYNgWcieqtMgnxRVejRJHKPJNM
+Day 576 - Hash rwisoR
+DVXxyFXwsJhoQUiBMWfhzndH
