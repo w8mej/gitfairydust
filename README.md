@@ -1,2 +1,2 @@
-Day 575 - Hash hvAurZ
-HVHbCZnLxuVnIenbCmRDqNQEhSTLAFlrJsMCwxvbRXaQoNbkUMjeGpNyXbcoUGvtzLvXvGtcWyFgMhQyXemLlyCi
+Day 575 - Hash yMCAgK
+ArakzNYBZfvCWxLKRdLyOIprDtIBctoKli
