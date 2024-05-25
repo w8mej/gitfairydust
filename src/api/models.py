@@ -1,2 +1,2 @@
-Day 573 - Hash VoxSRO
-PocMJCotAzgpIUkQleLLbVJauAMuVZvepArVYlMtJIPlHhhEDVPoPlBreSteUp
+Day 573 - Hash cFWWLs
+UTjtcDbeqpgIGtHBnxIGmtqaInwEfSMPoopcPzhKyhEMCZglJBUqFevEWzzlEjITJa
