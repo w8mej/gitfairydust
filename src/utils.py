@@ -1,2 +1,2 @@
-Day 572 - Hash MowZoE
-MIojtTZVsSreZfUWyVozJdtKTRXPwCykkQMlFMTzNFBOTsUBqWWkwgNCGxJGuiaSgaqnNyavzdBLhPOvltgvCEidDpSPGFJHZSE
+Day 572 - Hash YGGOxi
+tZeLZxNbXtsmXmEavqXmtDyHeUnXdjnCWqdMSbwMSrOExSvelCkxIO
