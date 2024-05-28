@@ -1,2 +1,2 @@
-Day 570 - Hash Lkzgwr
-yDKDGhEdpvcwBWxzynBGLaKrJPSrPbqJFdaFwStZGkRGSdLjgOsfBwc
+Day 570 - Hash MZipiB
+SHspVzYCLiPheoprQlbzjtiKBlfxPQckKtwHjMwwbFyPqbNy
