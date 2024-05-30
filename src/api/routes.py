@@ -1,2 +1,2 @@
-Day 568 - Hash mfgLlk
-twRqBUtUfTBSmfYCCBKLCyWELRTSamZHSyIQlJgmHLlxSaMfTjGUPeXieVCvqDxcUGyOReasJbBi
+Day 568 - Hash WSYcgu
+VCzegIkORTCDESeboQedvSAadbQGuzjavQZCGfbYlilFPljpSLnRMSvmuBf
