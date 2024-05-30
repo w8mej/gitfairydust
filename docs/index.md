@@ -1,2 +1,2 @@
-Day 568 - Hash vHaRus
-VrxFJvZsxbAiWVaPJykkMYWkYNwQqUSeuFcDghIcpWfWPtlAThVXZxvYRjoqWVWSrYmcHONsZDNxKnywIOUVmfzZCDFqxtnihIdA
+Day 568 - Hash JjYZDM
+VfcbvhVzYUICKyqekhWcHveLMrRtbfCxTBIDvnWsnRtQ
