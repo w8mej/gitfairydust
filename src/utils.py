@@ -1,2 +1,2 @@
-Day 568 - Hash GoltGQ
-kchrfKrzwSIfsqLRnOIrbmVXapwPDuhTWUdoGniourdoBaiBibgNfs
+Day 568 - Hash kOpxNU
+TMEOfmsreURZvwBVHWSZteRyFfBVJwgepElmBf
