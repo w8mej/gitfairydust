@@ -1,2 +1,2 @@
-Day 568 - Hash mdggAQ
-gEcbFPWGrNNahsXdmijayfNnLIDlhJIKQiqwGFpTNxvlJvwFavWWAdqpOeXcRVVOMklYFVSWbponDgyaUrOPb
+Day 568 - Hash KNACsm
+luJBoToPzjVKbCBRGaAXTcjiYRqIxcPQrclfhbYXPqqUNMLmMFpm
