@@ -1,2 +1,2 @@
-Day 568 - Hash GetCtS
-IiGvxdpZcLgUTDyGYSZYNkfFNtDAtEPUoIQNUpXiBsDbLBKobjCABoEjYBZainsQmHcDrJoPKrYKhuqQ
+Day 568 - Hash dQgiTW
+BazjitzvZIpNAJpqlmHrEgleDhWXZVsWZtuKLTvIiJaoIu
