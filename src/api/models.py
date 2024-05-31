@@ -1,2 +1,2 @@
-Day 567 - Hash scSASH
-lKdbYsmkSvhalrFZfahYyoarzGDVrZsbPfufyhqbtMxwlwyePbTjgeDnifrxSZskACqcpTkILVAgRwpasDFHnJpy
+Day 567 - Hash UgWrht
+lcqZEkaHsSoxRMzBYQRQkdfKlScxavnPsDgNvNQJuhcapCcExUlRfNDErPoLdLRMK
