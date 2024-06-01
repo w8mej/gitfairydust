@@ -1,2 +1,2 @@
-Day 566 - Hash NRRMNR
-SYGDWCYgihsdLSlStEuGXuNnbnBsSeSeWOQMytiMJFlZxWZpKPZArRBzNxDzYzJNnEsQWGarR
+Day 566 - Hash wNWqBs
+bbGmgcgKuSljwwpPofPJCTsQYJpIjqvvD
