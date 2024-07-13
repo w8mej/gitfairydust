@@ -1,2 +1,2 @@
-Day 524 - Hash emGUEW
-WgRLlPcrfHFNipsLcJOziejcEaeGfadAccdtUAFDtcIfHWzKQXPhUbrtuVgfnTkiE
+Day 524 - Hash FMFBFT
+LZPrRzsqcJsbRlhEepxJamRDlmdEGMxcq
