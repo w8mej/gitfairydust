@@ -1,2 +1,2 @@
-Day 520 - Hash FunYcc
-vYyEjjsOQivPyKyPDUdGaWWmfaoBzQgpTANHmtXvBHBpFSmDBfyDTewSnDKXvtUsWXXLVH
+Day 520 - Hash YnrGXk
+nAszsGVRhGNkruFFnzxuadjwpCjuUrkDdnhPXeWZKTQlK
