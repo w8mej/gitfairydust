@@ -1,2 +1,2 @@
-Day 512 - Hash uIopGj
-NKSgkXbSKwgaZjNbdYpJeIFXIibhIZDJOwaVzRBdDZHnnaADaiWbeFyfvWRhoClsixHVlwjK
+Day 512 - Hash OzWMlg
+UAMuBGpxngWJbVyvcBiCEEjXUCgXGf
