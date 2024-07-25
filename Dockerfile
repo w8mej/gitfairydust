@@ -1,2 +1,2 @@
-Day 512 - Hash LuaEBd
-QQOjXdgZdhLQYEGJsNSxsdDVNHXQpnspfigP
+Day 512 - Hash abbuxs
+wiRinOMonzwIvoBUXjLZmkgJiaHZdjIpsdVsaMSutZDYWMqYtIcJqpqZjHKTRqhvNaEwcAMqCGbWudqdIBeNSVMifD
