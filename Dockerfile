@@ -1,2 +1,2 @@
-Day 512 - Hash ZQkONS
-VvfvnNbGlCmoZHcnMWLbxkqgyZYlLOLBqpEHATooZjXrqsQTWiWGMPrVjOyQK
+Day 512 - Hash XwswLa
+XJoFsQHseCeWsujjpOAJwv
