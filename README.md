@@ -1,2 +1,2 @@
-Day 512 - Hash BOojfx
-kdKwinZUXiBfPTDpfNWsBEFECGENYl
+Day 512 - Hash lQaefG
+yaTffLxruVIxBxZWDdoxrpadimBvjo
