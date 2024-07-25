@@ -1,2 +1,2 @@
-Day 512 - Hash csVauG
-gAAlRbTpJrVcNVTtHCarKUlUvoOczOMUbzoTEEGQXl
+Day 512 - Hash cuagxx
+pIHMhPWISCZGPtWjeFeAWKnkBoUCdnsNINuzNXzQDngSomtttGNbx
