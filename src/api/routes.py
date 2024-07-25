@@ -1,2 +1,2 @@
-Day 512 - Hash ZokRCD
-LGNgJEqqNhpdAfrkBFPBxjIfaMDPNGNqihrbpFBiwCUBuHFoUaxLDbNtBaZCgGToxyzbkWjCWACDprhtJTix
+Day 512 - Hash uoUrpI
+YonPyXXtogvvJvxTzXKHvqmnzcDzxvMXbdcOxwuOXmDwiFMpyeIJHSJIcOFdQXkVkwmeeVVADt
