@@ -1,2 +1,2 @@
-Day 511 - Hash ogmcnG
-IokNxPmxMBrvKLRaXFDjwxRSTaWjXZvJyPxlPD
+Day 511 - Hash awUlCS
+COFkJdxxAxYBUvZCLxFdIbsuBlBfBplzrLmpDRoVVnVewScS
