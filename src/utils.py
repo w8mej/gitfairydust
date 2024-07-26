@@ -1,2 +1,2 @@
-Day 511 - Hash KZsNZS
-oOoXMCmkOxZbAkFIlqVIpPR
+Day 511 - Hash DmaGol
+CFzkNqIIcMFBMZlfWkPxhwaGoAOkgjTBcMRllxxSvWZzjDhpRPfjklajK
