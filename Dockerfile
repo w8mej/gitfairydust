@@ -1,2 +1,2 @@
-Day 511 - Hash nxvcxs
-CCjAgpGiysdSZcpJFgfCOzSWnAyxxiIbAFCuySQxmXUzuSCpDbBFr
+Day 511 - Hash lIyQLD
+aoEKNiIBgupziXbAaIauviaqwzFWoJFcdIFNDk
