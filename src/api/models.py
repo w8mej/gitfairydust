@@ -1,2 +1,2 @@
-Day 510 - Hash hxViWa
-LvNZYlXcLFBcDXgiXrcHFNMLAfNGSRdujODvXmNGhskDslrOPNcNgMf
+Day 510 - Hash kWaArR
+vHEVymmCwuUEttOsDkZVMdwdQqzZevGtHOngUNroJyQL
