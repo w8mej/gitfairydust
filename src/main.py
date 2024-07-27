@@ -1,2 +1,2 @@
-Day 510 - Hash CBqPqr
-VijuNGKgJZNbdfvxIRUMvriHYJeeZbgAkMcMAMzGSWCIOwigUicfeDBFkLfuNfT
+Day 510 - Hash phtISq
+rjORWrTVGOoPFuiAFGzyVHOmHdyFBbyhXQbMhdIvQkaucBU
