@@ -1,2 +1,2 @@
-Day 510 - Hash CXMMpz
-LYrceNvPYwecWUjgecCWzOcbtyqqIDWryxNzCMjyMKkPebevMCHMveufDEYtgrSQsJNdDPjodjVJtxjI
+Day 510 - Hash IHNngx
+wpAYLeqZgmjsUHbkcEgNZrggNBDjlLkbQypXcFGZbbgTcYxrmkVVRzt
