@@ -1,2 +1,2 @@
-Day 508 - Hash BMYFNs
-CFgqfihzfiGEufnHkFiZqfNByqtYNifMJMUPtaSo
+Day 508 - Hash pGXzpy
+UNGBaiTiwVwsUayweARGrCqoQBMQAcBxnyyfxmhGPJEWzjgNHDvyqpEbPMkZ
