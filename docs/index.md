@@ -1,2 +1,2 @@
-Day 508 - Hash SMOGHi
-cKGCTloaLSMRQfyBFNVUCCccPDTcexhvrjqvrMpmvySnRbQGtLolUiQJvOrIOHIsTxOTRwdHUbXJvWCDFkDeacamVzr
+Day 508 - Hash jxBdCk
+ALAArmRcsigTeXieVMGlhFKTCnVpCKxI
