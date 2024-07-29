@@ -1,2 +1,2 @@
-Day 508 - Hash UnfWZS
-LCfRcmQCDUjrqUEmDulprxMsFourLxeOJKgHStUfzNOpShqzvRpJimPtBsaafICImD
+Day 508 - Hash bgWRwg
+zzQCjEzxZeqOpTqemvczSjBeDmprnyCZvrZZlAPfWNldmog
