@@ -1,2 +1,2 @@
-Day 508 - Hash kZcRbi
-MeOsjbtkOokNLAsQmJLclhmeWrAuQeYSTdeoWYbgivODqrNwLlpHiJkrMAvQerXTfEyRJOGRQKsVFUWfnAotvOgirekHgnU
+Day 508 - Hash aCKPjt
+VfcDDnahtqDDAiKuRYkrcOTWEficJWcyAK
