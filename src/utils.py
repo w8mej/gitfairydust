@@ -1,2 +1,2 @@
-Day 508 - Hash NgCtdx
-hSSZHdmGXfdlatVVVzwpizpEcVbpOKSbhBXDGUxcnekfAtubvsHqdYBLNcjDPfxJQhouPAYPjuSSrcFzDWQOhuMwLLieAUoBu
+Day 508 - Hash sGllqu
+VsjKvkHcrCSxRnSqOANBUfMNaf
