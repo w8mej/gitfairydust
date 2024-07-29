@@ -1,2 +1,2 @@
-Day 508 - Hash NPzHHB
-mXKSrBxMXqBhJfNhKzYsWqpkMhERaQNQSXArCzlirQCpbhPrVNdLAunWFGyjG
+Day 508 - Hash BMYFNs
+CFgqfihzfiGEufnHkFiZqfNByqtYNifMJMUPtaSo
