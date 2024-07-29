@@ -1,2 +1,2 @@
-Day 508 - Hash cwVLSk
-nHrrRCgAEBMvMmcrmPEMgKOaUBCVJqqjVIhsgAmSawGVk
+Day 508 - Hash SMOGHi
+cKGCTloaLSMRQfyBFNVUCCccPDTcexhvrjqvrMpmvySnRbQGtLolUiQJvOrIOHIsTxOTRwdHUbXJvWCDFkDeacamVzr
