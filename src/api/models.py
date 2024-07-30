@@ -1,2 +1,2 @@
-Day 507 - Hash otfZqz
-jwbkRjYRnShMIdhazekXmeNdIGIUpeznltqrEVEMzIPVrmtcmoonfsgVqCdvUICKQCAeSvGwCuiNT
+Day 507 - Hash uwGgCu
+DGMxkhyqyLVOwbxigyVOaJmLCCsLZy
