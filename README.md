@@ -1,2 +1,2 @@
-Day 505 - Hash opuGaC
-SYCvoGJXJLRVGvDgVOmSWPt
+Day 506 - Hash qRfkkl
+UXGKPhKtADPuNRhWkZkFfDiKryWMflSaJRktEMebHELefwdUMpmsmSDHvwgFzJgBVPCCkgYbgBeEKqFBwjUondRzglaegKbQikLi
