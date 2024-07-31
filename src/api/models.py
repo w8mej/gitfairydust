@@ -1,2 +1,2 @@
-Day 505 - Hash lAYtPU
-TWYjCHaPazmauGxicbqGzgpqMQhuQcOz
+Day 506 - Hash WOtlTL
+CtxYheDMDbLBkmaUowFPSObwGVLFJWGQypNJctfyKnetVgtfrA
