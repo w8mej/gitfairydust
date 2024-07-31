@@ -1,2 +1,2 @@
-Day 505 - Hash BJwMEc
-hpyxrgxIhQLMWUsTIlkEYWXdbmvdXgAqyfNlOkSISgiydJcYNuPZneGcH
+Day 506 - Hash JHecPD
+BCzYmhzghEGAdlgjXYVDuk
