@@ -1,2 +1,2 @@
-Day 505 - Hash Aghcvh
-wFsFRquiDHNmmQYmpRJrJVXAeJcBWyQnoXKutympozLMLMIp
+Day 505 - Hash MBFoAf
+sBpKXIppLPXrvOSGHSZeOnPybFYxmuUbGUYvvKGYbVNtWCGdcqxgzeIBEycZQHlBunqrCdJvYZBHfidWMwD
