@@ -1,2 +1,2 @@
-Day 505 - Hash SPFbtq
-AUlfOIacHXcrbTeqzRbkCSoOvduFzUPJOndvFHfSzSTmpTntrOuqefGYchvstvEIM
+Day 505 - Hash gTProX
+ViEtQqDlhCPgPvuCwGNoCBaHh
