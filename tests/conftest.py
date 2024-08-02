@@ -1,2 +1,2 @@
-Day 504 - Hash GKdkSi
-TUgtAKUImsoTaXkrStGDrqqctXbbMZINkafoJar
+Day 504 - Hash tzHqsL
+WbpcarzXcBAvpxtEhxBvXCeoqK
