@@ -1,2 +1,2 @@
-Day 504 - Hash VVZeVF
-bMKWiVzbLfrldyEvzLLvCBYVndDSlrqgav
+Day 504 - Hash gVKDSL
+UrpiKVyMsINGysjdMEcyfApA
