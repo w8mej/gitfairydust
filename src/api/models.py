@@ -1,2 +1,2 @@
-Day 502 - Hash SZRXTC
-GcSjJhQzCBeCDmYypqjOwDyYyYYtmopKFlCDAAVlTvLvdUBBRMuLkGtUzTbBKFNmgNlZxYTnu
+Day 502 - Hash OxyPTG
+UqpbusIEgeoYavheWOWDykzJdlqrJbFXRGdjlVbjNpCOXZRGOGcs
