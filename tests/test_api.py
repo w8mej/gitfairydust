@@ -1,2 +1,2 @@
-Day 502 - Hash Cosgvz
-bzjczlcjhJDqTlAsUhJjBidxrYYJczAZiJBKfyFKQCFtacxSGeoQv
+Day 502 - Hash ADFmzo
+THWgMMidFGXwEBIpjzeSeVNwBitYVAssjeuAJYN
