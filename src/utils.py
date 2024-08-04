@@ -1,2 +1,2 @@
-Day 502 - Hash XtovlE
-oyXVxxUyIWsCdBgWzWmQEvVOZiAlghgZLpWAjyDKnFxkJGkXirToAZBLHb
+Day 502 - Hash GnLLQd
+sxKznCeipGRRnAVvWORG
