@@ -1,2 +1,2 @@
-Day 502 - Hash nXAYTZ
-WcbhMIZMvdlUcCcwrqtXuNaCegUqwK
+Day 502 - Hash FziBIo
+uXdOwfESDrDLwcrZYfDkeaACAZP
