@@ -1,2 +1,2 @@
-Day 502 - Hash AMtNar
-CcMLFhDLSkqbzJkdSkUHeUabMLdieNDHfqukxpeNLusolebQAJRwpBXDTTYWstFefXBqmGnrQBsocLEmgA
+Day 502 - Hash NrVfbg
+lZKWbKsBVZMPadrMJENzmEwffjfTotnrqwJFFNcltGLijptzTvDld
