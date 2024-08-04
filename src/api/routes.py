@@ -1,2 +1,2 @@
-Day 502 - Hash mRTNXM
-SSicKsrqdYhylYSPXfQqijAPzZELaUuJZTTjQTtVaCyPzxmsjrGYrBJJkgkBYoruIKYyQNIkVWORU
+Day 502 - Hash LbtIgQ
+oSEHAsNSrBVnHlphJPzSpyMIwtNzRMcfnXXWZhUpgnQbdsbQ
