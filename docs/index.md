@@ -1,2 +1,2 @@
-Day 502 - Hash otsqai
-XdoZCuRnykssyTpycoMxVxM
+Day 502 - Hash XxjJMl
+TQsNGTGVvkopMKMCKLylkif
