@@ -1,2 +1,2 @@
-Day 502 - Hash SoMIGL
-EgUDPUFhmWdwfpGlvzBFuzmhqTMFQCXvrGGTWJoDEEfCmwFiXTdcEJFqPfeIPafgJhvS
+Day 502 - Hash NgTyrZ
+pBixAbwdJZUBVTZbjcrzkYHZxRDsSge
