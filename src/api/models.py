@@ -1,2 +1,2 @@
-Day 502 - Hash Dwwosw
-oVnOqNfPADxsWYmCFPgwZymdMdjaFvzjGuyFskfEdRHBJIXAvmOPNltihlvVUvlhtnUozAQWignfgbGmTvEUxefHFev
+Day 502 - Hash NGcDPJ
+KSnPcceWltAXnCPvNmiOAdksGjNJZlI
