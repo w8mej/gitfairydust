@@ -1,2 +1,2 @@
-Day 502 - Hash HXlqrK
-ZYDIiTefvlxyJhtbxLHSsbhpXSQC
+Day 502 - Hash gxGTTG
+LZlxmXcXGTGaCwITEhmn
