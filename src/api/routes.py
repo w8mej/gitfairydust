@@ -1,2 +1,2 @@
-Day 502 - Hash Psffcx
-vOIqquIqZqkFiGyFEVrPmoxtHElUJovmFrPyHaSIIJXhxvODYhHqVqp
+Day 502 - Hash ELAprN
+TGjvXxlfRhegnFedjCsZOTSaLr
