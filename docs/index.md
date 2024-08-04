@@ -1,2 +1,2 @@
-Day 502 - Hash OEbxQv
-UDBDtrSTYXXrNPokEqfUzRMAvxQgaEizCrnmCuIujncCkwls
+Day 502 - Hash ffKLUT
+zZmRIauEThxepYdEpvbWdKlETsdZMQRaEpUGfbDUZBpByECJiBMggdtgvKeaToytsdLtXJ
