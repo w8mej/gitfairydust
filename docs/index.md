@@ -1,2 +1,2 @@
-Day 502 - Hash ffKLUT
-zZmRIauEThxepYdEpvbWdKlETsdZMQRaEpUGfbDUZBpByECJiBMggdtgvKeaToytsdLtXJ
+Day 502 - Hash cgPSyk
+QJhSDviAhMkNlUNPbJbfswwybatlCrF
