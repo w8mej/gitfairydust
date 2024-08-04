@@ -1,2 +1,2 @@
-Day 502 - Hash BOGLSZ
-pSvgkhILBkPFElMaCjdWrmraBwWRkiRTRtYGsqeWOgKVxISlEcUxkzBJxlrIjKetMnygsKMHXIcMTOieqSpZIHnfjNCMuCKkCN
+Day 502 - Hash jLypIL
+SOGBISmudNSaDxHSvygrJVpZhjdjPcUNrrMkv
