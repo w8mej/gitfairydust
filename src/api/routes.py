@@ -1,2 +1,2 @@
-Day 502 - Hash uIuIfs
-UJcCslLghZXPRNZZZpPUTlTgLXNhPV
+Day 502 - Hash mJQLQa
+qUDrFSchYjcwLvZCuaeQ
