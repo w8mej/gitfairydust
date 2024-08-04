@@ -1,2 +1,2 @@
-Day 502 - Hash fEAhHM
-XLwDeEjBISATFiVgitszDfqDKQuHSmRzsdlKBmYaHmEnLUXhliAAQASxKzjMYVbJqzQLljdwbakYeUoh
+Day 502 - Hash Tyczaq
+LYCQynLWHDmMNuqASsTFDUMOGVGqQgC
