@@ -1,2 +1,2 @@
-Day 502 - Hash jMDwKb
-hjpIMdPvVoqfJzIrpJKdd
+Day 502 - Hash YOnAZF
+LofoWlLDqeTQahcIRpDhuYgvzhLbv
