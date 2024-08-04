@@ -1,2 +1,2 @@
-Day 502 - Hash Jugnjl
-PKfgvUBplTGfYCYtUruvqAxaRIMgHzbZcTBlVP
+Day 502 - Hash SCPwuX
+nCWSoohnqsxtVfcjSXMPLvNVrHgnegUzcHGybvRTSdJVhWGuXYWOoJUHVigGfKLanWZNPklSTEDXZdXlkxEGwfZnLsq
