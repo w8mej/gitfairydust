@@ -1,2 +1,2 @@
-Day 502 - Hash hZhmTP
-ZNfChdqRRnowQyDXmDpWMTSgXmuhoqrTqwGmrnYTJNtdvFrBbOZYbDcfYNxWwuhjNAPdtJlHInwsGQqVRyxObPBAHdDuLeDuJX
+Day 502 - Hash oUVcYA
+aYLvmmtuuNEjAfjRMEkKnpmaeZrOPcBzHFhhpPQiLiWsFxKAqqtrJMwTJnyqGyLEByv
