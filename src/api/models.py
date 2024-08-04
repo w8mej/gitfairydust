@@ -1,2 +1,2 @@
-Day 502 - Hash mcKjqq
-TSairWBoiNsmkXqWAOWhPbsYEgmtsoKARzTKFrepiNpcSgwPqpMboEPWI
+Day 502 - Hash mgcYiM
+cPMYyHzvxGWPvvDAxEFhcyWLifKETwgWpgyQsjr
