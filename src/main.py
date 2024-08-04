@@ -1,2 +1,2 @@
-Day 502 - Hash NzTjuB
-EXbjcHVlAJLINAgtURbGvmDjuiuNeyFOOdnprVKdzhjxYnzhfSEmNVCNrNiQYFVNvIPMQwozVnfboGAE
+Day 502 - Hash CUZRtv
+awTrmKMoMTUFlNjYgJgJfTnPTFnUwTNL
