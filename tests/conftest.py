@@ -1,2 +1,2 @@
-Day 498 - Hash GoqRbm
-oxfqYOaAHzOlKCYpDWlzqkQaRRe
+Day 498 - Hash oqLpTB
+vzXzvPztMnxbcWgoxGJuOpKyLmLIVvHTxagM
