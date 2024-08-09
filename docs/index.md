@@ -1,2 +1,2 @@
-Day 497 - Hash fuxbrn
-vVaHPaJMqnTIeeXwvyUxNOXcIjJAEZSZjIqCcmpNDbrjiOIYhOnPjjJCZbUh
+Day 497 - Hash oKWwCK
+fbVeNdEANZAyLxphiWAlNkgGYuWqzWSFXYIuzCl
