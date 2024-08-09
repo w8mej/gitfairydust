@@ -1,2 +1,2 @@
-Day 497 - Hash PsTTLN
-HGkfwrAOjklTlTTWsHIRByCeGqNXErHDNeWodABfhhXSzxOKZuqpCNqrVFCgjCHokihgKrx
+Day 497 - Hash bgopIR
+LmlvDQEfSZWXVGhmnjGvPdnbZBBgNmbvIRqRvmQk
