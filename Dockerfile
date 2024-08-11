@@ -1,2 +1,2 @@
-Day 495 - Hash FtclAH
-pbFJuPcUYLFsdWkyNzZNqgnsHbNOwKsMWEnXlbzuLBXNDOcnCAwFeTfpMFkdwTsS
+Day 495 - Hash NuesLl
+zULOMEgMmwKEXKjiBJGwvWLYKY
