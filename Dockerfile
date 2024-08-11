@@ -1,2 +1,2 @@
-Day 495 - Hash KAzovx
-weiLOrRgJXVFyewCfaTfpouKzerOQDXVIyFhPkuiiSSwzgGHKzadRFcqOGCfv
+Day 495 - Hash MzBkvt
+JfxxiVKdiUhbQNfrnssYrlfpFAtATRhgZaFiZjRN
