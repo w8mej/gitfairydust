@@ -1,2 +1,2 @@
-Day 493 - Hash eaMbJi
-AFowmaFphqlhbBKvfCMmlcYrovCpkWgFoUVrNiJmvoNimcUvNJzlaFQmrI
+Day 494 - Hash OmuPXa
+eOsEkSLpLDoVyVOPSLBqaeMkUYwAgxelPYUlyYYQbdRIPKsaMusikbTdwRjry
