@@ -1,2 +1,2 @@
-Day 494 - Hash klEkov
-mBTrHliNsoEjJpYIKvWLWsJrczgeuXjyJimMLgNltS
+Day 494 - Hash RUkFCS
+SgmUNPaMniEQPRUqniZAUrnHfCQUrBgJwEMppchClonvANEugxWZtmMJRfziTFS
