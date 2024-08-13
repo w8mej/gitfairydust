@@ -1,2 +1,2 @@
-Day 493 - Hash DnowIv
-ZBCTZAHQtQgoxKvYATzlETTdbVESI
+Day 493 - Hash uAXOdd
+bKVRVEXHYEXaeWfFarcTPkArguAyxrfotDMRKOazzdxPRqANhpTjWLXdgqvQSemCaTKyvCHhkORBuFvf
