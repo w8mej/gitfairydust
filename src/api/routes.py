@@ -1,2 +1,2 @@
-Day 492 - Hash FjGzVW
-DqBNeyNItSUNrFfoZFqMdbsbEvLBfDawTNuNdhsixOzPzZjmItSEIKZYfuNGsgYDZ
+Day 492 - Hash BccoPL
+LielQWhtvLmDNfvZAdsTYIstZiwAOrWhfbzOyWOTLADEJEF
