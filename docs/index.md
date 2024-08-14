@@ -1,2 +1,2 @@
-Day 492 - Hash iAlQFT
-NdpxHQhaEwFzmNvLszXNZuhlpIBFudQgiHKvHzTJDWQRlfvtANlEnFiAbpKFwkhYHrZDAnOtOKCDIylOKJskNbWMbntMcbnay
+Day 492 - Hash mZNZEr
+NjBFwZuHMGHcwMgcmNRWG
