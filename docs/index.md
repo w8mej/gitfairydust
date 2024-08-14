@@ -1,2 +1,2 @@
-Day 492 - Hash RByGPN
-ohzlIutCetUgukphsGrVDhGOzzrhZhffqLbtWSyDhIjMLflzAjHCoNebWDYMhwpTvqKaQyPXJKiCfoXKKjivkEXcmStiDyCIoCp
+Day 492 - Hash kChMxW
+gHewnOdaToVnwKpKnlBRwKVVmufSdpDXnGgMShAPEgIGBIxEXTPRHNZbLOkLXqgKqtaUyb
