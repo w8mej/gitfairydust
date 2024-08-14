@@ -1,2 +1,2 @@
-Day 492 - Hash mZNZEr
-NjBFwZuHMGHcwMgcmNRWG
+Day 492 - Hash RByGPN
+ohzlIutCetUgukphsGrVDhGOzzrhZhffqLbtWSyDhIjMLflzAjHCoNebWDYMhwpTvqKaQyPXJKiCfoXKKjivkEXcmStiDyCIoCp
