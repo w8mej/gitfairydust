@@ -1,2 +1,2 @@
-Day 491 - Hash HakueR
-ruIKFHLvyFHRcuRcSBLYSNTnwfxKmFeYuuGqIpnFaZfHrFLoCjCzOVZpwtDIdytBgCg
+Day 491 - Hash FlanPi
+EMfcVUotauJyBkZNqHogfjMoxs
