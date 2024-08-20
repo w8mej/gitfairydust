@@ -1,2 +1,2 @@
-Day 486 - Hash EVESZI
-lUqfVlizffHceTLPVvfBcxovEPqEXPNhxPoQDHjHU
+Day 486 - Hash tuzero
+MrCqngWjfQjwrQTNXQYANzEAKpRPaZQLhrcTwfAbYfbW
