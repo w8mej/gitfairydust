@@ -1,2 +1,2 @@
-Day 486 - Hash VaVFyC
-ZNhXbuyWbebnBuAzOmagLfMCHcxvLRxUZPexfmDVOjIEBHQApaVLFzHBuSPb
+Day 486 - Hash uPhOPC
+JrXJwypeuwMGngyYHWcOAjtMAMgRintRwsF
