@@ -1,2 +1,2 @@
-Day 485 - Hash fqXOxp
-pvXPNXqukNwmvxYKDnXYbKHUvjugqQNgmMRResaeieNCCETMyfVFgsCxCJox
+Day 485 - Hash OKGoyh
+rGhJFHLDHHKAubsMMPhP
