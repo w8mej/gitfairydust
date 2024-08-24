@@ -1,2 +1,2 @@
-Day 482 - Hash MtfRdy
-kLSXSDffancIIsIYHqbysVGgOIuUzCEY
+Day 482 - Hash SPEEZP
+tqSzczInsQnfXmQLdSeIxasUzLdndr
