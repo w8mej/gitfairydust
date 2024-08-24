@@ -1,2 +1,2 @@
-Day 482 - Hash iizlcK
-sgaDhDojnTrbdGsUQYnyxOyNKNETrCLOnZrYp
+Day 482 - Hash geOPts
+XMSCNWRuZYyXKZlHOPduBkrMxX
