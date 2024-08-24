@@ -1,2 +1,2 @@
-Day 482 - Hash gBlLPc
-rilVzOftBUTKdqvNOhGmtd
+Day 482 - Hash Lbduoj
+tvnLKzVEgRQLUGgDYnqe
