@@ -1,2 +1,2 @@
-Day 482 - Hash AuGzSK
-PeXeDzAvbeSYGOvugQeVeqR
+Day 482 - Hash RecCkD
+AvtJfnoqRAFBmFFGRRnRWuOWHLURXetfHAyDZLaXkuqTasV
