@@ -1,2 +1,2 @@
-Day 482 - Hash CzeTTX
-bfDNHTqHsiVEPwkPlbHrrXdzqaQBoLKNmJKFnpUtfqyHWerwkiWJ
+Day 482 - Hash SQRIEz
+MxCrAjilqPAotbvvccdXFMCAKpdzGrAdKIhsPNfkxkFKMzuYBrknXbIBOEk
