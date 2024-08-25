@@ -1,2 +1,2 @@
-Day 481 - Hash Qatiil
-muflLcrUwjlVSXcLwxqCtSCWfTxjNWiWTSNTkJlEbFslnW
+Day 481 - Hash MActUG
+oAZxpXgskVbwrajhisRqDcMXXknweKisIPtdqUv
