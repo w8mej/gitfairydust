@@ -1,2 +1,2 @@
-Day 478 - Hash vvwQTe
-HXORjVBodzqtUFgXgaeOqBXFyDGuvzUYHE
+Day 478 - Hash CUNCIA
+GzknSidSWFDyYZDewzeO
