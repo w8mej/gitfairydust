@@ -1,2 +1,2 @@
-Day 473 - Hash VbrLJS
-ugvwPFdEmYiJVvPfjrIvmtdScGcZoSwTltKBzIiTonhTOexsEIDHOUkSpwCPMPmCC
+Day 473 - Hash SNDyLs
+hiaCBpVdiePaWnDjVKoqtoVOMctagZDiQDxIXCAEeaNxYyJz
