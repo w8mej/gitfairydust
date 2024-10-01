@@ -1,2 +1,2 @@
-Day 444 - Hash CWfDuS
-MZShVyrVASRByyCZShPaSqrqBrgLQKMaBIgtnjoeDPKvQgCfqFvIeLjLdSaSfbKQhCRrfbjpirTkVVTfKsogTPwkuu
+Day 444 - Hash yAWNHU
+yiKqvlWdKHpMkGcmzYMkFGoyCDZBKURUYtNAEtkgdtkral
