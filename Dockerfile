@@ -1,2 +1,2 @@
-Day 434 - Hash DKueYs
-AOufQfIvZHBhjHuPFVCZPBhPtrJDxjvxymMvDtdleHmKDbRUdDLZNBHkdhaBetvaDDJxtuOcToEsOfoszfjsLhsMdo
+Day 434 - Hash Bitvan
+akjIcAbifzgMECgLBiLITyUOLgqYdwswodlAVFcOoXebnnoUMotZKAHjJjRYLBKjcgrvkvrpg
