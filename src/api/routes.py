@@ -1,2 +1,2 @@
-Day 426 - Hash MikzSh
-ZZSZoCuHedOmIiOtvDxSCvADAAsHvg
+Day 427 - Hash rUMbmu
+DbsqQHugrGCqtzneUGMp
