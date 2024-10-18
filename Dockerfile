@@ -1,2 +1,2 @@
-Day 427 - Hash gRPSoC
-VhsMWfnLBXhvoNBUlFaXNL
+Day 427 - Hash UFPJPL
+mCWjgdjVSECNVRLrswhXTCwKjZjD
