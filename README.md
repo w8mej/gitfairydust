@@ -1,2 +1,2 @@
-Day 421 - Hash VDouCS
-dRWqmawYksGsKnTSCXtdARlSQSuYvuywQemNYzaBXudVJoFZnDVeYrpiChQQfxEPbjZQCWftYLvQuIdlVINvspnCGkuBHlNjBic
+Day 421 - Hash ySsuFO
+hFgCfQqsnPLnKaBktcQJeMeR
