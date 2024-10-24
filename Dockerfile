@@ -1,2 +1,2 @@
-Day 421 - Hash gOKGEp
-BLYRtRulbxBpUvTSDeTIFBUJOIb
+Day 421 - Hash NjLpAT
+lVYtxqdVLVkmZvxAxiFdiJPloCyqjQVaALnjrCsMwuJPLlklwd
