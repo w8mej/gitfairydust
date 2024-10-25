@@ -1,2 +1,2 @@
-Day 420 - Hash nAFsIz
-dWMWopqVYSGHFplJgoOTTbdlWkNRPJXOvNGNIJniqvNDeDxNImxqaioPmWsx
+Day 420 - Hash kIzbtP
+hFJlruFIGjMMiOCFcoTDXitqQYEXTMxySOeyriLLzPXpK
