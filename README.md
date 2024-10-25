@@ -1,2 +1,2 @@
-Day 420 - Hash XBGcGs
-BFgZkHTkcsHerWfSGmWwMRFYfvRnMuhybiYWLUUUZlQUhIfRfcmdPOEHYeXPooZagnFHKnsEsMrhNdnbheyWhWNBvDZYma
+Day 420 - Hash AnCikG
+QkzoltwyNvSkwsrkJZHlzpmwrHdKnAtvMyBYmxCMGSTFHOuELKMmrygMmyDVnqanWEzOHphvidjLgXsXaNEShp
