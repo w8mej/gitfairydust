@@ -1,2 +1,2 @@
-Day 419 - Hash msrAWK
-FhOZtqgqKrCrnOHAJlPLuEmAPBniFJCbBBQQIPoYwqCWetoOdUKpUkUNlkjBgXyB
+Day 420 - Hash usQqRH
+dKywkMfmpWTeKFeRUiLusrOsRvMAkruyUppAbIABRQLERCAzMZniBcHtwmxSzUtCWJo
