@@ -1,2 +1,2 @@
-Day 420 - Hash BrEOQS
-NPlQTXpvoGReZSMTkAfhJhMNTYsiZSDrEyxxpwAgMPoRTlPyDgdNriEATBEjPxJwmRwtMMooYOSxbaGuwFhXPVOXzijDcZ
+Day 420 - Hash XBGcGs
+BFgZkHTkcsHerWfSGmWwMRFYfvRnMuhybiYWLUUUZlQUhIfRfcmdPOEHYeXPooZagnFHKnsEsMrhNdnbheyWhWNBvDZYma
