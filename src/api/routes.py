@@ -1,2 +1,2 @@
-Day 420 - Hash FuKRYP
-ccOFGZxLnwHpoWiJEpPLqaQZERMMuSiVOnjSuiwuoskhDnlvTCcwSdRcLBipFV
+Day 420 - Hash rUhQCc
+lbFPOVAYZrqRwgkXuhGwjEv
