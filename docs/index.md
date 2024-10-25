@@ -1,2 +1,2 @@
-Day 420 - Hash sDowDy
-ycfjIWejrDYpxPtNUKBrcbpSXqDBkOYcQKOqyYBFsGPOnrUdJeFShxgNLcxtim
+Day 420 - Hash gMWCKw
+UCNiNcCrzdzbYpexjrQbJMVPRPJxcKVAWMAbBbItlmVssbBWyZPNwHSOQtYGMCOrFJGOpkKdciTNwuQStENKolmIzZgqhk
