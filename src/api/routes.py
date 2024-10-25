@@ -1,2 +1,2 @@
-Day 420 - Hash JGxMgV
-BDPDsUMdbzgLPMDIDrdqAkKYKfWDxxYrCivwZePQyTxbEztobgNZNZtfMRNpCgnemYKKAISLWlAUnuElMpdiuGhiREPBBYZRvTKr
+Day 420 - Hash vqGGNh
+uVvGiytRROkzglXKkMRcHKaokWPEmeOpZlfgtGtOSvHNCASq
