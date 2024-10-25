@@ -1,2 +1,2 @@
-Day 420 - Hash EnnEEg
-GeCYAtgXnVzakkQrGAtMVakrPsVaozPMVNesLAsiwBsfSdezuF
+Day 420 - Hash SCOMWC
+HJcjTbBEnEUXrUqyepTAIEUEvrCfkhVvIffldKOWIntHkNNPrdRvSRiHZTaDVurDRkoFIXJnvtTzhEfCdHulzYHrOgSp
