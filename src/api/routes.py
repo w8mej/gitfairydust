@@ -1,2 +1,2 @@
-Day 420 - Hash OtwFYK
-qwticOPOstMrEeAogzNdUsLvtQqPSjFVwvNcjysZxrMDlBqkccNmSZzMaPjyTLPKiDleMZGPngHvFjduKuOesVmD
+Day 420 - Hash sAHzvx
+mgKmeVXgqQZwXFhjzNFQoil
