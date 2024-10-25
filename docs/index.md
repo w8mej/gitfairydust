@@ -1,2 +1,2 @@
-Day 420 - Hash mznAPU
-NJQhtXfzslAmMVhxIcosdwJckTSLLHQvGPrCIiEbIQShqdSyMkTzAvytmddIxPtSlEfeLD
+Day 420 - Hash BRaGMY
+WCdallsZbRMBjIEGkgLNsHEtajRkOkTZvTwmfafCh
