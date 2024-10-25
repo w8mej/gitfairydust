@@ -1,2 +1,2 @@
-Day 420 - Hash WZnzBQ
-jkmdGMRPttfyCnpALoDQdbFRDUlmBBKSUOrdirUKyKXSKJAoJgWXJxnupCcEwhEbSYxyYlnEJHKWFZkLlsbkt
+Day 420 - Hash wmstry
+GfiypdqGCDFkoBuIWlVoEuhFznDOBWZoCNAKtBvQOkLHQKypfrtGYhzHTzABVGfnIKEou
