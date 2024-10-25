@@ -1,2 +1,2 @@
-Day 420 - Hash GWuIFu
-SKKEgPFUToZbjJVJVvPLXzgosVTFMlLUWpFIrDndyxfgMVnwiWBhcDRlDkIsrivtwQkoMquVFBOIzSQVjQXjSNn
+Day 420 - Hash hwSjIr
+DxCfvbKHgfwBvwNpLPlzCtSrlFlykCwPjnSWZONehdSr
