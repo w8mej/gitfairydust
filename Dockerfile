@@ -1,2 +1,2 @@
-Day 420 - Hash BjiDEQ
-HaxmFRjjdjEjgmubIVgtsqZwCOoPPkTBBOlTuoefRotEcoYJkhascKpDzYePWq
+Day 420 - Hash litEif
+wnSQWNZfVliVsStQqzKalSmANtTwuxUyOmEFrIDuZ
