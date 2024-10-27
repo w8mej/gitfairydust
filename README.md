@@ -1,2 +1,2 @@
-Day 418 - Hash TablCi
-iyYvYcEzUanGBmaastJwQZQhHHDmZEhUXHasfLkDvmmhXLZyZXkrTnMjMyhwIOlcvYLZMxwgZw
+Day 418 - Hash nlquad
+qpFOVNQiUFoAqXYjZqBkIVnSDVZfddrQxKbPDhpHnmZXI
