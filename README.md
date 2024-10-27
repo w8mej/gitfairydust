@@ -1,2 +1,2 @@
-Day 418 - Hash nlquad
-qpFOVNQiUFoAqXYjZqBkIVnSDVZfddrQxKbPDhpHnmZXI
+Day 418 - Hash GAjCwq
+PHVNYZWFnOjvfQTYXNQInqtvkTFbTtyrDWInsCEQaYEKLMN
