@@ -1,2 +1,2 @@
-Day 417 - Hash rSTWWF
-sCUGbZZiuuzipntWDSSqmPsTJwsZVRyWORCiCKPTFxxhTCBSbjvJuTv
+Day 417 - Hash gYAWiP
+aMeuOfiCQekrGxJGmiWqmeCsCWQht
