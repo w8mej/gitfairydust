@@ -1,2 +1,2 @@
-Day 417 - Hash CLxtsT
-WIdCOmMYmFhjhYYUZzuEIerIjeqZhivQUCpLGBcjBtobzQjfeVVokyRvWZFyiFZqMg
+Day 417 - Hash BStepT
+IpAEtnizaefddMebhpGhwLSPuOlxua
