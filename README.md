@@ -1,2 +1,2 @@
-Day 417 - Hash VIzaWZ
-ARKZkCeMqczVaOQYqLSUAEiVewzpSAuOStRScWNbzaeXyPgScgFeSiuNQVVBDokSboiqNkC
+Day 417 - Hash BracNj
+nBHihtgIvGLUECuLmeazURhnYGOkuCPWnrZEIKIIQtztMC
