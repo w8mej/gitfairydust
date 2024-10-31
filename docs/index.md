@@ -1,2 +1,2 @@
-Day 414 - Hash NixMOL
-secIxylBCcbHUjXuZWxEGtthSmSKVYivSpFDIKcJXpCjOVcoDTyOSXuHopQFTJboTfNeKizYfs
+Day 414 - Hash vuABUH
+KChkAeMSUYBfELEUhkrJvpjO
