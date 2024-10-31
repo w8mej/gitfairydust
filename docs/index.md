@@ -1,2 +1,2 @@
-Day 414 - Hash JAkUUu
-yISXxphkOHhnaTooGdsXcXapLSMUxCcxFFAFHaH
+Day 414 - Hash NixMOL
+secIxylBCcbHUjXuZWxEGtthSmSKVYivSpFDIKcJXpCjOVcoDTyOSXuHopQFTJboTfNeKizYfs
