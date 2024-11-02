@@ -1,2 +1,2 @@
-Day 412 - Hash zRAyCy
-CcZjxoEOGofLRqOOopkxnaZoQtRPkbJHqDgw
+Day 412 - Hash ScAfrG
+mEIOrOPAxZApoPBgbzwuSgCGAvsUeiTwaJgHXpJMQxzJd
