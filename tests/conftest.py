@@ -1,2 +1,2 @@
-Day 411 - Hash wsMtxo
-TkLWHGXYwcJxJDrAXVVaNgIRHTG
+Day 411 - Hash afSUGU
+fbJBrfkWjzpdFRIuupzEcTNlIFmuGKorHHceUloxzOrYvvpaUNdgxuxfmfPwQEStc
