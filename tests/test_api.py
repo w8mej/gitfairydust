@@ -1,2 +1,2 @@
-Day 411 - Hash YmYrRX
-zghoXLqHWnIqmEThiOVsNVAkZvyYanDLyKyhEFZJSPxGxhzxKotYoZtFDbtFpjogXyFWizZGf
+Day 411 - Hash ugzizu
+UTFCVYUhtsIsieFENmbXTeS
