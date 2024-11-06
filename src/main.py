@@ -1,2 +1,2 @@
-Day 408 - Hash BZipZH
-KfqzLfjszXMYNzHFoLlEsNilMKcbmeSk
+Day 408 - Hash JbMmxN
+bByMzrqQQdUiNRtEbFOd
