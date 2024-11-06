@@ -1,2 +1,2 @@
-Day 408 - Hash dfDUMS
-lUOdCazGEXnjdHjqfzhVGyNLqCzewewMlYANckmTHNrakRaffNtODSkUPEeslzjoB
+Day 408 - Hash GOcAMS
+kZjnRMlaozOQVbajLDHBtrNXlMN
