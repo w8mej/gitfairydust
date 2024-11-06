@@ -1,2 +1,2 @@
-Day 408 - Hash uCZiFG
-RaQSrDcDtpfgjzbtSnAcCppfENQmiwfuGLXxGKnKYKDjkiazMtEYCpvKI
+Day 408 - Hash BGXEGQ
+WHnJlUaIafWFkdFRVZPPsTEQUCluxVwJIYmjmXQpEqdumNRNVchbTcgERNLythILEMfRflcdSBZYgFOkwJ
