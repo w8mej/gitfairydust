@@ -1,2 +1,2 @@
-Day 408 - Hash SeKuEx
-vGjcWkcdSvsDhinFTbQigyjRlAgEclknpArYRsqRdzUdxgFggmUlsypamoNiQZErIgidqCcqGuqHoeRBzWppRpIFJXCqJ
+Day 408 - Hash VejVdc
+ZKYVzyeKYfHXXwNyJwLcTrAzv
