@@ -1,2 +1,2 @@
-Day 408 - Hash ELVyQE
-XzeUhDXQlqoMfwBbeizbbQOnxVUypKClYlgaPGGQI
+Day 408 - Hash BZipZH
+KfqzLfjszXMYNzHFoLlEsNilMKcbmeSk
