@@ -1,2 +1,2 @@
-Day 407 - Hash WUETOA
-LKVdFyahrEcflPkAWleGSqwTNXqMlhbQwdGElUdIaEGSDRZffdgJfgLpLlwTFvwdIfPMmXYGHeRVRdBZCUNzUOXJ
+Day 407 - Hash Egrnux
+oSXUMFQZROgFPeDDCqnEAfsWlXtnZiydLXyCSNQZCOmGbuEgmXoOFV
