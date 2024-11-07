@@ -1,2 +1,2 @@
-Day 407 - Hash MiNzOS
-GPmaGMJIiAFcqkyoBdBTjUUamhUttHSadSRfqgfFfZBIyDpXxFcSpIjsATavaovOZunEDIcCLrpVIJtxFRhHA
+Day 407 - Hash hBKiZr
+IgwKltxQsrBZLooXswROUmZLlLsLZLcOnlGqSLDnJcTozgWezsxwJuLrDupkpKQk
