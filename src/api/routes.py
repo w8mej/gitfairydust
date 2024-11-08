@@ -1,2 +1,2 @@
-Day 406 - Hash evAORy
-SsTsSfcoSlZmEbdxRcvbHeXymfUyxdyWxkBbajnpBGhLXKzMpgHfIQVeMceUWtYlBeCLlgTvFeysuJUIoJgSygbpX
+Day 406 - Hash kPtBni
+ZDEmfaNgjqnIboQKJwMf
