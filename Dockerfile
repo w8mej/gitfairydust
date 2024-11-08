@@ -1,2 +1,2 @@
-Day 406 - Hash euirCv
-BvyDzGwQrtcKjSfHXyqMnzXJcBTAbXyIBPwJCMBhzmHxJVdSwWETAbFXTVXAPeOwQcEZQNlkTAiTBDfRvUniXjgySFHNP
+Day 406 - Hash JUqsyW
+UGouQtknBoawPqKKqKxANuHQBrzIyEPdTrZnsVWzguVoMzn
