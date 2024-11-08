@@ -1,2 +1,2 @@
-Day 406 - Hash MEQWzj
-qOnFWRVNXfiwgkCtzZexwoFaOwvXcpIhIhchUWUpfzePLHWzGUPcwGVJbOumESOBuAdmMMjeLRcydDyBCbVOoIYbpEaUztcWIZxF
+Day 406 - Hash pXlVJF
+sdQrqbVtkMNfDnAgSZicroySItjbKHYcFjGxUViddOyFLkCDDj
