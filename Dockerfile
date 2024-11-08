@@ -1,2 +1,2 @@
-Day 406 - Hash XzOzsO
-EnykHcpMzIrzRLilckQknfcnAwDCxMeZdLIhRpgSuXsrTpYdtWeZRlgPyTwVs
+Day 406 - Hash wzpDXu
+dLqeybyQdnUErfZSWdzgIlDTITcZlYICUJybnVoyHmwernqISmcnbBeNqm
