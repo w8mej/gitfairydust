@@ -1,2 +1,2 @@
-Day 406 - Hash DAmJuK
-EqncTbmQNjsXytMNqGRsMulJPSZFalcmYoFEUQaZtvnPNUDKpQDIsWHDwtkpwvxrNVSEfxmEDLYyjWLbgoxeLMyjuxRTeu
+Day 406 - Hash bXAUzd
+WQmutuAZeXVnPKyzKDcgtrIYnDJwbxXnaEMIaNGaPTJTyIxuySdzGwmeQjHwMRiwazswzXPRUxvAgyqxtS
