@@ -1,2 +1,2 @@
-Day 406 - Hash mcayke
-HQnJJfFrEGeJWSOngsNHdnZxmIPZwPxaQBpVYaNTWnaCNfFLCQkEZqVEaKEdmqmmANIQLQsJSn
+Day 406 - Hash KCNmgw
+bkxGDTDLVpGEsRZHToHK
