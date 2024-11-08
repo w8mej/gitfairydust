@@ -1,2 +1,2 @@
-Day 405 - Hash mfrszJ
-IEqBAPErgqMGrllZudjlePgJgSXhsChPtyoklOUsYPiSkMTnzHLnAPNAjbaVLdkIFismsVhKYL
+Day 406 - Hash ALlCzZ
+rmpnPurLLaMioQjsOqyGHDuvSegXkbQVzYqimcUvRGgyexqoDZksHQGVCZReNthRbJCAKkY
