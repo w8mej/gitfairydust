@@ -1,2 +1,2 @@
-Day 406 - Hash ftRcGM
-uwIZzkWPNOhAzSSrkUWPMnTRFHmxIoouREgfxzjKChyXyUyQdPdKzxXyHelllpfAGIZsopxCIBqPnFGz
+Day 406 - Hash yTmXMr
+mGzAJlNPBVqEmSNRSQHsICrCybQknIdMZKsqhkBZZUHvbFspWaQrYXCjcyyCGJuEqCRQCCNOT
