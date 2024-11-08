@@ -1,2 +1,2 @@
-Day 406 - Hash AYIUGJ
-AVSyiFSXBzPdbUeWlcFPguMTWRcrQsmQUTcSOVCmHhVpdozrClSIBBkBKYIKmnaF
+Day 406 - Hash SMYYcH
+DJDJQAQivfXeAYYGfeIqkPQhiOYsmYzhdeOX
