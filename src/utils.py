@@ -1,2 +1,2 @@
-Day 406 - Hash ycmPLT
-sJfOmkotsEkJzIvgGllUNMLBBFIHiDNZSBufZZCpSTefOKnLnUKgYwFAmRHXyymNlOKQcyBlbGmEsKnhZYkKjHDiJsOSvF
+Day 406 - Hash hktrbg
+RbHYbtnJTWRFgBCZfTgeJZybqxVpLCFVdZZvyZHRvEMbNUaIODkIXrRDEIsiOHXB
