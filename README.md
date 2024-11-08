@@ -1,2 +1,2 @@
-Day 405 - Hash iKPIGU
-hOxzniUIdkvkcgyVFIGktjWeFAotVgQyYlebiYdfkaqZzIxQRhGuNShdLvNbJOZPPIVpciViOkUja
+Day 406 - Hash HNmCDG
+AWlLQHHalbswLGwubuigwCmcpsdTrJZcCIjzKdOtFjNbQVvuJzqMIfWzhNKxbTQoCRlRLQoojs
