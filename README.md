@@ -1,2 +1,2 @@
-Day 406 - Hash AWJTih
-XkbBhlEbFznmvPtlrtMvcwWVmlmeHbnZnlXgabUWwCMNDskzmzYCFbBDiKYQXVeEDwJPrFyeEMhJdNYivJwGjqZMBIdAvqXyyAI
+Day 406 - Hash sQoWuR
+njPPKWEFzorHVMahNtmpZuVZUURQvDNKbTpYTyHFBSztkbwRpCjiFrrshBNavJrZDG
