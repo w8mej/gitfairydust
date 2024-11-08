@@ -1,2 +1,2 @@
-Day 406 - Hash UDeJED
-ardPMTFAqlfUBhKzXHDlwhlcDEqilWgrlCyjtQkVar
+Day 406 - Hash gRgpKo
+bKQmFPqFnoKBEqGoaODUOpqJi
