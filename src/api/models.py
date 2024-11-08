@@ -1,2 +1,2 @@
-Day 405 - Hash EEfHKC
-SCWLVHtYUYVAlmJQmHHGypydBOeVeAnEtWWuONrCYzIuzExfyWgPlLTarXbQXloevxDJNotyEg
+Day 406 - Hash aJEmds
+NQUYLCjrlcwLfMtoTDXPsPdbPaRqgTWXWKPwnTiEtacbbGQbsAHsrswtVxzKCzuojPCpNqfQLjpHJiSFkeUdIyE
