@@ -1,2 +1,2 @@
-Day 405 - Hash retqqK
-tSTnfBVdHKBdrAuaMfSwhIpNZFTyXZaUkcsjCnJFqrltrRIzMndtlNlwkYWUZgvigvldiOreBGawPOleCBKoiEBhPoK
+Day 406 - Hash dzbdEo
+VFZnKkpJWXoVvYfyhPCLYqyKrUQcuqBCaAjJrplAgwMxHPegBEPxHAYlsh
