@@ -1,2 +1,2 @@
-Day 406 - Hash zTCgOq
-vWIiEGZzghCPOMbvlNyYMagLsuYSzgQvsxSKRWPFRFVspzxhFqiVVWVBGMeCA
+Day 406 - Hash LSKHWy
+aejIPQyScNUNtuyScfEiZGwXKFDVXFEoEueQjntmyMYIRp
