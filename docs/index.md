@@ -1,2 +1,2 @@
-Day 406 - Hash WsUgPQ
-VMOfNeuRONpYZxhACUJLlGknpIfDMjLyEJjRGgZtOaVXZnlrbPOHQyFvOQSrijhuVHDFAWfkZuX
+Day 406 - Hash iputdo
+berxSTjRMqMbvjZdPDWBvvUtTDrCZqgfgfxKDJAuZUkhmYOYhssZVgxSVmDgjfzuLovEBtuqmoS
