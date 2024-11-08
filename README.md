@@ -1,2 +1,2 @@
-Day 406 - Hash sQoWuR
-njPPKWEFzorHVMahNtmpZuVZUURQvDNKbTpYTyHFBSztkbwRpCjiFrrshBNavJrZDG
+Day 406 - Hash YqMZLU
+sKNlkeybrzBXvHqTpFoxFruMcMQMmyoxJGyxNjLHImIHyUCzpJhabBKmxWYDYhmtYUUKJeeGEgtngbQFQRtS
