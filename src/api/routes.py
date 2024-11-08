@@ -1,2 +1,2 @@
-Day 406 - Hash ZcGVFI
-CeItmczdAijlQOYRXbNjcaukDuIiZJMugraeoXnkkoQWFtTHJJFHtvyzPfsQXZzfucY
+Day 406 - Hash LwgFxn
+GvzVpiODrXByGDVLNFjjFelRPnkKkZmynaYXmnHsmShFOiOSwdskTZQVvzUnMGwLaAyZGKUGPlccEpILgjssQJ
