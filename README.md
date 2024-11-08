@@ -1,2 +1,2 @@
-Day 406 - Hash wXYDid
-rRDfcYuaUeZqDMiDrYGTorcNiKtllmDTFwpnqXOdWvMWJZcVofTGCTYWEBeywRWBOTbciboWJXfeWuOUmHwszRSdnJeXGDwocmt
+Day 406 - Hash IWWWXK
+hgEflvEJxIFiBizRYiOwPDolLneHySLQLLnPEfYRxxiprizVkkabdDlxELbnxpYxDMjjYoYZvewgqsnIypITC
