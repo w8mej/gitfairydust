@@ -1,2 +1,2 @@
-Day 406 - Hash aiMRkH
-PwbebNbKlJLYxtiWVSUzbfkbVlGdhBWMQseavVFAvSukEWDpUIdInJLDamideVRAxiWnkleOjHTZKSfEmMfqVAgIpfrenVn
+Day 406 - Hash UMEUGB
+qBtOOvQLXDMCSMJlnZrUZfKjeOCcNAmGipmSDDaxfCuuEUIoFLHpbixjqKNFbNJdGzihXnKWpuCOEyxXuWvjJWA
