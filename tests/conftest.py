@@ -1,2 +1,2 @@
-Day 406 - Hash qUopts
-fjdFeQKmZILwXhWUZiFAwVVzUNUMuqsJDhEomArGK
+Day 406 - Hash hGsAiQ
+aUhDWliAnvFBvCfQoCEnJxzJ
