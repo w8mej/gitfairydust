@@ -1,2 +1,2 @@
-Day 405 - Hash RaZcZr
-KrxkPWyPdhAEuxrExzMSTmfWSKjILEPmOMJhXnSAWxXUnkCROTwbMzAmDpfZHLRQ
+Day 405 - Hash barsMZ
+azCQdOSPbgDcgYZtcDkRfBAbZEwTMHENlhTEohpSrsrlXgCJWWIWsLlhdrLtUUeFw
