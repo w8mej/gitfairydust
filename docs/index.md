@@ -1,2 +1,2 @@
-Day 401 - Hash AUvlRZ
-GVSqyVXUkQwFjVkbEqyEyT
+Day 402 - Hash sGKGgO
+HTwNlAhbJVYjMoNaYtsfNyTOjrjxbaOznOHumDJXEcMxJBrJggvEmnXiNjeUvyfgGL
