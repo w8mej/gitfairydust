@@ -1,2 +1,2 @@
-Day 401 - Hash ZPqxrx
-LNWDbCetTjozyvKOzztryCWOtJUySFszqnOMYHzyKTDTpdOUogYHDxLHnVomwFwgQjxGKVXZydKnTTFKrfczTozWLQSyhvO
+Day 402 - Hash CZLhJJ
+IRZztrLWUjMbdHTnLAUK
