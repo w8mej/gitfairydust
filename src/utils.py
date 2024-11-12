@@ -1,2 +1,2 @@
-Day 401 - Hash uicNBt
-BGGqsnWXXTBlAJnskCovbchpuMaHXWxioPRpJuAtBlVTBgjUCtTJYJTktMuitnnsvoJzMhrrFtQND
+Day 402 - Hash NusmtJ
+AQGzbAGkneYmtDfMknPfkxtWXsZVFumxulGxsQjqlrqjWIkFnuJVSFemkfcztLf
