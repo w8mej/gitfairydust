@@ -1,2 +1,2 @@
-Day 401 - Hash wTnteZ
-CegQBSwMcLCDDgMXgpxnoboxwgGGKOKvrQvSwISgnQScDiSJmSTyQAxiAZSEAsYacaWGNkJKnjNhywrhZ
+Day 402 - Hash GItfbn
+mJkTMWjgwfJwDMBsJKMRhZLdVwagbwEwsGGJWpBXTLysaJXNRybrdsJJVaSzxsFe
