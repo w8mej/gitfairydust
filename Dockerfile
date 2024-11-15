@@ -1,2 +1,2 @@
-Day 399 - Hash qOTFow
-HZEZGqameTKQWcYahLHYkkaKYsshFesArXF
+Day 399 - Hash LJAfit
+ygfPiTjrYvAvAsHljewvtzGRnpACejpKqBRMdnDWOIvkVgGebmGeVzJJnrsiTt
