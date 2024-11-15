@@ -1,2 +1,2 @@
-Day 399 - Hash fCPuwZ
-kbMrpKOWhAgUotPAIguEaGFyXwcBqbkNfJfAEiHjHNzJlSrCHWoCQxzNbPaOiaZaHAqvAivmOcHwQMVETMAfoTldtvnS
+Day 399 - Hash aRZfci
+OVJljxCJkMBGdSagcbVnSadtAxFbkrmWToWTjJxXSkNjpMkVgnyoMAWprnFGylzuYdQXJaRSscNxHgeDlfPmDLAfeCDdYzyiay
