@@ -1,2 +1,2 @@
-Day 399 - Hash onWuBz
-BYUvwvZaOLVbyCmThlbYoCJnvqxGjkJLY
+Day 399 - Hash cwljBN
+wfYtwbuqfXYkcpiLTEeHSjuuomN
