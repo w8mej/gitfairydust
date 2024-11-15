@@ -1,2 +1,2 @@
-Day 399 - Hash bGVWCj
-jEbQKixCJEObroDyoFXHRqZgxRBmPjuyCBdyHzwvfxGlVPersYfLBOHPiprhUXJnlAES
+Day 399 - Hash kiWuzu
+OxBHhVWOqAkQoibCjqqeIcxNxiHsjLFcwnxxjuwlndywySVIvifE
