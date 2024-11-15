@@ -1,2 +1,2 @@
-Day 399 - Hash jNPfqr
-gFuEIgaSDeLqCHqBLeucrYMIHgsdmbeRMgMzZxxYSKP
+Day 399 - Hash fIzkGA
+QsFMcvIISNyfhusqXmifZHjHzVBRLCOoIfdref
