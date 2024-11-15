@@ -1,2 +1,2 @@
-Day 399 - Hash GdQDQR
-VTOBXfyXMbQjjGNUOTIvMswHuhvxRruBcCxNkgNyllskHwCIKpRfbFLfbldQpwLJzqiCbDGmMxThcbGLgTqttvKAApHuiI
+Day 399 - Hash HETBGh
+KWXgsPhCyoGGmOjWmqbdmkcUhwRVpHIqNyNbUAWvYbDQHuWpmoiOKUkjuOGT
