@@ -1,2 +1,2 @@
-Day 399 - Hash CdUurd
-cKCzIdfGWbzdlFayxocTnfIaxONDzFOzJiVUQMpQCWAgWhkBMMZHwQnLWiOSFweAPopmEPyYINoVcnRAm
+Day 399 - Hash pScnCN
+lHIETBeVSOBbopviLCbAiVsTSfHMaswCoEpBRVVcsTueBgtbE
