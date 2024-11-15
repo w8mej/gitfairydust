@@ -1,2 +1,2 @@
-Day 399 - Hash BDRfPT
-jrWTjtloTkuAnBnHVtBtquUPeGvqUqyNdfJftSMTfioYOcUQqFlkuimtZRncwRwVNfbUosLdInkQfxQSgCtQIGynFXJrAsOr
+Day 399 - Hash oCVwOp
+yMaSBBaYJKJbGXKtjJTVdZxjGjTB
