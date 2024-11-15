@@ -1,2 +1,2 @@
-Day 399 - Hash YdQGNU
-KafIPrYABxeaVsPIloUMgTPyDtc
+Day 399 - Hash mcnPdy
+zaKHAgttejHwSptAvDFaFcKxS
