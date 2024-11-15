@@ -1,2 +1,2 @@
-Day 399 - Hash CTrsHo
-YjnXbfFDLgiackEePZpfToVfZsWHnuLIuHuxsbUqWCmfvuHyMgdFUVjWkzLzLOEhnEYExutDOYMMLAJFnMDBpxVtIfnVhdxpUdWR
+Day 399 - Hash NCscli
+QHIOhunrvwtyaRBhGLkOFJbYUNoQPDfAjzxWZvkLiBjCBLckAYvPiOSAnVcslqkZcbHsnBTnyxXVtltR
