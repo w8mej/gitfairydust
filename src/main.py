@@ -1,2 +1,2 @@
-Day 399 - Hash CmNGZR
-udDCsLszYuGtuCEnDeYIwwbjUlCYRweZNsckiDrbaYfvunVXXwPwfPURGJWzrOTwbKTuCMmBWPyAJAm
+Day 399 - Hash OWDKKg
+iFYCFRLphbvBcezLHjGV
