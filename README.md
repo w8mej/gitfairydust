@@ -1,2 +1,2 @@
-Day 399 - Hash AYziIr
-uGxNCsgkoIsOjryxCrcvZpwPugPPQriOUilVg
+Day 399 - Hash ckgxys
+aUvsDgMiRqCcwZPASOwgXWBBIWnOyuqVeErnXzPMKxRICCoAAEUWDYYxSWwzvOWGzoRNbuiW
