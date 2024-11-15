@@ -1,2 +1,2 @@
-Day 399 - Hash LZunzM
-KiDLyIGnUIsScPqxUOGhXUUmOfDRqVNeEAdQzXeiGPeZyKJi
+Day 399 - Hash YQHwig
+rriPTDXwAPyvUJjtZkIlIJ
