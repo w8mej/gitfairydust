@@ -1,2 +1,2 @@
-Day 399 - Hash bIlgmE
-XdHKQSGfXIwrXJFLyULiFZNQHlgUBgXfCOnGWdfUKdOxdXyBefJpgSwv
+Day 399 - Hash BfBNOC
+nRuASprYDqCvZURGDAXwOxMFYnAcTYNCFc
