@@ -1,2 +1,2 @@
-Day 399 - Hash SOOOLK
-zgBSpBjcMeCLyiOkPqUPsoHZGbdnxBmRNihYbbkEDTcaqBBKWAqiTLTRMcVlD
+Day 399 - Hash MnuvIi
+JqaiHibZcMEFpIdJTSSsxlcEmFFrATadPmWOVPeFZHkPKIHqIXgUistMHYkpPWApzye
