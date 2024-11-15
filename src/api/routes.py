@@ -1,2 +1,2 @@
-Day 399 - Hash Otgljc
-jKnhfCnQFUVcFpqHdRMtuBExBFJfJfnojzHkHsaRdqEIesfvetY
+Day 399 - Hash cHlaLt
+DRdmcUhTAsoZnOhRTHDorfChVfz
