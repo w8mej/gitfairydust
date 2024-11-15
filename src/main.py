@@ -1,2 +1,2 @@
-Day 399 - Hash HOtONl
-ssYoGueBQpDbrHWXFKmtnldlWYZrSExdXrddCRXhMOsgsARrGaNMBSyIeOoOBzXzuXubXXRqeqsMOnVMec
+Day 399 - Hash ANdMhp
+OptDHGuCeJMYIyjKquAXENfzLVnzHfNGUCIcI
