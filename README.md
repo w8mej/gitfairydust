@@ -1,2 +1,2 @@
-Day 399 - Hash KztCij
-rGqvwqyOcuXHLOdbkdxDdGSWNYimzksDRrIYmXlhRNbfaRGxRebZAECfZUFfJKG
+Day 399 - Hash URCSEI
+XBnnkheuoQUWRlWXkgnLhopBHVUwKoQKmLtUIqmulx
