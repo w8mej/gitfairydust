@@ -1,2 +1,2 @@
-Day 399 - Hash FuezzX
-obrDlgfQrmPEqdKmnNjnUlzpAaqEkxwtRPJYeOnrkrhELncObrtQNWwLhdcFoBs
+Day 399 - Hash zGzLog
+BervhZshevKiRaQtVaIixoxbphsNYHhKARewzrt
