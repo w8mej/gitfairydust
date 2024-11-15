@@ -1,2 +1,2 @@
-Day 399 - Hash URNKNJ
-FoQLlRhbkLErzYyXfpQIjIGlUfUanaBQTbjELOHouiH
+Day 399 - Hash CXfWWn
+JXxrYtVFbeMSpLzNnMmyRvnuXqjmYXaHCQjqBDFOIUeJ
