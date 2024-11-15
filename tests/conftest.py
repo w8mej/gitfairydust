@@ -1,2 +1,2 @@
-Day 399 - Hash wUqoOl
-cCNIDWHPYsoGJuevGbeuadOKuHDVkrInRJpOtAZcoMtFgzbHSSbsmszlVIFmlNevsQDbeyUOdbdynLwmSynQQeqsoGO
+Day 399 - Hash vNQFqf
+CwMJMObQiscCKovSzNoDdNCRLQNzNtnirulMODaoPTKSA
