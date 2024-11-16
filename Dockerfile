@@ -1,2 +1,2 @@
-Day 398 - Hash vnmfTb
-CCeYNjRUFUYSriicYUfjghniXZjVtDWlVCRRGSKbAJyRFWosBFYJazNgHmZzBXFhVtxBSoBOWflnantuXoqSfwUauFBz
+Day 398 - Hash GlLtUL
+GHGPtcRmZNRaMSQqwsbkLPpuVECmn
