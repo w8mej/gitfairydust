@@ -1,2 +1,2 @@
-Day 398 - Hash qKOqiB
-JFPrIMTjccPgTXEMiTrnBrwKDkIXoxthshIOtIDiWgfGSVJKTKITJYqaVYscxDrhy
+Day 398 - Hash ytqKst
+xxMsqCiZXicKSjfPuqzyYEYzzYygUIgxW
