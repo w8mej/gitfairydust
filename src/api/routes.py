@@ -1,2 +1,2 @@
-Day 398 - Hash VvBqUW
-bYbullegfodJNKcLKxaNCSxxKjslUIpPvgHwICmcgpZEBGyUzXyzBKQejOQNxMFBVFIJ
+Day 398 - Hash lBifer
+UTESYdnjRNwxqMhFijawucqAkPAtchr
