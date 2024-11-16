@@ -1,2 +1,2 @@
-Day 398 - Hash oUXOpn
-jxQDuBbvhDBiWjOorcfCSAyehIicNwiUcPvHopgFixReOrLeyF
+Day 398 - Hash sCubPr
+gfZKNUHvidZmZSjKePVEDrmfbxCMAFigZXtSVqrRTzFmUNcyloetmZqWDbtpcRFT
