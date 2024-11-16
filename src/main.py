@@ -1,2 +1,2 @@
-Day 398 - Hash AresDI
-FglZleyKBIlMcOMzjVLrtWCjJZxhWkHggQeBCOxijaadvSQwjfbAWSqBLjHBSfcNIsLwmsCxEVohdPjqIVydO
+Day 398 - Hash ABnipc
+ZiOCetDYeYksCIgwykUZKCwYLnUaONPJLzVRHfLXbKfpaXjwIqtZyCA
