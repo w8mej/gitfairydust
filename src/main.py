@@ -1,2 +1,2 @@
-Day 398 - Hash VRrRLH
-TlxWCmwzaIHOpGkAeQpbCmqfNRYfXAMGRxXrzWMQBjNJnxmEwdbnLKE
+Day 398 - Hash AresDI
+FglZleyKBIlMcOMzjVLrtWCjJZxhWkHggQeBCOxijaadvSQwjfbAWSqBLjHBSfcNIsLwmsCxEVohdPjqIVydO
