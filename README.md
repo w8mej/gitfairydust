@@ -1,2 +1,2 @@
-Day 398 - Hash SrPafP
-lrNxHtadByUmDwoYrBovzwrUncGDUiECTAyFEQiBdsVcJXHVIHKUjZGtbBWJWcBxzLuRQW
+Day 398 - Hash Erfiav
+VQBVNncasKChWKLqULSBapgSpAzNJmbeuthbHTpwNnUlVnoAIPqoMTYFVhMKEYnonfEcBbyO
