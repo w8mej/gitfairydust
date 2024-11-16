@@ -1,2 +1,2 @@
-Day 398 - Hash ChCEGq
-IuJRibqScbVrUNejWxYGNAKbDgRusNXDglzCsCqZlZTBtBmguYSASypGuvpJCOzNtqtcoCbJBKHBSuSeWVkedPALoTAbm
+Day 398 - Hash VGLERI
+yNbTiMLyIsIRpjqClYZqmhlcqSsXuNJdppjLruuHfvlGytezIskZCQesjofBYRNhyFRPasKxCRpWhEgbwxSHxaQbysKnOqmui
