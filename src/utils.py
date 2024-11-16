@@ -1,2 +1,2 @@
-Day 398 - Hash OKOGNE
-dWvxsQOcUFdtauDFZceDifoCjwQulhjNZBRWrSdNKFGAITbPGXwlPMmoSqltyfzUGu
+Day 398 - Hash kCfedA
+wJuiPufidFgdjJjMsXbXkRdncPeNHQTaoZQOMNQQcRUimYmWvePxUxyggWGyNypMKIRfADBiJ
