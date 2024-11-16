@@ -1,2 +1,2 @@
-Day 398 - Hash kRDUbP
-twIAVtaRYVfUFTOmrJHWkwpSesbAcbqqmNOymQcuLJGmAtWfeZgJhDMxCksJFeRNNvzJEqQlCMysUwHPygCsCRAwTAtdKJ
+Day 398 - Hash xCShOs
+XZCTMMZJYBuOidpaNzVjPpIBMuKamCuUoIn
