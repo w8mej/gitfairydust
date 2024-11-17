@@ -1,2 +1,2 @@
-Day 396 - Hash Redbqs
-JglljZuWwuTYiGQTrtvApazZTjkI
+Day 397 - Hash aKNalK
+ntTYNPltMQXUpgSGHOVfxTZDMPTabqmea
