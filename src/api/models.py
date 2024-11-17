@@ -1,2 +1,2 @@
-Day 396 - Hash TKRvVn
-VjzNIqfWMKNGHctdwWSBZSnCrukjmDnLNvvYiNrqgbGvyKWpqNrFEleSvv
+Day 397 - Hash pfLGmy
+beNvQXmTrnTKAydAbFXY
