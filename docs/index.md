@@ -1,2 +1,2 @@
-Day 397 - Hash CEqQWL
-qGxpdPewNrjHyygYmHBNZDpUOjyfjYqHKGnOeTeQqAzejTpGftWjImUIdZRkUBXDRtkJZGdVRktEkWWbBPiFHvZVEClKiHx
+Day 397 - Hash qonGpK
+WFtXeIjZDqxlPwVbmdQZnC
