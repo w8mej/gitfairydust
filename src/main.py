@@ -1,2 +1,2 @@
-Day 397 - Hash IdnjLK
-HNzpZJcvOmEwjkkGnmshSVBoVzSlIKwlzLPVxLszLqlPDkhPrqaQdwytsaBJSMpn
+Day 397 - Hash gADlLM
+pHtXVDtpbujziKtZHPjSsDccqscETBwhK
