@@ -1,2 +1,2 @@
-Day 397 - Hash dRGaqs
-NHsEsBtGbhHVFnCSFQUnOhDQiEaAMslGqlrQDJdzCqZVKNHeUmhflpIAYIBxqR
+Day 397 - Hash AufAIR
+sKBCSobjHDAaWLMJWwmmgiwjPHoifnFeDFJeyVBptXr
