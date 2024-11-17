@@ -1,2 +1,2 @@
-Day 397 - Hash AYnutL
-cuibqenrZFaWgWGjtvZBEYqtJEDwgsPtjibTbuvhVxwffqZOnuXI
+Day 397 - Hash dSKoiC
+TJlVgjUxKczvLDQnjFtAiuqgYsnucDUEHVXvIzQDVvsQgIbdZemXDZijUVZkvJECHYYHIVwFnQoShtYC
