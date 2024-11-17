@@ -1,2 +1,2 @@
-Day 397 - Hash WAshfs
-hWnqadYmXeOPDIZKJKJxyGjscpFQDgzqsdpLdNhLQQOmdgpShqXqcRrdMCnwyn
+Day 397 - Hash JVQdgk
+SoPySAXUOKQKkAfFLtnaDvXbxCyPAlBVyvqxhcwRkWZAMeAsAgDuuCAZMMJZzgNqLFTgtDDcJoDWRBjtAyncfmdzCpfXLCodV
