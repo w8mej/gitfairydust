@@ -1,2 +1,2 @@
-Day 397 - Hash cBGYeS
-AaAVeoZnQoKZUgKYBzhxGPuyFaGxbFoABNrMkphwxipkTGLDChYxFO
+Day 397 - Hash tOfNgb
+hAAArluEznLxrUrbByvDkggqCFmGllAlEOkZqwRbboncnzXtiuEEwawvaidzfskljMkZWElbOUfTnM
