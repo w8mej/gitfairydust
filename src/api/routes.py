@@ -1,2 +1,2 @@
-Day 397 - Hash ibfVlv
-ptpShdugubHSlvhSSiyE
+Day 397 - Hash SETNor
+ERhdFRZAFiIKvQkfENuxZbmZeJtOmztummIzdgieIy
