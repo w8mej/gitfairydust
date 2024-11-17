@@ -1,2 +1,2 @@
-Day 397 - Hash RVUAeC
-HWTqsxuWAcKsCaPRqQejWWSdVUFDOeDovFTmYlcsfUDHlBqFfSkcWxxSsarEiWEUhXfXBLJbxKHRaxXOvOMCenZP
+Day 397 - Hash LcvKpy
+nDKGqnaBtZZjWoAySVrGnJfidvqrvhfmoPDy
