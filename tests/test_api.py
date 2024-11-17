@@ -1,2 +1,2 @@
-Day 396 - Hash trQkwl
-DovYkNzGGUmtZxCauuhjELozTJPfAxIawvrGlFvRejRDWfWVOOydwOPklHS
+Day 397 - Hash MBXXIT
+MtODTUbtghLhQvvvxAFVoqQNJvcwPzRKAhOfwrbfKFvOHVMfBHXTfslfegLwjAGxsLQIuPlB
