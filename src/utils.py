@@ -1,2 +1,2 @@
-Day 397 - Hash eJRBDX
-mqWBPAofnSObHqtlxcfWqpxqktweABJKZhNBfSdItgSVnGluJQuFyCZTjeVteEMTruqIU
+Day 397 - Hash ENIhCi
+wZmkolLnMtXSMchscQtFFCmc
