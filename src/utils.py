@@ -1,2 +1,2 @@
-Day 396 - Hash Giljbn
-lOjkbjZHBkgtPjGiqyjxklBaDPthbZYUXAoCxmZNoeNTSvXexToNYPIsOkPjeRSJPbgoCMSbuzLEBWbInPOThgswPPsJHeP
+Day 396 - Hash ZarkLz
+FSewJCfZeQCgydhgaFqeWQGRwyuWPKQIhkZKATzOdKOXHoqgegpxiRJgWyPXjcblrFuYnMIuhHZtDjykPcjOdP
