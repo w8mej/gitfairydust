@@ -1,2 +1,2 @@
-Day 396 - Hash zLsbiU
-oNWlmeAiSbePDoEkqaNrpgphgePZUrmaBPicYcItwPYEQvfLyoFgUR
+Day 396 - Hash afcCAl
+iSqcRMgMmieSjQewCYhdsHqiXN
