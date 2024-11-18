@@ -1,2 +1,2 @@
-Day 396 - Hash KnNrOf
-zflTSgImIiUDkPUYKNwKSYwmUumqFdIaxzrEazgCqAbLYuhxjRldkrtTmdVKIReymDITzLBuRZmHKZYGsTBsSMvKasfSPvkRh
+Day 396 - Hash xGUIbY
+IcrtHLSqCRmgrCIIrwPSUuKSLVcSixgntjmRRrPrybRzZoQKSCdBp
