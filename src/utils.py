@@ -1,2 +1,2 @@
-Day 396 - Hash nIcdBN
-GNRDTbdAfUTCZxTppuykDrcQKyo
+Day 396 - Hash wsFaLp
+tyySvYkUuCmlmFPaXQgywKTl
