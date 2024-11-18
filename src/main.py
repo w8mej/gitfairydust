@@ -1,2 +1,2 @@
-Day 396 - Hash fIldRL
-ZIwAtgicZwwoTbBRjwEsOTMFRWQYhBbYWnlokslgVZzLdyOMYnOBtLQuMQyXmNvoYPUvKZtmIyzUrJfDClDotQsgXJEgr
+Day 396 - Hash uDIUvF
+JJeMVgnwjLPzooToSSEIZQJJOGRVvioqsFszCtCBkmysyrDFXdZhTrLqvwDqsLnytcUZUHtSDPufaZOWhL
