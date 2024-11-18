@@ -1,2 +1,2 @@
-Day 396 - Hash EIawwJ
-yivUhXkxfWDqwmRnhnDOogRoezpaunhUWowpFBRFWucZmlhMfYeklCavKddWXAtNBxUOthFGRAKrVacjsxw
+Day 396 - Hash bMMuWp
+kpDgcxEPrbprVuHJcBohjgmhL
