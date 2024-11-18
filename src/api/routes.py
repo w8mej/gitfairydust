@@ -1,2 +1,2 @@
-Day 396 - Hash wTjjYy
-xgsTDMwdTPUZXgWZlXsKnHCmSpYjiqwRrVdDvHBVlgTRwImTbQRctWtZLKztEKCpGYlUWTBJqNo
+Day 396 - Hash DefPRU
+HCdwPYituGcZOFJeLDOGnGQzXoySpxMkzNxvZPyudKdenbgCCT
