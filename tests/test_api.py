@@ -1,2 +1,2 @@
-Day 396 - Hash ynLhvQ
-NLhFfggAXuLJgafKOxGpVgQ
+Day 396 - Hash TGpkbC
+SqGvEtDGgvtVEVghaISxpIqVOs
