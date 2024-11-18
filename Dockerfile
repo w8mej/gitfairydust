@@ -1,2 +1,2 @@
-Day 396 - Hash ebnMro
-EIhdipAGxfqxJnypvhwIcWwQQXQxTNzkoHfaRRk
+Day 396 - Hash WXLEiH
+BVElvrJegQltNdHgoLlHrptZJeiHmpUxAo
