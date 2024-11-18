@@ -1,2 +1,2 @@
-Day 396 - Hash CTWaJo
-UmPbERJmWTSUBeEAjqnJNcswrJo
+Day 396 - Hash dYAmPB
+XnBHdTlVELJKlMvaiGhmXvwLsdVTnFTFX
