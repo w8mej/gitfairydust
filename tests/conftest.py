@@ -1,2 +1,2 @@
-Day 396 - Hash RscTuv
-vlGKEqSRqZdBGKXsGaGYAJHPYKFqTLGewEBxXVzBdctuvXqtOBKhMBhgwjvmZRZ
+Day 396 - Hash ohVBWC
+WINsWugBVGAztSdRiUXfBNrBROeXlLqWiaUUIYTEUHtWrg
