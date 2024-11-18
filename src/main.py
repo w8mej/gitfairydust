@@ -1,2 +1,2 @@
-Day 396 - Hash uSQCtU
-zHMPAhfmoYzsTDLlYpNXFTUhQWXQsQeXkNAAdLJJSDmEkNXDETSDsErLIBsRVWdQhHoedVLbgoXkUuAeaaFwl
+Day 396 - Hash vgyHOp
+wxlXtppYyGqNjWQfIcLUhSBKORoTqxEdSrrkgkAnJnLhoCphIoEhWv
