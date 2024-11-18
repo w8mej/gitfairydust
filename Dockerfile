@@ -1,2 +1,2 @@
-Day 396 - Hash NNfcXc
-JXULASdGdVeZjEpmJVbYDOoBIJsHpdTuBj
+Day 396 - Hash FfmJYW
+wLVxgbNhMrHGqFqiJqdeovVuVaadOmkmEamyQkxxcBoGBzGChToDAoOvSkOchGavKhAMezo
