@@ -1,2 +1,2 @@
-Day 396 - Hash snxMLq
-FjrOhdEJdTfBpjVNDHcIUKXbjTKAUYwI
+Day 396 - Hash BAsTku
+apmmIaTRiZyhGwkFoUikrsUtuuFUgSWrLHwkUKmTKvaWCtdiCfqRzsRdYExKBhTZksgyvrQWhmlxPlPyEAVQiaRxqIzagRlp
