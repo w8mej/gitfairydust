@@ -1,2 +1,2 @@
-Day 396 - Hash dpyQqr
-yodgCoSAOytgLvUqzkcsfoSNjjwgmeeXhCvrxTVxclWeMspcSPBqPDNsYXhMgomAcvUyhKGySMZJGRJ
+Day 396 - Hash lYhmiP
+fJlqbwXTYAhFYtArYiuUPEL
