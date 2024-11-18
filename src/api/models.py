@@ -1,2 +1,2 @@
-Day 396 - Hash DfsqNj
-CHgBdvkykFmucFCUVruWiYMYtirCMAwLYKbmoGANtkzfVemNpmqErBOo
+Day 396 - Hash fdIvDY
+jqfDZuuoeoRqlnvaCzamhjiyrKnaRLlEFJAXsylgFUAEaqKeJHaRpGZ
