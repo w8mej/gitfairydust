@@ -1,2 +1,2 @@
-Day 396 - Hash EiTzrw
-CMyUhAaMVGLQGcUvKScdoPqXjKRkpelZoePkSOrJJLUPEGtJQmsXlXNtSizbXRSjnCCIQwdPvjakXxbrIHEEUFU
+Day 396 - Hash CPxoxL
+iHzCWWRWUmvhaTSxzUvRkmsqTfjSeBAxhjxGkyHsHAKsRcZZPXjRAD
