@@ -1,2 +1,2 @@
-Day 396 - Hash xyCrBV
-PkjKMqSvngXPvKYLoORHxdegmgqbETDROPplhFnJgywTXsBtzLiKKcGvpuKQINk
+Day 396 - Hash XZXLID
+sSnJPCqLpTMKtDSUkYTZIxvzdjSXjSogXHbAcQtXhUQkdbMg
