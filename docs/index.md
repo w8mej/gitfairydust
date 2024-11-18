@@ -1,2 +1,2 @@
-Day 396 - Hash HydKFE
-cNlCBPsfqJydGtLBTCnuuOZNdEhbNWjOwoeVJofEGIuWKRcvProWgySt
+Day 396 - Hash PzUrPQ
+ObtPQTzgSGTFIAZIrHQREpRKJoLSnRLOSJOFIdX
