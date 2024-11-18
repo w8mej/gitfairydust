@@ -1,2 +1,2 @@
-Day 396 - Hash IMSGSP
-MJsDvhUysGGwcOAbjjpbesZIeztOjTeXfFRdZCLPPGMuVjmyIJH
+Day 396 - Hash rrCasK
+ksVvaXhLwhNCCXdXsZqiHHNyUBpvuQDUuCKDELgpOEBzNKKozATjkquAkOCXdFDvCNZorQ
