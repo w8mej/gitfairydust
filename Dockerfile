@@ -1,2 +1,2 @@
-Day 396 - Hash LDsBUv
-CflzlNxhjJBUTGpjoXvyFqpJtlvXqvMqTsTxyinljLMkcJiaZcHWtQpEnhZNfgFVgEFEzUfaBfIEjtEnOOOvJdIPYsiqCUAMGWEm
+Day 396 - Hash MowrSu
+hTrPekhHVMatATyRiZuIjpgsIEMaDgTTdhNbKqyJyJBzhXoxgOfnKaHeKrYAO
