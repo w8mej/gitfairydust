@@ -1,2 +1,2 @@
-Day 396 - Hash sYUcyA
-ZsxPbOqLxdsrfxwpzaVLObfwFRZOnpjLVmc
+Day 396 - Hash SqRRRp
+NnjTSiYphTwMyngHJALugweR
