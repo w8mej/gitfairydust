@@ -1,2 +1,2 @@
-Day 396 - Hash sHEsIN
-nDYHqNROySpgDBeNFvDTqynVjngkPiiiOzJkapTFqswHmUJtzkbztApFLnhXAvyiacKiTMEHH
+Day 396 - Hash qRIKBs
+zqwLCCGxhYkXqviqkFxPbdVMz
