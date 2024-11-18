@@ -1,2 +1,2 @@
-Day 396 - Hash cyVvgD
-UMPIWjUMsqLEBUsuXHblewOsQYczxMeDDxXXRjPUvndVWXxGjZwqtaGvdBVULCOqlJQaehnfbydnLV
+Day 396 - Hash VCTKEF
+vXddhzeyjNTwxhwFoqUgHthtptIYbguYKoiRvcFlMDSwObQrsmbIyKhASHwPKBEjAYxHZsxSGUfcKLWnTLSkPGCuKLYnUo
