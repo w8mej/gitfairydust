@@ -1,2 +1,2 @@
-Day 396 - Hash SPNWUT
-WgHwapQvtmDBUaCWOOBLqUWDezeeKGms
+Day 396 - Hash vZvEuE
+oOxoFvwPlFnWhfyPjgcVaWbLtkJckkOjlkxJpnawgZCpKMEEVgoKbOa
