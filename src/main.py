@@ -1,2 +1,2 @@
-Day 396 - Hash DcEnow
-VezRHTBuOnnYMtSKftnsLBMRhfeqiHXBozprjWaiVZcgprSzTZGYtdxJbNLjxCSEPyjlhyMjMSQoTqyA
+Day 396 - Hash fIldRL
+ZIwAtgicZwwoTbBRjwEsOTMFRWQYhBbYWnlokslgVZzLdyOMYnOBtLQuMQyXmNvoYPUvKZtmIyzUrJfDClDotQsgXJEgr
