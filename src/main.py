@@ -1,2 +1,2 @@
-Day 396 - Hash gHuPCE
-FaCdypeQgIsUnWgqNVfSuyQZhgQffDEBvEYmtWyEqBkaCgjcxLyhnzxgNpqoPajgXQisDWZiCes
+Day 396 - Hash Redbqs
+JglljZuWwuTYiGQTrtvApazZTjkI
