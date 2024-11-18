@@ -1,2 +1,2 @@
-Day 396 - Hash REgWvM
-XWdFpHClMPJmZoFmjLykSuWrlGNtTauevahPSTjSmnVXarRSwsvgcoavRohb
+Day 396 - Hash zLsbiU
+oNWlmeAiSbePDoEkqaNrpgphgePZUrmaBPicYcItwPYEQvfLyoFgUR
