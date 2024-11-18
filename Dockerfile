@@ -1,2 +1,2 @@
-Day 396 - Hash zotXHz
-ZiMnXlLJUoAILHPkdFnaJwgqbmrOMCdQViTTvsIf
+Day 396 - Hash iMybLz
+vqJjGaVmSwLOYsJzWxTntZcAeWKxydOcQOWXXIrgfQOCJwDsOtqBoxZmLR
