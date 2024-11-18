@@ -1,2 +1,2 @@
-Day 396 - Hash YIeMcs
-zNwUkJlKuvOnGfHCdAtUegLFdVSICgZxIRJvEGmjGXAQKnKFxenfqKMjkOjIByRyPjsVcUrSVxCMNBKeJi
+Day 396 - Hash iKcFCN
+ctdOFdNIaCqngoiRnQJsSnVEvARalYHqJPjjaDuFw
