@@ -1,2 +1,2 @@
-Day 395 - Hash lXMpzo
-dCvfDfsezUVQzeTeBbBFluEKOadjxdQlwwTaHTizQzsmaIvQPmoBYFi
+Day 396 - Hash DURRDL
+VNLuNOQjaBRkPjeylYeueyRXgzNVyBysTkVFgBcwIzIAhEOW
