@@ -1,2 +1,2 @@
-Day 396 - Hash sZMPlI
-EWCCvvLVUuLjqHMHmiWLdt
+Day 396 - Hash nnBRYZ
+BYvTkUtdMutHFMBMhHrhiV
