@@ -1,2 +1,2 @@
-Day 396 - Hash nnBRYZ
-BYvTkUtdMutHFMBMhHrhiV
+Day 396 - Hash jnVeAn
+qQmEsWjYKzgOQjcZizPoeFHfTbXAvoifLiWkMWHkEEFlM
