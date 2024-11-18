@@ -1,2 +1,2 @@
-Day 396 - Hash brkASQ
-MExAejsYbEdYfiTADlyEadPlfaO
+Day 396 - Hash OZNVjm
+uzkABdjPKGpVGjLcPawJZvXfnWqjqrPketvYqWVyPOvHOsnLBoLSuwKzXrUKw
