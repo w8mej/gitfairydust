@@ -1,2 +1,2 @@
-Day 396 - Hash DefPRU
-HCdwPYituGcZOFJeLDOGnGQzXoySpxMkzNxvZPyudKdenbgCCT
+Day 396 - Hash hktvXC
+hCMrXPECovvTSPDLRpMTqYxDUHqVhcFb
