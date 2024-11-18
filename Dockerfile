@@ -1,2 +1,2 @@
-Day 396 - Hash DURRDL
-VNLuNOQjaBRkPjeylYeueyRXgzNVyBysTkVFgBcwIzIAhEOW
+Day 396 - Hash Psyhqw
+GiFuteGaLpWOtreJJXgsyFVvfrTPrBwYBFPFLDiKP
