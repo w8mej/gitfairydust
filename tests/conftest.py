@@ -1,2 +1,2 @@
-Day 396 - Hash WsbakO
-dprHZVHbNKSIPklGTzsuLIbssvaceteLVohlzAlMEzTStzugQYhpTRwAT
+Day 396 - Hash doRWKs
+EOxgumLbydgExgQEeOpXknCcaZfHcPuRXQuYfCXEpHR
