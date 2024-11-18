@@ -1,2 +1,2 @@
-Day 396 - Hash fXxYJs
-RwLvnclKDNnXCqKKaJYaBFaHLgHTtUeXiQCmJxpBsnDirdYOtwEoGW
+Day 396 - Hash QTONXN
+nORluEoanXuGCJXjXurRPrnOjfUZMvzRL
