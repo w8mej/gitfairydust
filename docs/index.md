@@ -1,2 +1,2 @@
-Day 396 - Hash GUYVFJ
-VSjunwfuJscQDQEdUHjrkFLenroXjYmeNzOOyoWaeadCatmyVmEHvAI
+Day 396 - Hash iIDrCe
+HhCNJxhCPaqsoCqHRwartoDwEkGwPrvuHyCbpbDiMhJVTuBUtlSuDNSWEJbTBcZBTiDLEWqJWqirGzfEGqXHrgQKlzbmH
