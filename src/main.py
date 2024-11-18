@@ -1,2 +1,2 @@
-Day 396 - Hash NxtRMc
-HuwzDYjSTCBnOdTuvRLNAbHWreICzaXrdgbwMeLuochwAXfgGkUVLVmrRprsOhNgZvVOCAjSnwEnIzsyFtGgsusJHPAIFoDO
+Day 396 - Hash DcEnow
+VezRHTBuOnnYMtSKftnsLBMRhfeqiHXBozprjWaiVZcgprSzTZGYtdxJbNLjxCSEPyjlhyMjMSQoTqyA
