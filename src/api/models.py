@@ -1,2 +1,2 @@
-Day 396 - Hash cVrQuq
-mqxFrQQIvsxMgricvVFqYiKFEuPidMYiczkjfLSdIgmUQrDGYWMBsxFqDBOrMbjbfk
+Day 396 - Hash CoGOKr
+jQLkuUVTWCXuoiZrxNMPKeBVHSpNw
