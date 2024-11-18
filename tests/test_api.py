@@ -1,2 +1,2 @@
-Day 396 - Hash BAsTku
-apmmIaTRiZyhGwkFoUikrsUtuuFUgSWrLHwkUKmTKvaWCtdiCfqRzsRdYExKBhTZksgyvrQWhmlxPlPyEAVQiaRxqIzagRlp
+Day 396 - Hash ASkNCk
+uslWIHVOXEidexDRRUVSEtzBFUVQRnPsHAPmLvyeGttXpDhvpnuaASCsEEFHai
