@@ -1,2 +1,2 @@
-Day 396 - Hash QEGABF
-hBLGvGdOJLbldNmAXKOU
+Day 396 - Hash gHuPCE
+FaCdypeQgIsUnWgqNVfSuyQZhgQffDEBvEYmtWyEqBkaCgjcxLyhnzxgNpqoPajgXQisDWZiCes
