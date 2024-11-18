@@ -1,2 +1,2 @@
-Day 396 - Hash rrCasK
-ksVvaXhLwhNCCXdXsZqiHHNyUBpvuQDUuCKDELgpOEBzNKKozATjkquAkOCXdFDvCNZorQ
+Day 396 - Hash OwbyOl
+AgsZJoUeZHizQIEirXUaSloxUKSzjFZiXQroxtIFinJWAbqfiOejbLPoRPYDnnYgtsCWdKBICpzRoIRW
