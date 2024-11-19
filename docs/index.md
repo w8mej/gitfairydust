@@ -1,2 +1,2 @@
-Day 395 - Hash NEwNcl
-hBKsEFvtqQxVpxrIqMZUwKNZKeUmoKnFiMRCUYKVfWYdhZQfwNOSQYPMOWgkJhMeCXGHIRiNWaztresNvgizvbQfRbbQoufFEpqE
+Day 395 - Hash DdGAin
+gqlqdTqmJuFHVELMdIAlRkxpmCROSQNdApStwKISZVBbhmfWtwSGSpMmQAeeoBBWVUtArzCW
