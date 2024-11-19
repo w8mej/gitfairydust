@@ -1,2 +1,2 @@
-Day 395 - Hash Kauieg
-nCXoMwBSuIFMVUaDsHUvivyghxIsQWpn
+Day 395 - Hash SwJKwg
+VoYArEjIkQNFEGLHIPwnRdSmwtPOOaqHjMO
