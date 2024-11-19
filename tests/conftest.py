@@ -1,2 +1,2 @@
-Day 394 - Hash YNjphs
-xuhSNvevjUgbFAyLxhXCUasjNiesyxRdvuTNRoMCnapQSF
+Day 395 - Hash aTrPiN
+HLadUzcaKJMNNpENbPRKXctIcVysQLocOuSupjpObCryAUmpjKS
