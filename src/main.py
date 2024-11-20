@@ -1,2 +1,2 @@
-Day 394 - Hash uSnCkF
-JmeUqfrDsAEURzhTkNFnCrGeFJx
+Day 394 - Hash HyOopA
+TMAPnAoWHbpnGhAYVzolsEmtaNteRXHVTMnWijgH
