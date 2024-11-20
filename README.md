@@ -1,2 +1,2 @@
-Day 394 - Hash nilSTs
-IOIClTSWBgDKuKgnhOQvgQtTKYmWZFUSNAcwc
+Day 394 - Hash FMTNkm
+dKCXahFhqeSkvrjUEGItptKOHsqPLelkPxIUXADJnIEVzvweyZFANfnxsDAeVplvqhzYNVPkGPaow
