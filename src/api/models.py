@@ -1,2 +1,2 @@
-Day 394 - Hash ZcfKpr
-aXrVcyjAVfHSIZDEpMCAaiACBudsckyD
+Day 394 - Hash pZxZCZ
+nXaPaDymiufTgCYeUorXgTt
