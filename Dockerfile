@@ -1,2 +1,2 @@
-Day 394 - Hash wUlZXE
-ReYUfvEQvBNvyBclhlBAUjvwQIRqWXWegNufeXVgLwHnidnSwdYrMPxzuRkcAmEM
+Day 394 - Hash piROCx
+tLvLRrtdTRWbgXxiKBMWVDvYWevijVmozPUbkJckFkGFTBxNOPJrd
