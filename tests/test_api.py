@@ -1,2 +1,2 @@
-Day 394 - Hash lXraNp
-LnCqiuYEgaIwzHjpbddnBcvaveIxlBbtpJZATJsuaRrtjkxBMMenXBiwU
+Day 394 - Hash tignao
+LkmivBkYkhHQHITAMQeRyBzjNFfJGtWBwFtZdQSFYRjnKfXuiHMNqiUkAXpuGiQQsyTDqKiQwYmvnmCUXrBrjYHR
