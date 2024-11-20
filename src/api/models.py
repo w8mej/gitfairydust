@@ -1,2 +1,2 @@
-Day 394 - Hash zcPowC
-MuJrOwIuVoLgFjYHsntiWVvzWqcCeacbStJzNpXqqytrpUXVZCtUcTIw
+Day 394 - Hash ZNYRib
+ldcWwKEvdDWHykqMhdQcGWnNPLIyxPTiGMBOvfgDog
