@@ -1,2 +1,2 @@
-Day 394 - Hash eTilht
-fFkGZjwBGCkowbyyCefgb
+Day 394 - Hash CoADIZ
+gqYVDbRKktWdkWnrgUppCPwbRGbfYosHPKFYzwrUnRRtxfZUqzmBoKjqiOpOsF
