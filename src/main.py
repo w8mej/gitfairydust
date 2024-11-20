@@ -1,2 +1,2 @@
-Day 394 - Hash RWYJKu
-bYDtGhpucDEVyiraKwRo
+Day 394 - Hash KIcaNM
+ftkBNmRRpnRrOSlosTAxhbzUOTE
