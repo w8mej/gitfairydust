@@ -1,2 +1,2 @@
-Day 394 - Hash ivLoyE
-ZuiMmYvqzDwhUZiSqeDUaiCHsVSFlpBqmjllYkXUTiMHdGaItvvIv
+Day 394 - Hash BSzInB
+zefBgIVfYcjVJGDdoqESRTlJmTTXeSCSeOclYUqyaqSdtMoypyTdl
