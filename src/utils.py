@@ -1,2 +1,2 @@
-Day 394 - Hash JsTeJU
-ajqdrEBHYOhUyTtyKZessNUilqlHzsq
+Day 394 - Hash OfLKPr
+TSgZDCxIbfyaVxtXRoPRCJNoB
