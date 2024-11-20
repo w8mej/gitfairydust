@@ -1,2 +1,2 @@
-Day 394 - Hash znZEfM
-VgfVZTshBRHfqJaYCMbOYbbf
+Day 394 - Hash unELIt
+EZlQwRnRVXYRRUcmHETIpTrGWSfTMOafCjbskFSrGGVQuGNKZDXQMEfcl
