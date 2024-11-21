@@ -1,2 +1,2 @@
-Day 393 - Hash UKxAYV
-ypbrgLvvCyKwgpdExTVxJRqBMaNrMuOxvJFAtZUBSdSuJpNJXflgsmZphMvopPQuaBlAvkHjSDkyFEedjHNiKYNUrXTzrPvS
+Day 393 - Hash OiMNvY
+hqEJesqCorkaUwqbwHovyPazAtZlrmA
