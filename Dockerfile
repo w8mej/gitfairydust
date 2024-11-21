@@ -1,2 +1,2 @@
-Day 392 - Hash ieYKDJ
-ownkZhhgCyWJXLswfcttSYkHVWZLnNwj
+Day 393 - Hash DowNBY
+daphXfuhUcMaRLaQNwKVNdNSxeVKjyvKGOaDmSFtPS
