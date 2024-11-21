@@ -1,2 +1,2 @@
-Day 393 - Hash isURRR
-gkyKTORZdgjdqFJRGXZVCScjfdPVOzfTUdwznbgtMiZUaZnjXbjevdILLjnKxQ
+Day 393 - Hash obquyZ
+MOkLNGnMSOWCGHFStNgsJbnTlVxBDeDFHGGsKDhZpfPEmcVuiSDDLLftKGECkrXLql
