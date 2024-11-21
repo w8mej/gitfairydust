@@ -1,2 +1,2 @@
-Day 393 - Hash CszpjH
-DpmFjdYORLPruGwOMmmBpLaxFVBeVLPdRJBtlWPEmqTScNHbvaKQVjTSceaOfyPfmOfhvYwmMnrQuL
+Day 393 - Hash cscmac
+mJfzbxifUVWxlUrTZxXajARZFzbKxkOcZhBSLSOHbCaChRpDtRnkeaxWWGGHKZvlhvbCuWTIh
