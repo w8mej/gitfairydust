@@ -1,2 +1,2 @@
-Day 393 - Hash xGVbmf
-AltLZlqiXVdqWOYPyCFvEgsyjPSSbDGwylOvpBjxexQFPqVRJeVrobXLAHKZNOPEZvSvtDoesCQmPwCmutuCEsGL
+Day 393 - Hash lqwXwf
+ugLLyZNVzSrjVIDPCKBKvqTVIpLavoVh
