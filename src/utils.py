@@ -1,2 +1,2 @@
-Day 392 - Hash kiaXIY
-CjHAHtahMLEqEGhuswfkBdgXNBFkHjUPpldHGqNHWAtAMOsdwNneGTbot
+Day 393 - Hash LIKNNb
+ZFxZNcyhZVuFeqWqoLGACnHBBnNIiYxbhFsVHVcTnXnhunGiLpCu
