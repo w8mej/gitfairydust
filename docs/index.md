@@ -1,2 +1,2 @@
-Day 393 - Hash MeyUDU
-GpzCXBTgjzDfvjFoZZBFXbUw
+Day 393 - Hash smiIjh
+dlZLxneaavHVtBFMgeNb
