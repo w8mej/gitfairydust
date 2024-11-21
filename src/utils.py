@@ -1,2 +1,2 @@
-Day 393 - Hash FOOUCs
-NylhavdUzNvgOMJljHyCqMraFHnckWgMpuodIAOapvi
+Day 393 - Hash gdEgeL
+ahbwELeGMlzYClNfIHACFeKHnyFVDOXXmSjSmCpkhfYttMctADcbTVaRGcWQdtWTbHzxprmLq
