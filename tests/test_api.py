@@ -1,2 +1,2 @@
-Day 393 - Hash KCIdtc
-EPWtrhzrHmpqBEzqDwfCIpguKFrGZPSVtcoyisHwhgmHOrijgOUKWRzruHwmstqRNeYBnHhUIvqpndyLUPxObxpHbYlvUVyJOnHU
+Day 393 - Hash gDNcJe
+cEfKhyuSdOlHDpWdUSNHOmXTkfCBIkeAynKsKuKtObtganQmEcsWrbqELTVpBU
