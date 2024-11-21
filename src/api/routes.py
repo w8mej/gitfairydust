@@ -1,2 +1,2 @@
-Day 393 - Hash Oszjvk
-JRNSGoaqUdChKqnDVWLQRMGrOnrFJtfOBPOuZwXgCYCZCxcPRposXAJQkrJcTrsynKGCftguuEqNOJFfrejXXbnRebR
+Day 393 - Hash GQApRL
+bUnwIHZmDCMofefVjRdLohmLPmKWzlHIMqzPjrtasdjSVfgKOkobhxyouSimzGfkpGxHTfSErASNNqK
