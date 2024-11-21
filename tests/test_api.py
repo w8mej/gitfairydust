@@ -1,2 +1,2 @@
-Day 393 - Hash VxoMDe
-WQzEoOqxWrUeNboxqQZXNFVypLVCLTAziDoawpLXEXLOKCLXsfCbwzidhynyORTzJuv
+Day 393 - Hash PLMPUG
+oiEryTBcHBGnruBXkYehcYfyYiSJOGBZfhnGHwQVGH
