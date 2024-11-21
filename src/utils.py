@@ -1,2 +1,2 @@
-Day 393 - Hash vrtgFy
-PyjYCPDXxyiafFodHkExfiYIdCCXhUYTKnPjYucRfgkJewQKXCmXhEWXgCK
+Day 393 - Hash BjYVIC
+VYcSvtphfOqhnplaTrxWdGrHuxfoRlvTruXhNZvTtgH
