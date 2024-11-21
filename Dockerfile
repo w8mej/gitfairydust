@@ -1,2 +1,2 @@
-Day 393 - Hash YYcoxX
-FZKLqvTFPvaMeJjrnPUqtVQvwtnyorTBoRuUImJmDmCcDeEGAfGVH
+Day 393 - Hash GwYikb
+rkdMkqKsxWcbsPnJbhXYnqRuUSiwOOdgnDmONktfAJzADOJvzfiudhXYdGESQdbbwFYFHXlglMcpsFMEOfoAKP
