@@ -1,2 +1,2 @@
-Day 393 - Hash anOCZJ
-niizjSLftEAMtjpThIrRYlArAWJZRgKGMrRtnTcewHyr
+Day 393 - Hash CQUBML
+kyWaKutEqdalIxTmyDUsmhEdGnlgpqBpmydWEDKkqHMbDZweSqooyeVsYuDbWJF
