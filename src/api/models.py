@@ -1,2 +1,2 @@
-Day 393 - Hash gKINvl
-couRSlscfrNAwgieeGAqaGYSqrbuAyicmiVADTtbbzqazNEpoZoVCNtr
+Day 393 - Hash PcMBip
+PhlfGLamXEZTsOkIuakfH
