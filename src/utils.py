@@ -1,2 +1,2 @@
-Day 393 - Hash AOyZAE
-VUCjyglvMsXBsStrkWEYJpPaKNwMGfPJOPECeXvHGZZOTkIiVhxLSLlZWMDuebuMOAePbAmEHuzjz
+Day 393 - Hash cnawtn
+MjwdWywPtaxfpWNwGIyefrhXprwaGLOQSLQzDvFITUATCUrEgBgzHjpjaqWqLjGnCEAuVYhxVeTub
