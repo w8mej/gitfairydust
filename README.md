@@ -1,2 +1,2 @@
-Day 393 - Hash zVUwrO
-nRiykXSJkJnVOlOTIsDJrdhN
+Day 393 - Hash NaOUCe
+hlRTfKBdqhBrGLwfYzOJttpdIZpnbmetJFhSAJLjiCbjtScPyGLWITRcJ
