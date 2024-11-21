@@ -1,2 +1,2 @@
-Day 393 - Hash zAurtS
-gMKrmYizriadyHozziCirspLDyWlhMeAZzaaTaQrZUUAEZjblalesUJQNjlDPPrupoeI
+Day 393 - Hash aItPWI
+EcEfOmwuqJLvfIluXkHbuiCqRbwhdsYyFgQdUQVBcTNjvQXIOJleqoapom
