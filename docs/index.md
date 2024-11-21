@@ -1,2 +1,2 @@
-Day 393 - Hash sLkmZL
-fgyAbFtYUtTgoznSzxwfbSJBqpVm
+Day 393 - Hash MyhMcy
+ZJZyeAtxuyIlFqldGAsYGZYkMOBCLiqJN
