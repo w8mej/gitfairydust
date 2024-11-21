@@ -1,2 +1,2 @@
-Day 393 - Hash hHjSCP
-gkgFdvNPsOpRJeSzTrKTdAEIlyaryXaMhGQrIsiznAqlSOphyfOIYJCWGhwxawQ
+Day 393 - Hash zzctnw
+pbTsuSPUNUDVXwUpptHokCLEhnHErxRqcjRtOhx
