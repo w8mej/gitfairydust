@@ -1,2 +1,2 @@
-Day 393 - Hash edSUuM
-vGBzHHWehvOoBVROaConzKfIxLFPtyVAHhOiEClBfErKGpYmDihKObAWYDsPRJqIapY
+Day 393 - Hash fptwti
+AXTnQGZhEicQDJKfrXjshHVZBihowuXkcpxvnqCGnQREiBRNAjfbPeERUkrSzTMREXsfCYd
