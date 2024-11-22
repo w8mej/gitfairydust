@@ -1,2 +1,2 @@
-Day 392 - Hash dRDFnN
-tXjcqtTgubHvqkQjizzZxOBSIEDfNlMlJQDbhJxCMVfAdpzupFVhgoxkaIJLryeIHsPilmgNtcFqFCAvaPjJLfp
+Day 392 - Hash CmQZst
+IHTOXOhKylkJCVTbrLjthQGTLThpFatQmseicuZgR
