@@ -1,2 +1,2 @@
-Day 392 - Hash AcSgcm
-ILIuukEuxeNYLPcLPigbzIvlKoQLhHxROihmPVBjauZEw
+Day 392 - Hash MTFIGS
+yabMoEcVPHfADroReistREhKTwiSOYTRBPRaHlVjqkXScLAfuoCVErTShDgiIuzwGkeMxFafQTHtxBZFbDGoVPihqLMKi
