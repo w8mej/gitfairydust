@@ -1,2 +1,2 @@
-Day 392 - Hash AuScOb
-zdIsGPFiOuvSagPhtQpqVQcZjhipzznaamPrS
+Day 392 - Hash ifFCyi
+HdaWRlPikFehZBlXzdRVsXGysPtyRojswoGJivjjmIoLR
