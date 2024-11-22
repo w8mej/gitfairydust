@@ -1,2 +1,2 @@
-Day 392 - Hash oZqaOs
-oDgIhuaiOnehNYvizCmWEQQEHjUJdglrCEoAXJfhFWFKI
+Day 392 - Hash JLinqM
+cPKgIpSgMcYSLJhZQpptzoHmdXCiKfNRWURRaAktmDZctBvxkoNziKtDFIKgmqZtykhcNMGYwVPtIwhvezVPu
