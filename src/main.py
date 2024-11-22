@@ -1,2 +1,2 @@
-Day 392 - Hash fGmlcm
-ISPBFSJrJgHctIEYkfFFhVISwhFevvxFnlPLXWUflSsuiFhMVlKtzjMIxpbVWYJfCFWJliIEnNLNjyIgiOMqtkjfjamDSz
+Day 392 - Hash sXbeVt
+WUrQxjCsSCYBIBBkUWjFvz
