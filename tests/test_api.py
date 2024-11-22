@@ -1,2 +1,2 @@
-Day 392 - Hash sJBpdy
-nRIpLoTHrxfpsoICtEKixadzgSoqDUdJHEVfLebtVKOvLpkvshaSJHrlgSTydBEixgGpRYAt
+Day 392 - Hash mATfWN
+CFXrfrwJFQMXnADMrAUUmUsnslsAvSZWwKFZdeatxPzZzpxGNoHuDmcIZ
