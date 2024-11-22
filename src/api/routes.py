@@ -1,2 +1,2 @@
-Day 392 - Hash hHKCdj
-nHIYZMEwoyemIMTqrIxrjOECuBfTObHreZYUPCPdmPGMlaEMEZIaIlLtbkLrAdgJwwercvwrdRtlDSKsCUqgtqRTWArZXXFKW
+Day 392 - Hash GuyNdm
+rTGAQJQANtHoisNjKTNyMH
