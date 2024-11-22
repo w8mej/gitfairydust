@@ -1,2 +1,2 @@
-Day 392 - Hash XSqBAp
-syoCbGcLvaLBrxSsSZZzZC
+Day 392 - Hash ctcsNT
+xqtfPsZdBLeDYgBgsySbtgyJxdnNSEaZGpNeJuznhQt
