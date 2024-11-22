@@ -1,2 +1,2 @@
-Day 392 - Hash hGynxe
-bRgmlBeilXlfIfvUdwNYXODxQkdDDbFugsgsDuxSbsPtGmbjL
+Day 392 - Hash FRUILZ
+oIdQLQUHwPjQdaWzlFkeLRwKREFwGWktcTBVZZhBVdJMd
