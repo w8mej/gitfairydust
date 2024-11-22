@@ -1,2 +1,2 @@
-Day 392 - Hash RNnauP
-uGXabcYnXeoSwIyifaNtWZuRdkbJEYylkWbzZjbatOjACGsKgwTgnFLUFmiCTkX
+Day 392 - Hash SHESLT
+ZTBeMHjugwHDiDzTTkRHDiFXKuuyZMbuSZptShBsSmxzRlMQikttmGxmQmgSSofzrgllPTMqNtqBPrxnSYjbPWQrXpigZmrFt
