@@ -1,2 +1,2 @@
-Day 392 - Hash dJJmki
-FauZrEHtelelLTMGLMRmDofEcFnXuMVVDlrXMQjJwJbdHgZVYvRsGZkjSHGWoxdjKEEVjsmRemOlda
+Day 392 - Hash FOuArS
+nncGgmAYRhNBnUmcCwVUfnOOfvTeJwDyhuGAvsXbesoryyZvqmdGxriahagQWWrjoQSMCQiWXCdNjFKneNAjzqNusOGPLSgLBUz
