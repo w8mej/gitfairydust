@@ -1,2 +1,2 @@
-Day 392 - Hash GWLLBC
-GHjufoWChrDneiHfRWZqPfSSoeNUeqaFEhsOunOaw
+Day 392 - Hash yPNGEt
+ihQNcVSUgtXlwmyQOUOWSixQHKZqvZfhnrzQTHkTSeixJjPeizLQWyPlPoQtUxrEPfEzmRrofRnNeKXlKXsIYbyMkj
