@@ -1,2 +1,2 @@
-Day 392 - Hash HvEnuv
-iqCtTjTVeuOSLxxQjuuuiSepsrOiHiKBppyNWzrwiYEZnDVZulnHpxVay
+Day 392 - Hash AuScOb
+zdIsGPFiOuvSagPhtQpqVQcZjhipzznaamPrS
