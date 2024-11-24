@@ -1,2 +1,2 @@
-Day 390 - Hash NxtQDN
-zTPIMmKsKJAqnblfrcfgeHBzVGBSXmZWtdBmUtjWFZofYmWCtYyfcDuisqzirEXDjyDl
+Day 390 - Hash knicyl
+bCiyduhXnnlBNgYCedBWFMITeuUeDnBIMUothXybNrskyFYoxKVUOxZfXfUtayxCPWftgidTxhJQZLNPmQbvtFzNMpWZZYlqU
