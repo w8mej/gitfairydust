@@ -1,2 +1,2 @@
-Day 390 - Hash yteGYl
-LADormLXqiTtqnBrcVbZvDVGKRaUxuyXoZAWKFdWOKTfkxwvhGLDjEHwdEwRniisnVuAvIFUtjEdyibTOesol
+Day 390 - Hash WEDOOR
+OonGScVLdkzVczKFJXeR
