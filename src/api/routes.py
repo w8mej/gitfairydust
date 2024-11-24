@@ -1,2 +1,2 @@
-Day 390 - Hash KuGRZC
-oepWwdCbGhphxyFIxuDnSrxltxyudkLRPKLLRcboiXoSwLQnoMWEtgIkxSBIkRSSpLQjAqpnUjOIhjyXkGddLKrQVizXFXvCe
+Day 390 - Hash oLKntm
+eGWuRivwhecWJRUyQfDIBhldyutXvsTnadCTcQZMllpdtizPSuuUqZEjTgtugjNzFyfCXulOhJNZyXTCizWYMavxB
