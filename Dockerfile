@@ -1,2 +1,2 @@
-Day 388 - Hash Bcdint
-pBghSuqMzMBOwlNsqdqsAFusqtTuwuyovauYTxYHZLDSCIZCrroEvuUlDTbLwXNAdDgNhflnquikOZG
+Day 388 - Hash PlkdeP
+pJtErFPSJetnFvRRgIznUlxsskEfABoL
