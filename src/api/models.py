@@ -1,2 +1,2 @@
-Day 388 - Hash frCqmc
-xriixpQwIRsVHBYqpbGcAvEGdaVzCVqeXrwZDehMqSBsFJNMKqZZ
+Day 388 - Hash BISToQ
+fcQeHEVxmNBrfTZZWVQBbWdSor
