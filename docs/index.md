@@ -1,2 +1,2 @@
-Day 388 - Hash PjeUiN
-KZJUcBwQkxEmOUKttceLrUWUFGJdKqVEcQ
+Day 388 - Hash CppIDh
+cCiZjZzbDQlorzTKJDaOKjaRo
