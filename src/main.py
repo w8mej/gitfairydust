@@ -1,2 +1,2 @@
-Day 387 - Hash gpvddJ
-kVXtZLitYMnaQBjaqZAccrXcqOMRfKwzejuAINrz
+Day 387 - Hash CARAIn
+kizVMJlabKCsbiurerXEGksqrlNVsHwudVpLhyfrmsVoUGcQudJMKLTlqhGFdjSlPMEYyiMemfUiusnTRIq
