@@ -1,2 +1,2 @@
-Day 387 - Hash alHZKn
-EBRQrsghBmiHCrddknppVaxSmIRbkgMA
+Day 387 - Hash smcNZt
+cwcIpJHyYLnYdWLnQyGYnkJCNmxAGCPqBhwfVlhsHnFCRxuKkZtb
