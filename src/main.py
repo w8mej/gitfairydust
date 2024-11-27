@@ -1,2 +1,2 @@
-Day 387 - Hash ZguqLC
-UQADbquEWmGAGkSEfuXbjbJVNRPNBkprNImckVC
+Day 387 - Hash QAUHLi
+bLsWWdXcfswoOpTSAPnArPsTNTaZPqgTwwuXbIm
