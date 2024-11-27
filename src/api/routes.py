@@ -1,2 +1,2 @@
-Day 387 - Hash MRockS
-mUnpocgAXKrbKcMiztDHMVCxAypokuuByBmQIL
+Day 387 - Hash BfpuAW
+KtZviAeLCmRDKhdywJRrGcNMTykCAWlUImpPlxGAMsRObvDUs
