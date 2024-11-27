@@ -1,2 +1,2 @@
-Day 387 - Hash oSypTS
-kklDwxrmOKbLVdqfiqbuDxFsFHXEGXPwyFKwReSHNruVgJhjNmAtNG
+Day 387 - Hash GyStcZ
+QMgnYvnmOaIBzsBbAHqsfoVCWRjgiFBAaeIpKlo
