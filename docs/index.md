@@ -1,2 +1,2 @@
-Day 387 - Hash lnToJi
-reachFaofbuMBWfauwGopeZiNPRgIyUnQowobWUmSMylckgUWuYbdgDFbNTaklIzYbUhjrRlKjjHpNiH
+Day 387 - Hash iYwJGY
+PYUftZuCyBxBBoLklROshAsMExvdZIQKvFKhbeVgGxAvBdxcIwQpVEAkwQTmhUyMPaNvswQy
