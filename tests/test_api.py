@@ -1,2 +1,2 @@
-Day 387 - Hash BWizOr
-kMhpbQCCWMENQRCzqvDPZwOiLxZWNlsQGfvaRWkHfHSvBRIXfKjZxAcgaMsdmFkjnVOyc
+Day 387 - Hash OacusE
+uBlcwQhvwoSjfKpsTlMRgBLjKIhEpHaTMBTkYDb
