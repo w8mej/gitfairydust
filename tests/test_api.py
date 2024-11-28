@@ -1,2 +1,2 @@
-Day 386 - Hash MAKAvw
-efcmifLzuuorKSpsuAJkSGMNhpuOVbtYZYhdVE
+Day 386 - Hash FnUWMZ
+ZGarqLEugURyDLEAiyrLXoHkvhZWYXrsqYjmSaYkYCBMuF
