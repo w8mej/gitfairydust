@@ -1,2 +1,2 @@
-Day 386 - Hash IFHShw
-vDTFokXdTPXEpToRuRNieRAbvp
+Day 386 - Hash nEWYTN
+nytLXBlexcmpIpjlfczoxghqaTVJGoPrFiLaBsXZGYZHLTTeHuLaRkiiOVMyNocDCaEefGaICpUTFvJVGwbuRFpNhGv
