@@ -1,2 +1,2 @@
-Day 386 - Hash RRNIio
-LHCaVSuAVzCVuKNFSOdGqTSGuffqpaSROdcNsmFHLbMDqwOSHqV
+Day 386 - Hash cUlOpT
+yzLgBEQtncRbRWYHDCAhnzfDTvysZBWzAVrVxSyxNXxafZuU
