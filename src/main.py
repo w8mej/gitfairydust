@@ -1,2 +1,2 @@
-Day 386 - Hash PiKwuX
-COkgVZkMeTggmKTXoamFfKNrePkNyjdEYYoarceRrIwqwhhPtKzjPFF
+Day 386 - Hash oiQnAy
+GThfshKrEWsxGhFJmeUrvUSlDIWYBTNIvUfNieFgfvecEYHfokNCrFrhTsISYDoCUkVgfBmGhtoqWxjaDmsCkumdNvwUQdegYr
