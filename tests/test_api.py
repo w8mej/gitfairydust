@@ -1,2 +1,2 @@
-Day 386 - Hash zlZCEV
-EzzzcbJndCqcJUmAnBOqyUtJqygt
+Day 386 - Hash ZFwBMZ
+zyxuqSIVpreFYUDXaNNWJWDNIQAFmHIvgyaHFRvAkYKSVRBoELzEN
