@@ -1,2 +1,2 @@
-Day 386 - Hash nsugrO
-MIFkdaeFqNCHAdDFQNlXOGBMQjOmi
+Day 386 - Hash LTCtqW
+ftoyzZrThDTBfgahvZJNzZBYULYEgqWFIGjQnNmjZNcNuROnbFaEMVDNBWTkgmTuwUruubMEtrwslv
