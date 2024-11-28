@@ -1,2 +1,2 @@
-Day 386 - Hash wZZhcl
-PrkGDUdeVUFEOZEVLLfnATKClZkVLqVPvfYehjymHGrGkPQaFSaiNVsBQfjFMDADvPTSLdrtxajIkAoCfeKObjWiRVTJatwy
+Day 386 - Hash VOQynn
+tdvdhtFTeLyztehWQVsLpFFKQzUjLWbXV
