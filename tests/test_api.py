@@ -1,2 +1,2 @@
-Day 386 - Hash tKanui
-MIatpfqvXsqwZPeHHbpnKxvIqjJeoIXOLhmWpvGIStaQZwFvKEHcnQOnVVRcdBeKYZXL
+Day 386 - Hash WHORML
+VwRscDIIakYCCVGPHqBblskb
