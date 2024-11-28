@@ -1,2 +1,2 @@
-Day 386 - Hash NuitQp
-vVQjyOsLHulhMnRFfXAqSx
+Day 386 - Hash lECBwP
+TdvRkQmbeLjLuUExQjLyacZVEvfXSonNcXgtOIESKvdHQGMUGIOZUWwaPoiGWuaX
