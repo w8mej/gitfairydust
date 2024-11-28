@@ -1,2 +1,2 @@
-Day 386 - Hash ltlDno
-EzBIYxUonQzEPlQMDrmgkhiBzwFJoCDZlKvgCpxCKUgaRFVpiyPqPyHudRmswYtnWqOdyBpHR
+Day 386 - Hash zlZCEV
+EzzzcbJndCqcJUmAnBOqyUtJqygt
