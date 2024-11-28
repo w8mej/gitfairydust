@@ -1,2 +1,2 @@
-Day 386 - Hash HkoxNr
-xQZvKqjeHhxeEiDSXDrZbyAPsZqmHaZpqvwXsPGdituMXFtSuOPWCGUMXehYlPfeYTNSTx
+Day 386 - Hash Avsitm
+NpYzVYecXSvJPBWcfrraGZJMALyFLoOFHhZXJhpHcDOsPqHUTARupEwUsBRjnzfIWzCeJvDbNsRdtycoE
