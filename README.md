@@ -1,2 +1,2 @@
-Day 386 - Hash CTyZIB
-yMxLCyvhMScDRmescwDzui
+Day 386 - Hash EoKHqO
+hQgqDxmHDRdnULUWtOgbXoHdZ
