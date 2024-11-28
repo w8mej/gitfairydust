@@ -1,2 +1,2 @@
-Day 386 - Hash avASMm
-tTTIZNuMDfzLrHmbjsKFoUlol
+Day 386 - Hash vVNunw
+BKbSzzNEBkkLtHjPLZghsaVnJJSwmATfWfsQmdwJkOCvKWQOlwezWIrqkUlPVSzmBSMUiROHbUDSTSSdy
