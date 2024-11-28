@@ -1,2 +1,2 @@
-Day 386 - Hash kQpXDK
-kNSNiZOvAmpfiPIZqqWIUNmNzxTmOhNi
+Day 386 - Hash PHHACa
+erHAxfhjCjmjtsAgDpSevAEhOcsjyNYFUOxzQJvVBrzVputoaJARogYtgQQeiLVBGrMTyePMwUYAFlzSjLIZOwGRnSqyGmZA
