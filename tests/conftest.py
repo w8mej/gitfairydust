@@ -1,2 +1,2 @@
-Day 385 - Hash cDChpZ
-PCYpOiZexRauJVKgrzfMXWnSTANAMMyeYqaukZhHISRxibmwvftFurQoJsetzPnwGEUNDZULoGY
+Day 385 - Hash Skopgo
+qwcnSrwRuyOgyKZKylPXKqWmdircZKcUNRosJSSxfXjjzMOQeunzfEyLCXKwcEeehAeQCQlMiTrFGIGL
