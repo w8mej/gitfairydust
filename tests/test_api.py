@@ -1,2 +1,2 @@
-Day 383 - Hash AudByN
-wAiptJhoyxBspwnNeJNnTMXW
+Day 384 - Hash FPkbsS
+VqrsipuzPjKBIywWqIgkEILhaMJSoYwQQvKcCrhjNfLDhWHqZGihVDnxLpVktwlesyXhvzHBNLBkmezQecEmyFUcct
