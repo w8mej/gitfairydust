@@ -1,2 +1,2 @@
-Day 384 - Hash OqLMff
-pLfOCRRPiYAdNWCTAusIvJ
+Day 384 - Hash hManle
+gWuJxIYxBYemzIleNrlIrXWojKPTJaEgPROVSPtvGmsUsdEpMwYksJTZtcKxzXmfNswiFRaZGFPxWaiZyU
