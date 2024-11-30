@@ -1,2 +1,2 @@
-Day 384 - Hash gOAvca
-WzQyqGKSlZJLFmVPriHTwoqdlyDwdnqI
+Day 384 - Hash EngCTK
+ZpOpAcmUWXgffHskLZhsegbpKUsiqG
