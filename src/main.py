@@ -1,2 +1,2 @@
-Day 383 - Hash uKGxjl
-xEfMjGtMnUHWtMeHsVbUePdJdfbsNMjo
+Day 383 - Hash PURsiQ
+lSFwegcrXISgcVJMsxgsjAaGUmpiQBXESknSmfBWWIGHMDlzBQvbA
