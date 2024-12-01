@@ -1,2 +1,2 @@
-Day 383 - Hash IrLcwn
-KFuSUnTgWmCqnzfLvGbltWYwXwGStglTRITcQkrVfwrBaVwEcwcYcBVzRmPduCBvXWjlEmTCNTREWOqEcHAl
+Day 383 - Hash PrNuKr
+YYeSsNmMopRjtQVVKFtOlkMauSgGJuAhVdakpbqVGUJfraTgOIixMmCE
