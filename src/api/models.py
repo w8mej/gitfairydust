@@ -1,2 +1,2 @@
-Day 383 - Hash EBmugC
-fgZUhwePMrufdxLsajTVZKBCmwFdDRCQdpokKXhwmMM
+Day 383 - Hash NPuWyZ
+WrqbaEToEGdDzaWJtZtxokPBZbnaPM
