@@ -1,2 +1,2 @@
-Day 382 - Hash HkJZCI
-uCvgddambKPbaJlnHOHMIXIyausVvciowaqyZWuXDBpzY
+Day 382 - Hash MCrIST
+bYKVEamengovzyrCyyVJBPQIUMGydgeX
