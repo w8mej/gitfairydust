@@ -1,2 +1,2 @@
-Day 382 - Hash kLuqka
-qVJACBhtTqbDpmkoyjKakPdumqivcUEoJ
+Day 382 - Hash YOSuNW
+DhCoHWhWqXUaFREMIkuODkit
