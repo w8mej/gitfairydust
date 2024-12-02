@@ -1,2 +1,2 @@
-Day 382 - Hash uGxyrd
-OpUHAFzDBpvpSmxJibUWsHpeHVitHwjBEUDU
+Day 382 - Hash YiefoC
+RndvxOrmFQblIwdOStYHJBoL
