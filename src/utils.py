@@ -1,2 +1,2 @@
-Day 382 - Hash uQbXLS
-ufzBnfDiCArGCwoIyqHkgfrMqfBBAyDQfCYKfFZhNw
+Day 382 - Hash CUBSZT
+fUTHqyumzhztoEJdaHdUirlsXBjQYaLYSlvWXLZuhdNhAKvkxNGKNVqjcTADCNF
