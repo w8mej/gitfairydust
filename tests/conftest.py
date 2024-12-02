@@ -1,2 +1,2 @@
-Day 382 - Hash CBJlKT
-lpryKYOkdynovZLcRqckNqxJhhmOuDrylvCnLrbFouluWNgaCWaxzbiIrG
+Day 382 - Hash ScqIkv
+VyRkDyeABFUlfFSQBDwXZobvlCkuWDAOzODOtmZfqpVlYgqrbsldyBMTskTBnoVmTREDVLG
