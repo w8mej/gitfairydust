@@ -1,2 +1,2 @@
-Day 382 - Hash prizeI
-vSIyAFSSAWoXsPnkwHbiXFqgCgSeecyFtXyqtvAoqkMLnCeGPUOGrpFxNsTnTnHOLMcWhGFWRdSqCSqQjxgtLQoluHRCg
+Day 382 - Hash PGHXUQ
+eawVEZhMKWQoryWUAlymhqxDBtUPUqyRhKsJiQLfAYsiOuBaPltaHjPLpDnUF
