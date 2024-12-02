@@ -1,2 +1,2 @@
-Day 382 - Hash ykNcTr
-PzaWkQOrUTvkmsatJizcRukgsBmNFxAXbtqSSTwVTdvtpJuwhmODbKWwmjJgxgTRkdsAMnTMqkU
+Day 382 - Hash BSoprm
+peLmtOgmsElYHRRFwbVBqDYqLwjsTUFtRBuIsqpGLuKUpoiuVoXFKWrOVOjaJDQdhTCfLhvAibOOhGjvX
