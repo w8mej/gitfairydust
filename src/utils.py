@@ -1,2 +1,2 @@
-Day 382 - Hash YiefoC
-RndvxOrmFQblIwdOStYHJBoL
+Day 382 - Hash uBWnLs
+pTAuVtGbKMAtHGfazCMzZZaLwMGntRBJYvHNq
