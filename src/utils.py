@@ -1,2 +1,2 @@
-Day 381 - Hash stOpRc
-UBdQjxUsbmwZmIplRiqrLvprjLvmMFQgyLVksGVYrhBwwwGRfcCeecipOYp
+Day 381 - Hash Ootrwi
+fiYNStkdIaMHYQsLhgvtjdgXmpdxXOvFrEkdFuMvQjgLccRINUGxqBVtAbOUPlnzPeUUEBofyjRKY
