@@ -1,2 +1,2 @@
-Day 381 - Hash WSCorD
-wrInvawUedERYrMvTPJLSVEomWXscsIRqCZnyZsKwznuBeKgqTWUIFtGISkdyekrDcRPDKtibXIAFUemcHv
+Day 381 - Hash eolawW
+qMMeicOmmYzPCUolZICOYrapqapRiEFGll
