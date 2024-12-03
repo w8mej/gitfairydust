@@ -1,2 +1,2 @@
-Day 381 - Hash lxuGmC
-sZTFZZMTIccnmJqclJpGxzcvponkU
+Day 381 - Hash FIeuPr
+fOtqnIxRGXLHljEBJyhiCBMWYOqewOqCcWHdEPlYKXXEradpmjfVYmEJrdmbjo
