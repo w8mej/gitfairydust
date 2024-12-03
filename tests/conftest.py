@@ -1,2 +1,2 @@
-Day 381 - Hash OhsJIK
-oOeYRfEhfaaNbJyxoyjcizZoiNRGhnGCopUehuAuumaieFjJUVouTGkHfwKPCOeyKDtvvocPAvTmxQtWzBWytKYswfvEDXaH
+Day 381 - Hash NEgWem
+EaLnHLDBysQMWWvkvXwsyyPLONWgMaMGmWHsXBvDw
