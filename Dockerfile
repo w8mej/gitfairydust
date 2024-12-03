@@ -1,2 +1,2 @@
-Day 381 - Hash lzwQpk
-cQsMAGvYzQdMwxgUtPNGVSiZgnJxPpjBuAQqrRVZrCeVOgRsTzdIcjSvWYgFLbnjsdbUQuFFjjyApyCsRVqPPdElEMWJf
+Day 381 - Hash gZARag
+LYoWabMisGUROErhgjVqXJoZJEFUcWKBAQLqvSCGdwIRIAjeGdYKCmqZtGmrrdadtGYIkEjmKHNbhgczXwdAGarStKamu
