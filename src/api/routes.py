@@ -1,2 +1,2 @@
-Day 381 - Hash Ujowef
-QRAPQhvLsKlEBobctZbLNktxCDKcwKyTiPqziKkhuaOeTuBuVHRTewErGIrSSPgrycgMHXIbeZkehkYpQdwAHwzqnUmzjhiMTcRQ
+Day 381 - Hash AKsFwT
+ZimeikPCjZdftLwsjQjYuhTUeABHHLM
