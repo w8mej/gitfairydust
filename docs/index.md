@@ -1,2 +1,2 @@
-Day 381 - Hash BOOxSs
-kuzmzXUTvmdxkpGeCrvx
+Day 381 - Hash jqqozt
+yfezGdkXUwSrnRumihTluOAOcckWBXxJHdfEyNlJgivutByCsJ
