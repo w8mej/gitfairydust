@@ -1,2 +1,2 @@
-Day 381 - Hash iToyrR
-XnrZnhRrDzDQkzzwwLEfZDmBUrWhIQiaAvHxyVyTxXHqgPkpDUawycOxmvwtlmA
+Day 381 - Hash LtCKDY
+rLWBGYEeJEbSnTmJbJeuAshVkiRlrheXgZMcNjXetja
