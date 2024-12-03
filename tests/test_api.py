@@ -1,2 +1,2 @@
-Day 381 - Hash mZWZyA
-WdlwTXSiqwlVTLbfUKIAnN
+Day 381 - Hash PRRWOl
+edIPZdxAjAQfKNRumGAPRRDDgBczUcRKtjYgXfRfHoPJQBXsEHNJUrRaGEXHnJGsbfxVZJ
