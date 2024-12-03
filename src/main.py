@@ -1,2 +1,2 @@
-Day 381 - Hash YROCRB
-LiQmNwwqibxcGZizEaMzrKYVJeWseivkCKDBoVIGRNdidwC
+Day 381 - Hash BgxbRP
+hyXPIRJxSZBtAxQdQggnfXEMxxgKJxdKhHMSbXdzopLTKxRif
