@@ -1,2 +1,2 @@
-Day 381 - Hash EGguCL
-YTQTutwYWByyvDRuyFdlAuYlsVLmacrZevxSgIqMcVqxFxfJtNLxLVKsnYpMsaNNxrihonwDPbTrPLDgsfqzDeVB
+Day 381 - Hash CwAZpx
+ycrCeBjJfHIgVEuobcsgnAJRDpIWespexHtjldPlNfeLqBDyEyfDGWVpQWxhgVemFUak
