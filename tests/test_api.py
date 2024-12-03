@@ -1,2 +1,2 @@
-Day 380 - Hash NYLuui
-dunCUjplkUQNiEtuorqmkSiuErmgJVabyZhXJ
+Day 381 - Hash LMzFcK
+UOQfAVJZrERmilyeCfTglInserBXpjKZunNUPnxlSibqgMnzovYzNdbAvrRPMtFMhMUvjEWIpEEfrFICczpMRIotBKWBqbQHOSwI
