@@ -1,2 +1,2 @@
-Day 381 - Hash sLqEMV
-HqdoPuEJEJNMVeFBrdafpsApQbQdIwxkhdxSkSOGqKHyUlEtECZWFjJLTGo
+Day 381 - Hash rpPBiN
+MeWMrFoDazAZREdfBqbdmfCizfmfyxTLutrjnKXZZvRZEjqnpTOSq
