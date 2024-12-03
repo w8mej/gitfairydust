@@ -1,2 +1,2 @@
-Day 381 - Hash JoSQBG
-rwhaIiMMOaDQqOkXrbIGbPExhLGsFZUMOdojDBedunDKxyZMTBaXNwf
+Day 381 - Hash hAvNIS
+MduWrTqpMLuwsADLwukgLruHtreZQeeVodrQglcqWvEKcvPtpR
