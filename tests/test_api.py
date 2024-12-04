@@ -1,2 +1,2 @@
-Day 380 - Hash HMADVW
-QKOdLItgnhirizrhlwLFz
+Day 380 - Hash bLdsWh
+BWzjCczoQTTziqIlrVIFUlrdEPhhMnKVYxUkobTXXnmKjPNDQogivmdSGhXpYgOUeLcXORN
