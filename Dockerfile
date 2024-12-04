@@ -1,2 +1,2 @@
-Day 380 - Hash BMjlex
-JeNgJvOlUvZCCytWBlzzIglcRmdnFcMVeqhkJWkCFJpW
+Day 380 - Hash SGtsoP
+GbDQSZylhiQEllUlaotacnfGNRMKERiqaNCtiiIFFDmkmnx
