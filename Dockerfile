@@ -1,2 +1,2 @@
-Day 380 - Hash ugUaVZ
-icshUZsbPPTDiCrTuNKvMdaZXR
+Day 380 - Hash QmNcEF
+IdczJShzldrxUrTjjJgaFpyIbYTRIeax
