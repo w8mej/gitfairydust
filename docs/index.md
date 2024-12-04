@@ -1,2 +1,2 @@
-Day 380 - Hash mUTUoN
-XkTKywAUEzlynDYUvdBfnaOvKYA
+Day 380 - Hash gtztCK
+HguEKeyfDudRugWckNtbcKoLN
