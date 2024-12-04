@@ -1,2 +1,2 @@
-Day 380 - Hash OjbZNr
-slysraPiGFqVgBaXCyryCtUTBnZeerv
+Day 380 - Hash vjaDVv
+qTquXBwwMvPMfOdkitYjoHtAEFdt
