@@ -1,2 +1,2 @@
-Day 380 - Hash llfUyc
-HPAJcHWkTbFdVxFimfqQxYuneV
+Day 380 - Hash STEMDp
+ccclIsnEeLXZsShzgbuzLdChfhclAGiKAksYAn
