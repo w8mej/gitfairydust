@@ -1,2 +1,2 @@
-Day 380 - Hash JViHtH
-OJAcEHYdkGWPsIbJZugBwbTvMMFouKRaHmBxewirnvXzsMvHZSeGNfyyWNGQLXSyaZnpXYEBLr
+Day 380 - Hash Laukui
+oiZiLGZbfhZcRepLTMlGDbmDYOrsfpiMAtriuOmwgmADeUIbfSPXlKlXWK
