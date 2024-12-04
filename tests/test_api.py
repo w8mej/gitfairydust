@@ -1,2 +1,2 @@
-Day 380 - Hash nZNuSc
-yoGrFtDvodtUkkHhwQXmfHRiFNvZRXgNsWYiferSumuVHuVEBYfymTGGHLPDQNctNnFcfqFuISSBL
+Day 380 - Hash GZfoof
+FgOleRqxuhgZbcbETWNgSuDkiKbzbakYQYGfNUnzdiKLlShijQDuenkNPyvLXqzCeeuVXricWnsMLq
