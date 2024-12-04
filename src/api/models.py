@@ -1,2 +1,2 @@
-Day 380 - Hash GsuNOI
-CAMiWQximqIFPxyOsJXACgnBHESoL
+Day 380 - Hash afEehX
+bIcLSJdINsBbHThAHqkVPMEZBreohEBOHJQyZbcJiODgAChvdvtADRTvCFsvp
