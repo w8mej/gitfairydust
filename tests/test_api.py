@@ -1,2 +1,2 @@
-Day 380 - Hash rSIfer
-DDTtKTaCgVAylPJIiejgDdzIYjLUMSdOSVBRLgDPrjos
+Day 380 - Hash hagSMD
+VMbfgnjIZzDCpYTRfNkRcqenMdyQcUaXwwDQkbnvMmDqu
