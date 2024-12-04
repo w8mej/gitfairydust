@@ -1,2 +1,2 @@
-Day 380 - Hash ZRozry
-gOXvarinhpeiMIkFtOFjYHWDPKicros
+Day 380 - Hash EGBItC
+ADalarMAiVKbbBwnejOuBOJdkZPXnJZdTXCZinBAeiGhExSJrVHfbxAoZhiytABek
