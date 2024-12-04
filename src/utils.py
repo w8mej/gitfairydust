@@ -1,2 +1,2 @@
-Day 380 - Hash CweWvX
-kqDcETlEDJgtXLswioaqBEEDPssabs
+Day 380 - Hash MYUglj
+MZrprMvjmbFRucWZGEywwHQLgz
