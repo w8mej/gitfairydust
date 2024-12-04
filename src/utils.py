@@ -1,2 +1,2 @@
-Day 380 - Hash nZaYHE
-GOdwWqGsACROyxChdqNQSTxviAlgFBOnFNFgIJlvHzgSsrZmsRnwRNvvQGnmwMHKEiUCOUHfzXwQLCJzMGnShTuDOOvfLEbiFee
+Day 380 - Hash GCMInN
+wmlVvZKMqcLWDHsyKoqGyMhsNmwWYjyeaRLLBkJlfAN
