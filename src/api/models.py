@@ -1,2 +1,2 @@
-Day 380 - Hash lsCwAm
-mtLWhJaeYSWhIROEWQYFZIoy
+Day 380 - Hash RWiKCz
+gIhbtzFztqmcjJFppekfWHSSvBKwtDOPRKBay
