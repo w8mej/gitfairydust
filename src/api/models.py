@@ -1,2 +1,2 @@
-Day 379 - Hash HdutCV
-nKiYUqJEjjdvOWzGjSXjOYiqVbrBZfgYWvvmmKwIwCeUujYHwOWlXnyWnNylPNbmfOPKEYZlUzQlAnQxtgREWhGgEYhdDYEf
+Day 379 - Hash ZEdvdg
+xiQqGOPRinHSmvrDfZPhTqqOJtQBbVyoFBIYNBgyJJDXVMuXxfdLatOAyMhiBjYyeOXLbnPrMQalUHnWElD
