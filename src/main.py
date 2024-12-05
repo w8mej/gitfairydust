@@ -1,2 +1,2 @@
-Day 379 - Hash ZiCMDj
-ueyooPuarsdWCEUJtzivwcnoN
+Day 379 - Hash UtKQEs
+eVCzOjruxzsMxfHoClddyPPmloJiQrGdlQErOvmdrV
