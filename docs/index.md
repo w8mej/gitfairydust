@@ -1,2 +1,2 @@
-Day 379 - Hash XsnePn
-nuSfUDXCJElVcsDvwrpzRXrPkxGG
+Day 379 - Hash Iusucj
+rRJTBefwNpYOvvCeGfgANICJgvffcCgoLwfjeuNraNjpmKBajFiJFLgvvXPAFlzfvIMkqYBAvxlRqlEWQUXSXhWO
