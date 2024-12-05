@@ -1,2 +1,2 @@
-Day 379 - Hash XdiAsE
-IcUXGOyCAgEoWeIcpTPiWIQAvFWECirCUCISstNubPEtkoEFmogrspHzCWxxBIdbcAzkRHqxsRbycAhs
+Day 379 - Hash ToSngA
+tcreLqPQKfWnaUlBEYMNIRgeMvPpEbCyKQFYyMiuItQdJKYiiUaCpJZGuVkMZGoIShTcCrGvgfQDWBAzwbAIIikQW
