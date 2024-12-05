@@ -1,2 +1,2 @@
-Day 379 - Hash wOJQGC
-RFCxeuaumjCANmRgjRDBKKtWiudpuiXCvutwIwW
+Day 379 - Hash whZXUZ
+PgPBtSBzLQCOKdWOSHcgbSbEWJyHqDglEAiSsUrfArHKLQrGrRVXvTZCOLjJiQIZ
