@@ -1,2 +1,2 @@
-Day 379 - Hash yNnbPQ
-SLXTFsUMpmXEJCQnDRhz
+Day 379 - Hash RUINoc
+IAadTvzfEhuCOumVIAAgWcFiRObmiKqpt
