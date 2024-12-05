@@ -1,2 +1,2 @@
-Day 379 - Hash FSmCdC
-jNCSgTTSnfJbQsObnxylabprNcqmsZrqiaOxiammhDzqeLsgxOjyfuBlZWBVetctC
+Day 379 - Hash EIncwt
+ONNEsIBkZsyhNaTCinDLCCKExDjbeiDVFSuysEskHJslUEvDEHBuAxFSkrAAmVSBeJlQYJnsEvSyEPMn
