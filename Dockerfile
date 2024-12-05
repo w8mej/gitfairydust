@@ -1,2 +1,2 @@
-Day 379 - Hash nToOGj
-RRbzDvLtQyHDWVpWfKPNBBkalgwZISfyo
+Day 379 - Hash akssoP
+wUFLSsqTejAkCYWgzuUMGLGenBVPQEuBUlzKCSPdekJVEduDeYZSiWDctlsZ
