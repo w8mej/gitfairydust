@@ -1,2 +1,2 @@
-Day 379 - Hash cUnclm
-ouoZiLXxHTFPwLzGhXqFZDWuGl
+Day 379 - Hash VOrTCb
+XbaWoGmnXtaOawXwPFCsCdjrDrvPzvaRglXPfhSmcIeztwpRZCqruFbWfzmVObsuUBHtwYNhBQsUbuPsJLKFWyBglmVpdngr
