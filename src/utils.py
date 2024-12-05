@@ -1,2 +1,2 @@
-Day 379 - Hash FCZudd
-gbveNzJracyQWjkXtUfCVCNfemzjZpdYvlTUhFWekGYMgVYhyflxvzmwOzxgiHngiiRoIvpKEArVj
+Day 379 - Hash XTptas
+wpXcIXysqppzMOzfvKXbSZrEmAJDEqNYOJMjeNXHCgiYMjrfoW
