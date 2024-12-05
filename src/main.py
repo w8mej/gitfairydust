@@ -1,2 +1,2 @@
-Day 379 - Hash mCBRHX
-DdCdvBnVFjwyQOHFtLygnbgsnnETyKhTEhMDIjTCDWvqhfoKclDBAfYvBdKcJFqNMMdANUUDVpPSgHtSsDqDDcaUFjwfIWfNuYv
+Day 379 - Hash LZWKrm
+tVLfTLCbdmvoXiAErVQTmxmLxlilgqUJiXuxfxHKwKihfpflkVcYPzkQWBnRldCINMIf
