@@ -1,2 +1,2 @@
-Day 379 - Hash LZWKrm
-tVLfTLCbdmvoXiAErVQTmxmLxlilgqUJiXuxfxHKwKihfpflkVcYPzkQWBnRldCINMIf
+Day 379 - Hash eqcXWc
+oSDEEgPlGUQoBrCXUgfcTvFMbqBNxxouW
