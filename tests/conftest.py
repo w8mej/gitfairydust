@@ -1,2 +1,2 @@
-Day 376 - Hash Sfprug
-GAdMZrroSbFWvhzRAGzR
+Day 376 - Hash sMGLbL
+LxLluLlJygkaOkrdoyAlByUWMhD
