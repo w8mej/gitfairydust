@@ -1,2 +1,2 @@
-Day 376 - Hash VYeWoS
-tyOThUdslToqrzrUuddKkIZwpkhAukV
+Day 376 - Hash OoZAKU
+YYCqOaziCvVtHOCttRBhBTqsWdqtNnFHunaQlPBK
