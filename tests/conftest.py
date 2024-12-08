@@ -1,2 +1,2 @@
-Day 376 - Hash hEMMzp
-ogUPFOpWKnkhqurprhbogJWmrZEYWlFYgXYQqwqdCllmQScMriCvtGzDMexBfZJcsmCExSIKWxhpWFASuyojeFOjvXFXAnt
+Day 376 - Hash Sfprug
+GAdMZrroSbFWvhzRAGzR
