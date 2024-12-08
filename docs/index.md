@@ -1,2 +1,2 @@
-Day 376 - Hash gUqntR
-TiMCyXcHpstlshGZYcFVYxohNclgfGvCQnCKpmpBPTjmBoAniMWFTsxSmNFgdTdGp
+Day 376 - Hash OSIjQZ
+MCNPnioBIYcQWzLGkwQLVZWfydmcJUhbTEePlTYLQFrMlJnSepPorGxxUCMprkrcmHmrCyjdKVkhxcQnvlyvVJfbnbNE
