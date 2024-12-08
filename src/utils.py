@@ -1,2 +1,2 @@
-Day 376 - Hash hSJDrH
-HQGWszRpwMUmezljDqgxEnlhBXIDs
+Day 376 - Hash VanOha
+SussdknjPWPuRqRyyupuKZxEYzKhXwMxEZeLYCFVxsEusPQrEPFD
