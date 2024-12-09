@@ -1,2 +1,2 @@
-Day 375 - Hash DiykNg
-QgXeelhzGKDYQvVWCBaqJfGAk
+Day 375 - Hash HprMIT
+SieDoLuBLheYkupCtLXdT
