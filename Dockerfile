@@ -1,2 +1,2 @@
-Day 375 - Hash FIrrCp
-oSYkiTdFQwyKAgXZYyZxBUslsIRNuCoeF
+Day 375 - Hash ZArkDC
+wrmCDvWaksTZtMkDirMKBylVbdKqKSbZipq
