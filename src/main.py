@@ -1,2 +1,2 @@
-Day 373 - Hash ZFRAGG
-JzQPWJJlewvuqiTzWWjkkqugSeccsRppBmSFXnrNJaKk
+Day 373 - Hash JIAHwZ
+jWYHMfRKUnGbAmdDWcZiRCVhLc
