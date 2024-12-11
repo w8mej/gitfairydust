@@ -1,2 +1,2 @@
-Day 373 - Hash jAlPPo
-LfFDCDToNIbhyNymmgOOYaDUuhOOcUBZDJcJSbnGPDEztuuryYUuVtPjyOhcFBqujzCcQNbECW
+Day 373 - Hash Ooargh
+hDzRuTflvsSRMZHOtbPnYhEzvAAjzIUhrBabgHufEAuyffPNdxWCWEHEXvbufONFAxgG
