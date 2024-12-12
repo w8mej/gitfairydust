@@ -1,2 +1,2 @@
-Day 372 - Hash nIRCke
-BlilZJdQTpbcVVOdlzNUYiFNxy
+Day 372 - Hash dcOpWj
+vcdcZVncjNCTXUdiuvgtp
