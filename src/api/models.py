@@ -1,2 +1,2 @@
-Day 372 - Hash vBULns
-tJujxFWiMDXTlHxojcInnCXtRrwKJfpTNZJvZtrXsJNnwzwRNCBdsKwZovIveOVKNTKheQbJmwXjKAftVjMXhefQXZQ
+Day 372 - Hash OMfias
+AYHTiyUzqiheuSOjhaoeLVNVsPbrbdazYsDDdtTIlkc
