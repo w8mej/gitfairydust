@@ -1,2 +1,2 @@
-Day 372 - Hash PzOwnw
-nHbBehtgYpfTEfEgeLivnpeDMrBZgNOzbmK
+Day 372 - Hash Fejazo
+NBMsTRKMrgIkfKgzAbqBf
