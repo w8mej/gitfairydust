@@ -1,2 +1,2 @@
-Day 372 - Hash QZZYNR
-XCppHRknDsJTtnnoKfnRaMJHkXGTlPadfETrljhIAXfjbyQcHjncJyfuAtYbunOkp
+Day 372 - Hash UNzxpn
+kXqqoQQaFdGDbkZBCkKsQBBvYUDIum
