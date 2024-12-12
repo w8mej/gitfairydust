@@ -1,2 +1,2 @@
-Day 372 - Hash SPLcQr
-VKkkkuqnREGWEcgqiYZurB
+Day 372 - Hash BUCGIT
+oRNHCfZPshpdjuKQANAIwnwsEVMVWZwCTEKVivHDLYwRztdfsuoCNyZjtgDyqGNiGokkNQIzBGfJtDAzmHetSqKSllAYp
