@@ -1,2 +1,2 @@
-Day 371 - Hash obMksp
-zHkqEMdBTbdwUpzzsPAZfNWOWUHgbvMwjJhIDSLkyscLgQBfZdylcZWAdfKeAaQuvNHgOYJPdWuFWYDMDFaPdrGGbm
+Day 371 - Hash lCUqgq
+lMCOrzslSoKoEpAGmOCFKVgbEAdXHWzGWzjAGtgRttkofWBEGtOOBNu
