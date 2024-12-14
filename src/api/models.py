@@ -1,2 +1,2 @@
-Day 370 - Hash mIJwxt
-SsxTRqYpXNIpaZlDBVnFdatGvyIiXHCoTNznwKviSrDvcauNBZbB
+Day 370 - Hash KnDOTA
+AYqwmNvQutLlvjjCuCYnpgiTmyxoWwMZMfScMiBZ
