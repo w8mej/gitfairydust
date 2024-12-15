@@ -1,2 +1,2 @@
-Day 369 - Hash wepJdk
-AIzpFgLazoowVtWWOlNxpgZVGAdbjyRA
+Day 369 - Hash JQRdzH
+xwNDIUmxNytfpGtIWFVMaZeXlLfGdvkgBxOeNWbPbnlhgIKWMRYNcrJUhdtOfPCdQayVckgGeWRkiknRfzUzeYrcPfrRUxe
