@@ -1,2 +1,2 @@
-Day 368 - Hash AOWyxm
-JoVawOomCPVmNRAvnXUW
+Day 368 - Hash RIthZs
+EttShsBWurDWAXxsEFUBlXvGBHfSYjQewFRcbhjQEukAYBcmeUWHok
