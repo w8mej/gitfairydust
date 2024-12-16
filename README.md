@@ -1,2 +1,2 @@
-Day 368 - Hash AosOnz
-IrhfPcZTLQJLXwPDCJmzKunrchMlPRcbJrqxg
+Day 368 - Hash ZsCXGO
+jCmwWdrQuBDpwcsdOADbcjaYJgnnHzxHjjnelFDKJ
