@@ -1,2 +1,2 @@
-Day 368 - Hash Unzzux
-VuoYrswDnrlfYlYvfxgcoDAjwhiSerMOnOnsyOFPHqhmpToaRVryAcz
+Day 368 - Hash iaSLVp
+BGHqSKpoiPemQseLdGhbUoxVEeensSovLWMWPqrfLJYDigKkhzOqbEaamlZJDqgcCnLfgubwfRFlXbmoQIKavTiFmnomDVGGB
