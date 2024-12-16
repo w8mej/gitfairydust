@@ -1,2 +1,2 @@
-Day 368 - Hash TvWWlp
-VTZciChxefCXvoZFHpyPiGXtu
+Day 368 - Hash Unzzux
+VuoYrswDnrlfYlYvfxgcoDAjwhiSerMOnOnsyOFPHqhmpToaRVryAcz
