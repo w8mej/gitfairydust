@@ -1,2 +1,2 @@
-Day 368 - Hash SjFYWS
-UiDfRQvNzilpmQeAzqskDc
+Day 368 - Hash ogAkeD
+CSqLsHJSvnXCXwSHxXJDvUHoxft
