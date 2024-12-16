@@ -1,2 +1,2 @@
-Day 368 - Hash PoFItT
-ZqFWSUyJGHKiIZtxouupBzuiUzIrlFrywvOkOcFCKmueHYxMkoyHxoSOregNVWiUtQpTVMlbsgtrXMKcKIFhKNrqMtoKWkvg
+Day 368 - Hash vARyFk
+YUvrqFsxYreKkXUsUHGHnVSIxvnPkdmxejxdlLsdKXHFOlirIqMVMjmTOdArheHRtEQytvvApPx
