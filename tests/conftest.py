@@ -1,2 +1,2 @@
-Day 368 - Hash DmLZVG
-tEceweFZmRbpUdnYDPFnPFu
+Day 368 - Hash VENDtz
+eDPROUgLIzEBhlWkmbTiKAgcQPesRXBvHPMtZKOykVhsPZhDcYcwKDkvCcebWEbbGMyBxZgdKfBMHmuRfn
