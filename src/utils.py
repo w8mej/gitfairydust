@@ -1,2 +1,2 @@
-Day 367 - Hash Failxb
-kANDINxORhehVKwtomwgOVWtyKkCWXxMDcxSUwBDpmxeULBDXORInFJabIMEOWAHW
+Day 367 - Hash BuWprh
+AzYBYFzQLdETAHPnHrwSaBQHbMffeWUDfamcnwmSWOwsOpCiGzUuMUDuLztCVLTSBKiLajQdYwEyhIzfI
