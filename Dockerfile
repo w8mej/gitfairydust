@@ -1,2 +1,2 @@
-Day 367 - Hash NKGlHZ
-pxmjSJRynfRYwScOGaVPhldpMmKhQNSEundWFqygfNiRnHVquEynLWAWqYxWMJKSbDd
+Day 367 - Hash Solucl
+zJZIjIDHQhJpkWAGuvmvYRnhyystsRorZtFlSkqDehswA
