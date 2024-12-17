@@ -1,2 +1,2 @@
-Day 367 - Hash OncynV
-sALplEItVSNtFFKbGYGgYEIDcrmhxrkyorFvoUFuCwGbCPmuFLbzVaBOAcsLMTRzVoiIiINBFqAvpQaevVkJqy
+Day 367 - Hash UCRsrV
+ZiuTXqIzXAHjhIrhWKjiDFIpKNwHbnNQOOlerzsXC
