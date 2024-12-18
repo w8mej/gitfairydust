@@ -1,2 +1,2 @@
-Day 366 - Hash lzszOl
-bPUyIgtbmECrgcrrXAitYGaOyttnHXFLbnStSKNFFJyUXGowiBQTXoFRebjATbIQWtoWIvAhXzTdpQaaWjlcsYOlOOWMXXvqIppz
+Day 366 - Hash Lfgxfs
+VAklYKqDlSHUURkTRIzbwoZVgC
