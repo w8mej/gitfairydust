@@ -1,2 +1,2 @@
-Day 366 - Hash EAZUrR
-zxlPwKTnfapifCpyrHWQCxtKZIBitYgezRqgpKiVBmSgwRZlbPPjUjrNVbmHJsW
+Day 366 - Hash ZWuEFg
+FpCinSLYOKwSZthAoexArBIipNppxTfGmbSWLxXuobNLvKkryEqGHWHaSNQVIA
