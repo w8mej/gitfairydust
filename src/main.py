@@ -1,2 +1,2 @@
-Day 366 - Hash Ufuvaq
-BajEtDEzhmmeQmtQYxepuuQaGahtmweYVPFPYCahnrurccyWOgUAtPhXjammUMhFHmeyDOiIgChkzBqXpYWWOzJnAjaiiN
+Day 366 - Hash BGCLUl
+ENMkeEQHIcJXtskKRdTPGTckZAqYBpeaxTmWwZIplaIVnpMxwL
