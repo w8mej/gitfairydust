@@ -1,2 +1,2 @@
-Day 363 - Hash GonkHI
-NaFruGyxlDfpyfpoitguiYFWrIGfhKPKYsWBdBPboLFkYqQPQyghEMTpJjy
+Day 363 - Hash mulSgp
+tWWJwhgIkFTfRfTrcbSSroQGjKXVvfWevlJoUSDxYuGVRIZ
