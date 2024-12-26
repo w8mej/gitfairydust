@@ -1,2 +1,2 @@
-Day 358 - Hash DWoiDM
-WEAYtrXBrIlLIGwsgZMrghFMYgEdRUeXhqQzkYbZEmWbnwCUAAaXvAqMkNCHmDmrjEM
+Day 358 - Hash oFGric
+xlyXMOgPSpeiClbcCfxNHYvfuIyyZDbxkyMbCYrmgKumoHwmzgfnSI
