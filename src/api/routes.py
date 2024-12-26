@@ -1,2 +1,2 @@
-Day 358 - Hash Rubhtr
-SugTPNAzbbLzdxxTzshsrjDZARdaZfKFMyUOyKgchLrDilrCWbYKnellpksGIdOzgZrureFfCJFDHDqdcviawohCDeTeOmau
+Day 358 - Hash vptwXK
+KnXEiFzNxwfTRPDiAygtmJmPegdVIcMWthACnNhseHFJzgEvCCMBZVUeJ
