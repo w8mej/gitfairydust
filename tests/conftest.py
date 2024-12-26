@@ -1,2 +1,2 @@
-Day 358 - Hash VoXelZ
-RjeYOJQEoHjagenQSGnPQFyRTFqNQcPPQWHHqaOjgFIGQaTyyedHzmIyR
+Day 358 - Hash WRTLON
+CxuwFBMquLYAhjqkJSYEuPgLhfVvDrzrAreoCNHOCbRNHmjzHSELqXdfKHlJEMzVHqkRBpxn
