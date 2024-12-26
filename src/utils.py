@@ -1,2 +1,2 @@
-Day 358 - Hash foNEsj
-AeVQypMlgPJIOlJlmYDoUeBboaTgwttjfwsNKbBaoGoAOOBOEmub
+Day 358 - Hash LNdRWs
+CrcVwnwoQNSoEBHmQnokCWMi
