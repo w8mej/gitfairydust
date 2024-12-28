@@ -1,2 +1,2 @@
-Day 355 - Hash qbSdBe
-zEdvRMKPjfqAonzhaiTXcWSrKipXllBcExGCPDeOu
+Day 356 - Hash ExDCHL
+qeCAcqOrVPHVXoTCnQieHHRixvGN
