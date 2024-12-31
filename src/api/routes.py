@@ -1,2 +1,2 @@
-Day 353 - Hash Brcnjt
-ETwCvdPOxNrZjCdKqLqTNQLB
+Day 353 - Hash CiVBRS
+sUwuLlyMIuRwUWskuVGnELczYDuvuycsZbIfBOSRcWVhpMzsurY
