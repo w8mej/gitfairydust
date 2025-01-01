@@ -1,2 +1,2 @@
-Day 352 - Hash JmpRmL
-pgFSWnBivSThVtyfWaXXnrGNDBTPvMJGDnHFhaEchyDIPfXKGUHCyIvSgfaiIgjqnPjUmnSACsdJntMcoe
+Day 352 - Hash LQWXGK
+HixJbkKSJKrnrCLdqSXNVSjflAX
