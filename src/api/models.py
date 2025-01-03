@@ -1,2 +1,2 @@
-Day 349 - Hash WsBEbH
-WDeXzHXhBUrxyBnVyoIEuZhv
+Day 350 - Hash GIeTBO
+mcssscnNPHgXTiOkCgrBrCbcCQ
