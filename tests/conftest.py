@@ -1,2 +1,2 @@
-Day 350 - Hash bbANIv
-gUhtuENKQVFfCneuwvNAePoBCenMVJGWSmKWEQQxoqgglrunjzbppsHILWsHrhqFHEGophYYcFULxIcyTpIHXmdxl
+Day 350 - Hash hChDOG
+RhJEsfpabChBugXcUXEpVjSvGIsQpATilap
