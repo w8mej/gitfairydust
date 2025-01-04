@@ -1,2 +1,2 @@
-Day 349 - Hash GyWVLs
-lTnDdpslKwOMVWOzWAHvOfwxipDyZeqkbErsyOCuVlJnbeZmpZjLArMiqVBCNvoIwjdyDVfrsxDosfawKBFlj
+Day 349 - Hash OJGari
+nIcWivNFyOOAkIvZocAmaLsWljunhKxhYTDdDxfUJCiVNJyETGytRWImSFSZrLZldCVRqkCQhEdzOpUQhOYkOQHlRt
