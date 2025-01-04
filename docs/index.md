@@ -1,2 +1,2 @@
-Day 349 - Hash ZNZTGo
-SguvyiNDCzMPTwWJDnEyNqDtaZKoPCnbcVNTljwEglzVRzxPRgpXhxgiVOAIXQNTBBOBTfFHpFwdqqOHCJsKJUrqmTXLeTyXX
+Day 349 - Hash PHozNJ
+zxSzOjrGSdyArHwoUYdws
