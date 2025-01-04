@@ -1,2 +1,2 @@
-Day 349 - Hash fLQroK
-RafCzIwJxMShzjXDTJhIPITrhOEJ
+Day 349 - Hash OhoFxe
+okigGHFXxtpZBxlwpuhrKOPQijaydxPTWCcaZqDhRWDWEXfnPeFDEbYO
