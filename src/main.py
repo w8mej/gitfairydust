@@ -1,2 +1,2 @@
-Day 347 - Hash FQgKSw
-TthTPuGQyBUrDctoAQLZmxsqRlZFqoWLdWwxucXfyHoFsDwCG
+Day 348 - Hash OlljAB
+iKQWgVKZBvZAqSzVKcUPlVndzRjHULwvwJTVhDKCDZzYbkNEXihgNMkyVQvfTNtfwCFBV
