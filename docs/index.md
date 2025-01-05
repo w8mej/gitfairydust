@@ -1,2 +1,2 @@
-Day 348 - Hash gjsCGh
-kzUjtklPwEuGowcuGgRxModmNXC
+Day 348 - Hash ZKWAOG
+lnjuMPkKPGBbswWErLrUzHKuAxLXggkm
