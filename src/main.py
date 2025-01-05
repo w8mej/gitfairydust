@@ -1,2 +1,2 @@
-Day 348 - Hash AxHdzl
-mAvcRBAPdHeHamrTYHyZoaCmQyo
+Day 348 - Hash reIGru
+MlxnSCSwktboeDubhUzIcqhKntCiJiZjIanfWdXlnGsTOsoIZELR
