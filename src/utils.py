@@ -1,2 +1,2 @@
-Day 348 - Hash WnnRWs
-FMSOnAXhpNoXxkvHlwRvYWnfYiiTZRFxfTUZYYsuXadQHSYffraLhkWcDBXzSNHV
+Day 348 - Hash dAOXCM
+mphcKgvdDHwTUBrJhiRKoFLv
