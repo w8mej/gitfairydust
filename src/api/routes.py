@@ -1,2 +1,2 @@
-Day 348 - Hash uOBfIt
-jHlPsiuzFHKqZfIeLKCVMAeJaYWiDQXXMccwbrTPiPdaBCjiXb
+Day 348 - Hash SqEcli
+bypWUwiSVtGMcXAjbTntyNcyfEpPvbWhgiJwLgBfavRJrwDRsPjBr
