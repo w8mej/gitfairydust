@@ -1,2 +1,2 @@
-Day 348 - Hash JfOUoy
-OHJkiGfWNUzMbtetxAbGijqxk
+Day 348 - Hash eCcrct
+BASsqjmMaeFuVkFaSAMxhYgpULmVuKfwZdTZjuUVDSfUnorfzqWEmSGCvRJjAbQhGikwgkICxVDGNHdKRhsutNaXKFYB
