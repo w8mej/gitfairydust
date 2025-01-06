@@ -1,2 +1,2 @@
-Day 347 - Hash UGjacl
-KbBfiTVKQZfGnqjlcsMuoxtsrGtFGVcHCOOvugFwqhPMmmZdZrKEBuoDhcBYtqTIGFiGZkRGApFPYxQxtPulvbtgWYVhqtLkc
+Day 347 - Hash yRiism
+zKdhMbWvIUnhjSDPYCtIweyhnAAnrVlyssZBIOMnLrubgveQzSvdHPfXZXHwshTRyeKuLFrqmLamxXawhVCpUIGOHOoRD
