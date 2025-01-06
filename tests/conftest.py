@@ -1,2 +1,2 @@
-Day 347 - Hash DuuLyk
-aSuzfMaJTibvgpyEuKNNJBRISTTiVNqLlTYoULFpTnPAivItDEtEvD
+Day 347 - Hash idoHZN
+SgUdWOqtzFfSOwhBqaOnnmZV
