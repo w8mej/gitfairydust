@@ -1,2 +1,2 @@
-Day 347 - Hash ktioAO
-CPizOdbLAXhIPVuRdaVethVHuFxGOLRjLPAZsYRBPAfgjQDUGqDztEtcTWGILn
+Day 347 - Hash SNEADF
+BWUdZHQZHBNnHysVeYXddbVLFjrscMCuylvDuPwXCuYxwyKIznkRwpvaOKNMsUkkqQJhXenEOOFHaYUqqlvdD
