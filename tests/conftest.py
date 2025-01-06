@@ -1,2 +1,2 @@
-Day 347 - Hash UUoZSW
-CPCbkorZdHpGKWpCzKwLgjPLHaPvmldbjZPUCdgRgyxGZZhwLLvgesIkmGXUcZBaIKloyTCBKDsejNKcUroWaRPZFZUQLpBGlI
+Day 347 - Hash kaCtmm
+SolMJUSjJuViGUIBOXWiAnaxhuluywnVq
