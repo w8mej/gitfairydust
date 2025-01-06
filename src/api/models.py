@@ -1,2 +1,2 @@
-Day 347 - Hash aGTtrP
-egxEpEYCAkkWmiTbiBduKwPJHWWHInuKWvzCUVNGeCzUwqjJRJswPmjZmyBoIKCAmaAzgnOUxcnMHfdtmYpfyJOmOOYIfoB
+Day 347 - Hash UCyPyk
+QKHNZzfyntLWwIZzvBiTKhXtEDUcwvS
