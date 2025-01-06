@@ -1,2 +1,2 @@
-Day 347 - Hash OfOskg
-IZZgTUtQCMZMxcEqPblobCshDffkUPCfQkrzWhUKaIUHigDGjfbYFRceRGXRCGsVwYIMKXNTaCIgPEcyorXAiXTDTCSffRW
+Day 347 - Hash tqVCXk
+AjFBPRLmYYbArbBxRBucDBoPzrGBvFcpvRhs
