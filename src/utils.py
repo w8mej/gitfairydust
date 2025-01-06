@@ -1,2 +1,2 @@
-Day 347 - Hash wRDiOn
-klAmBYEnQVWiAstzKOAJZOgwZacnlgBOCPwUkzkusGsmCjzKXiBjWjcuaiQMOUKcLNOtKlZisqIqHiHP
+Day 347 - Hash qarJwu
+GKKAhlfQdNasFwSPyLSi
