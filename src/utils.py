@@ -1,2 +1,2 @@
-Day 346 - Hash cvSUSh
-qRippYQWDtGpgyUKiNLdMP
+Day 346 - Hash NisGHK
+xbyTUBJZGiOQhqyqONUWforbZWVngmUguDdlnYldTvKfOGphXYLGYJRdLYxWBNf
