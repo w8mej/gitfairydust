@@ -1,2 +1,2 @@
-Day 346 - Hash CRuGQE
-vjuWsDhFsgCIOGZpVgQxEMwlYbuQIQKNqUmHyVhxTKZVXJDMRePTDRVS
+Day 346 - Hash nBiJbj
+OtrLpdhvnOSoysLHMRhLHMctSyfvPxPNeBdbULI
