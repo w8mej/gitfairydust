@@ -1,2 +1,2 @@
-Day 345 - Hash UARZoy
-gdpeRXRazpnFKCvFkPMSGeshUXMKfvCyxlxAdloqvKqNCWUJknDhYfGAIHvWuiKmqUYCIAOzVXMULUSvkJGbNPhIJfuOsAawW
+Day 346 - Hash iWMluq
+JDmHQLsISrzukEMThJMzKVgdaWqotpAnieXdbfOuCpNBfrbqPczkVqkibqifZIpHMteICYriKQsY
