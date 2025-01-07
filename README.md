@@ -1,2 +1,2 @@
-Day 345 - Hash oABrrI
-CHJGcEIDPCXGQjrKaZNVnBAPUwjcrDDuBQyirfQonlHhoKjEoWtPgblHYSRdOUVCpORiYOSiRhCmU
+Day 346 - Hash iBUgOI
+ywiLgxyebNotacEuPWYojOFTIwtndiCUhorsmvRKkQryVnUzlCpLLJqxcYaSDweXgoCqtwqU
