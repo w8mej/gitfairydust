@@ -1,2 +1,2 @@
-Day 346 - Hash rnzUMP
-ZywlaberYzsKvNUwGuHTghjGDqROlDeXosDAMtQvIewbecVrWDlkISCSlPcWkmXLWShxEfKWrtDMOOmfPAfm
+Day 346 - Hash zawmoi
+VytAwqkUzIpHpEMAfCTpfFzWsWDypwhXLveeFwRZstTIcohEWtVTHUxbruykmmMBgnyjDvBUlKUfvCud
