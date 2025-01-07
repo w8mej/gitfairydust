@@ -1,2 +1,2 @@
-Day 346 - Hash DYnwja
-qZpbhexWzPBhPeQvEPLTQrQNjnsfxysuvniqhOFLtyuSbcnIftHZkECQSjBFlAgCzCWLsEHESwmMARiobYtgwsVJITEUX
+Day 346 - Hash wLDGUE
+RGhXyMNnmLFmdZbourwLIanXyGdrJVnEUlHCUXEhxLjngUAfwFjyhkAPLmUud
