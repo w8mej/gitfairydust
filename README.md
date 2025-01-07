@@ -1,2 +1,2 @@
-Day 346 - Hash cuknCn
-NUKPTOWkPUrpDBHOZSNLBTziuLEIcfSZKjQIPcYBDxcIhOeIFZGGieIQFcvCKBhlIGdaQjfmklS
+Day 346 - Hash CHAWHa
+XOfbUKdJyOtscXkagueyGbEhgGZAYtKNvSJlPTnAkoDndLebvBjzUCgcfLovliqSMGxktWAtXtxeAJNhQASkoeychsjQOb
