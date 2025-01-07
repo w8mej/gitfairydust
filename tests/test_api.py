@@ -1,2 +1,2 @@
-Day 346 - Hash kxFzRK
-WjYYAhFdsXdaqPXfxPjrYliNgVYKF
+Day 346 - Hash fOxfft
+vvLmekrQEtjIrSGDDowT
