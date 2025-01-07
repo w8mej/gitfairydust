@@ -1,2 +1,2 @@
-Day 346 - Hash GomCPi
-jcIaAtADrisMLATykqXatAyhPCxSQlvKrGrxVCSPjrnsLFsnMSiYtNtpZFMkYZ
+Day 346 - Hash sHrbBa
+mOimIkPJzdeOymvmBLNNBlz
