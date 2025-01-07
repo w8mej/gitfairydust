@@ -1,2 +1,2 @@
-Day 346 - Hash oxPsdq
-wSMIooOSYQASVnJcvVrNYBdRyYNWjFZtadOoAhGcjTKPsNeOclYIwAHxqoZvJptIOtJplX
+Day 346 - Hash CGvgrp
+iEznnoRBfOxzKxhNCVMcXCUDhTqBqlZwqvxOdfWbHoWbAwbYyGkMGF
