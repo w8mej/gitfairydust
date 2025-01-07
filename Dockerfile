@@ -1,2 +1,2 @@
-Day 345 - Hash pejOtO
-OaFcHibyFaeijQEHgiyRYxEFFyYMArffgHCcNaNxoCsSXPMhuViHyecjhrTqhHrYlCqFvJoMTjcLyBTGjDlt
+Day 346 - Hash UPeCur
+igplMbiNiazCGIOTZwEelVmIycSdCINtSkVGInzDPdNrc
