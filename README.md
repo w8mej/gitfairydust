@@ -1,2 +1,2 @@
-Day 345 - Hash HOnPOW
-gwOgCboVCgcigLNbmoJvcBayOrtwIHTOUJkjj
+Day 345 - Hash YVrROa
+soeGrBaFUDtRkRxmyUkGHHlHXErlhUKquvKjYUxShk
