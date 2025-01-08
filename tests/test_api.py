@@ -1,2 +1,2 @@
-Day 345 - Hash iSpurc
-wwkEZOyTTHEItZEyKOiNtgKhvPlDjwUHtshNkBVNEtjevFEZNwFYWMbZhpobjlkOQ
+Day 345 - Hash nircgv
+OBkZqdDDXkAxssDfkeYeUNivEWVkpjpLnNpZQdfqJsMgcXzEZNwMaHwKIxJbcaFkRuHknOPfRiOSTNtFXTNUgGDjvjkKPti
