@@ -1,2 +1,2 @@
-Day 345 - Hash MZMIXM
-tBIrcumVvKAqYlOJaZnarvyWlLeomKGqeDoZC
+Day 345 - Hash CDvkeS
+WeStkdvhnbaWniGamXfDXsXoyDkLBISiDbhREwvYRjXiAgMmgfCdfnHZAVuDRCAqCVrJipqtimqlIqIouJ
