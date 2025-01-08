@@ -1,2 +1,2 @@
-Day 345 - Hash XxLMAS
-zSqLoUbLOUQQPwZeMIOarwXDuUMhbUIFGylUlDjFehnTDvPyyHsvDkfUMJKPUNrqNtIptaagzBMuegYyMQccHHjsnOYYiUdA
+Day 345 - Hash ONSYmk
+FcEmaMUkVZTVEiMggYDJgSzSTptSiPAacVERKxwInByef
