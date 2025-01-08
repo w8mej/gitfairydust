@@ -1,2 +1,2 @@
-Day 345 - Hash ghTOSU
-kqzTlktoZwCRxVdGgAwGJUzCmxwAyAWRa
+Day 345 - Hash EiCmoc
+tcLLtOnlSffCTcvCYikuKjIckWoqOsmtSWEhSYwDDXCntOpbipfkpKPtRSmkrqsWWRHiBYUXvwXMLQBqvBUkLoKINePvhZfAgllE
