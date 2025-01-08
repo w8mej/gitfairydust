@@ -1,2 +1,2 @@
-Day 345 - Hash QRSBPF
-UOAKIlNjvrjxFCwsFgYckVyPkiBDgriPnTwgbzZbGKbhETakiiZKVgmCdQFfryHHkWjgOkzvpGFAFhInmNJAcCMDmGSurgped
+Day 345 - Hash Gzyiww
+RVafdMkLIxhSvcrAlciJvNBqMDOWTzSJApSURBHFlrdqNMJGSRjAMKQTgXLoVAavBdP
