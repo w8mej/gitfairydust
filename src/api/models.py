@@ -1,2 +1,2 @@
-Day 345 - Hash KkADzW
-SOKiodzTUbmDnNGrPFvYujKOQAniNNwBbQeUmALC
+Day 345 - Hash cszmIW
+nCOxxHUzOlgUwCRmqaqhREiLpHPgOjnhlpzPuApkUBxMzszzRiicccxpfzEohVxelFHlLtlwtIwBzjkfSgIVbufPcUsuc
