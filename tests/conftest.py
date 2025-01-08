@@ -1,2 +1,2 @@
-Day 345 - Hash PrKRVs
-ruiXBVKrQPpVgVDSbBnLYl
+Day 345 - Hash NKtZco
+nhqFDUhZKKBHDKLKfnJpjc
