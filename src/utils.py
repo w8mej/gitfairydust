@@ -1,2 +1,2 @@
-Day 345 - Hash DIAHOg
-DUrHodorLPQlQMndKRnVzTRYwIWgiQDdHCsYfpBAdyNmYvJAvBOhnLZEEhtYrdfdOD
+Day 345 - Hash xmyyCT
+rvcDoXqBPCNxAZXecWSunBoZUjEJmrEAIbRzaNyGMWjPWqEWV
