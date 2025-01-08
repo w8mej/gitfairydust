@@ -1,2 +1,2 @@
-Day 345 - Hash OwAWEm
-akqzXazocQyifWYWRFaDvKSnEZqmnigySiPUSoAsBxjHOtLsVHjBAkjQpaMZVGjhLSeSgDMjeRoN
+Day 345 - Hash RuSzyN
+KoDxYXdEOBrnUKmeibsehiPohFMxhiYuqIZOvVrzSbqeBUrObxOjvdDKNRxtlpttMiPRXAdbyDwbsNgGvMuyYJcDQJaySlPHWBuA
