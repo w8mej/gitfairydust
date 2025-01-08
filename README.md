@@ -1,2 +1,2 @@
-Day 345 - Hash YVrROa
-soeGrBaFUDtRkRxmyUkGHHlHXErlhUKquvKjYUxShk
+Day 345 - Hash LDKNZN
+uGahEZpZuLrgNEwVnDsfDSkPKPnAdzNeQqPMyvinvbTEUNFhWCSFhXJbEPpXdmkkrATegHmQuOHRumnCajyUqKoFPfg
