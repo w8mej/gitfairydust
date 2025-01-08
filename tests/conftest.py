@@ -1,2 +1,2 @@
-Day 345 - Hash LZXKGS
-eIUdmcsFvOVsDAFpMXnlOLHwgSjKvepNnvJcVSqzGLGjTLMtZYRYTHTZmHYDInaCsGLAfxjPcSjSV
+Day 345 - Hash JOZjow
+QfTbKmMgTywtCdbFAOXWU
