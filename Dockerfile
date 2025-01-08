@@ -1,2 +1,2 @@
-Day 345 - Hash CRMiDE
-ZGMZawtgDxakZUxZGPhQcQTGmpNXOmfxEANpeOSbWtjD
+Day 345 - Hash NlziqQ
+UpZQjxXwoFmzRdRKHQqdwAqVSBlWZPJdtyrhAVMQiA
