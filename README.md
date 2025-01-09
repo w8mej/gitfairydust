@@ -1,2 +1,2 @@
-Day 343 - Hash eUPFQW
-qdafOWgElGVoRMAXeEDpsOkUKaJwrPEnubRnAUhpVwxDOblUYSixkFRpv
+Day 344 - Hash YCpszp
+toXJvtpEnPgiRZLpJpGLPghWjnpSOGzAeRJKNFzCYWNgKruXSdIVBUoBrbnkzCLgvesSbsqipUVlxMrSDvsMlP
