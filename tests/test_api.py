@@ -1,2 +1,2 @@
-Day 343 - Hash royGNt
-QrBHQvIHcmlWoYoahkCTjRaGHxBNQVSSPOieJb
+Day 344 - Hash nLBYky
+MscLiXxidOwxEgccCgQxGXaqPwIqNUsqlSYNbOcmWHCjfDjkoRMIbiJmhDoJRTsEpHzWqaFbHhLtPXSUYKAfgWu
