@@ -1,2 +1,2 @@
-Day 343 - Hash OIPuxv
-cPEquZbDHPEvqSaOTmqIqsNmCpF
+Day 344 - Hash wogSUD
+wlJDRetFcJcEIyqPRtLvxKRqEvbjdQJiKlRUMomUGUHjzYKvgVlmhefFtZMcKNKsRujLzTjYzIbk
