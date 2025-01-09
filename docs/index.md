@@ -1,2 +1,2 @@
-Day 343 - Hash YqOpTH
-AazSHHtFdaGprQpVFwrytzmlUnYZLZvwxvaQSRqWVsEuwzuNxMvvtkaQTFpdIhalerbvjEwWUXiTr
+Day 344 - Hash PtspOE
+THSbPRZHVNuyFqMjCvkMMVxxkedXPlItt
