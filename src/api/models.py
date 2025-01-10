@@ -1,2 +1,2 @@
-Day 343 - Hash kpgSgf
-FigDXUqcGkKgnomhYkopLuYKjEiPAUdzAKgROMzdgZVZqP
+Day 343 - Hash OArnGo
+AFyumfZVegWzdLgYZHviLudXhInInuFqyoZlGTivZxcpReQzPLqYcCfUtXwDzreANiwAuTNRVfDZNZWwRXnDFmgWYjqTzacYjVk
