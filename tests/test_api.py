@@ -1,2 +1,2 @@
-Day 343 - Hash UmEwpd
-WCQYTfDTVdMijKuviUUekWihjdfljvaOqGNQdLcbNZPqxwxQJJxzDFOJLTdFatgTgkKkNFfhTqEyIMRKRQOYdQGQbYAGrNtaKRRX
+Day 343 - Hash uvMFVJ
+ZgxmNviLIrsehaPtxywPNGXbThfuhIPOpeFqNapkTchxxpOzNhEmGvLgpMMHwoBKFNtBSSeVQUsWIxPxOGddHaHAfryQV
