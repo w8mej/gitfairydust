@@ -1,2 +1,2 @@
-Day 343 - Hash EgDTUs
-RNFAQwmCIsJLqDQSAZmDIaiTEdJtrzJtuxiTDWdTclONzCQHuFfpXama
+Day 343 - Hash UKGLSQ
+txcbcaJXjKnrdlHQzVWixKXulHKPWPpfYnMqBbBEfVOpkzhnRUqRzgwquHSMMDMWaGbkphUBVwKWnjCXKSkNDfPatnXRJWt
