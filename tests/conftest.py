@@ -1,2 +1,2 @@
-Day 343 - Hash CukLhf
-HiFJegCsMqjhUtkmbdXXmPjIiY
+Day 343 - Hash JNdfcd
+IgIHzyrsyacnRwnfHcrWgSeeXqbNMgghhymaN
