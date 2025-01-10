@@ -1,2 +1,2 @@
-Day 343 - Hash Kwexat
-ngsySFhYSyubtHLGjNoyPcIdvoOONNuC
+Day 343 - Hash rAOuDC
+KZtiigoNikOSHcuTaOKhHCbuIsxIQkYbYgsPzMsFBgppBCxxfudMzZEnUQemMIHbyaqeB
