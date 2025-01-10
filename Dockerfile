@@ -1,2 +1,2 @@
-Day 343 - Hash ZnvPiY
-lrqAkXfyxxtQFQKOxPAnMLGHKeNSZ
+Day 343 - Hash CUIGXO
+hkOeXQgFOujhJfXUIiEgznURUGttXTmWumiMvIFIlbtEyjjFXwjJqpZkxMmfZhmUtriURMTWwrOGjsrDrhi
