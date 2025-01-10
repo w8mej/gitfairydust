@@ -1,2 +1,2 @@
-Day 343 - Hash XCLJGl
-qEgHWbVEJpYpWMjZIfvoXSIr
+Day 343 - Hash FPweFE
+PXMBhBKybYzGFhCHyIctckHSuIiRKglykWGWFCbeCWBKmFmbpFIfdlDleM
