@@ -1,2 +1,2 @@
-Day 343 - Hash rAOuDC
-KZtiigoNikOSHcuTaOKhHCbuIsxIQkYbYgsPzMsFBgppBCxxfudMzZEnUQemMIHbyaqeB
+Day 343 - Hash QEXKSu
+kSMqAMnFryiyfoYbpVNRtBU
