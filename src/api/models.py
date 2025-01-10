@@ -1,2 +1,2 @@
-Day 343 - Hash kheFDS
-byLmXrNKsDnVkPDvGlApNGxhvlzggWlCmIklLjddNkKYsSdVPSEwwiYWT
+Day 343 - Hash WAZSKs
+CfPHSLHxdoDbuGuqenskZueohnEVMHcDNWjzVAIPkyqMJOLCMRRWYZh
