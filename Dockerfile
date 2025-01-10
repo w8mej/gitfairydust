@@ -1,2 +1,2 @@
-Day 343 - Hash vfikzx
-LBCthnlZZBiUttKfKUqxhYPEGUP
+Day 343 - Hash AcDLyN
+xCiFlwMXJmJtPRWpDCskbeegFyhuoYxJCHaBvrKebAAXUpSFqtDOQtMDtYjqQQGdXJKTrgRHHElREnhueVS
