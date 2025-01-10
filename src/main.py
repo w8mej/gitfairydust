@@ -1,2 +1,2 @@
-Day 343 - Hash WIXItH
-MEWmIwELYrYdDrTXHfJcEfBFeMdfqp
+Day 343 - Hash PuyoZD
+GSImQIlztYVANgXsUPTPTeYykhOzwwzAysFqNkxlCdqjFTjyIsQedlMFgFfFVwlGCAyvlZ
