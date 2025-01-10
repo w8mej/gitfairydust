@@ -1,2 +1,2 @@
-Day 343 - Hash JOpErW
-XztCVmUbHgbSBvfIvazNpvNTndqsiPGhLUlendkgjUpyqWPRiPFsjFpSFY
+Day 343 - Hash RoRTia
+MZOSbvoBJsTWjOtMhxBqOhgNzDXYqOPMGvLtXGUrUVCDMqOgDguTkqLVqrhXAOLgVLQNVLHpXdZtyN
