@@ -1,2 +1,2 @@
-Day 343 - Hash PuyoZD
-GSImQIlztYVANgXsUPTPTeYykhOzwwzAysFqNkxlCdqjFTjyIsQedlMFgFfFVwlGCAyvlZ
+Day 343 - Hash SgqLIW
+XZzDqLbtqYovsxSojovnw
