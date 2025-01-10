@@ -1,2 +1,2 @@
-Day 343 - Hash lwUdAS
-TQVCiamFgAAUlmKYhQEulnLTTswhrPXIKeLwber
+Day 343 - Hash MKfHok
+CSHHjlYEXgwVnTtPljVvejTBpoIrOrKxIjxdbSapsgxCUvApCLoEXPpkYnDAsnFNoSRpYqKojPjjRzbBCkdmzEyPSiFJvjkY
