@@ -1,2 +1,2 @@
-Day 343 - Hash zuaZgB
-tREFfLFYOYnDcEqZBCrOXiQYuhyIPUgtBYePwocsadtCJHzgpGbvNKKvQuviucuvqkdxepxcwGnYMbLmLrtZUfDXPBGEqGClLtk
+Day 343 - Hash azMpgZ
+vjxctEUTvyKTxYHScTwEmJTlQaGYfezaSdQEucJeOPGMGdJgpZEBeblrHoYWhBszvARhxOHDaSVI
