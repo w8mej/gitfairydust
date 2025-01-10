@@ -1,2 +1,2 @@
-Day 343 - Hash jaRLnF
-KuIxxHMxhhxbzgeotEfxeDYuKqGqQcbtToBLTVUVXSCaDWwxhqKUaLcHSOxYeVCHTHTQmxj
+Day 343 - Hash WyznKy
+BcLaXLPaFywZRUiIDlubWzSJKnrkHhRNKICWSakodCHEvUrWZycviwqpI
