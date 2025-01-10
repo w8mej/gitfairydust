@@ -1,2 +1,2 @@
-Day 343 - Hash OBRzmc
-OyTHuCWRjrrjFripqkINkul
+Day 343 - Hash CwgnuT
+dXItPeUjsLuNnXZxjUqcATOqnZczbZ
