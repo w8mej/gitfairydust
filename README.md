@@ -1,2 +1,2 @@
-Day 343 - Hash ONsyEj
-NWaddNnwvLdsQZLRZvUyQPoeloQfUGsFSVprTddcIQPkQQzwJCXr
+Day 343 - Hash ogIEOS
+tRuNQYZZwRXkxnmxKkyVyDVWUumplaRquLGSMzzijOQLhmXLnXqcjBIyyGmEHrHnpBofIGkOLHsBoZlBravWkcWjCVcQSRzHeiq
