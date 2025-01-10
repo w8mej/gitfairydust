@@ -1,2 +1,2 @@
-Day 343 - Hash aLJCEc
-jLLqLeZTYMupcYnOakFcGokZaghTHAF
+Day 343 - Hash NWYXLD
+zzwKqPYaJLcwzsvxZobRGuMLqooGCrBFcbswfvhuFDBywlrcwUexzfUzdZreKBsGlHByFFShcHuUqGfDn
