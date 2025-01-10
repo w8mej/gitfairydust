@@ -1,2 +1,2 @@
-Day 343 - Hash kOhdFc
-pPDQCDdYRNiHwwvMRHzPmsYGskUMWHUHFLljVqxxftDUGLxrtjLhvZ
+Day 343 - Hash OCOvJy
+LWvUFkzwhQlrtgCfcWoJWOaZMxjelhMbDZNuoiRHbtDeCaZMVtaSgFfikHuqAyzKZNPTsRDwXeMCbboUUFdyCGZgAtRLJZzX
