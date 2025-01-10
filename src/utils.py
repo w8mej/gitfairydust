@@ -1,2 +1,2 @@
-Day 343 - Hash eGBKyS
-VBsXJXzgjzjQaEsQVUKrIUTtrdHFPEUfHSgWEpdXCFvqyRMrSLwuaTunmZRewEepAFocgNUMAxeUFqhIQNqPzrlSDxzeqpM
+Day 343 - Hash ClTCYx
+PHFfAWaKWbYVasViZaFNZjlBBdFXxMrkTqfvCSsdAESYrzZUzlLvpSQpCurxyEFadE
