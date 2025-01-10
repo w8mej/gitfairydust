@@ -1,2 +1,2 @@
-Day 343 - Hash ATVHEM
-cZUeCNQFTbTsssRTiOeMzwVBzfjdJQLkPIpg
+Day 343 - Hash Kwexat
+ngsySFhYSyubtHLGjNoyPcIdvoOONNuC
