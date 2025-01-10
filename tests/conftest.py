@@ -1,2 +1,2 @@
-Day 343 - Hash zlyceJ
-NeSgoKApkGkuUiCnMGCDuPDHrYWVhSLzgwQRFJFzMWlQUCeoWgGHzubRlBRchtxkRcXRtHvrQyaTQXXcaeEOEKtxdkLUm
+Day 343 - Hash hRuNyO
+ndeReSnVsEyzPFIVHbxuINuVlpQyaEqRlluWMDtwHEYHwgYwPQEpfVmtMZaeTNQHkWvliuxwdsjbaNLWkVMrdwlLNKIQ
