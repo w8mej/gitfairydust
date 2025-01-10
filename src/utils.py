@@ -1,2 +1,2 @@
-Day 343 - Hash MtqkrM
-MJJvxUtWjgNiEtfGMnqaMydWcmgbTMHBoarlLyHiOwEaoJMsopusXLLCSgxsnugAOkhLpmGxwsZwlLegPhIlpqgjFmkPpQN
+Day 343 - Hash SELSTP
+LYUbXKyTdrTWKFuMuPeHbOlVVKXnimaFZtRLSyRyHmjUDohDHosWCSjNKmBALOM
