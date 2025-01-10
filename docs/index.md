@@ -1,2 +1,2 @@
-Day 343 - Hash WBGryi
-WwVCvCnGocwHphEQEVbXOhAEfZFtolecLNDLsITsUhQIxOGswzCEYSHg
+Day 343 - Hash MYONUl
+LQgRPHVXUwqXozjHkHuslcHxIhZrSQhazSuuIwWicJCrovjJgaqKpUqErizIfBQdlTskGqcecCMiHiCrsGDjkCGL
