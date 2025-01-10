@@ -1,2 +1,2 @@
-Day 343 - Hash gAooaw
-AIysFreSuvxJNCiqTwMbmUZOTHsctsKxILYsdAF
+Day 343 - Hash fhNZux
+LPccwFXXuFGgHjrLehMIFnVCGOaQFd
