@@ -1,2 +1,2 @@
-Day 343 - Hash OArnGo
-AFyumfZVegWzdLgYZHviLudXhInInuFqyoZlGTivZxcpReQzPLqYcCfUtXwDzreANiwAuTNRVfDZNZWwRXnDFmgWYjqTzacYjVk
+Day 343 - Hash PqzFzj
+nMXnwNIUOcLoMbSJESHRIMVLqQr
