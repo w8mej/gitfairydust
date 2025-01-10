@@ -1,2 +1,2 @@
-Day 343 - Hash UePUlY
-WIGgESfNCFzAORAFmBEgEY
+Day 343 - Hash AKTMOB
+FNqzksGAmlBnvpJzvveVqjfoeUlDYbmfJgQvKhrdjgAwYrgiugIOPJFnIdbccDrySFAqeXQcaJPuyVXeawcNNAtOaf
