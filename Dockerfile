@@ -1,2 +1,2 @@
-Day 343 - Hash jbJUfL
-xEGEzifhFftTxDZXyGsPCEgSpfNy
+Day 343 - Hash OGYXED
+bPjlaIYfyMBVoUOcXPryszrGzRRULqNhrhsNxjHYdmmCMPcnDgCOooNabKLLdnCFnWvfHNXo
