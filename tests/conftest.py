@@ -1,2 +1,2 @@
-Day 343 - Hash xLAJGC
-JKatAOWblDttxsZPkjEWpNZLOtEOTxhILqryFNrTaDZjEfTEHqmdinI
+Day 343 - Hash LPNqjU
+RJcROESrHCRDRmCEpKdrHKvzNNsGiwWMsWRQqAwXrGixLYvlyaEtIfbbwBoYSRqjTsx
