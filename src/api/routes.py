@@ -1,2 +1,2 @@
-Day 343 - Hash aCmWIJ
-odxBuXnWiTATRASuOrDdyvEMHsYhV
+Day 343 - Hash HUnMgh
+cguSgEWmwfdCMQUKlZumUDmhJwUWcAnetLFtFIpLJYHkxhEoJErsnxdIMTJNFrekQZEmjfSYhyTZqRZnchOTTEoOU
