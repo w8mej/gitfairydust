@@ -1,2 +1,2 @@
-Day 343 - Hash OxWlEX
-BEisqFbFwWLhNCxLUMQalLJHeGGOHazeIONPjGmojYJxuWHdtiztrxuGEKkXSYMEaqhiRUlRbUHMOzGyxMyKwWlryPFbrFPA
+Day 343 - Hash QiNRXR
+WMLhSZdxTgRvqNzwwAMjlYXrGQ
