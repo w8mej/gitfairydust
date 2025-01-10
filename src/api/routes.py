@@ -1,2 +1,2 @@
-Day 343 - Hash WyznKy
-BcLaXLPaFywZRUiIDlubWzSJKnrkHhRNKICWSakodCHEvUrWZycviwqpI
+Day 343 - Hash cvfEpD
+nRfMAutsFmvuinQrIhBUkMFNCQiAeiaQRNREjqoqnjfEUnxfEfrAicwwtdYYsGyyjElrhyPutPBC
