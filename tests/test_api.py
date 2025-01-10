@@ -1,2 +1,2 @@
-Day 343 - Hash aOPhGc
-quwvJTDBMCYKndmXVkrhsNvBzLnzbGXexpZGwwxAVxVpVhcDbgJcNGoeJ
+Day 343 - Hash royGNt
+QrBHQvIHcmlWoYoahkCTjRaGHxBNQVSSPOieJb
