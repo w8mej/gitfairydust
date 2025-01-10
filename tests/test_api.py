@@ -1,2 +1,2 @@
-Day 343 - Hash EOplBZ
-VIeUrDSIIPbiKQlNOcwYgwufaLqvhxNAXfoMSMEyXhJWUPSUlAJQiqr
+Day 343 - Hash NblzHZ
+LcBIGzvWDGezlMbjaUhxkqjpvejRtjGnezfZX
