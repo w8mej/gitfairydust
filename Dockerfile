@@ -1,2 +1,2 @@
-Day 343 - Hash VdQXye
-pdxnBpZEHSUHiBmbnjTq
+Day 343 - Hash svpRLD
+cftgLmUfHCGCLWwiMOQjXaqZVKDudYFMZVhQXBOVrFZkhCiNhViVZVRqZNoNqaxzHFQHrhinvmUsYFyuulIUFtGgMiQvKzUXHQ
