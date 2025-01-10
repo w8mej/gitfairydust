@@ -1,2 +1,2 @@
-Day 343 - Hash Mrkwoc
-aEcTuEhfpnmFwzwxvIykPmaAmMmSnBMsmqmcbSmwiNyJjlzIYhrWWvIPBziOqjoSngBvhpDhUHYxxKsODPogXsVkGtqSp
+Day 343 - Hash KxClCO
+ErDSmnvmYpffSpjMurQFnGSzMGpOnRXQHITsAlrwHGLSGMAzrwFBRAPcCvEPUaEQYhHJxNfFedjlkpdZGqvwDdUqUoQcRinRyp
