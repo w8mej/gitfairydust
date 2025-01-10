@@ -1,2 +1,2 @@
-Day 343 - Hash HijBAJ
-SMfTKrcoiEmhpfqAkEuLInFKqoIpriSPYSlcgZqiDghpaZynEACjWOWFFOkXDbNMVdwioaiNEdCniLuMoMuLQfgAhvlodhdyVNkm
+Day 343 - Hash aLJCEc
+jLLqLeZTYMupcYnOakFcGokZaghTHAF
