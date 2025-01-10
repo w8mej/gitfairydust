@@ -1,2 +1,2 @@
-Day 343 - Hash hcHaSL
-IWuueqGTUibytaZHloZvFRxkYChCdxvguw
+Day 343 - Hash NwVrzt
+JUINtrNSpqOZvjeKIOMPyKnBdbsBuNZbAFHosplAfcclwUAVyIjaqIWrl
