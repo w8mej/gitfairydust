@@ -1,2 +1,2 @@
-Day 342 - Hash vsorIB
-eBrjIkcElfiZOVSDPuXfjttvxmtmpCITWBHMaJkRuD
+Day 342 - Hash fsUrHZ
+SMmMEEDFUaOBqTUqRDpLZyxWPXcpmrboBqiXFycpgPRtmigqPZFWnDObPFbCvIp
