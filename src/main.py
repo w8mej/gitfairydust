@@ -1,2 +1,2 @@
-Day 341 - Hash kZauAH
-HIwrtqSBHENvEGWBoyis
+Day 341 - Hash VBQvQP
+IhmFqqYPPlWBpERatGkjdwutkpqoXnoLNwzdzTwDiZnnBWPVVWcMDimkz
