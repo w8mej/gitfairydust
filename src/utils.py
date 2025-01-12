@@ -1,2 +1,2 @@
-Day 341 - Hash ICXnGy
-hdAOVHEIOgKJCxasnePPreQDFwVZQHQBSFhqZpRnthBFWJGYgZGXHgqgblMajoOAxdHZcSlwlcrPVHygNmArnqUEpsmfVK
+Day 341 - Hash aVKULn
+uAXbrNcAZlnLBrNnuVFoIlLkICEWLCtfOamgGJySxnCoqJsLHuDv
