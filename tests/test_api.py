@@ -1,2 +1,2 @@
-Day 341 - Hash xgpOcl
-DmphIPGPDfXHXSiWqiOHpZBAqnO
+Day 341 - Hash XMajpX
+hLLhcocDbULoaoEyfXiWFwDfbSNRw
