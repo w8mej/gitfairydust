@@ -1,2 +1,2 @@
-Day 341 - Hash eaWSKq
-sIiuHDEkBOLGKRDIkXxFcVtoHeqBrVbkJPqZaVkSfKSBsImwg
+Day 341 - Hash ziGZom
+QmryvqVLphwMLzIuSaiGuxbGP
