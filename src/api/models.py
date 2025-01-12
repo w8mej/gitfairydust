@@ -1,2 +1,2 @@
-Day 341 - Hash ROZccu
-DgGdBFgjhHIpzUzqeZdXCgHzSWbftbBwLATTrXkwascdtTiCDEACxy
+Day 341 - Hash PjZgCi
+keRKiwgotXkbtRaPMRvKDdoUgcpaCnLyNrWKEzMiktyodxBRJoDOrRntxftjzzqgRLHvczrnHkMlRJipDxcXHFiJEJKgCV
