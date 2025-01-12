@@ -1,2 +1,2 @@
-Day 341 - Hash PjZgCi
-keRKiwgotXkbtRaPMRvKDdoUgcpaCnLyNrWKEzMiktyodxBRJoDOrRntxftjzzqgRLHvczrnHkMlRJipDxcXHFiJEJKgCV
+Day 341 - Hash sshBBT
+MJofHpTaWMPUxtTgFnedSffzZMbQtpDqzsUoVwCjOaBvpDhEwqr
