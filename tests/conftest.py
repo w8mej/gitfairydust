@@ -1,2 +1,2 @@
-Day 341 - Hash WKooAK
-oJTCXnBpVzAYwJpsXyegriblNLmnhMtwflPPIfGeaCzISwtizUDrHVreRKPSYyvOAASaDyjH
+Day 341 - Hash kSZsLd
+DuAtnvMVVJSoTUwPtwxukXOkfCTSVkShEZNfrEkl
