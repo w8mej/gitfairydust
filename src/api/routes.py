@@ -1,2 +1,2 @@
-Day 341 - Hash BCvyHg
-MwwpMBzgzqDibBJonmKlzFAAJnrmphajhkOXOttipOUVNhQjtRbodMWtigQFbbCGKtSTguvafbOGgBTurYqry
+Day 341 - Hash WIrAzQ
+RfqcjAjuZvAzowVnGYECXHTtOAGHGPoFqoELEIgyhzKWIwAZoHifyTzbecELVdLdXpnbdp
