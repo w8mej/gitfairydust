@@ -1,2 +1,2 @@
-Day 341 - Hash GiYCIO
-EzRkntFvmsxDDYbyxyXsDXOMNWHYzbjWlYakvYG
+Day 341 - Hash nBrACe
+zEbrkQyoHBJiKSKZkDaKcUcqJKaJRdTesUJdClkhvFRuKaRZxhkKIwThd
