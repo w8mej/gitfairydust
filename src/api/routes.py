@@ -1,2 +1,2 @@
-Day 341 - Hash gooUdR
-UzmBHkUAQWpnrKfqPNLjpSwDMrfiPdixLstfVYqFoDsNJtqzdaqJdZbiFbuiPpiPpGGgqVesSVvCMsbeaktNlMCv
+Day 341 - Hash mATKCn
+rgfQvNVDfyvKifuqEIJlJHZLBoLEaqzhGwsqYZUkZmtxJiztVfpZFDggfAz
