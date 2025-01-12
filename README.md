@@ -1,2 +1,2 @@
-Day 341 - Hash VmELJr
-arsftEwCjPvnCObbBIVDLmFFUdfCFXNwaXEQkcntXaoCPkJruTQvrOcprXORQIAyOJWHYVRbvCvuFzfPdtMDKaWk
+Day 341 - Hash NSUmrU
+dAJdyTlBxZmScAbyKjTjrNrPKVaqArjxvMTKbbFvkgZeCiqtiUUvjiBDjImDwWNfiUQpmatYKfltizplwJ
