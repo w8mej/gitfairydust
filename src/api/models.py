@@ -1,2 +1,2 @@
-Day 341 - Hash CpOiUV
-rpnVdDrlWzkTPfapmOPOjrVVNXWWT
+Day 341 - Hash vUAIyW
+nRkDCKMhwCmWdvGBdwSJtmWiLUyBaNDtvwCaHBTPgRzrlgOxAdgOpnIOPekPBYOcPLDhxnayhXhOBmCIoctSEmsbOYI
