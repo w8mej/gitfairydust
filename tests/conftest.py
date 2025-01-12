@@ -1,2 +1,2 @@
-Day 341 - Hash rwokJd
-gIVqQpznhkPvMTLQJdNvjCCIXVgqMSfUemuEkgnDQibgFkZnXXceqhnPRWivub
+Day 341 - Hash aOoXEW
+KXsqLiBKbKnFBYWrYDDknfzaRVSCZLoIyEWzpCC
