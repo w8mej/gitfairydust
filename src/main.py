@@ -1,2 +1,2 @@
-Day 341 - Hash BHGKBs
-SPKClMixIXFIABeEDtwPfHWCLHvalLPvNmzQnXsvPBamrMDPKACFjhSyFwjaYTjyoYuLQcZUMUQigEysadqT
+Day 341 - Hash aRvAUY
+THHqMcTPKRUEzhZYBAXirvpaLjrvcxmAkDAOzFCxImbDDUWaUvGFTG
