@@ -1,2 +1,2 @@
-Day 341 - Hash CSgamk
-xYQZiRqIhXwKmozHVjdjnhJNYZbLmLyBPhhqDWHZYCLQmAChUwaVeSdX
+Day 341 - Hash pCZGTC
+BFYggPVUxdvvUofYaaKWIqKHBpthCArqKZhyvPifYWof
