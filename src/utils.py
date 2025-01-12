@@ -1,2 +1,2 @@
-Day 341 - Hash dYCizp
-amxgwIGdZzOIKDhqkslfkjdwPrvBAgdGasfarUyrbmwzWtYWCkhrrbURfqFPtHTeawt
+Day 341 - Hash WbgMqi
+knaBltbCygyOKtGplOgmvXiAOAlnNfqNyykclIlyfVeuOOlsOgCaStfv
