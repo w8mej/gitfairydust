@@ -1,2 +1,2 @@
-Day 341 - Hash vyGyJA
-nLvSRGmfvQAHAHGXMGrVmFgPHuUKvfWRzrpasDSGZaXhpdUFLqkGselVcGTPLggoAfNHgNWaPxWtCaiyiipjbUPxQjpBUtWiniao
+Day 341 - Hash HKtato
+jsnEXmrpkOBrYNGlpwPzBDsibjMgKdTYSNyFatLjYfBeEStBPlOxOwfSjyvMirvrnBgvbEskGlG
