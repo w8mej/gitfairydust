@@ -1,2 +1,2 @@
-Day 341 - Hash CvKcRi
-rletQuSyBQQXexPluryrruMOkXiRUYQHZvnkmyxNuYXoYlbXqJlOPoDEb
+Day 341 - Hash SCpGBa
+fSCwmSRtyvTmOXSPrzMNTrdtwkRfSzRwPXdNWKByGBAiMocmiHxPlUyLNYxVPpyPJfXZvikQhSHiLxFu
