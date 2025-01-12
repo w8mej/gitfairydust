@@ -1,2 +1,2 @@
-Day 341 - Hash CxREfF
-wtpmtnFkipcuhyBzVsKjiKgClcJDIDZqoHIeORhEEFanfHiXFeeZ
+Day 341 - Hash MwZXHP
+UMcbeUtbQmTzYhbyXokYVIKBwDKsPHItAkqJelOLlcOkzHcAfuDUpVbdDAirDXEUHizcPXaVLrkmuDizOwyzT
