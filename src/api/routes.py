@@ -1,2 +1,2 @@
-Day 341 - Hash HMNXnm
-gyFDiYUrpJvEgnVebaKNfUmxMmmHiMAVtbcCVkRKGeYmjeOhwAtWFvMjsMalTMrXNXnzcSwJlKrfOBDBfguLgmGIy
+Day 341 - Hash BCvyHg
+MwwpMBzgzqDibBJonmKlzFAAJnrmphajhkOXOttipOUVNhQjtRbodMWtigQFbbCGKtSTguvafbOGgBTurYqry
