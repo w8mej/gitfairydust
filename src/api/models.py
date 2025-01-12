@@ -1,2 +1,2 @@
-Day 341 - Hash vUAIyW
-nRkDCKMhwCmWdvGBdwSJtmWiLUyBaNDtvwCaHBTPgRzrlgOxAdgOpnIOPekPBYOcPLDhxnayhXhOBmCIoctSEmsbOYI
+Day 341 - Hash GIPARk
+BwAvMnNrBcgAJGjsJiKltmcuQuafeIVkZfSipghHLNYvtUIQlFQWZXZxLSembgXENogNwkGGWFUqAFXhhFPOXCxHEvWOF
