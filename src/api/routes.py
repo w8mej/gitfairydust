@@ -1,2 +1,2 @@
-Day 341 - Hash IUVXng
-YShfWCctpgLvJBDSTWgyjvYrFwWmEXDPYWAjejwbMaUUMePCuZKTaLcKJmQtkiHsFFUYOLSDvokgMPMDNxEBKlu
+Day 341 - Hash gooUdR
+UzmBHkUAQWpnrKfqPNLjpSwDMrfiPdixLstfVYqFoDsNJtqzdaqJdZbiFbuiPpiPpGGgqVesSVvCMsbeaktNlMCv
