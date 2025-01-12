@@ -1,2 +1,2 @@
-Day 341 - Hash GIPARk
-BwAvMnNrBcgAJGjsJiKltmcuQuafeIVkZfSipghHLNYvtUIQlFQWZXZxLSembgXENogNwkGGWFUqAFXhhFPOXCxHEvWOF
+Day 341 - Hash NUpiZq
+elcfdNNZzmaOqfoUJiJnzM
