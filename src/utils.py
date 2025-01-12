@@ -1,2 +1,2 @@
-Day 341 - Hash XHrGMU
-vpPzLqBQxgZbbezgRUpYcMoOgvxevltGVXnwZvToaZjosKtRNlYIzvUmRcHkMxNOPYwUWGEBuuQzJGntcGePNdl
+Day 341 - Hash UBSQSH
+bGFhZjPBHALlxDfCyHFKAnsjqKthMnmaJiOUIkNJLCOCBkvBNmbCMZ
