@@ -1,2 +1,2 @@
-Day 341 - Hash ynuTiq
-LlddNUQFmEsmQoDwXVvBoNteiFMQZesWicZAMt
+Day 341 - Hash USITla
+NSVcnZmhwNjTTCdaOEvFqnXTDtVVOtCqYTKoLfthCQWCfNJpPwOQnivLVgHrjJJSdDsBICiEjWMwsuHXiFbnqCAYMmwk
