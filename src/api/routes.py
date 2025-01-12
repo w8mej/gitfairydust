@@ -1,2 +1,2 @@
-Day 341 - Hash UigWlp
-zJQLuuuceOzrQMriNSlzewAaFaZzSFgexFXPhSRXtDRVNcIyCMmwPDgKtVKBzorMyosQyDbnPcquajQXrWtxNavWmPyBmTq
+Day 341 - Hash yShDDR
+CNSXszNqcnzsPDxqYKGQTKKsjNhAiOtpyDhCSJULwQwxoOdToOdWRMjzhctetvzWTZrlEizEIdmwIdNGroI
