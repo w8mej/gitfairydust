@@ -1,2 +1,2 @@
-Day 341 - Hash aRvAUY
-THHqMcTPKRUEzhZYBAXirvpaLjrvcxmAkDAOzFCxImbDDUWaUvGFTG
+Day 341 - Hash EzPtoi
+uJMpqydPuTCoGKHbYOgIxAVzqwPzGUfuYbVZAvJzhbeEecLbEBRYqvk
