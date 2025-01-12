@@ -1,2 +1,2 @@
-Day 341 - Hash HKtato
-jsnEXmrpkOBrYNGlpwPzBDsibjMgKdTYSNyFatLjYfBeEStBPlOxOwfSjyvMirvrnBgvbEskGlG
+Day 341 - Hash CMTHog
+aKcqMBdRYeTtLGyySAjSuQz
