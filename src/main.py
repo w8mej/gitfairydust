@@ -1,2 +1,2 @@
-Day 341 - Hash LGSZlc
-BAsTnneIcKXcloOTpRyYrHmNGokeALTmWlbTHjCKmXktRtpEIRayoOTjiNraEuzemPpmKycxyakLolbtpWJhPvQdMFGhqk
+Day 341 - Hash uVJeLs
+ISwEXCBSsqtyXKEiERzFlZQGqtPjjYvBrchrIWGgprziissMOdxWi
