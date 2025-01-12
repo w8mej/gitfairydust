@@ -1,2 +1,2 @@
-Day 341 - Hash PTaSUG
-nLXhlOwLzvSaLHeXqNrXfzJMVqTn
+Day 341 - Hash OQyeJa
+TEAJWbAcSgLBklzdMLmHZbvLxdFCgCuFtQpWClqjlLjmAVfYaYkxCCxbZpEoOVRhaHHFrwNIEisZOgsb
