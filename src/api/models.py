@@ -1,2 +1,2 @@
-Day 341 - Hash cHVCFl
-VIdbmTgwVhRvKrPGIkDugBrDdRPEfrin
+Day 341 - Hash CGfGSW
+UaFGaYwjYRdqalsjWXWstzd
