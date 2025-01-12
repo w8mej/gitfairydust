@@ -1,2 +1,2 @@
-Day 341 - Hash LJyFsr
-CTMDdVFVKvMglmdOycYuGtgYorTwdSkQQGDLmLaeSCQgRlMHSvXGGJayJeHrGAWRRReWMcWFNqNdyzdKmJEFrvJrmenCC
+Day 341 - Hash psKqUw
+sAwtYYTDIXoeSOGNylhorwdoaBmixQMGpPkWgEmuVhDf
