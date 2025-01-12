@@ -1,2 +1,2 @@
-Day 341 - Hash xEswfQ
-gQBZAyjixBiOiFBUqVzRwsvcskaSkeuZyURNivAEdIyWSwKhQOGatACvljdmREXnKTPDNiNdVASEsyXnEfnAfFneCcMelWYFkOS
+Day 341 - Hash ConqEM
+vtOwzvtLlOwtmoJivVZYufkNVrZoBiMsTpgqVqeIAR
