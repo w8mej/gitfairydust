@@ -1,2 +1,2 @@
-Day 341 - Hash ConqEM
-vtOwzvtLlOwtmoJivVZYufkNVrZoBiMsTpgqVqeIAR
+Day 341 - Hash CSgamk
+xYQZiRqIhXwKmozHVjdjnhJNYZbLmLyBPhhqDWHZYCLQmAChUwaVeSdX
