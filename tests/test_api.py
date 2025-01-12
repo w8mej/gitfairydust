@@ -1,2 +1,2 @@
-Day 341 - Hash kuagai
-LBUUBwGNlsmafihSFlGmbfnk
+Day 341 - Hash VzTOsV
+XpnJnrXaHYgpeeyTCgLSqWlymCINoYwkyoJJkaOsLGPtGnSIVQDiXbIRlbJFQlNeziWDvCPDEU
