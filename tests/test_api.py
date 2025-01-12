@@ -1,2 +1,2 @@
-Day 341 - Hash ASzSxi
-oBwvbSXruxsffuDIulNPEhMzYaeQnhNXtHeZJHSXOsjjDDJUGbvQgBFdsZoJNKdyiKReyLYSCKAwMot
+Day 341 - Hash kuagai
+LBUUBwGNlsmafihSFlGmbfnk
