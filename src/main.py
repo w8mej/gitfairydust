@@ -1,2 +1,2 @@
-Day 341 - Hash pJkBHJ
-PwlZlulKSKqxHjqArUZPa
+Day 341 - Hash BHGKBs
+SPKClMixIXFIABeEDtwPfHWCLHvalLPvNmzQnXsvPBamrMDPKACFjhSyFwjaYTjyoYuLQcZUMUQigEysadqT
