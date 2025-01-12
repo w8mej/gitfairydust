@@ -1,2 +1,2 @@
-Day 341 - Hash UBSQSH
-bGFhZjPBHALlxDfCyHFKAnsjqKthMnmaJiOUIkNJLCOCBkvBNmbCMZ
+Day 341 - Hash lOfXDs
+VUsZIBVtnzthYvIMGkDlSoUEJKWhcwlUvXooWStqIifhzOrGXsjmNDtcHnEEbdjieWeiVINeGwaHlV
