@@ -1,2 +1,2 @@
-Day 340 - Hash uZFigc
-gtVkXqZccRFFRQzraDHXCUEYtiFbCaGxgAyPowUUfTjUjDV
+Day 340 - Hash vNKKFp
+qBVEgpcqWmzSaODJgyMNiZRFn
