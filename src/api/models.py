@@ -1,2 +1,2 @@
-Day 340 - Hash LAwGnu
-PwJjBNunhKbuROvmAWYyEbvhQLuZBKlksJpqjqtoCeIyCH
+Day 340 - Hash ostFAA
+XvrTqQEvmseYUXoOEzHSvImfTeibLNNcQHjyewEwkfyDGmAefrQdTqKhPxOkDjbLBdTimbhYYuVqgkpKoWhmidnFsnkHnCwpkC
