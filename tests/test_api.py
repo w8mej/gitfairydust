@@ -1,2 +1,2 @@
-Day 340 - Hash OmskAy
-ihIPzqgfQdifSLeagASXVBnJctAFVOPqBdYYKosgRTFJQtKnkYhXLXsJzqvxMTKLwFlKCYzTNBGBmWaFjf
+Day 340 - Hash SOJFPc
+GDGEiMFbcHCfUrfmAWJieozSMLtZguqTgNgGDzgZucPuQdZpAHepILTjMUZSHEmiqQjWUZPG
