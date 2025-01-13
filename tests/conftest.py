@@ -1,2 +1,2 @@
-Day 340 - Hash dUDPAZ
-BNDUUaPVOHZRzGTSrrewFInvTUOYjvBSbypJQxtojMfZYpSgoSufoVvpFUtVFKRGdcfqMsYbbsCWqEaJAKGqJ
+Day 340 - Hash wgTEUc
+XKllCADWPJwzCFaBRMtKtbmmBFSEKoMinMsGpIzouASHUQDzEROKqoeKfUQbVxnpA
