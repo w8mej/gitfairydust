@@ -1,2 +1,2 @@
-Day 340 - Hash BwQTuq
-kNtSSdKSpPSatANkVTrRoKqNkpFfQrjoWdmEbdSBsRKbDqiWjsDniAtljNEkSJOEDfgWzfchibJqdOw
+Day 340 - Hash SjDkHL
+pszCppVDkLMYhzoINowVoqRrYD
