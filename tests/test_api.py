@@ -1,2 +1,2 @@
-Day 340 - Hash HzQcgi
-zMwObzQtAVbjbvQFOAjUOTLNPjXoPbbdxXGnHWLXwtiWhKiNcSbTOnOaOmFZillSMHRGdyBk
+Day 340 - Hash OmskAy
+ihIPzqgfQdifSLeagASXVBnJctAFVOPqBdYYKosgRTFJQtKnkYhXLXsJzqvxMTKLwFlKCYzTNBGBmWaFjf
