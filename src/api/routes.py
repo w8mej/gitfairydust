@@ -1,2 +1,2 @@
-Day 339 - Hash AoWNVs
-ZGDpJhlvnuMzcnkPjDBECYGgJqRvpfSWCudrfl
+Day 339 - Hash syNVUC
+BDmngCOnlcgxpDjBeMibWtXmOGfWHZxci
