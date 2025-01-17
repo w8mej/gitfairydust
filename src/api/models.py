@@ -1,2 +1,2 @@
-Day 336 - Hash UZhRZB
-xSCVHHSUxkRLqHhOmnvcuaNUqwANhseiIKltwQXwtxnxMjLrXmyPkblFflBoGH
+Day 336 - Hash ArtjAk
+BbZrEjwqSDxIYeNKhIwpdoPTzoEUzpDPPaUQDpXFrqvVoMXRNBpSC
