@@ -1,2 +1,2 @@
-Day 336 - Hash aLWhmI
-nGPifZkELYmKBNDbTBErCsVDRskMTQRFjDHRgoQaoithMiN
+Day 336 - Hash SMaSML
+igbmUgIZgwOCZebkmzgEalVDwFTVPjnitdlzDwUhNuYdgJYnURsATUBPcSPRStDmzxHVElyFeamXVafkQ
