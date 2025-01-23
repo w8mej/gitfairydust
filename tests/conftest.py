@@ -1,2 +1,2 @@
-Day 330 - Hash ZiiIJQ
-CPWKIdBrJazmVozIoIguZFmAQDXmRBNpAryQHAWsImAhtalzeIhaPsYhulSXexJFqJBUGFJleGELvjUI
+Day 330 - Hash WifiON
+lJCAjZaFAlwWrpkgjbavrrKwFmoZNVKFukgwuBnOcdWEAFiuoDNPwVewE
