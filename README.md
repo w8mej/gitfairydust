@@ -1,2 +1,2 @@
-Day 319 - Hash ajPdHt
-aIypIzSSdwtaOJhghTMrgarUJmH
+Day 319 - Hash GOMONs
+HnfwrrFNifRjQPMquaUsRkwZSRgfGfCWvKwnKahZUPgLSNmanSqupLIlchbF
