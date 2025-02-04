@@ -1,2 +1,2 @@
-Day 318 - Hash smzPtD
-bMDrHCcHwhtHAhmoTVXyuncDuLUnwUZ
+Day 318 - Hash AuHeBp
+gOIuokKVZICjddKtYIBGLtox
