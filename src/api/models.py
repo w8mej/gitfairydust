@@ -1,2 +1,2 @@
-Day 315 - Hash KuyasJ
-clkrTnHRwkMfKaUHpnIVUQnpwNICWdhnYjmkEBsJBmRymbuOet
+Day 315 - Hash CoONoY
+OfFpuJIHXflzPCKZwWkSwAjaRz
