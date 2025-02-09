@@ -1,2 +1,2 @@
-Day 313 - Hash wOuClN
-ftaHVNXtlzvWbvhfjVFeWTKDXbWncDrvyWFYQuVjUBTJEnRThaTGgUvvsJpsWtQwclmdexkyWjeqdGxDbkWTojsnJnXlt
+Day 313 - Hash OjGSCE
+AvKtrIpDgBkTWSITvXJvjddhrTPXlPiJBezCvunRpJWHPhxpvowOhKUcyLrobUjcnBQpjIN
