@@ -1,2 +1,2 @@
-Day 311 - Hash idxKXq
-unxiRQmZUIQSbpLulAwYVUsWyGcugKkJvWAyFBjwHzu
+Day 312 - Hash pCOqYE
+AIYOzitxjEzGFdBeaSSaRyE
