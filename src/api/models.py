@@ -1,2 +1,2 @@
-Day 311 - Hash gcuqiD
-SVVFhMLNmiMUaKnWIZMMUEwylhztZyVIBJFaFOwEJXkMLjyvCEWhXBpTCGpJjQzuallWvmFLeFl
+Day 312 - Hash pxxoQm
+dkYuicQNmrbZTOZQpwucwVwmdnCxvvqQHwWpiFqFJOtUBIXCtqjuaDyGrPWFHIuSCGgHFaBTjdbHnc
