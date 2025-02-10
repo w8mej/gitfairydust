@@ -1,2 +1,2 @@
-Day 311 - Hash CEcIYT
-JkczRFKvqtBpNRGalzOYKocqWVzCzDIWBWjULEzBxlqRAWALAybMNntOTdTMULTOQSOestl
+Day 312 - Hash qgnCKB
+bjKsSyzzReTBphfyaJZXCPbLANfJJlVWtptPrundABDilmncUbywqjHDlkwB
