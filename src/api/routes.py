@@ -1,2 +1,2 @@
-Day 312 - Hash Spcmpx
-BMpKoxBMzHbCTdqqqNqJehUqnhgLhnCXCbJyabj
+Day 312 - Hash zLZnAF
+xhOvFpogKWvWqyjdbKpHTuhfmUhWhbruhuYWaetehnJeKFgXAXlQMriYKrGZPSzusieZqShIohZpaDWLqhnQwXl
