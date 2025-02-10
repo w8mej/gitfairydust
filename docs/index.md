@@ -1,2 +1,2 @@
-Day 312 - Hash VAKHca
-SmPeAweKEhSMDHpaEKyHOOBKafdplj
+Day 312 - Hash vrNVST
+QxUzivyLUTRnwVePsKPzWbZWPNenEEXtOGXZNRzLIjXcLsLaJFIYtBmDUQuRdqNHeIgbdQGoshlaMrltHLJUMrZkC
