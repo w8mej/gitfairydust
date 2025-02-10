@@ -1,2 +1,2 @@
-Day 312 - Hash eVIFpX
-zMgTmYyQwuHNfnJvAuiRERjRmA
+Day 312 - Hash GSCUYH
+WqXWWnpbLClgaQATcRAMDPecps
