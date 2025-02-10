@@ -1,2 +1,2 @@
-Day 311 - Hash UuqDer
-BFyPOOGOLBWqPDinoQqDWJOWSuOqvjgTiHQenufZtFrilefeT
+Day 312 - Hash AGlxIw
+HGdPVgfPSdnlWEWeZviSIyKlXkAkcxVysSURwXFAJLiKoszpcAWUCSWodKnGkFLEWGfUMumspHiFEqnEpWLrgyoALmC
