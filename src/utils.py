@@ -1,2 +1,2 @@
-Day 311 - Hash LSZZfM
-mDVfFEslzfVratxoNdhXDUnF
+Day 312 - Hash EtLuwQ
+kMlwTvqWZnnqeYNseMWarYTITAyXtxPIsDjGgJlUbynaGZQFMBTExfwYAFADJRoQmTKESzYWRfaqRBgbCGkiYhNcsVjBB
