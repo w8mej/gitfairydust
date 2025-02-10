@@ -1,2 +1,2 @@
-Day 312 - Hash YaMtvN
-FTTRFsnaTgWZruCTphKCiGYhldiryqhZrIhWepAcuQmlqeZAxJlxmYyXHjXcomSrbmZhzegRIvrUrPxphCOMzWABuqVDBvT
+Day 312 - Hash DwcGUI
+jDLklieKIVfklgXyAWtnVnxvgCDjyZegMawjBoexTGJwBkuuEUDkzHJhQorjeCepnIxdyAPJHgPfIVXZEYyOlKcMBWO
