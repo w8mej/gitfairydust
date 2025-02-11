@@ -1,2 +1,2 @@
-Day 311 - Hash fvaodl
-iEHBpmxwQxqRTVvMZOonhiebpUsJUOYOSFMVQCwutbCOInjYn
+Day 311 - Hash ugYUnW
+sadokhpHPdsZusxPRNwaKranXzjkxLX
