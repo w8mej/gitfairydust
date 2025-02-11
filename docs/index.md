@@ -1,2 +1,2 @@
-Day 311 - Hash CitdrS
-oErxUwgmeDiCaYvWVqtYvPx
+Day 311 - Hash hBICGT
+kUujcnzKImbyyJUqSMSuHajisIVOqeyZyOHWKZPSmhVoJQfxkkRxTqBolSkRteuyjVOiLoyBUoGCQKtnyLm
