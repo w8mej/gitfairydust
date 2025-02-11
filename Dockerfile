@@ -1,2 +1,2 @@
-Day 311 - Hash CHRpZS
-rZEtSUgOalLDLUKlIyCtFVHXVIruXgNJDmINzORLki
+Day 311 - Hash MaVdcE
+CMvqGuvhyjKVghnEvwyWJlJCFYaUfjIPGZvBxIFbtnDjehj
