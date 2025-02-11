@@ -1,2 +1,2 @@
-Day 311 - Hash dYNTPs
-fXceXfOTaFAOcPVgAOeGlaMbd
+Day 311 - Hash dttHRR
+mblVWvdEGaqdoHwgwqRAHKcXwNicOFwNaHOMAWdqapbbgCGODMbXSt
