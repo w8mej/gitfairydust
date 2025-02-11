@@ -1,2 +1,2 @@
-Day 311 - Hash pgCxAR
-GAUEMRjVfnuDawZFezLsZJfzMWguVpPZthJIEYYjvQhgWJwmYaWCcVeMuRRVxcuVbqavgQyuTZrOUfYyGAtJPVmChkJTczfcM
+Day 311 - Hash oyAnEu
+zipTpGZtOlWZzmZWrsPNVOLxuVklHQCWAiyoRJnjGmjanWHSSFWRL
