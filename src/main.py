@@ -1,2 +1,2 @@
-Day 311 - Hash Cnkgik
-SsdMgbbBqNFRmsuTIiAmiTCCjnnnrCXkOJicsQZMmNNLZdOcJuadpiQBMTnxQFPIQhFKWnBIRdRQrZzxtNHwGLcSiYYGlZdotHTd
+Day 311 - Hash vCHgyO
+TqeWKVREFVIEqxGWBWnSDiFKsxZNJiQaioABQArNqUSexmYLSpQumpt
