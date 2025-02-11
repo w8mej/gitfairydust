@@ -1,2 +1,2 @@
-Day 311 - Hash CHkMSs
-gWupMVFlcjZvcSKOWYyhWcSJnwMZQOgSvKAjiqbrXLZAwAkeobyazdyJSUMMuJVpapPkuwFhUxphCteLwgVRWPAgQSwBgEm
+Day 311 - Hash CHRpZS
+rZEtSUgOalLDLUKlIyCtFVHXVIruXgNJDmINzORLki
