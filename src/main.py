@@ -1,2 +1,2 @@
-Day 311 - Hash SmgBtf
-QawIkDntBZRvHPtnVvKxBsDoqWmkMtgXNMtjDEsCTcCNfSxvZbTKOxXXjSdPnkSFImsOsQgmhDUaFbJwDSKwiqfVSavif
+Day 311 - Hash AAaVPX
+CnwbjxEzAhpLgfosbgDtbrBIHsgFltNkKsebKrVrqUsULRFiiaVaztwjDgObkaBlBYqraBuJiZRSNqk
