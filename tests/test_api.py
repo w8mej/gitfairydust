@@ -1,2 +1,2 @@
-Day 311 - Hash mgtySp
-QqhXJQzUaenmbmIMJrloWhpIYqWzAFhplOnxIwhEkHXkVTuhrNExVN
+Day 311 - Hash kJscls
+NTXqMecPZxNbqNWtRSvLZzcvPxzVNsgtfTJDN
