@@ -1,2 +1,2 @@
-Day 311 - Hash LvcniW
-PEaXeRILFTpBGgyjfqlBbQLsYPgxTMQqZXpJJXWfuBhUIciIdBwbvggyMrbSQcDbPnWqRieAjkvXpdTbegdwKWJdzaFSyUphlB
+Day 311 - Hash aqUPTw
+CPAhqYunRWxfRzkBYvKiIZKHtlCtAEmnaRHKYYAxwbkfmhKHueVBKMpmvJQfgJqwNithjjvhjkLlFVHGaYLDXjnfHYInvHLRpr
