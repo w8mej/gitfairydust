@@ -1,2 +1,2 @@
-Day 309 - Hash DIWcis
-kmWyaUQviQeAinzeHESLVbFRszPNAShxhBEOOpioBocNjtaHZtcKOBLGMGqaqEjBlyuqNlwINAfIGWXtWpurDqw
+Day 309 - Hash OfASch
+IwLYhmMvwrutYDyjfrbRRFVPECWtK
