@@ -1,2 +1,2 @@
-Day 309 - Hash MlzCnH
-AWIIrGxmPWUsGKwENmrVqrIGqpxUeLDdrWWSPiKjORWdQB
+Day 309 - Hash yDCawC
+LVRTlVAmnxjrvKCXZjOcNaFVv
