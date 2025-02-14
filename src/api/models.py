@@ -1,2 +1,2 @@
-Day 308 - Hash defBGM
-hGfGNarxkohtmoKETLpBaTwQBoOrtlqtCNmJcCtZuInXkLJHxedkCTO
+Day 308 - Hash lhmkvM
+ykDtwBCWuIUAgTaaJvcdSQUiXKqtRRqwmNTsweZOXBucqTDSAxaVPNccxMCzlmukpA
