@@ -1,2 +1,2 @@
-Day 308 - Hash BiXPTF
-GFsjroNzIqtEigdgqziwfJkgRdwQjqErNTerzyPPwwwFcNLcJhtrBEsHJhXlIZjzJWbQpVde
+Day 308 - Hash NKajjw
+iamOSsHksoRMwjRrhHNwArazOkM
