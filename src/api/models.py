@@ -1,2 +1,2 @@
-Day 308 - Hash NSiZCl
-jhArvgITmtlDTenRkcVxPxOBruMuazTFVg
+Day 308 - Hash nqOphE
+BHwUakRKtzyJOAycWNtzkNITRNOzOKXOBmGILypvjDlcmbGLSKOAzgXtsn
