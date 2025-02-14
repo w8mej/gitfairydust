@@ -1,2 +1,2 @@
-Day 308 - Hash avVkwC
-TFxbApKSqRaXfIaksQSjqsNTsIvUNgMDTJlkTjdhTOtKjizlbIZoPdpyqYxga
+Day 308 - Hash DvqEdk
+HHlRtlttSukOfDaLyMKhPLMfyvYqjEKwsZoNt
