@@ -1,2 +1,2 @@
-Day 308 - Hash jGKdIn
-GdQWSVENkZPHPxCrDCBLSfwUSjcbPfmSmxCyeKraCxbJKGWYkgYWhoVFiyPPdtBQkQZVGrKtkXtrXTXLCerWQRHqgoKUDyyq
+Day 308 - Hash vUaEcf
+ETtTJOGoJOrlginEXaigK
