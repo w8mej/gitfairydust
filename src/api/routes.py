@@ -1,2 +1,2 @@
-Day 307 - Hash bkcvLG
-SVvclCnHJQDWbnxdUpzkFXGXkokvyxMbYRdNGtjcFurUTUNjWJYnCiRUYujlXkwKIJeAkbbskfr
+Day 308 - Hash rdcMMM
+MyGLzdzbNHWqlCCOmjCdNkSCqcBHBrNuGZWvJNastercsyUOyOcfPQPlgzWhHwSYvmhRVypUlRAjESc
