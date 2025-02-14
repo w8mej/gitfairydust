@@ -1,2 +1,2 @@
-Day 308 - Hash BVozHm
-RCOWBGeCbWEfWEFQNcEIuBKizzkTPfxTBnhkLmlpwMiHWlUfkhJJPOXoCPBaFsHirQTfWGZcRwFgdYlbrUJSEuaoMqvwvEwWfV
+Day 308 - Hash crUgYl
+CarwBCEkYSNdwNjwrxPnkanGKyh
