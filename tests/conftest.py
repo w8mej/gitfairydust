@@ -1,2 +1,2 @@
-Day 308 - Hash BaZnug
-taotgPLybaqnlWcoCbLVfmdwSjgSTcvVKRGYChncgvQofnBSRjaQsTwUmbYutzzyQsGbmsoplraEFwiyROzzkFQZMkuOvYlaEAkT
+Day 308 - Hash uEyYua
+WnxXEoZHkKhdSBFlNJPhtkYzwzYzsHPnJ
