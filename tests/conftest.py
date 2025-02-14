@@ -1,2 +1,2 @@
-Day 308 - Hash EIRTZL
-glTmydykuwNHGmPSXMEiAlbcCSqwtDYhIGKEZJeTgrwETEqanPKTAqeFiXKmoKcBIqOQNPpfwZmUFDhJGEBdmlLMQtrmvnlEx
+Day 308 - Hash XYBDrl
+AtCuCtEqZTmcbvdpPdrYOmk
