@@ -1,2 +1,2 @@
-Day 308 - Hash CgomwF
-OOomytvLVovkQebsVmgAJHmlFeZmJFltOjGDmiGjgRESXEzjNkqXNnbPEaGkWWWElsxPtdRqQhUTcEHhOYbfuJdSWZPRWOFnKT
+Day 308 - Hash GMUBUE
+DtrfipKtpGqhhJwOnkMjniYhEbsFZgtgy
