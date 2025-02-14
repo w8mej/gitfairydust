@@ -1,2 +1,2 @@
-Day 308 - Hash UWPSdw
-jjKrAvCKhsQoisxEbgyoINbnRF
+Day 308 - Hash HiSOka
+WZcwBiQaurxzfvRGBHuuJAxytfPDkNcXVuFjLqKsSevnfdctHNdOfkoBFAHp
