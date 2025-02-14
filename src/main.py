@@ -1,2 +1,2 @@
-Day 308 - Hash dNsReT
-gkGDCPyiWIeFGoNEvCZdTwNR
+Day 308 - Hash ljCyZK
+EYabvaRqLzaJCGEdSXKjNwItOfgwqbqGpKaFcbZXkMKrNjnfocvYLwnvmOuqZ
