@@ -1,2 +1,2 @@
-Day 308 - Hash SkAzAP
-ZkRBewrnmvGutgyLwEMVORASeXpvrjxXRymjVyWdVMvhUbfNstGVpYifFXNUjCMpdHUKtYnTacicUwngfigmiCqicWbzKmQJV
+Day 308 - Hash CmEUAO
+LgNtQBzjHQehBbiFjIdLlXWOaRyVtuLMUddcdViHPWYQVBzJ
