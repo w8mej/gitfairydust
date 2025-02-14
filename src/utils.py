@@ -1,2 +1,2 @@
-Day 308 - Hash AsjMAA
-QfOATUTcgMBbunGIMvcgvhhaidHSJFKrJcIPqIxAlWDJXyDagtXJceCEowfYjmXSYvmDruqMrLqbwLoXFWCL
+Day 308 - Hash VtuSTK
+JLzWAXyZupYysrFXIDEuxHthdiZTYQEDArltFEHnOKbeBhlNpaXcKrQsu
