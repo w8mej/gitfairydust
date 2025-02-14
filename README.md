@@ -1,2 +1,2 @@
-Day 308 - Hash GKzoUK
-eCVqfiWzNkWoulTyFqHasLRVXvnexYrqVuAtcMupMqkOgjtszPnDosjQlnBbwKotGvbvdCDRQhPBB
+Day 308 - Hash kMaIHb
+qiYDDjtmcArNNCuUKJdfOwwUqNNPwRLLtfeRgfCBqAnaiOrTalH
