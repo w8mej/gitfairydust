@@ -1,2 +1,2 @@
-Day 308 - Hash UgGvjo
-bgeLKEjoBaiYIOmzaAVKClMetXRSpTiMAsXpkXvtDBrcDabYKLmVxkmfsaWkjIlzQUFFORrRuPqtdsvfuWOEhJk
+Day 308 - Hash wnPsty
+qZhEHpwlaUeaVlLAusrCTR
