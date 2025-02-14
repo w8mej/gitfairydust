@@ -1,2 +1,2 @@
-Day 308 - Hash VQtcKm
-cXxJLlxenEeLVvqrUCTyFDBYKtnhwnXEbJlxnzFUKVotjusIrjCUOiQydvsmgWUKmHuHWtjHCymcFIGZszwPOYnfrGO
+Day 308 - Hash defBGM
+hGfGNarxkohtmoKETLpBaTwQBoOrtlqtCNmJcCtZuInXkLJHxedkCTO
