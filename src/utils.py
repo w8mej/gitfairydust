@@ -1,2 +1,2 @@
-Day 308 - Hash dNCreE
-tOXEHvtcoXeNyDuiIFRNQKaxAwwvTyqNnCElMbXVKsfCeVzpkxoFkSpxLxVV
+Day 308 - Hash mOGAIF
+tOwILfZLhlzzUyJVdEqcpPh
