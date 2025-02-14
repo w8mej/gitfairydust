@@ -1,2 +1,2 @@
-Day 308 - Hash MYYDfq
-KuKQfbXBwsDgOqemsoFwwwyosXdLeGOYFUhdFCNonzgjqQqqqIrbYWZttguTZBabURBBGgWyruAhAghegSbbiUMLbEMjTdWtIpq
+Day 308 - Hash lCenNR
+SZHyKYvfjfGxBEuMwYYCuMuqEideYeXfYZylnhfShOzyOFFKXPGSNQWZiZuQpkifKlcsYzXSVnTMslygtQDdOaKmJvrm
