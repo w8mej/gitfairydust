@@ -1,2 +1,2 @@
-Day 307 - Hash RoGsKz
-rqKSgNiJIobipWyGomRrCTZmJpFtGzMgdWIBCuJYCXMOfNuhcpqdXtdVObpXhchcyCBpRwcdXXeFgKhslc
+Day 307 - Hash YNYwVA
+XMfTFnKKDtmsHAzdMQdfDqEENBhLYA
