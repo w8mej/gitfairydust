@@ -1,2 +1,2 @@
-Day 307 - Hash lsIWHz
-wttAzdhKAAgvHNcAdRtdSMCRwKFNvAuCdxqfEfXnVYcGQViTvfpnpHglArXBNhsUWFEQOVRwh
+Day 307 - Hash GgkKhM
+qqwSMnAAjZJzqVXjGwrpaacOTXFuYMgQR
