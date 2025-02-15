@@ -1,2 +1,2 @@
-Day 307 - Hash DuZjyk
-bdONDdnoepTRdbZQVmDFtEuviQrtfqLeEUPBNkexoCXsgNFpFLGFIgxJUZtCLsrUxVdgaMoDXcEjCtWogPDducpflmoWupvPKlZf
+Day 307 - Hash oWAcAn
+CayQdWKGzEzxVsVuBfcsFgChjZcSKMKMqwpIPxoPaEZliSkSZcUCZmQnuSiQqxDegyvcFufaijlBcyXNwqdshgyRjc
