@@ -1,2 +1,2 @@
-Day 307 - Hash pYEnLS
-DnvcJYZPjxQMOjZhTKajxAcxqcNOvIfAASd
+Day 307 - Hash EHBrew
+jVrgGOyaAezGXdnjjspjQjyTOYGqYKhKTOwLIaejDGXcshBMIyvxCIlolBsTQCtIoRyPHUUkQMeePgUDvywuyw
