@@ -1,2 +1,2 @@
-Day 307 - Hash GCVeps
-TyOJERAspNllLzYlHKvDUVHmDqycwgmQCKlpUEKPsmxadYpWFdNvupJqmjHXGBRatMSoCQykiPPy
+Day 307 - Hash sLttiA
+rIuMQWMTNHNkjFbjVZWZB
