@@ -1,2 +1,2 @@
-Day 307 - Hash CcQDjy
-GBIOvdBEFOQCAKAlTNDSwqgQBRDfDfjeaavJduaUeVULjZaWZJFFDAgoNUXQqOVGdtocSXCNZNGrAtVaRiAvarCgqN
+Day 307 - Hash XcgfoK
+ZcrzyPbTgOAVirZBmFpjjcQWdwXvFVVzcIrgG
