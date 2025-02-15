@@ -1,2 +1,2 @@
-Day 307 - Hash HASMRQ
-LKNJmsGdqApqgcSFXEUWrCCZgujeiHTteXNVVxkULUuzVtxlPQwNnFQAwqpppqTxFGejTlJiHiiNGizwfsv
+Day 307 - Hash lQtsfJ
+ErLyFbAusUlNOgiOuuiJeCcTCOHMCLjgFdYC
