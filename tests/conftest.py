@@ -1,2 +1,2 @@
-Day 307 - Hash AURiyX
-ZXcdDsYRufIbeNXEbHorrCNNpuHFMvMwAkGDwzPoFgquIETqzUDewOoeQWcAeHenawLxHYJHdMWbchxOnAGWaLEsylYFNqtdCOO
+Day 307 - Hash ruReKD
+gLvYXMMHpkwSrimeVQIUZdyhErztACTmnFnULRMBDPpzsPAEM
