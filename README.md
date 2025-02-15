@@ -1,2 +1,2 @@
-Day 307 - Hash IOmNNR
-suWntlQSqtuqeRtOGVGDJE
+Day 307 - Hash wjzEQQ
+jIGsQHKZxDfkeMJipTihxzmvZfUifBtHZfkoZIXvUJZNgBBBpnIiGiUOelPKItYFboSTBGNVabHH
