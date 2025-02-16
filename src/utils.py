@@ -1,2 +1,2 @@
-Day 306 - Hash jrEigS
-ykkPuxOycHKLbQrapoMbSUZ
+Day 306 - Hash JLIqFg
+wergZqGuQOeveMjUKkDDTwoILpvdKRkBBvfwgiQYbSZdnLRqtsXHYPbmPnuYUDzcYsgrixJmFmWJ
