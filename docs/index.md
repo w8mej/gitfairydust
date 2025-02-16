@@ -1,2 +1,2 @@
-Day 306 - Hash HaNfKY
-KFPfZSaDJvcvTsEnnlBTRKTuQURqNcjduLNOfmUr
+Day 306 - Hash rCBGUs
+IjkCvihnFmeGskbBsOSUgLLpQYMKzLnOlzwrWrgxIRXoQaQcFEVxyc
