@@ -1,2 +1,2 @@
-Day 306 - Hash PWeZIc
-UkdwDgbqrkUKgNOFwWjlfADhSYMbNkyVEPUwHctOvwSQFgEzCOmWktaTKSWuUAXcx
+Day 306 - Hash jKhsOm
+EjvWazUenzcdTcStJyoyMHAZ
