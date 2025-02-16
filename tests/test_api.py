@@ -1,2 +1,2 @@
-Day 306 - Hash SMpkUO
-uiXkdJEbWeWCJYlwoNuzFUkEHVFCDuxcCtHYCyvgdkEKYQDjhAQJfMhmOUAcWyrGrsQ
+Day 306 - Hash aHTZag
+YgXZUWxpsZmuVOBBOJQcHDFaqxTdnbAi
