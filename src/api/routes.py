@@ -1,2 +1,2 @@
-Day 306 - Hash IJEuWr
-McmavHUmCjSHfzSMzTGQPezeTnEPUpBfuPYFHDIJpxmaFhopZ
+Day 306 - Hash gRHsCU
+jeVefxAWKPEMlEtASPjtkdPJJZVJeXftkXAuoZDWXvbucjsXgnOrPKyZhKGzmMiIvKyFExgfFytXzCZ
