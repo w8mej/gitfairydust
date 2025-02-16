@@ -1,2 +1,2 @@
-Day 306 - Hash tgxaRX
-WqekzoHtrwmqOSFXavXoCGrZpDuWjGhNPIwPijeAFlQJglaI
+Day 306 - Hash DSyFFG
+tZcxqmRChbRAFiraAPyEXgagYShhH
