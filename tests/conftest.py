@@ -1,2 +1,2 @@
-Day 306 - Hash wXNgVZ
-JtGIpZekFIKcWIywWljvYkBdPcOiHzKTUUbaCRsOALRKINDTZfVvkFwIjehrPxzr
+Day 306 - Hash rRgUBq
+abBMmlXeaAlTTQEULwvCzajblBEmyGsHGAANiZHYnQpsVZbJcxbVtrohiKGimQYa
