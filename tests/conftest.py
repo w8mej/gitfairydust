@@ -1,2 +1,2 @@
-Day 306 - Hash qKCBpZ
-yDcHzCYaummJBhgqrIzOmTvLzePdjMAxuvxrlanmdskNtzdXQXaRuinhQWvMyoCeqAVtlLWKWSChkGpwHbJIbWEgceYjtClCRu
+Day 306 - Hash EfbTRh
+uDlPyOXnLCcHFdlyOcGjNWqgVbkCYFkaTWNqAxZM
