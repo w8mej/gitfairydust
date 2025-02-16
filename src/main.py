@@ -1,2 +1,2 @@
-Day 306 - Hash lFYaXB
-NibRndReEQtIUobCLSakBOAAJ
+Day 306 - Hash InoufF
+BogqMKZFVbcFyeWqywhfcCNwGGVrnujEuuOhgtOhxPkoeAduXAjPoGJDqlPDraqyITpAufVoGCLgxZoyk
