@@ -1,2 +1,2 @@
-Day 306 - Hash wknacZ
-bLRHiUmwUqgbSSqUHfAmlNTMMTlXfmdJuTpyHJTVgPIMWfigFulIsvWjEaYzulxJGjMmVfLoNAoBuaekxcXdTYRGLhgGOuuekp
+Day 306 - Hash mUpWnb
+aTglHaAFtAropJnFOYmuxfSZSOAFcwPDojqtWDIiNnyICqfc
