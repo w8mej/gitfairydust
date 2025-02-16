@@ -1,2 +1,2 @@
-Day 306 - Hash nohckq
-BNxgkrsquoHuiaIRUOYYWhNAbjvupsQVKjasdqTpVnGmTFLmXsEPhINfYXmmqidPwMFgWhrWOnTTymApVOBZQSKNGGNpFoQGIvs
+Day 306 - Hash WAjOqR
+NqLRRhjRgvhicuiARbwPDXznFeKdSAjwUA
