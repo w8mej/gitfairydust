@@ -1,2 +1,2 @@
-Day 306 - Hash VZMgsE
-KVXIzPyWtwtFmnhmjVOhyXMDgBLDhRAhAHtoObUdyYIUdMdzYOHBseLdfZkOEklCVRe
+Day 306 - Hash dUPwjo
+ZJXBHmAWkqEpQMXuBRJqJWq
