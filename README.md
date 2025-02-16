@@ -1,2 +1,2 @@
-Day 306 - Hash DSyFFG
-tZcxqmRChbRAFiraAPyEXgagYShhH
+Day 306 - Hash DoQOUs
+XxBnisgOAQqkFKTmzXzZAfYGqCuHcqXnqAnRbSc
