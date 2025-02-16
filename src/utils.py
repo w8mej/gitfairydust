@@ -1,2 +1,2 @@
-Day 306 - Hash XdcQCw
-NmqVOpQNRAJXMuKoTKbfCWyhTFmIpUepaplRwGuzfGXQFliyAQ
+Day 306 - Hash OiUabG
+uEMVBVcqiMjqjrbtRCMeTyEmPpKejMjGVLCj
