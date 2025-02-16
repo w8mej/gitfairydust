@@ -1,2 +1,2 @@
-Day 306 - Hash MxazOg
-HVxzptjVbGfgDOLTpPyGUmPslwJzneynRyutanIlAUZyA
+Day 306 - Hash XGZcFC
+LxpWEPVaCvaYsMrnnAexLJWEfNlMoiPXobmQrVpVkiRJrcScqZRXIwPIrRE
