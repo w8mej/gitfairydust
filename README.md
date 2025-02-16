@@ -1,2 +1,2 @@
-Day 306 - Hash uoIvFO
-NPZGMphbZargURsMWzvcefPcbGFttqTadtDcnDYyYZAxaxvsSTRIExzkfyuzz
+Day 306 - Hash KWVXoo
+WdVypaCZmUFWCrpkcSSNtqahXaa
