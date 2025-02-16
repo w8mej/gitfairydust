@@ -1,2 +1,2 @@
-Day 306 - Hash IzgXEX
-hzsLEhQoQXFLUgjLVYrZVAZAByMlTvjPsdBNDKAYZDJReUAbzKQAbCrSTPhLdttJMMTTzjnooifcoRVgRJPtRCEHdhKct
+Day 306 - Hash dvYhlK
+RcrxXMugyuvVhTTzzLxyiBhECSvuoBcphN
