@@ -1,2 +1,2 @@
-Day 306 - Hash EYDiWY
-BGcVqQAmyninTuuWbbIeAuFFZEdNsPtXwEcTIWsoFtaDbDYkeiicMvQEvJtVAcZWR
+Day 306 - Hash VIfffn
+jNWSXgIQOeUhwnuwlkFJvEaYSsPfhiXaoKRQjGSSMDXzgnlCIv
