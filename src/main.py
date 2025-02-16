@@ -1,2 +1,2 @@
-Day 306 - Hash sVGZQr
-mfBEDjyhYWgpQznefNZvhCHYNBTfHPUsbKWJqugKcFSgFuVtVIEOCL
+Day 306 - Hash TtwZYM
+FdIMkDdkHHOiCMEXAEtcOtqQRpDIYskqn
