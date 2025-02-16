@@ -1,2 +1,2 @@
-Day 306 - Hash kAlmmd
-dyIXwgKmvWtdPHwnEvUAkWEBjXAvmAvvYmieGDgiRaVCvSEhdPiELxlbWZsuIxzRkXqbfTypIyEseuOuWGJCCjjmRJIhcCs
+Day 306 - Hash pNgeaB
+szFwaRgtHQIqzUFphjcaRCjoWZMVdibcdKosWzEyFvwivLkUjjbVpIXQghKd
