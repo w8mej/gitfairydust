@@ -1,2 +1,2 @@
-Day 306 - Hash KPLWzx
-LZTCEWIEMCXSJLVazVWcCMNlIwXtunnYtvKlJVwhgFsxnSaSESOXGXBNuBVGxeqgjUzWeTtHtkdUzWjoSACXLGRGzLH
+Day 306 - Hash CUgEoQ
+TnJgEahnijqezgiMVnWpr
