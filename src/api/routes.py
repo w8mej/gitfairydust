@@ -1,2 +1,2 @@
-Day 306 - Hash LKYnkT
-VDDPAwLONpRAIBEteUmRDQSLhqOTqDroTjMWdwDjzYKRxZTXKLWXmiLdJNNzsJIVGloyXcEkbjFgPLzyxXefJVDtbHLFDf
+Day 306 - Hash ZEsfWe
+OTXCHxchCnpTKnyXgPtB
