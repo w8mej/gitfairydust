@@ -1,2 +1,2 @@
-Day 306 - Hash jyGbht
-aitVRixkFgtPygsOioQwPzaFDJmRxxqfxoEzDvsIBVLlRVxalPMNDILedYNAOaCpARHsYaLFCOV
+Day 306 - Hash WFznSa
+uJwOVPejROwmkPGIqZBSgbKXSrynbqPi
