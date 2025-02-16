@@ -1,2 +1,2 @@
-Day 306 - Hash IZRLIX
-tHPXQWIvOoLazYgEhLKieBRIldBIBJcYaH
+Day 306 - Hash qOeezI
+aGjIGxfTsTlxnudVsBcqIYPDjPhHGVmjFzl
