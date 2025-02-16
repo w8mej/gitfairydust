@@ -1,2 +1,2 @@
-Day 306 - Hash dZZTNV
-rXLxAvfRnjNFvyqxVjUQZLoodIlHXHGLoFXLScqyeiaDIHOzngRsOnsoCZUFoghMITKnhkXunQxrjhbWObKIAlCC
+Day 306 - Hash cKmujP
+ItjCJhkUxWKHdtDETzEccVTBtTQAsITevSHUBGcPdsVaomdHDtMkBfkYXrek
