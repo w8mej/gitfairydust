@@ -1,2 +1,2 @@
-Day 306 - Hash KCiuho
-qOMlMKpCHzjoyFQnLdIyuIwAtNhgqJtXhowO
+Day 306 - Hash zaluHn
+AjkidQUSLADPDSVdqQtrURZkZWYJWUCdIknPx
