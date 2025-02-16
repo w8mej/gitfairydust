@@ -1,2 +1,2 @@
-Day 306 - Hash qvKhYW
-EaXwchtDpKhgFAQfTratSJeSgZduzVEwHnKwtgYsButqYJvHXPpshbcERKtQhogy
+Day 306 - Hash ZNgLLs
+NMAVvZXEvvVFopWGCRwdbTzViukxWZTzhUbajbsSLL
