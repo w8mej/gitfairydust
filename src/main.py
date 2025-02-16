@@ -1,2 +1,2 @@
-Day 306 - Hash NwvcnS
-nHmlbtbskGBxURTvQSPsZhwGtepjBMByhsmCOQyfEPywMXHsEhbVBlblnQUh
+Day 306 - Hash sHPnDi
+XCzGjklOZQZHkAqyMjyE
