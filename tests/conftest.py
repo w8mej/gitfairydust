@@ -1,2 +1,2 @@
-Day 305 - Hash kSiLQk
-clJqZpePMtTOaTalTNpdjXWGIvpThZtxVsDWUlcCmlPoPuNpiEtbIZMbgqDAkHMPfwsoqDrFuMxUsHQcQd
+Day 306 - Hash qKCBpZ
+yDcHzCYaummJBhgqrIzOmTvLzePdjMAxuvxrlanmdskNtzdXQXaRuinhQWvMyoCeqAVtlLWKWSChkGpwHbJIbWEgceYjtClCRu
