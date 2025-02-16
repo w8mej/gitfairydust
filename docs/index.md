@@ -1,2 +1,2 @@
-Day 306 - Hash fcPAGI
-EcmWkWHLCYpMknkcYQThBzWtJDOSdHYIAodFqfCEAPBqbSMXhfAnhNuMJzzaVIuisxpIYcCnbsBdJDNuqzDi
+Day 306 - Hash IXFkxU
+lVRAmDyMVAqsrhsdsWTVfxGqaOBYfbiZ
