@@ -1,2 +1,2 @@
-Day 306 - Hash jiGIWU
-psXoyjhMlNhyjgTlwmAluuxguYkoLcDfUAdZoXXEQxcUpHHNjPjPbaBXxztfUbpwRWpAufuT
+Day 306 - Hash sbgmSE
+mgIXsWHnOhVHzKqlNaHHIWVl
