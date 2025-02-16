@@ -1,2 +1,2 @@
-Day 306 - Hash ZEMVSs
-rPMftdDyPsXEfJRoRocXiUAcgsvs
+Day 306 - Hash WXhRof
+lYIYJpWKrqsvdHspgUdgMusjovjvpDRyqiLKmsdCbnhBU
