@@ -1,2 +1,2 @@
-Day 306 - Hash VIfffn
-jNWSXgIQOeUhwnuwlkFJvEaYSsPfhiXaoKRQjGSSMDXzgnlCIv
+Day 306 - Hash oQMLKb
+CzYfAWvEhhkolnxjyUYTnojQQlOInDsrOUsnoIxinRtTmQXBCktyVydCmIh
