@@ -1,2 +1,2 @@
-Day 306 - Hash HXANjA
-UhHigjbdzGGIYGmuXvCfxYJWoBr
+Day 306 - Hash XUPzXC
+ZUItynUfooMadvXXwtnduH
