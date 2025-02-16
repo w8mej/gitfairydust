@@ -1,2 +1,2 @@
-Day 306 - Hash xCHiWT
-moUVKDytcyfDxfEBwMUvJGiBBxMWtIyQaDsdVvzEEyiaXqVoURVXJ
+Day 306 - Hash NKHxau
+llDxMXWcuEjuCCoHZnyeAAflahNgtClbPjXnHswRCOQToFyWHNtBcKfXyp
