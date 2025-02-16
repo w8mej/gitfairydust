@@ -1,2 +1,2 @@
-Day 306 - Hash LLoocK
-PnmnUEUwQLQNKuWTOxUeonlGfiNuOEASAn
+Day 306 - Hash XCQAjj
+GxIhIZQWKEbeYRmkBhpAKBYboKHVpNJCTaGg
