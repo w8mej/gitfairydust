@@ -1,2 +1,2 @@
-Day 306 - Hash YhKLen
-dYWdkvdoyAboOwZAazhnIZkDpGSaUCGDogTdjoKKmLFHaAbNAFddhAzIcKiXmg
+Day 306 - Hash SPKYNW
+piKxDbbsYtqCBBadjtXWrrbNSlAqRisEWHjhTXiIkSLnlsDqzgBBJyHrFGEKUDSgAZwKBKphgC
