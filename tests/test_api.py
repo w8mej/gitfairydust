@@ -1,2 +1,2 @@
-Day 306 - Hash oBUxxD
-dzVLIHQxueSTKikobYWcclDqLILeZaPRCYrdudDdGewrIELGCZLaRkI
+Day 306 - Hash StzTGa
+ajzHpYJQqOVNDSYyaLhXAifEDZXjHXqQBZhgBFXVvtEPDq
