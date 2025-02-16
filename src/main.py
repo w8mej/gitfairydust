@@ -1,2 +1,2 @@
-Day 306 - Hash ruKsHD
-wOAhtDrSLMMisUctXjXqnXaREMVQhenhXnaoHVDOHzMqPeQToMxYUwpPzqwTIXYhm
+Day 306 - Hash ZGHRHS
+ZwHstLDtJRMTfNuKivQtJzEHSCsYZQriFtXYiEbWyZgWGIkitweaRcjYoKiKttwTFesLULzHVFwWHEtgxQPcDu
