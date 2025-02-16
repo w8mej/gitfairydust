@@ -1,2 +1,2 @@
-Day 306 - Hash tBWfMd
-YvQxkRlxrVDeraHvnBgxmYoyIHCeeWxbwpZPWWAYADOXrymlMFfyruHqkIFFcmcGhPekqsRTcMQmjVLKvLvjpFg
+Day 306 - Hash rKYTCS
+YsxyqFPyfnlsuxLYgzxcuhYvYGD
