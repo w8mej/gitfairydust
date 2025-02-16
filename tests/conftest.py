@@ -1,2 +1,2 @@
-Day 306 - Hash mYbAoV
-VLWgqAoblfbLirsGnChR
+Day 306 - Hash NyFeyQ
+CePgjQTuTOdtiywgnTaSiOBzEMuuIAaSdWtiauBBFCITgfkMNZScQgoTARlUewminWtsnPBxrCfuMESes
