@@ -1,2 +1,2 @@
-Day 305 - Hash OdwQLI
-RrHyzTrnobXzOnHZsjppSpidwyhNHqEScmzgydWLSIzpmKfLoGoeyqUFtlywlsvupfQOtVnkpxnQnb
+Day 306 - Hash HjHYdH
+QIcXRdOsygVeonuLCHmpzUeAkwGHtEGgGsNXtGCDcTTftmHsUnJrPAUBfJePUKNwbIAzumtPtQgHnoXfBuGnqymORRHcHgbOo
