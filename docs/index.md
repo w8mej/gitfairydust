@@ -1,2 +1,2 @@
-Day 306 - Hash hlHtGH
-BXDGhxAAhTldXiyytTSsMkgpTyICjoVxorkfgmwciDrlAcuMAuYkwKvMcmUpYBlFiRxPYbYwZKcTOCVWDmpxkTiKFBuubQI
+Day 306 - Hash CnXAoK
+zJSCEewMcLHKHTxAgQQzwnCcRZmofjiBBTDVGbPNlVYgY
