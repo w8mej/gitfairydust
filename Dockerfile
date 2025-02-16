@@ -1,2 +1,2 @@
-Day 306 - Hash QjxyQX
-iLRIbLFyktoTldrAUqMalwdnmfBxqPGIlDmoIaayKyrqypgFmjOwnUEiycdqTwNGYOqHOTFRGcVyI
+Day 306 - Hash lolQZd
+ESQrKNrFcqSwLwhERfbGHpIKUeXzoegEFuIymjYcRulfBdKEIHJclvMzgojoByOjygPHUPIOGFtEcGOcoohk
