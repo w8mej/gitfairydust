@@ -1,2 +1,2 @@
-Day 306 - Hash prHSHC
-NTlcwaNqHsASwRXmfHPCKmAbVuyTbqoRdTBZfWeDWtKfAICiavEREUxLQULJRncoovARirVrUvuwlmsBojLCYZgsZ
+Day 306 - Hash NFDSga
+tizjKhKURcykiGvMTbIkbWDSuQHyPC
