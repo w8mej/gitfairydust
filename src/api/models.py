@@ -1,2 +1,2 @@
-Day 306 - Hash calzoJ
-WzTiwPWDTTFNlqtKPYKGaiUiDLJiPfLVKlwcgXDxSbfnpSWahUZDSTFguwNGtEBjQQyETewzsMwQNtHodjOMttVPXgFy
+Day 306 - Hash enUUAG
+kTaYWMFAHAGTpVxQWevLYFGFbydSIvZdAKzkBTmCyatRZLmzfIUUuJhMawLngaFcaFSFduoITcQujLcR
