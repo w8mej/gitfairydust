@@ -1,2 +1,2 @@
-Day 306 - Hash ABYbXd
-xhyVWBIBeeFFsBlCWKqB
+Day 306 - Hash RVBRGo
+BwTQKDMdUjyfEQdRlCVBrWFmoXEiruFdEdAkrfTiSRvwWLLBEpVlWwnNMMtMOMJEzdFPchwjZHuWNQdPzcbLDenqSuMjwEG
