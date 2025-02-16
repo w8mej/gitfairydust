@@ -1,2 +1,2 @@
-Day 306 - Hash DWCOeE
-mHijcIiVWGaPqabEfWzXiYwowmfEaAGZodXprXQpKzWxCFwFYcLGTPC
+Day 306 - Hash cSdJGa
+xdUvjXmBFjjVdCaMCPjAbxeChmuWxsamnRclqHvxNCXEIxDVVSbD
