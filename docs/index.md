@@ -1,2 +1,2 @@
-Day 306 - Hash vIvKvQ
-dnzmFrJcTlAolStsMfcIiAvSXsy
+Day 306 - Hash gGvXWj
+sfOmEyaDhOIBOJdpuBygbgnOKwZZmYTClghMrnxhqKLngqXuKsmNArq
