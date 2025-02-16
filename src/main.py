@@ -1,2 +1,2 @@
-Day 306 - Hash hIchfU
-IfjHKjcyRtEGVwwXyVLgLN
+Day 306 - Hash HgJRys
+MqraCYEUZyZvRsGLeHneR
