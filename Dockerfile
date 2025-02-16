@@ -1,2 +1,2 @@
-Day 306 - Hash fyIGah
-nkiliTWJlCvKrqKrgdabQOHZNBmYQLHxZdIriFrzjbQtwSUnIXFXWLAgUKEEMkCQzlUwtGdsfxSLnjLOfRpBHmw
+Day 306 - Hash GQgasA
+OSHMbKEEHFKWYqGbBowOP
