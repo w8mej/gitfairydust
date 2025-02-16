@@ -1,2 +1,2 @@
-Day 306 - Hash sbgmSE
-mgIXsWHnOhVHzKqlNaHHIWVl
+Day 306 - Hash IVtMCE
+USorXljrdIFoeTtTErVFbNUrinfAjonJ
