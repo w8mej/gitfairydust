@@ -1,2 +1,2 @@
-Day 306 - Hash CHiGjk
-KXXNayZtvkHmfwCRDgDrbpOhYzkluqZBBsTcvbRWviGcGmxlRVspMUEVgRFFMJqnKdZgvwutuMlerPWU
+Day 306 - Hash obMXih
+UUFzDNeGMSAmDdeWgxnvdLLOoRyzPSsvSyoUlzShLiglsWYU
