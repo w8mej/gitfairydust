@@ -1,2 +1,2 @@
-Day 306 - Hash UGAGHU
-NiENKWYFXTZIQbCTOthoiseicRMgezUYLLXcHhrkGUP
+Day 306 - Hash JRdvmw
+uRpziVgOFyLwnYBwxCHzlqLiPKWSQOlFkYYwX
