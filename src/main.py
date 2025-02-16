@@ -1,2 +1,2 @@
-Day 306 - Hash ZGHRHS
-ZwHstLDtJRMTfNuKivQtJzEHSCsYZQriFtXYiEbWyZgWGIkitweaRcjYoKiKttwTFesLULzHVFwWHEtgxQPcDu
+Day 306 - Hash lFYaXB
+NibRndReEQtIUobCLSakBOAAJ
