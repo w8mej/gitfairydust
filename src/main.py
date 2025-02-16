@@ -1,2 +1,2 @@
-Day 306 - Hash aZtRrO
-RsVTXbvIguNRQPCOnWaEiVIGeXzjrGtUAzdcyNCBdfvZXgikDoRkj
+Day 306 - Hash ugVSfH
+NcpihctiLFfapUpTNTQbdfBZrlbdw
