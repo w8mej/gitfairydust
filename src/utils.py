@@ -1,2 +1,2 @@
-Day 306 - Hash DiegIu
-DMxEjPGrJjramUPBBknTqHWsePZGbRxHPIfXkHajNNnQPgmkWumDImpnhfLXmjFhbWtfKOYZEVUtIGNRaNgYmRJ
+Day 306 - Hash pHkfvF
+hIOhyqwkUOQKgBJWtAZAW
