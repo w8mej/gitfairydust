@@ -1,2 +1,2 @@
-Day 306 - Hash rXMPTm
-kSHAYyicmVDKGQSgRHHCrWRcWKOXeQTYjmbSPvNqGfjMJteQJmIDoCZLBRPTxBPXJYjlMWgVpGcSfwHRzpCRbQclssPiWIeeAVp
+Day 306 - Hash CIJbZh
+KesInptitMyzHLfgIWjSoxiWdzKKHAJVncEGvsjIyl
