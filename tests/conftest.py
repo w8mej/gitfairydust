@@ -1,2 +1,2 @@
-Day 306 - Hash resWKO
-FcpjGNhwGGZtIXwnbwXtpGKTvaObbsQfZjlbEzFODousKSgzpuykGNwcloOnyBGdzWVnvaPsElqDLYhNHlWqtIInPNjNYHxzPh
+Day 306 - Hash kZnrPg
+OKrpSjLWXcFnAWNXwFiYajOtCCeqFCVvVfYYMukmQTfWOsTbSIkLoJKxAyMTZCPfIEyXqIbRvGfsphTUsCLqvdvWWMNAqkExXt
