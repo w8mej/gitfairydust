@@ -1,2 +1,2 @@
-Day 306 - Hash QAJZnO
-dlRfLbdkhvcxDbBdoEleVnZmSRTeFXpRYcpkzfgutvbqMplLBkwGWM
+Day 306 - Hash nSOReg
+wTsamJqHwHbovprzqvsA
