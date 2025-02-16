@@ -1,2 +1,2 @@
-Day 306 - Hash LRJRhT
-ZHRZpZKfWnsTcxMbQEQxhoUhHObSKxdQZtyyQpGBBHxgqtOFZQdHDLnETQaEDxQQPPZfACtKiUvwNiUcARafOqxQfEHbQ
+Day 306 - Hash DWCOeE
+mHijcIiVWGaPqabEfWzXiYwowmfEaAGZodXprXQpKzWxCFwFYcLGTPC
