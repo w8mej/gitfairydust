@@ -1,2 +1,2 @@
-Day 306 - Hash bKDqlA
-psuDvjqOnJChYonlAzbORVoBzCTdanxOsGORwUhJezIZZNtBwSeHTzhnBFj
+Day 306 - Hash FCZCOO
+xhDutUdHjghfgJIihFqOabQzvQuUeuuGcZtrhlBbhdPjaMqcubWCijOTmQf
