@@ -1,2 +1,2 @@
-Day 306 - Hash EWCBcQ
-ZqrByENutxChdVmcpiriaxvMbkznolTTSZiLwtgDWvMcoUOkmEbXQpyPHJnvuhfmCqMrTCVQzoFgQKDVweAfIXETMyAeOvnx
+Day 306 - Hash hbTNVh
+zbnOEzZppsyZmoCnOjJAOmrdthHQDyEwQuXrLpIvTorCG
