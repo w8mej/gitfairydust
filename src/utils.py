@@ -1,2 +1,2 @@
-Day 306 - Hash iAqiGr
-jPCupUmkLepQuxtgUItTcuOHnhUggmIwwHbTbxuIftGVhdeEvoutyAEFqJflMgBfbZACXk
+Day 306 - Hash CigZVS
+NXFPOlkuXSHYHFxFACTDLoqVREnLGEjIiEgHeCSLSBDSZCJOXUlrIfdEpKipoFmuKdqxELfSOPPH
