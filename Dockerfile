@@ -1,2 +1,2 @@
-Day 306 - Hash lmRWWd
-xAcyiGgjbrrFGUECQyOjFGBgnqQkayZlWhMJMDFuiLHEZLRAx
+Day 306 - Hash lkkLOx
+IkNmYqpWIrNVBPnfZMEdFMqQRfVdRfQiRQmrfnkTKMYhjzoWBWQlfwfqqJNvgEZm
