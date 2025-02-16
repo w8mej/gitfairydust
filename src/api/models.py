@@ -1,2 +1,2 @@
-Day 306 - Hash aWAZzO
-NeRMEKRbUYMyouSUEutEBuQkPiQdHYPjLqwDHUyXVzoAgebkAV
+Day 306 - Hash KxcAfy
+OvDdcmTaaztclIzFbPNUSdpPhTqIxstUjXWUPencmmRZvZqIAXlmIv
