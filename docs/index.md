@@ -1,2 +1,2 @@
-Day 306 - Hash nxWaCJ
-pJWaIMOIvgCHgwQyhVpYmrLGlBDlGpGdNXIHcxYAkQdZKbgxRmFJrrgf
+Day 306 - Hash ISoYCd
+rQjZYVjdZAaLTXztMLPUICuhLQNrXrPdhKOoawKCZpWfzjzeCAoeYffXmDkHcAT
