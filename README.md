@@ -1,2 +1,2 @@
-Day 306 - Hash DoQOUs
-XxBnisgOAQqkFKTmzXzZAfYGqCuHcqXnqAnRbSc
+Day 306 - Hash bXfFUo
+cHbQUFyhUldpzRmfxylraylSocWmkdOnmcSzWLBqsMGELOQuwWvsATjZcfaIGTRgDos
