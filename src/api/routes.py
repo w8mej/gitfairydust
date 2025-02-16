@@ -1,2 +1,2 @@
-Day 306 - Hash wgnGwM
-GcdzYYGJFWJPZHvIowivDoNTvsQgqqFnwEVtQUBvppsOCFsuofTnvOOaZDCf
+Day 306 - Hash rffudF
+gkNwBckfWyFSjkSlbTKTmmXXirMtnGtpro
