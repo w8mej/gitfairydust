@@ -1,2 +1,2 @@
-Day 306 - Hash AmtKUK
-pNENAcvjprxJSfeAEhUaGchq
+Day 306 - Hash FoGYOf
+ehAfpnJoeLggDEUyHhbbmLVoPkiHoJSnFtnpAzvMvqfOVRtMDooEZfRPnxEMD
