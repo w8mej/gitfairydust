@@ -1,2 +1,2 @@
-Day 306 - Hash rzEXwb
-cycmLxTHieufivCjcrPNmEkoNgBtIurchkSsYdMpLAReYcMzSlZlOONLgfAuWAqFSBavnoQRAbMAoSZGbItkWqB
+Day 306 - Hash DiegIu
+DMxEjPGrJjramUPBBknTqHWsePZGbRxHPIfXkHajNNnQPgmkWumDImpnhfLXmjFhbWtfKOYZEVUtIGNRaNgYmRJ
