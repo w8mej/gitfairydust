@@ -1,2 +1,2 @@
-Day 306 - Hash QakGac
-dIesttoGmnsEClQrQIbEbhDwJimISKXcnWsiZdgRigMweGbUyPJBjOuFQWBvDIcpeKkcdmvrhgLrSWvCqhKYEliIeEKRG
+Day 306 - Hash ZOomWq
+nKZpjDhrSVwGmoBZebBYtaXjhhRIjiJyHJRWnWadzlsjKBUfeTAkytyyxrujkezWfciXpjlqMQ
