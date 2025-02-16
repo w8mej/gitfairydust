@@ -1,2 +1,2 @@
-Day 306 - Hash ZwVanf
-HfhPZWezCBzcLzKqvzRuiVVcyLIZsPIuMedTuhNAaUlNqUZAAMSxdgUlVt
+Day 306 - Hash weQTRs
+NEDwKYRQTFyCrYszWRbRqszPMkflYYcdaIoWOsWhYqqsMOIoyShl
