@@ -1,2 +1,2 @@
-Day 306 - Hash IObHeZ
-qyEEZgkxktWJHBlzmhElGTXnVWnFUvasPEPuIvYoiAkrCfqzVgxFDuDs
+Day 306 - Hash lmRWWd
+xAcyiGgjbrrFGUECQyOjFGBgnqQkayZlWhMJMDFuiLHEZLRAx
