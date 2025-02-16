@@ -1,2 +1,2 @@
-Day 306 - Hash PoeWoM
-DYCVAxJEPSTcOYqzDStJjZpeSrTxLudfWOCcaGvGNctfEWzPDuDoBQdnpafPbsPlmvCGTxvhPbGstTOVgpdcGnBNlcZmQ
+Day 306 - Hash gAZQkq
+IjHQWlyUkmkLIWMvcHziikkXiTBiDTkrKtSrEXAgWWISRbcCshWduEQBdbZteNcWdFJ
