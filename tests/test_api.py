@@ -1,2 +1,2 @@
-Day 305 - Hash xBOZhx
-JsJxplQFINjztleiXibrpLLMHxLGPSrAxbRtJXSZXXsVUtvKVniHIDnuwdgmaNiLvplnvTNBKnUUUrRd
+Day 306 - Hash XEGgEu
+vuNYJNuRtrQWGBGmemBEYosGwfJCPCMzvpYmRdzdxYjrFYZcLIHm
