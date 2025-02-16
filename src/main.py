@@ -1,2 +1,2 @@
-Day 306 - Hash GCRrSo
-jzMJEROPkgRJnfWzFukkEUndRCxQhNpSYkahYOUojQutNzwhDXEuDKOrVvMWmxIHnhhMCJYOnLu
+Day 306 - Hash ajNFgb
+hRTrmFTPGnRsKqsToAKSmnxZiIUOuCVnHVSnaDVbIxGzpzobv
