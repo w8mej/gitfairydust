@@ -1,2 +1,2 @@
-Day 306 - Hash VotiqY
-oTTgcAUcJejGQXLEQMUpZZUpfdteybQwOXdWZsGHUjdvpwhtizMlxUWzIKMqqbIl
+Day 306 - Hash PWeZIc
+UkdwDgbqrkUKgNOFwWjlfADhSYMbNkyVEPUwHctOvwSQFgEzCOmWktaTKSWuUAXcx
