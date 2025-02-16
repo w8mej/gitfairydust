@@ -1,2 +1,2 @@
-Day 306 - Hash bbWoto
-ZvcUICemYYgdQYeXdyiBmgQOjlsbkpkYADpkkufmSqHGAoSNaEhRnXrM
+Day 306 - Hash gykcwU
+SoXBIhRyZyBSarHhScwrZWNoUAdhYn
