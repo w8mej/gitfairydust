@@ -1,2 +1,2 @@
-Day 306 - Hash HzxtiI
-rxKafuViPKergxbezywdspuKCkJmqlGcDzwrmURInljUqsKdTIFoTMwSDexqjjHGIt
+Day 306 - Hash hIchfU
+IfjHKjcyRtEGVwwXyVLgLN
