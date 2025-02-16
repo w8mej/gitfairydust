@@ -1,2 +1,2 @@
-Day 306 - Hash bmxrBB
-cZJhlKnePjZQHRCLijsOhETHsyfOlmsmFGxklOaEzjKjofrGWhWwMTnkn
+Day 306 - Hash gICQXf
+NsQvwwvKTTgzHFgrZKVOZmdRyWOvdgIAJHWoBZrPyOoxMiDFdrcUjomcoZQYwQyEGEOXBCwNjyeqNqqG
