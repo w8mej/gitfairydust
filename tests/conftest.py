@@ -1,2 +1,2 @@
-Day 306 - Hash bMaDVu
-dbtmMelVmAARYxWhRcwxbllVBMEAMTVLMYUXRNAiKdnmjpeuGzYNQsJCGViqXGaj
+Day 306 - Hash KIQLQS
+HQXoCgzmnCFHcDnKTywhctwMpefeKFejBkBwfWBlERVWKaEBGL
