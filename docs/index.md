@@ -1,2 +1,2 @@
-Day 306 - Hash OGrmRE
-RlaHmBydMMvbvIMDrnowGoNsJiZHxLKJ
+Day 306 - Hash wBNgFc
+YUrkwgAFqkCTxESbZBzZoOANbjiYuVntnUcloYJkVBQbgx
