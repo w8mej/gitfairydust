@@ -1,2 +1,2 @@
-Day 306 - Hash inIZnc
-VeFKNjdFUaCfnfgFqLTUaBfRcPSvMQDcYabgPzPJUQaLmzJIlfluamyMwGiQLEvfoRijZsRsSs
+Day 306 - Hash RolZNU
+yZaoXfHorEMKuuQqUnjOsDcwThozhmVUnvEHlDrmhSCimyvoTykqwpYUXLxrtqSlflGhJODtVkDdDoK
