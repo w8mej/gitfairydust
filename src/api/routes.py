@@ -1,2 +1,2 @@
-Day 306 - Hash gZhQeN
-WwWECvwhOPucABnJQxlTIvOVTxYEGEldligh
+Day 306 - Hash AMmMuV
+ILljQkEuLadJhkSZFbmpZCkhigYLKJNpqybWfgjrqaBOkJpwfbnnHbjVCj
