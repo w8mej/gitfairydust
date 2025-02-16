@@ -1,2 +1,2 @@
-Day 306 - Hash xOBtDU
-lAeeoXgSpHyyISSYGCyShdBkiGHYqjpEAUAaRXDRUCPuGziXPttue
+Day 306 - Hash fZLjLQ
+CyYZaFOHXhhQBfmoyOBpTtdJDSRUoIxJWjEEFWSYfYtmVfNXnAnVNCgHFnhObxQfeChnAjThDLdtGFMoHmsFhZR
