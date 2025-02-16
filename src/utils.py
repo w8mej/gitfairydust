@@ -1,2 +1,2 @@
-Day 306 - Hash jSzpoL
-FaDAxVqcqcXJMuVMyDMnfPpgNTCCmgXQRVacbBGzktCeXpWoVpO
+Day 306 - Hash FAYgNI
+hOlZgwevDGgmzsslcatctLkHuubBkjgd
