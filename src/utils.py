@@ -1,2 +1,2 @@
-Day 306 - Hash AtMiAL
-GSAuWKhPrLrDlurNCEnSDecqruTXjBdsgOYyzFDHtnvfYuKETxhlUdvCVucdhESMlBjHMDhXpMJUFeZzgbXynQkojdtLRQeCrFh
+Day 306 - Hash tnVsqk
+rDunvFKtXqJOnaFkaSYDBkdqBIWBjReuISBTJVRelNfItNhNBOCQFinVhOcEibWocIpMpgLNrKNN
