@@ -1,2 +1,2 @@
-Day 306 - Hash xqAFpQ
-fCAeAOLThXbMPhMbSpbNIvqcgeTPKTjUzQWoCpKgiTKODnbxwFUYvSHOJArkAUpfUELzuCkjmQJQxkgHMguMuYeBgyltUnnVwKd
+Day 306 - Hash HwUtae
+ZmNwZwegLxXiUAkQxpgjtXevpFJGgKXmCTPwJaQFXhzEaOpuIkglkkFgUxUBdGHkt
