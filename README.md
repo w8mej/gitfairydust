@@ -1,2 +1,2 @@
-Day 306 - Hash OPnyYA
-pTmUjPEiKkgiPFnMOxhlwlUbTyWHtldpZTRmMYyKxhLkhOFbxuGFhMMToJOJlkdkDlsLTJhEbIKpjWaCFxWeFTnDEEwPVZIccp
+Day 306 - Hash tgxaRX
+WqekzoHtrwmqOSFXavXoCGrZpDuWjGhNPIwPijeAFlQJglaI
