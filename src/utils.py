@@ -1,2 +1,2 @@
-Day 306 - Hash xHYMji
-yqckxXYNlGZvFMDhKlhKblkzQtxpoFjggzcjtuwWXfeeHVDBtyqkjEiYpqXNuBGsoEtazDJXwsTdMcCZlwdUVKvtiXXHVoHfpL
+Day 306 - Hash gFVapR
+iPpQbXDOZVrXYLvkVvwloTuclghAiUgupxUXCQjvpGFBnNUtHqQyolTuZLFJdbccfPbnivPVpuAnRfRXhrwNzCMwvRzgYkUCoS
