@@ -1,2 +1,2 @@
-Day 306 - Hash WXhRof
-lYIYJpWKrqsvdHspgUdgMusjovjvpDRyqiLKmsdCbnhBU
+Day 306 - Hash mqmBRV
+dIjaLqZbMgURWseXBVxWqHPQZFwMvmbRJHKVzVDAKZOJnluroNFsKOuFmmxKRpJ
