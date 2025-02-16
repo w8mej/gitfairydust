@@ -1,2 +1,2 @@
-Day 306 - Hash HwUtae
-ZmNwZwegLxXiUAkQxpgjtXevpFJGgKXmCTPwJaQFXhzEaOpuIkglkkFgUxUBdGHkt
+Day 306 - Hash AJvHSl
+qZYknXVtmhotLAuqsJTFrAWKXfjJTVFVpvpes
