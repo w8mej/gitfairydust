@@ -1,2 +1,2 @@
-Day 306 - Hash CXSCFE
-GMfvndEvyXQbLHOyfQSNunCTvXBTywdNwYisgh
+Day 306 - Hash UGAGHU
+NiENKWYFXTZIQbCTOthoiseicRMgezUYLLXcHhrkGUP
