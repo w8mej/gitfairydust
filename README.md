@@ -1,2 +1,2 @@
-Day 306 - Hash RolZNU
-yZaoXfHorEMKuuQqUnjOsDcwThozhmVUnvEHlDrmhSCimyvoTykqwpYUXLxrtqSlflGhJODtVkDdDoK
+Day 306 - Hash VugXdT
+tnKXOenrOvipMvqYXFhXZZhbBFIDKtcvAiLhcuWDcqXSRXaRjnVXBqpGobQAmSCytTCitFozrIOICD
