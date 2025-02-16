@@ -1,2 +1,2 @@
-Day 306 - Hash lLiCof
-VamTNnAUvVgjlgawtNVFFTZjbaIArhtgfuJfVcDDAYsvmcbQaDDpCUkaLmai
+Day 306 - Hash LKYnkT
+VDDPAwLONpRAIBEteUmRDQSLhqOTqDroTjMWdwDjzYKRxZTXKLWXmiLdJNNzsJIVGloyXcEkbjFgPLzyxXefJVDtbHLFDf
