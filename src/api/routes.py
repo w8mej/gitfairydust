@@ -1,2 +1,2 @@
-Day 306 - Hash itsExc
-xHtYvECdFmkwKnsTnqmHxGflwPnMrqZFDIdgrAlkDtvYtqspWbUKmrTnUrVDZtCIFqSYMnkAUEaoeHaZ
+Day 306 - Hash BtsUci
+lxGFoiHXoJUgmrhFMLsN
