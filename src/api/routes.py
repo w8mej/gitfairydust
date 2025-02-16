@@ -1,2 +1,2 @@
-Day 306 - Hash eXCMzL
-QnnhtwpdSBrqvECRrxmlcDtryhZhRbhnjTpZcnCWUjsKdoJAcndDIbDpksiBAzHXObNucdROuWmwCarInhJ
+Day 306 - Hash kcOIxs
+GghVdEIwywWdPtgdJKHSKMIjapbmnpTmyrZVXeBaCZtXRFjIKcbchzrPzWhAmYLPiOsemhljIxSMXLUNrhFRhAvYrfZ
