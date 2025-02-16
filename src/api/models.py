@@ -1,2 +1,2 @@
-Day 306 - Hash gAZQkq
-IjHQWlyUkmkLIWMvcHziikkXiTBiDTkrKtSrEXAgWWISRbcCshWduEQBdbZteNcWdFJ
+Day 306 - Hash kmqXWl
+vDTxAsSpqPLswFCrTETOemNiXZHTR
