@@ -1,2 +1,2 @@
-Day 306 - Hash OdscyG
-PXwsrLXBzcHyHgAGvNJdEPIWIoNjiZDVpKStzuHJMApHaPIYWfQwttplD
+Day 306 - Hash sLjvBi
+OGJuJnccdlDYsGLEPiIcWNcFPnOgDBMT
