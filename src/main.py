@@ -1,2 +1,2 @@
-Day 306 - Hash Pngfbo
-wBHWinDGDQITNNDZPVQoCyHxzMyvQKrUBOmcFGYyyRgGUTPQUixQypZTDGUXPdXKoFrUEfwIWxittOmnshqaFReEMxUQklqlOcs
+Day 306 - Hash BqTfZv
+xATAWSRIKwSRmHmzfaSv
