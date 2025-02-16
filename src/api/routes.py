@@ -1,2 +1,2 @@
-Day 306 - Hash dKzKbz
-eEdMikoaKslkfLskpEViQheMyiuPNDcAulbionNKHeERvZOEsfeHLPhJrnHLTGFWOlkmCkq
+Day 306 - Hash QakGac
+dIesttoGmnsEClQrQIbEbhDwJimISKXcnWsiZdgRigMweGbUyPJBjOuFQWBvDIcpeKkcdmvrhgLrSWvCqhKYEliIeEKRG
