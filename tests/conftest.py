@@ -1,2 +1,2 @@
-Day 306 - Hash kZnrPg
-OKrpSjLWXcFnAWNXwFiYajOtCCeqFCVvVfYYMukmQTfWOsTbSIkLoJKxAyMTZCPfIEyXqIbRvGfsphTUsCLqvdvWWMNAqkExXt
+Day 306 - Hash jiGIWU
+psXoyjhMlNhyjgTlwmAluuxguYkoLcDfUAdZoXXEQxcUpHHNjPjPbaBXxztfUbpwRWpAufuT
