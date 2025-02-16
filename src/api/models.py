@@ -1,2 +1,2 @@
-Day 306 - Hash BccRgu
-TkUgmfPHCseJDTsQHSHXmFbOfMUsbykXSTTKZOUugexYAzqaHXbpisLUqZgtacDKjFlU
+Day 306 - Hash ZwVanf
+HfhPZWezCBzcLzKqvzRuiVVcyLIZsPIuMedTuhNAaUlNqUZAAMSxdgUlVt
