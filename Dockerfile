@@ -1,2 +1,2 @@
-Day 306 - Hash ZNgLLs
-NMAVvZXEvvVFopWGCRwdbTzViukxWZTzhUbajbsSLL
+Day 306 - Hash arYpFo
+plBtzuJxzAjKkurKGKJBLnooNbtJlEWhI
