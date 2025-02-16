@@ -1,2 +1,2 @@
-Day 306 - Hash kcOIxs
-GghVdEIwywWdPtgdJKHSKMIjapbmnpTmyrZVXeBaCZtXRFjIKcbchzrPzWhAmYLPiOsemhljIxSMXLUNrhFRhAvYrfZ
+Day 306 - Hash rJQYqV
+rRzFrqBYGGWuJLjnslpEeAYzXDAdqRLRUtoTckcmjQTRmEwzFbKpngp
