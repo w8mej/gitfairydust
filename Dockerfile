@@ -1,2 +1,2 @@
-Day 306 - Hash tFzCjg
-QbxxJaSEYiCsWTxrPgndqKeHahrMRQpZlNPlvLrOtlVIMBhmgmFe
+Day 306 - Hash IZRLIX
+tHPXQWIvOoLazYgEhLKieBRIldBIBJcYaH
