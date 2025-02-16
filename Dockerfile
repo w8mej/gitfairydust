@@ -1,2 +1,2 @@
-Day 306 - Hash sAYWBK
-zVdktDZfrmrvJZaQajZFCuOIrMghweCjshMfyYKNyrWClXqyDIEkWiwTYEIKXHJdmPKf
+Day 306 - Hash ZkwSzL
+CjoBvqZvAuofpTphmnZozqgiIOCltbAcGvCeBvdImmEhk
