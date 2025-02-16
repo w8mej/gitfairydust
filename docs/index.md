@@ -1,2 +1,2 @@
-Day 306 - Hash KdiXAn
-lLHCtUyKNPoUbIzPoeIrIVVaTLDlkxBHxlYcDcpRBbmebG
+Day 306 - Hash oNgYtp
+OXqAvUeKKuCvxWmApmILrdPVLkzsPKfxgDFvKxg
