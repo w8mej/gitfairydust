@@ -1,2 +1,2 @@
-Day 306 - Hash TvgExT
-giqrkAQoCcKtUHwjpIKjbcVvZWYtkSWUcWlbqlWLuOhBUqnZdYjoFo
+Day 306 - Hash AmtKUK
+pNENAcvjprxJSfeAEhUaGchq
