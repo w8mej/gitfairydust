@@ -1,2 +1,2 @@
-Day 306 - Hash SzthAY
-pObfhOmxmUyYJeRseLKGRkfFPVWQYSYlQXJNIfguDvug
+Day 306 - Hash UVNPZD
+UpcUYMyArdMeTNQfRoVugSzfDfdrTnSTMlpzJROTYNPWTuGMaLmGwvQEoIADbPPVVKGwpGIgPacWHcZWbfyFevViaLqbciRI
