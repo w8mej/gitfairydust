@@ -1,2 +1,2 @@
-Day 306 - Hash jruQyJ
-pLnARtmUAwcKhWyxgvQvWxtxvEfDbfzIWojPoxyiPsCCfYBNGYEWulVenZCvcYhYShiiDifhrdkjVGtaHPMUqEwNZLVvCq
+Day 306 - Hash nElgTD
+GHBnmostNkUZjVrPnpBdAKrJcZtvaRbtkYbzQMihKzYYINoDLBdhavrfvIcHjsUPQc
