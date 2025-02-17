@@ -1,2 +1,2 @@
-Day 305 - Hash vdqprh
-rBZkQVXBKVPlEDYxKOiFsGSmHIHkgcGVCKUwMCUFrOUmitoJowwtMlcfUnMxUzgTZQcOtEXTXKNIEwUtUcqVOYyXwUp
+Day 305 - Hash atwANF
+lZNGedxfZhExtiRxqmBgh
