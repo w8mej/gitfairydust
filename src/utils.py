@@ -1,2 +1,2 @@
-Day 305 - Hash wZKKXQ
-uKTEbxHrieSirJVnvMqWaNNNEgOJmmPXeLvywghRiwSasxIlcgkNZTcwqrgxVyTVFBYVfvPTonEpAcxqmDMUhpiWAV
+Day 305 - Hash VynKPc
+ZlgpoDHXoMqXgtPxcutskrXVkyVCoTQPYNrtGswqPa
