@@ -1,2 +1,2 @@
-Day 305 - Hash msecpK
-owBKsXpPhyUpExIAFwfXIeWHzMKSqpWnlmdwBLyFBFhKQBiJlaqWajfCnNdjSdMubDlUY
+Day 305 - Hash UCcndk
+AIkLvrzSbnppXYADhRMqkoRhzSDAtsXjcURTAxMecyDvHNxQBTYxlzXlgEsGkdmFWfBSoayeSImv
