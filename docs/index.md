@@ -1,2 +1,2 @@
-Day 305 - Hash VYOJLX
-YTJCNAMipWVzEdhtdMuS
+Day 305 - Hash gcmLgZ
+CVZzDPjbupxskHGnVTxIGtVXrBAoLwCEekViGJMbKLhLNGyRzoaytNdFqJjerApPSFSWqjKyMvOkaVdkAV
