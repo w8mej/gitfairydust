@@ -1,2 +1,2 @@
-Day 305 - Hash mMqixa
-svkfxoiJyhiEJDypeTKOkHsPUREVDcTgGJCoXIaNXIfDqiKvmPHfYZxipBjiKttl
+Day 305 - Hash RICGcA
+PStobXpRSgHJDIZYwsrMbiWvlIIAkdUhsUDVKqNdwkopFOdLqoraZPLwMqraIRC
