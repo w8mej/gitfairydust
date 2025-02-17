@@ -1,2 +1,2 @@
-Day 305 - Hash COTfAI
-OXXNdcIkWNrLxgKDwdVGUMeRTNeBzbbPnQLOiyNymsFLinPcknLDeHbfJvxuokPQlqr
+Day 305 - Hash opxmTt
+gEcbZDjQTJoYnuczQnOBOJkteDYwIFoipJjuEVrVAyeJmuJ
