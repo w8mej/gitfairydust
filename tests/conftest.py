@@ -1,2 +1,2 @@
-Day 305 - Hash LumTGo
-rItZfveexcAnwkvpdVJLFGWCmyILsTTbVntLydUuHySBnaQpZUubFAxwodoR
+Day 305 - Hash nluHRo
+vvARvuYSwgeWhcTBtbHfAmWONJYXqdXalr
