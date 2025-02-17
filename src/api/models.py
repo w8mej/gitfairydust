@@ -1,2 +1,2 @@
-Day 305 - Hash XbBufw
-whOzXuGxNMwkgAkZXKmNgXwxUVvKirjrXJLWRRePrYLVJsscytAQXKWUMPpeFjfewkIEWSkIOVqqYp
+Day 305 - Hash jzYKvM
+lXpdZKpbzUtQAsFrkJQexuMYkvlTCgmcjCdnpUgXyxcXMZ
