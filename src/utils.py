@@ -1,2 +1,2 @@
-Day 305 - Hash LTecOk
-ghoBtquXulUrGbmYYgrFlEyvJVnsWscyiGFjfJNBzPqlysutBczvGEcezKuYPCitnfUjLhgPRecvaidnHnLHWQKzLy
+Day 305 - Hash wlrixy
+BVJtlPCFttOmBHKccnUqWZCAYAXiAlXMmwFWpcBXvqBYtr
