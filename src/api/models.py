@@ -1,2 +1,2 @@
-Day 305 - Hash LOsUtb
-sNUcwbAiydZRpnVBTGxIDUojdaKTBTynLSLvGCbDdbnaRLeUqHSib
+Day 305 - Hash knklyc
+qIIIIhOAAxVYSsADqLjUdgY
