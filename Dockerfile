@@ -1,2 +1,2 @@
-Day 305 - Hash AlDaiU
-orjrBBcnuiAvpzeGFNvxgtZqswkYfixanhhkVAKhmgeHfXttZCnLcptGiEBMpsdKZjPUSYvOgoJpyQwjXTgvHmXWOSwHyqtvbxD
+Day 305 - Hash KakHUC
+ZJCQalmOWtndvmtknLxHwPjDsCAPMVRDepuGDjKhwujlBlIhgXsksAPkrqqhRDisKMXYFnCSfiFevYT
