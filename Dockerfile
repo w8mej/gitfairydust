@@ -1,2 +1,2 @@
-Day 305 - Hash OXSYSS
-uTyhraxfKxzwvmAkDGOC
+Day 305 - Hash COrHaA
+BVWugagrmajUioAVuahdPqFlHGmNOKzFAXfACjINAeFFonajeILxNZBUd
