@@ -1,2 +1,2 @@
-Day 305 - Hash togIUM
-WqNthrgPzMXNNOypEfTTtZccmyzrNrAkCRNssBznlHqYQUvnRyHqtRxXDfScbnllFWs
+Day 305 - Hash gIpcsP
+YHtTyrvTWwyKsiFCiitLshbZYtwjbCiPZOqntsSooKcZfVDjxGVV
