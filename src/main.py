@@ -1,2 +1,2 @@
-Day 305 - Hash mOuKNg
-vrtXZvtzznGaeDQiuOHOPIDRzdKR
+Day 305 - Hash xzZZxE
+uMuwvFigKMzAGAvbHZwGwwKXmQySnpDcrONxcvPIE
