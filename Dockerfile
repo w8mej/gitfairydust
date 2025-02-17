@@ -1,2 +1,2 @@
-Day 305 - Hash bhGPsy
-FgGehAVNyAggXZNiizmXLOqhhlOoTANSSzSYzsEXuckceGW
+Day 305 - Hash OXSYSS
+uTyhraxfKxzwvmAkDGOC
