@@ -1,2 +1,2 @@
-Day 305 - Hash ulTyhE
-MIDSApLyGVlgqMauGsBGMWEPrlpupbOxWXNXKTSEvCHLE
+Day 305 - Hash NMoZpU
+eutjHjBdjfPunMbmyrbvSeFbp
