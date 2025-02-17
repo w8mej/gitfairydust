@@ -1,2 +1,2 @@
-Day 305 - Hash MTaguf
-neehUFtAMtyHxBbFRxUQsbbVfbLXNizkrVlJWjPVOKVmdJAKrvezYomdHAYQCexhKiOFxoCAqbkstCEfmgFyryEmFhgEzGWhGl
+Day 305 - Hash gkCdGT
+QXeXKCXxDodhWhWHWQmBdRvnZkchShbtRg
