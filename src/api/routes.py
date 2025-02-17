@@ -1,2 +1,2 @@
-Day 305 - Hash Smpgmi
-hOVOGNptggzDfJoENrXCHImbgmMGOYLoANYlQLkZ
+Day 305 - Hash jCkgHV
+DXRMOhABmTwuEHbFeEKfmmFM
