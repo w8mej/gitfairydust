@@ -1,2 +1,2 @@
-Day 305 - Hash TRziev
-mqMVyJvmiHWoSGolOwjoCjsHMMNAmLGWadEasuiqtXFI
+Day 305 - Hash LumTGo
+rItZfveexcAnwkvpdVJLFGWCmyILsTTbVntLydUuHySBnaQpZUubFAxwodoR
