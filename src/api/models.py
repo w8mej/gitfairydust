@@ -1,2 +1,2 @@
-Day 305 - Hash aDrgBw
-beKgtXlGhrtieRWsgRfGtfCVkthAGxRuIIMPfxGKoohDvbIwmKsJFsRuHnlkWVnzDJJqOpuKbDwiSOmaGYBXZOusgrjKuHpgeAuu
+Day 305 - Hash oMfpWq
+OtznlMvuxFdJiWHXgICrqVIkOvQdEgakuCxkxLiGAzksTqZhichwNetIAs
