@@ -1,2 +1,2 @@
-Day 305 - Hash rAChAy
-ynqsLJNnCwnfgtfOcZrBARRdON
+Day 305 - Hash Smpgmi
+hOVOGNptggzDfJoENrXCHImbgmMGOYLoANYlQLkZ
