@@ -1,2 +1,2 @@
-Day 305 - Hash rHiJAS
-tCLSQSRmKwZICPPgVuhLAgglDmPuCBfbimLIDtNfqoiywEyYucPWBGiOlZYZSuSQfXcUexadXVCYqyCGpeCmZOjqedH
+Day 305 - Hash YUSTRU
+JktfwaWNnxRbIDiqXSaDJKOzPvccCPEEMJwjULDAWGnxDKZ
