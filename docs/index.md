@@ -1,2 +1,2 @@
-Day 305 - Hash QSoiSr
-dsctAlnwMozpQwqDFGVLhRsEXfkJcHGjIqRIOJbeWfPLwCjeqGO
+Day 305 - Hash MnUoHJ
+bwdlbROmBTQKZpotGIWQcMqWrVQ
