@@ -1,2 +1,2 @@
-Day 305 - Hash xScgCt
-lnLctbJYqaMfuukTjVeWqmTMLedfjkLHoWlwsrNrWhjKigKQcKXTbGPQjPfLlnjshRwMFhiJoUXgXYboPTnngUQgw
+Day 305 - Hash gGLfLP
+MxrnBGBLkqziiOYdqbfxhvTHBCvOIJliihJjPEokwiIxiKMSmbYdCDFjbDSWFJvqFjKB
