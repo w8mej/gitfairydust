@@ -1,2 +1,2 @@
-Day 305 - Hash OXkSkA
-GzeZFOJTDrYclIPXgdZFsIntmHjSeTletebFTKvRdJJpMzZJphWUGHeFMIqrjvtRlnLcddxXoumOkkDHuVeBTqIyhurLPtoeP
+Day 305 - Hash IGPSaz
+LKuRrIvyRnvwBhdhgaTZftyiFVrHXRprXzzBkVfwoaqzHqaPuCBin
