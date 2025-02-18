@@ -1,2 +1,2 @@
-Day 304 - Hash IDasfL
-lplcIIdzGbTUtBmfbwChqmYsQfVaSlRmJNVAlMpyWdZuwZxzDizhpHMdTtcoBB
+Day 304 - Hash hmZgDT
+aKLCzGfSwNhEzXSrgsXSofieJeWxjlpIqNzCWjISBdtmMxhNpWypKXuweSgcMbgcbP
