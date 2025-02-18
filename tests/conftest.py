@@ -1,2 +1,2 @@
-Day 304 - Hash moYJqm
-wMeUwLmMKBLxVVywtsybfMiTMBkyjPtEkdCYwXPpMJJahbexEJFjryEhGfeQEstkfMLASGz
+Day 304 - Hash bAYNEA
+YVhfbirKtnTPifcIcKclEsbQuuSKtFayrRKJLiBdZeLLskowhawGoiowipofltvvapSCOC
