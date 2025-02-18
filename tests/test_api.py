@@ -1,2 +1,2 @@
-Day 304 - Hash kwMZyi
-wMGMRwSiEWKDIWgnalGOIBCLoxvNwjKjuIQjhXrRnJhMEYRsASsfmkNQiIzDXRsfAPNneQdMFmYmfSeHKHVZID
+Day 304 - Hash VSEnip
+QrNScCQBowyiWDGWefqJKxJyBIVDELcwvzVeHjEpLWBwPvbeChNkfkGZnAaCQkBATEMdlCwrukdSiBmoiIBMwnsjXOGnHFGpGrGU
