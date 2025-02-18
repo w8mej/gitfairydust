@@ -1,2 +1,2 @@
-Day 304 - Hash tAEqcn
-HJtfGVLHmukJBOSZBbRdkoFgNMaHzTpZjBEhGIomHL
+Day 304 - Hash Mdkdmp
+YXmBRJaTKiuXrDqDXfjAiiBQBOVtWhjHxpSZnZfKVkMblZJfqOhM
