@@ -1,2 +1,2 @@
-Day 304 - Hash fSlWIx
-GIEgIoGvmMQKzhaQjqTXKHOGumAhYdRUpQulWBawBPXmBzEugfsG
+Day 304 - Hash egboFX
+zFDLgRmLtoTqPFeEzlyGFDxfgMzimWqaVUnbkMYtMncKlBrzuoKynJOgYGFnuFnKOL
