@@ -1,2 +1,2 @@
-Day 304 - Hash uScaEt
-SZvZaCArMnBvmiWUMefutqGYlDgKYfMthfHZJerGIjfCmlPYgxioRmiJSnzvZtWYrtsBBoFMOgkfQAaRiIlWpogpH
+Day 304 - Hash lfcAFk
+KXFKyfzOTPDNURZWgqnLXvAszFpFCANrnjsaWayfpZ
