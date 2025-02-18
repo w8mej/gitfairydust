@@ -1,2 +1,2 @@
-Day 304 - Hash gojfsT
-xCyIhQgViqxHDhlOtaTXzdqwfmFBIcbRxiyocEIBXlEwTAEtPfBuGWNgPgPb
+Day 304 - Hash sCNWBw
+JkFFOoFpeyztwxjjnJgfkZZrJKjFsJnSUCKmKhJNHjTVcIkQeXFqJamSpepftycOsKUBAxgcHrjtrdRAcCKjMzGqXxkmOiS
