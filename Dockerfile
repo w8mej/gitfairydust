@@ -1,2 +1,2 @@
-Day 304 - Hash BFUGGW
-hgtfLcsmWfjofdciujvlGn
+Day 304 - Hash WJvUIi
+OOoTEFbXYyIDcrMGVoAIpedAWfRhnOnQgvLgXCsEQFVvqAvEhydVeHVRpcAklUKVoSCnNDkVUoDdOfbABxotczetQxIEXCnV
