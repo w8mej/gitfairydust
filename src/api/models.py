@@ -1,2 +1,2 @@
-Day 304 - Hash gYGhRA
-WDCgfJykAklbMrasyQoYoc
+Day 304 - Hash czVits
+ZQfqrRESmnsptGzScAvmoZCRwpVXhsEojMVrGFswTWzEPnLUWCOwBmhZwZXhJHsqSKfVGpAgYy
