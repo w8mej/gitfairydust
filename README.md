@@ -1,2 +1,2 @@
-Day 303 - Hash Bjngem
-EsqSQsmzAlHnAqoPVmQOQqzSORoOiezEjHKSqicGdqEwgMRlUxhTXGgpSgQgohhn
+Day 304 - Hash FTeFeh
+kkhcibbNqeJmjDXHVNYmsNryBEuTX
