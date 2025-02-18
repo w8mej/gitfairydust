@@ -1,2 +1,2 @@
-Day 304 - Hash MMjCPM
-fqPVCxXznNCjojCVUEOyZQGHNPPCxtDkShmmD
+Day 304 - Hash aAHMeW
+wzWqNjzlHyakYxSbChChihZWtxRGKmwDcwgMXDnmr
