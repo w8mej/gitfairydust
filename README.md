@@ -1,2 +1,2 @@
-Day 304 - Hash ZuQRvk
-riHimguvXXwqvRUaYOKcVzQiTrNQHAHrerlCNqhksqoNmWiITFDwxeoaZeCKBAtrJltveGMOXTLfWqqrOuLJgCVr
+Day 304 - Hash XTyLnT
+tcSldAllgrwlXrrteQTAh
