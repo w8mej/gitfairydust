@@ -1,2 +1,2 @@
-Day 304 - Hash dwrZIO
-NUyulZPXzBwGPiRNybNiQigXPcgpbmHpVEQUXEBTMPtUdJFHjHVIcsCHIcPrIINjz
+Day 304 - Hash mvtoeg
+WFJnbtqhcwxhtwYgNOtgvxcyLEZJlArOEQSkYGnkzOn
