@@ -1,2 +1,2 @@
-Day 304 - Hash dovyGl
-lsfJGeVqFFITtSrviqlUiCfziPveiDOAGg
+Day 304 - Hash UsrsyR
+rJLDoDDCwoXfZaYmWqDamdjdzCLs
