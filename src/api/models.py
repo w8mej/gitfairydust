@@ -1,2 +1,2 @@
-Day 304 - Hash Huanzc
-hBMKeiGUrQQDYBdVVffnBqSHYGCpzFmkLoCmbsKxqJcTMhKliskSHVwbROKndMsRqJEKlDQWlFFYPHbYwsgV
+Day 304 - Hash tNhfbv
+EnZepILiUUzEYpboYiQOBFEgjqVCEQxQOSbcwFAuZTPJqsjbMNlizQPfA
