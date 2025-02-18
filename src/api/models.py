@@ -1,2 +1,2 @@
-Day 304 - Hash sYkZSB
-aSNHbzpUKNLeyUEJjWuPOzgWrzlgLYdTpHHtfRATftybYi
+Day 304 - Hash wsqLRl
+MLmmNYpToAOSbZqBLfIdJfYyGtypgsqedzJlpDMKwLWInp
