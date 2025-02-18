@@ -1,2 +1,2 @@
-Day 304 - Hash qLFaET
-iSIEXGJGgtUnYZkaPgyiF
+Day 304 - Hash BNDjue
+EWmhcgelnkiOfjWjLsisTLQHToJEPIcBdARJRGRJVGTrJpMqASvIDspfoTKAflyctaNAxQcbamZXtynFaIMcvzrtyjsVcq
