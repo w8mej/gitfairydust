@@ -1,2 +1,2 @@
-Day 304 - Hash inDpnb
-hJuTFoOexTBOUPBPRcPVVbPvFYnAeZtSFaFceqNyIGWkxHBHtoGeEQlSoTGOMFmHvoFmFQjuEnjLuIafDlWfvDZTaytZ
+Day 304 - Hash ZmnSrX
+wJSOxKWSohshQbMOpTqUNRE
