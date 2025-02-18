@@ -1,2 +1,2 @@
-Day 304 - Hash OQRwAS
-nlCRAauFsTLmbqtRQDIHfT
+Day 304 - Hash fOyUiB
+kLSowyQaiuGCEeyTkVcCWVtTRZlZdIeOdTsFOfLvTCBlDyJanEtIhGUdNjWzbZBRaMMyM
