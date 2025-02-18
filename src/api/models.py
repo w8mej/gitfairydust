@@ -1,2 +1,2 @@
-Day 303 - Hash NPrkuD
-rCQoQfOttrlJrpXjToOOWbBlaf
+Day 304 - Hash EfgxSi
+MwGwhmZiVJhzNtpbiYLGHowUpJWbjOuTIvsYajNnCzmXGxwVAhHyTYLPEreEBXHQgaiDbpruxDZfxeVhoVBDtDAduaYQvklaMPE
