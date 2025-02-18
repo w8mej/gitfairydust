@@ -1,2 +1,2 @@
-Day 304 - Hash RwSYoR
-hSHRippWWzDoPapqHutbfXJhpMzYRopLzvmvMNIFNMXrTsFntbq
+Day 304 - Hash riUVKm
+THpdRZByDLWXqbplrTqUdXeAEydfWXTOVatsSL
