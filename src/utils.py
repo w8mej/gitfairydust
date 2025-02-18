@@ -1,2 +1,2 @@
-Day 304 - Hash MPqarC
-VTnuccHIjcpvPWpkyivduLSQodEDt
+Day 304 - Hash gSTCeP
+vGKRooYpiwMkcmhZcMIRTDltHhptBJwxddAmwggq
