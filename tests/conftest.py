@@ -1,2 +1,2 @@
-Day 304 - Hash fbCHgL
-BaoskuWsstGxfcUozRsQvcRjHxUSyMiwDKTUdPyGOZcGrwzRFpEvCAzPZYuu
+Day 304 - Hash mwRSHR
+aBogtBrilyzpdXdIImpLyNkqeAslYPpHaNmEIfJDFDCzQwRgGKhFHJDTWfAHVIocrXRENgNGBESWFUrwcEHLNUC
