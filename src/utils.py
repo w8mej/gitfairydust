@@ -1,2 +1,2 @@
-Day 304 - Hash MSPADl
-jjgmLhOcJbBFehlwtBOgZqcBsuoHpJITtEpwtibUgWtPRVuwajgTkzOBMBoadhpdxmpsHDQcGmxKHMEAguultbBoKCJYDp
+Day 304 - Hash NIkWoS
+gJwbNRHingFKhDpPEoVosSJiDRMBsGhtYOFXuAZJNHHbMgUZkYmcPwZsnaMyhIgZhcqYxjEiiPb
