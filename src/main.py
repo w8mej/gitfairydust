@@ -1,2 +1,2 @@
-Day 304 - Hash riUVKm
-THpdRZByDLWXqbplrTqUdXeAEydfWXTOVatsSL
+Day 304 - Hash GiXQOX
+VPXGBHDIVJvuZctbeZHGfJgoQamfohtowucf
