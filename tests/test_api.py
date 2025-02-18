@@ -1,2 +1,2 @@
-Day 304 - Hash gSwyuP
-AmHNTXPEmvNOflRyXIGVGJgECHJ
+Day 304 - Hash BtKnuc
+EIoLjJVACvWXpJgvgMCYujgzuOePiHAJVYDN
