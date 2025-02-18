@@ -1,2 +1,2 @@
-Day 304 - Hash CbOByN
-fDcTRBvHWKakrChGwctyfboPVfMQbNgKDtTtlNGCbEu
+Day 304 - Hash NAYAYH
+lIqJfqhtgurkpBJQhcXIdZXtoflIvncekQdfnaCbCSoopSacaDKnyNmsrsAdrZJWNZGBiUwMjLy
