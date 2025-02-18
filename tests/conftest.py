@@ -1,2 +1,2 @@
-Day 304 - Hash uCgrCp
-zqyWBbHQufSzPDXKsuDagYUksLiFvSaEnUseekLiWIvASjzhMKqEHGSMOAQklPnyhaTWVSZNMoijEqImewKiD
+Day 304 - Hash LUTWlI
+PfrxJjhEsbGPVoLWjknrjHufZLqLVgnJULvekcHoFYFXigZ
