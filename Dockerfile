@@ -1,2 +1,2 @@
-Day 304 - Hash NXHLeL
-yalBiLMnYttYzjVXSPgCVoHJmGpOYzOpVvz
+Day 304 - Hash uScaEt
+SZvZaCArMnBvmiWUMefutqGYlDgKYfMthfHZJerGIjfCmlPYgxioRmiJSnzvZtWYrtsBBoFMOgkfQAaRiIlWpogpH
