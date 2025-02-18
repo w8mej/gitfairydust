@@ -1,2 +1,2 @@
-Day 303 - Hash ZBhrtA
-lAbKTEtjaxtofwBecQxEuaPoI
+Day 304 - Hash rnkBQv
+WwmvIQoLTcfJbsuKBQJC
