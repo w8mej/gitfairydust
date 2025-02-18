@@ -1,2 +1,2 @@
-Day 304 - Hash mwkuCs
-AgycSfvfsWDLCwkZhwCTYPtpziyyrNSQZVsXkHHHHVDqkLRWWHfwtHfEYinYpAOpGiUXfvbxmzMhgLlvdbtacsYAtfgtEbguV
+Day 304 - Hash ADgdcW
+aGnwDVMIIyRGJmbiwqbkbvzupxuhvLDVUKwpVRMLiccz
