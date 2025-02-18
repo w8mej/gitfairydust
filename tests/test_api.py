@@ -1,2 +1,2 @@
-Day 304 - Hash aTGvcT
-ICJFxCqTAfmlExAXTBqqsAKXEIsL
+Day 304 - Hash gSwyuP
+AmHNTXPEmvNOflRyXIGVGJgECHJ
