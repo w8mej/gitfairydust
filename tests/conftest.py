@@ -1,2 +1,2 @@
-Day 304 - Hash mwRSHR
-aBogtBrilyzpdXdIImpLyNkqeAslYPpHaNmEIfJDFDCzQwRgGKhFHJDTWfAHVIocrXRENgNGBESWFUrwcEHLNUC
+Day 304 - Hash kjdmSA
+UTZDZCFjfQJgyiTjXBekkZWbJqmwoNttnjwNNYjxzriVGFVkRbIU
