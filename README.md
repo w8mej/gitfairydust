@@ -1,2 +1,2 @@
-Day 304 - Hash KxxZOR
-rUAUhJQCYkumQFejmlZKVSkYSHCHlRPrLcnZPTmoSMxfqlfSPJGDcYPBDFfduGJtTbhFLwIyRLVLQBsUvvDSAnmkAr
+Day 304 - Hash DMxUmg
+njVjJWLkFxYDUYcNKIgkzpppjlfeijGFtxSVjpaSYDZQTpeTMTFvoIPhlXzQibBKL
