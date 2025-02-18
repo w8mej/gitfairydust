@@ -1,2 +1,2 @@
-Day 304 - Hash IoIXun
-XDTFsJAZPPQcHBfDXtWiZV
+Day 304 - Hash hJjMsZ
+HKjCLJRdhIhjgFLjoHpbEEjXpVLJEMjUJNLYEpPrpsltLnEUNbFZ
