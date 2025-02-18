@@ -1,2 +1,2 @@
-Day 304 - Hash eQMZOB
-MGIXAvnLeUBbggGQttuvaSAjnDGJlndIYACiCPjiqgvoX
+Day 304 - Hash lHWzzy
+uYznCzkNWMInzvchcGmcjSPqNyChIsVxGxQPfqpbL
