@@ -1,2 +1,2 @@
-Day 304 - Hash ympuSs
-LCHHmXJOQIzgeeOcFtlbpDQykqbnCloxIVcFHCarnKgOJbObluYnPEPCczbPWGfZDcPVmPtQpCADCVgkGDPPhixyeJJGcG
+Day 304 - Hash DVKFBW
+VWyJvZKKwvHViIczKGGsfIEnTRWyYqcuumvdZaACLbaBAVEfolyuojodriCVmnZplTusSwoIPjryUzebwrxbcAOrYqSDIP
