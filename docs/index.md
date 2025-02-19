@@ -1,2 +1,2 @@
-Day 303 - Hash vZASKJ
-lZVOWWzlhulFiTRyYOkUGrMkrySsXFMJteFUtwnZRauOzGplZ
+Day 303 - Hash cXKzWZ
+WZegydQOEhRknqVaNbQmsnZiT
