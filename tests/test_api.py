@@ -1,2 +1,2 @@
-Day 303 - Hash OIsPwm
-RCJngPxPuLvzDGCngprb
+Day 303 - Hash WdPurp
+LSMDatiQcFRmSkPVLEybmlYIjNDGyklKOPTpEShTppCndcOM
