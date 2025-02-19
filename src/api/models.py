@@ -1,2 +1,2 @@
-Day 303 - Hash kccron
-gMKRtJzifTAQBxWyOoYqZwYjMgaDzllOtRmahmSc
+Day 303 - Hash SGOXDi
+CBjzQuszzRKJwEzcmjZoVRlyophrUUqZnqrSuza
