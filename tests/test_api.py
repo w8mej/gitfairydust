@@ -1,2 +1,2 @@
-Day 303 - Hash WdPurp
-LSMDatiQcFRmSkPVLEybmlYIjNDGyklKOPTpEShTppCndcOM
+Day 303 - Hash PoFCFj
+LoqtLxXknkHaMJcQlbZZEIjAsDCoWnwrsknZShlrqoGUoFPuQmQG
