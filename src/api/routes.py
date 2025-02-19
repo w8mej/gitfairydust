@@ -1,2 +1,2 @@
-Day 303 - Hash kDcMgu
-EnXPMyzqatkHWZJjyZXtqtzVqKSJAsOKOSmwjWjSHnOKbKRRMprcOFzrTzlKIUkHphXbzvabqLfmqdIezDbiOax
+Day 303 - Hash vnrfvV
+LgKagIPYWdKqOHrEAgmrammUTeJGqvRPVqfb
