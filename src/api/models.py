@@ -1,2 +1,2 @@
-Day 303 - Hash VDSgFL
-ohTasjofmPqIzuUBPjfnFdkaeDBbIjVEKZJMQlVXLiuPgvjfzqfGxSDHfiUYG
+Day 303 - Hash MeWIVx
+GdEEFcgtizlESUtEySkOvP
