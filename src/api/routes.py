@@ -1,2 +1,2 @@
-Day 303 - Hash vEgGMO
-fIldiMHlNNUqVEadIxIaskhGfXlkx
+Day 303 - Hash FoLGon
+VzLsPVSwEkhjgzeIMqDajXEuFXtFQQTrQhmfyopYKfIcWG
