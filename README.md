@@ -1,2 +1,2 @@
-Day 303 - Hash WeORzE
-yXQRQugPMaSvgCTaDvBgticiAUHsTeGAOMhByKiHEoJhaRlhkHsBEGRymGckFAdHhFDOliprEccKoPEUhDURYRsqSmGe
+Day 303 - Hash dPpRTz
+dGuGhLbHXcbgYGlZuOisQkcFxrIhPKmDQHspIdL
