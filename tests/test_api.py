@@ -1,2 +1,2 @@
-Day 303 - Hash BVLVxF
-EXeOlHNmninbSuxWxIsy
+Day 303 - Hash nfzwCt
+GBxgphqwJWmYViCbrPREcYpRHqFrAfANkrw
