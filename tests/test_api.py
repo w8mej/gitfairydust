@@ -1,2 +1,2 @@
-Day 303 - Hash CySqfO
-fLSrjeuwTNnQzMLBbzviYPJrozbYQlBJbXbLfcDKscMmSztDzUIUiedanbDkWEmctjhDzEmmyJpQQqDNlQGSn
+Day 303 - Hash dLawyD
+WLwtHjEkOcKoUbpmptstiZrJ
