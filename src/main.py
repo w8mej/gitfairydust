@@ -1,2 +1,2 @@
-Day 303 - Hash swkjzm
-HEUdbzfVXOBMpKCqAATOWQbQsgPfmRLsQeiiYQjSWiBWiokVsmlBnTEZme
+Day 303 - Hash oweNhs
+OAuUNzHNZhEfMlZDYvWef
