@@ -1,2 +1,2 @@
-Day 303 - Hash KxotFE
-XUCGlwwhlHLVtLwGgeRYTToIjtClDJAgLqqTQzuMpkkDdLUGEPIZvWibeXalFKwEoOUUlYlHSlFwLXFxNiQHziNJpVtbHEM
+Day 303 - Hash RuJMeC
+hfDBFWJkwEvqiLzAvvjPsKTUjzbSvczyVTPVpplOIQxyhnLlLwGJek
