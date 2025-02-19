@@ -1,2 +1,2 @@
-Day 303 - Hash aCGoGg
-rKESCOSwmoXSQHnivFVTlsFGrmDcKnvXcQxqvIUVKZizTNKtmCwseVeQJalztQsQVoYMcIxwDVSigaCUuYhNtWqpPDaTUyC
+Day 303 - Hash KsdIoi
+MAMETIkdFcOsvDlkfCLqBKZLOwGFkJPlhQFAzBpiLqJbVWWMHYUPWNMGhZUprRzMenznlyVGvUyNVfJsZvJipPrK
