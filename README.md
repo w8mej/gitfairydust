@@ -1,2 +1,2 @@
-Day 303 - Hash vfhogv
-HPusEFHNxUjoYIdkSxyOzaEEILjpPhKUQyiOiIKBnvwWeksPTY
+Day 303 - Hash lCUrNR
+WgrwcBWmKiggGkqDCzRhTrVOKiMgiHqCCYhIDHqjSwlRzHpQMckRxDrozKZMUKFMZaGbPaJPgeUSBwEtumvVUnpESXcRgElUQI
