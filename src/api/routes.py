@@ -1,2 +1,2 @@
-Day 303 - Hash kILnok
-jzgWXKvtYWQZZNxOkItJoCXaAtfSJKXeTzVRnlWOCtXkrnOAUcwePBkGqmZAQOYUmXQeVPYilWOUTtIRSLGyq
+Day 303 - Hash mRWAKN
+lenMSMutTFMvAuFeUYQUUrkovxXhTdFzjjrUNfHgudCCpSuXmlbjWZKJp
