@@ -1,2 +1,2 @@
-Day 303 - Hash zxMkaL
-ZKWgXKWKXpOOugDauHvLTrfVWRWqxhdsucWkKjeWJlzAWNpRdXteapCKns
+Day 303 - Hash AFFDUm
+WGrTKwAqNDPpLoXckHROvuPzPBxMrNqsUsJykdwwvmjPmKEfEzsZprLkRremonXCElFwMifLqGKCSc
