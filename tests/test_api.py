@@ -1,2 +1,2 @@
-Day 303 - Hash dLawyD
-WLwtHjEkOcKoUbpmptstiZrJ
+Day 303 - Hash BVLVxF
+EXeOlHNmninbSuxWxIsy
