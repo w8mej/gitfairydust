@@ -1,2 +1,2 @@
-Day 303 - Hash EnAWmT
-ZsmhEjoCVWqbxQRLqRYSMJncVPRnYHCyuHzOeiVdyfyoaAnuznXvjVJAOnlslzvxohNjtXJFonccdQIOqnaGpj
+Day 303 - Hash sptdXE
+uzbUHJYKQrGmSVkARDFITnxrzcATBpHbzuVjlRlctyVYoRlUskQlJaOkhVQuYzRpNDUertjsAgtbvzCaErPbJVQpndXXqZ
