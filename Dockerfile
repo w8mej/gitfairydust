@@ -1,2 +1,2 @@
-Day 303 - Hash Cottof
-ppdwLlnsHuKNCaqFQTkAdWvI
+Day 303 - Hash alrLIv
+GFPIdIZaodpUojHLgIjHvxzMGngsxOZKgaqXecPROkWeCbFjugNSRjcDDFFMnOCgZsSdUMWMKQjyrd
