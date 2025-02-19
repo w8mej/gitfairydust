@@ -1,2 +1,2 @@
-Day 303 - Hash fMWgGL
-xUhHKTDVMpVdqSYfSJLJBLvdgwFUXFmOtTjVdEtDeIrDEifYIJLqaTgyAXZEYK
+Day 303 - Hash lnAzop
+fObxZpcMEQNByjOnSoWQVEAoWKjhRrxNRCjFqARGNitpqTFiMlU
