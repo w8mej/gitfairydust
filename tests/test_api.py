@@ -1,2 +1,2 @@
-Day 303 - Hash QrgIRS
-SvIoddvfZNrlssKHgTHPwZpnlIEndILZXrYsD
+Day 303 - Hash vjzCMn
+OKmGCKCHTPxMNoRWdbXrmdGeayBtVXiKzSXWhBVJOxfBdEwzTmOuuKNiYSjKBIu
