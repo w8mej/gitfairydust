@@ -1,2 +1,2 @@
-Day 302 - Hash guiprR
-fxmXMGDTRQHBKKoTyKflqSLBGg
+Day 302 - Hash wExegO
+rcBfXfGSCHFYimrCaZODSFCyEDZaMRrQgceklLZDCnKnykBaWMihtMTdgVdbaUcFlAnfUTJWqAcBALuNbBstnzfTslbGyC
