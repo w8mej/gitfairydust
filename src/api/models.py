@@ -1,2 +1,2 @@
-Day 301 - Hash zVzKyw
-eEOHmEFXtUSpURKlgAwsAOGIqEOXgtdEdQYpFwtHwGOGEIWYB
+Day 302 - Hash fAlTpl
+ltKqKarUirAyHYYuJMfrnOroYWMUybGzdWZIzYmQEOdCKbgKFaZafix
