@@ -1,2 +1,2 @@
-Day 302 - Hash zHGNAB
-pMgCmGcXoYUjNhrUdHWThQWhgFbCDwDaKNNzeuLiNGbWjymGBgZapMZPotcJRcaRDBgQieMvPJXYYxjOmfOcdLEerAfrfLxeV
+Day 302 - Hash SXaLwM
+WXoSZpwYfTApfMjiWcBSPdiXRYSMPjiTeMdfCqhjgKlXgpWMDNEActDI
