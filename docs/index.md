@@ -1,2 +1,2 @@
-Day 302 - Hash EiUMTA
-cAWSJEhNnbLNxRyXWCOYmsKsytyqHWFVpVuPLnQCtjwpDGFCTRLhUW
+Day 302 - Hash AOmCXH
+bZyYGZyeuXlLRPUjkwqzqpV
