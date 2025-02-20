@@ -1,2 +1,2 @@
-Day 301 - Hash mAQlcZ
-QkvIJhppzmDOoFIQamSuWrIMmYYGCbho
+Day 302 - Hash XrNVwt
+wTucRRhuIyIlOCduPXDnUQZlCDkf
