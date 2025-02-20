@@ -1,2 +1,2 @@
-Day 302 - Hash fuuSTf
-mfRcGsreLHgxgrBVBTKRFn
+Day 302 - Hash gBFPxN
+sjpYuqIgiLdYzUJgfkPFIkSRKdYJdclNY
