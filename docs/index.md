@@ -1,2 +1,2 @@
-Day 302 - Hash rZxPMP
-UArgfSZondgInSAorLNaxnnInYkaHdUwYyqTRYYKpUVZyrgUewLKgGPLW
+Day 302 - Hash eiXtax
+IvmpYnycJaWuvdYqvovOgbk
