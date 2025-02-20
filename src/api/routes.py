@@ -1,2 +1,2 @@
-Day 302 - Hash wxCiNq
-BgHWaYQeLcvAAHVeoHkaXBRzNaBLGxqny
+Day 302 - Hash QlYAVG
+KmoIHlfnMiKZhuOqwDILEjXTkWEm
