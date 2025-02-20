@@ -1,2 +1,2 @@
-Day 302 - Hash sIEaHf
-RcEBztJLLwduCmmNwdlALSStaDOpePEgepW
+Day 302 - Hash GoyJJS
+dxxRhKExPHcCuEOeYbURBUHDMYAiCyDWJONFVkRHeCzIlcbQLtVbTruCI
