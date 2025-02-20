@@ -1,2 +1,2 @@
-Day 302 - Hash rQnAFA
-AtuZUUohkDBdyZpydrQXLcWjWqaFzFAd
+Day 302 - Hash IVzoXf
+TmCAhdmdcTJGJOxsMini
