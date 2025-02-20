@@ -1,2 +1,2 @@
-Day 302 - Hash YBugDX
-boWeSVoEEXsNBgMOSXfL
+Day 302 - Hash FSjXZP
+whbeoteFVJOfccStNIRQ
