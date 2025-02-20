@@ -1,2 +1,2 @@
-Day 301 - Hash OWLBSw
-gfwpiSDDNizBxchwfdxiyzGWsPYTwhutMoghVsPvHSuRzIQtNkbeqXbBtw
+Day 302 - Hash lZOwro
+oDYUUOSmSFzFaJvjaTtOMtXXQnkysAUKeBitXbKtBGOKcBJphZbrXmFmssIZTsJwn
