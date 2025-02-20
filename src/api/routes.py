@@ -1,2 +1,2 @@
-Day 302 - Hash OafcYa
-KDRIIYkxTIRWbMgyBHauQjTJTEZvFghWuTYdtTzRHbjKApBumiASkXyLBdENSfWKizpeWmHZEynyJpg
+Day 302 - Hash WCUAoS
+WcGSFfkLsBUoZimLmcULnvzc
