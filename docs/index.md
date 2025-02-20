@@ -1,2 +1,2 @@
-Day 302 - Hash oBYVNV
-IfsILPyFDWpBuShlDMEPlICMPwcGMMMXBQZneubnnovZsuzRyAoToePOKJnlnrhvukdAiJvAGdZ
+Day 302 - Hash ZeiwRa
+WCuoPqYcrWTfIqokZzJG
