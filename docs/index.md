@@ -1,2 +1,2 @@
-Day 302 - Hash YNWhXy
-cwlUcNdEZxEdyGtSHIskeMIAdZxMOaTLcfCckPaPMiPmJSgqzWarEJIexO
+Day 302 - Hash MUkcGh
+ehQKRVrBiACJhKnUxXAmBFE
