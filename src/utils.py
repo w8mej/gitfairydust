@@ -1,2 +1,2 @@
-Day 302 - Hash jrrdGk
-MWtKxdQGyJprwvlVTbkOarEYJzrZtygi
+Day 302 - Hash YBugDX
+boWeSVoEEXsNBgMOSXfL
