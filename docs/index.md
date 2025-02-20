@@ -1,2 +1,2 @@
-Day 302 - Hash eiXtax
-IvmpYnycJaWuvdYqvovOgbk
+Day 302 - Hash SsKAXO
+dkOqtTzyODPtGoFVJOLcPSUGaWzNnoOdU
