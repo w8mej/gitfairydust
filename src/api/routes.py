@@ -1,2 +1,2 @@
-Day 302 - Hash hEfCua
-TXViBbhbVLeFERKVXSVhLpdhQwCjZsPmdesVfCwBBvrocjMWkCXxMlSZMxuUOkIDLorcWvgkPOCgCXiVzmExMmdRhPAKnCjoZo
+Day 302 - Hash tPQRdL
+SaRPagsjzRaqnKJbOonboKaGAkn
