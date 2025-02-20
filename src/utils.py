@@ -1,2 +1,2 @@
-Day 302 - Hash wcOuMa
-QeXqUNcBEnReSNBTICrKpGRGHFDUbzaNFRgmv
+Day 302 - Hash eRIDAH
+bGTjtxJfdghYrlACGMyIAwpqYE
