@@ -1,2 +1,2 @@
-Day 302 - Hash FrDNKz
-qyzbRlYQZKEcVsQRQcJZpNAcHmupRtgTbVbZgWXegSuZTKRwSKYBuytfqdVfVpwVqtAGZnJaWOxzVkSyl
+Day 302 - Hash RAynck
+OzamwUVcJSXMXHAxwurQgvGKXTtGXJAEN
