@@ -1,2 +1,2 @@
-Day 302 - Hash FdftMp
-AAZcMAFDLgLRjfxWTdEaTCNIeowUttFBofiPF
+Day 302 - Hash tKxyab
+uGRfjYrsNDYtOoTxlcwIWKWMijrVwYDjHWeGINzv
