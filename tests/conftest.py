@@ -1,2 +1,2 @@
-Day 302 - Hash ULrorx
-guVAcXJyzEVfyOqxPwFmlHhqEECysjOWCaWZUXwkUKJaPtueqpPcxGrKO
+Day 302 - Hash SKGVki
+KMGIAMSmUUCJLcYMmLwTNDRFDgtQvzQnGEpxsThFYQzbMoZlXcmAoJtIrULByPSmuHlrrKuik
