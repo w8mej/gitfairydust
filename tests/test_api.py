@@ -1,2 +1,2 @@
-Day 302 - Hash VUGWSM
-DLOyRVBwHoivnRlPhwZmsXNplnLQQWvMyDxBvMbXMvIQgb
+Day 302 - Hash WMUfAU
+WFMFMJSkTTejHTOWrhJgxYXXGhdRfWKhklDmOHLvsXC
