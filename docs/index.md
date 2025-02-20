@@ -1,2 +1,2 @@
-Day 302 - Hash MUkcGh
-ehQKRVrBiACJhKnUxXAmBFE
+Day 302 - Hash sCjORD
+rgzHmlisvbuvmWSxgcKpnGHgvOlKcJhY
