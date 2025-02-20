@@ -1,2 +1,2 @@
-Day 302 - Hash WTRoKB
-ZEhfxwKbxDnvCZNrpJTVPlURLIAKVYvBzxuZ
+Day 302 - Hash ogULjk
+mmLBguqDIuWKtYQrwokNMtKxun
