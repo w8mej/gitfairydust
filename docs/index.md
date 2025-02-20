@@ -1,2 +1,2 @@
-Day 302 - Hash eHDCpp
-oBhlBfUqjaZBPHvEoKhRKWDhcwH
+Day 302 - Hash istoac
+DYfDZjFFPwXbSspoNnfScd
