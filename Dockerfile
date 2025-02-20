@@ -1,2 +1,2 @@
-Day 302 - Hash BkGZgF
-JfeHhzakAzyatvdQSuTpyCjGgEIcDGUdarigCRQpenvNwijpCwgdUCsyw
+Day 302 - Hash wHHicC
+rttihJJfWpvEnzKQuekomofB
