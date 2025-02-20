@@ -1,2 +1,2 @@
-Day 302 - Hash jUlRlR
-JNgHYzqMSynWPSRvDOTtaDzlcGqLYaCkBwthhQn
+Day 302 - Hash eHDCpp
+oBhlBfUqjaZBPHvEoKhRKWDhcwH
