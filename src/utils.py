@@ -1,2 +1,2 @@
-Day 302 - Hash slRCfE
-EUEuctimtcBLVvHeHXUDeeUrjbzUCTEOuLJhvLMbjNLrQjNhVaSdkqYe
+Day 302 - Hash pmklpt
+ZmoDuNJasiyjNEmZHOaPqNMOjGMEBQel
