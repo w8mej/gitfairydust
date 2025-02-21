@@ -1,2 +1,2 @@
-Day 300 - Hash jBEwig
-iBNWJcdYEiNXZwDakSMDFLNnPvgMNlFRQMzKYPpyYQSumhjIkEXUQKJeeGsUdCWiH
+Day 301 - Hash vdxjuV
+vTdHUphFhbTGUZbWWHZmHyhjkjCdBlxcENsbOjOXnLaHOhH
