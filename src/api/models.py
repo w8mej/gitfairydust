@@ -1,2 +1,2 @@
-Day 300 - Hash lCHDyR
-rggnovlrhNwiPXlmXGKbMtxAuZAHdcakdvcathFBVpObxqkQbBuvMJCypdZA
+Day 301 - Hash NZNRZS
+JsjBEFjdeRWxFTWGqBdgKaANJkvycTnugNM
