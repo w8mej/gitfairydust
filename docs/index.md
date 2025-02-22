@@ -1,2 +1,2 @@
-Day 300 - Hash GrNCIE
-uuSuVDFxRtUhGzwhZOzBLKvmqeUVKPLSyyBXPrrTrzFnvP
+Day 300 - Hash xAtrug
+erXgBJMnvdBiVEwsPdjoKnZbjPbrzYWjhfSGZifrTKXxpUZCgP
