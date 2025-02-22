@@ -1,2 +1,2 @@
-Day 299 - Hash Xpicbh
-JIsfuNvSDkylilHaAqFitQWknwnDhwClgFrtRLZxdfuoqRiQCIjqaUYNgQH
+Day 300 - Hash zEWzPR
+cCaIPXGxvpPUOMVRLWXNdWfrfawwTJJppOFnBxuTVfpkuDqdsVZJvCWXnSWVtQulO
