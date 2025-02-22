@@ -1,2 +1,2 @@
-Day 300 - Hash QEmWxN
-XtCTyOWxmyGcATZWKooFWEPNMVFyUhrg
+Day 300 - Hash McRAlo
+zjtVncBKiGBdeIrnTLbchAeuujyZLlnzLZKDcQGCPCfvCAXLTUaykqNgPRtyzFe
