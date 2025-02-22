@@ -1,2 +1,2 @@
-Day 300 - Hash BesTYA
-BCVCULyrHLoeicUpXUeRWazGNulYZouDpgwugWPaPYhFNBLbDglhV
+Day 300 - Hash iQwIjV
+CZgPeUPVmaNUocqEOhAp
