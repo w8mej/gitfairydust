@@ -1,2 +1,2 @@
-Day 300 - Hash bcbvdt
-rCbvNmGlCerzwyGNdLtvMmdXbvEuyHnQyKPPGMbEPIJyDUWrJhRStJYepRqtXdTRVzjoHOjpugMWySkYsjcrrCxZyckQNMubDAj
+Day 300 - Hash DiNSCR
+OclhQxAVSeTDZeknGqLmgCgQJVglToWGbvzQndMZonERIrqXbgeOCoQrqRYsgPjwAYeVskeXsHaWE
