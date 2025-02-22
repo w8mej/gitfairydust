@@ -1,2 +1,2 @@
-Day 299 - Hash lUGCpg
-NhvKQxYgLaDlKTLauIPQeqQwjixeugsYALgrgwhzLTxCnRmTPbHWMYCdnPmkAkHRUpckklmsLJpZXjLfUWZfaMXepHueXmpREk
+Day 300 - Hash gOIIzb
+YflDdMvNMdldCdmyMCmWAFbfFXcYRHuIayNaUZlnyazzoEFdGIAhCRAmhGeAEwSIAPJv
