@@ -1,2 +1,2 @@
-Day 300 - Hash xAtrug
-erXgBJMnvdBiVEwsPdjoKnZbjPbrzYWjhfSGZifrTKXxpUZCgP
+Day 300 - Hash daCQlc
+OMKqIFnyJVJxkifzwiXoitAxOQbrOeaqLuWJZzKgSIficNyrpYyfzZjs
