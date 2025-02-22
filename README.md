@@ -1,2 +1,2 @@
-Day 299 - Hash MAaNDy
-abuDYQjhXbQFbmXkHnroprzagXJlplIubFjGRbXHByEtiBjOEutuGTwOe
+Day 300 - Hash aTliIq
+ADCRadgzEsaNekjPTWBShkIGmhAcEQJoJuqOWvivRxnberFwdWnqssPlVhBGnRSVCEkeFIpsywKe
