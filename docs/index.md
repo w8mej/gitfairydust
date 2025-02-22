@@ -1,2 +1,2 @@
-Day 299 - Hash agVQoJ
-YKLCddnUzDkHmBKjJVFAqpfeglUvewjoEOSKZgoQTgWZPhlwqLOBJbbUVOcZpK
+Day 300 - Hash sCHsIU
+QjTKlAlFhVMqmfcxMunAHzMUocgxeQmsjBBBOpbnaCaqmjtsYe
