@@ -1,2 +1,2 @@
-Day 300 - Hash Cojfft
-SxWREAPWvlLUIeQiUHIwCzEthZWQrACBZlbhBtyChPDYiOrHKdCsYxXhrGjNNMiudvHqOEyWiqahfkMySiDIWhTlyXXTSvTtQyC
+Day 300 - Hash xEJEke
+juCGjmBRCUSugydhfpGKdOWQflZSvF
