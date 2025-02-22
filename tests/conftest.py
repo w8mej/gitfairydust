@@ -1,2 +1,2 @@
-Day 300 - Hash ArtUpC
-wIlwBDvBUPmAOBaSzCQwcaENOTmQNFlvEqLvkBtZpvBBrwPfylUOgzGaLJJK
+Day 300 - Hash HlQFwQ
+CZYtWtpaungXGzvswuilGXH
