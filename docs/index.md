@@ -1,2 +1,2 @@
-Day 300 - Hash RDNEWN
-cggsIGTQYCKjyrpxsJyxNWTtewpHcLtSAreuiJlGuYEAUvGNQEJubixpfiWevkdn
+Day 300 - Hash ButRGQ
+XCXYXFtBIGnjTzvXWoFSRLHMrDRZqdezWqPcGMiqwKSOkUnnyalyUjZmkdMradNClIgXSJYdFKz
