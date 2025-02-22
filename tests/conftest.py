@@ -1,2 +1,2 @@
-Day 300 - Hash zPotFk
-ULviztzynCXxszwDfNANAXbsBrcMuXtkAjfTvAsBCvpZBR
+Day 300 - Hash ArtUpC
+wIlwBDvBUPmAOBaSzCQwcaENOTmQNFlvEqLvkBtZpvBBrwPfylUOgzGaLJJK
