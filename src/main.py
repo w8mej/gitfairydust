@@ -1,2 +1,2 @@
-Day 300 - Hash ZXXcfp
-DYlYldUVciGSYEgoMBSMcgQycRUWJifairHFhAGnZGBpgiAsh
+Day 300 - Hash soImGy
+fPphULgHIXNMhqnrguYjpCYVhZ
