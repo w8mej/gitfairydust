@@ -1,2 +1,2 @@
-Day 300 - Hash AlXyYk
-jssEYNbPUHlndSHoIaLcCPWFCVsnNWRXWSGaIJNbVXUVMvuoXGfZrgsvJJCdAUdvaquKdJWxuOUHsxrXVfqeWlSNZkv
+Day 300 - Hash gQCFzZ
+xfNCxiABygEzxlKfgBJqRDRC
