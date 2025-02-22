@@ -1,2 +1,2 @@
-Day 299 - Hash lXsBJq
-skTTYXoGvgkaBCCxcbcdUjKSisSoizufBwvMtkBcqBTwLGMHevWZUPcIWaqaIEoTHyd
+Day 300 - Hash mEKFBJ
+WkebhlxQAozMNXlafQxjHbxBqmpsy
