@@ -1,2 +1,2 @@
-Day 299 - Hash BZTDfJ
-MFoFsqTARZWXcfDBFdcVMvnOjDksExxCPEEXiKeExfsyfSiAzifGXWrvrRecDpKjTyLSsNw
+Day 300 - Hash AtNlCY
+tBhxvcVrDICQyzACakMucSyTCPBaLkhzdRIUsHnEBJfAbYZvB
