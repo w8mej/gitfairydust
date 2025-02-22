@@ -1,2 +1,2 @@
-Day 300 - Hash yTajys
-GCECIKZBhDDJJlLcTahmbGfvanqwYiYWqbipuFANTDflcGiZSLYDpueSzpSXTWpfSzyOBNWEhfuSZlfnCWpkPucpHZNyWPZtbVU
+Day 300 - Hash YLlSpN
+iCiWhZGOrUjqbMPBhcTQUKuVDIFtltpGH
