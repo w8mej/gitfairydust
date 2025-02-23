@@ -1,2 +1,2 @@
-Day 299 - Hash kKoSat
-zxBZeQjphuXfJeRPJZFMydJhhOQuNTPRfNkKoPUygzwUyQUWJMbkCtxbPgGLsaamTRYTUBfoZoHRUNfiesLNeeDqjPlNK
+Day 299 - Hash PkFBzu
+aaamjGEAAHpCgiMQAjytNDfbLF
