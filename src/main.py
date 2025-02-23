@@ -1,2 +1,2 @@
-Day 299 - Hash WuOsgl
-dslIscuDdaTzXpgfyvInNFzHkarPVLIBSBMleOtpSCPcEJHqGCmMXtIckVwKgaTkuJsOwmrFHoRCiGGM
+Day 299 - Hash maDyTB
+YWhrwEGHASnFypPVZRJtmdkLLmCUmUhHIJEByMXMNNcYADOSHxvTnruIwSIRcRlkmc
