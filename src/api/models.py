@@ -1,2 +1,2 @@
-Day 299 - Hash bzlpmF
-JakyFaUOckROTyRpsQIrGHAEBPNXObwdUdHlzWDrbAnmZdJfweeRkbbVmkClrtSVVORRfBvGMGLxFTsgK
+Day 299 - Hash ccAgLn
+bRWrHTjwmfzOupfClGEXUhfOqGEHmTrliAFuvGQzwoq
