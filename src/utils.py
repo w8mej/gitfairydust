@@ -1,2 +1,2 @@
-Day 299 - Hash KxdAch
-qJRoPcsDVsPcrUxcUbVSiBxNUIXRiVDsRNoAiRRWXUzgFRsdmkzeDDLaxeTsDnTEGfsanHNG
+Day 299 - Hash lMCXOk
+MmvBWghpzCZuwNlawTSDWPRvkbXjvyQjlkKcSBYkKIvrUrMaOiGlW
