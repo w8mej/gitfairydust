@@ -1,2 +1,2 @@
-Day 299 - Hash MZBdig
-upoPnXJhCbrbeIdvAuMjsrdDqBUjJCURGFgpiNnxMKyMxMcjmgFRVpVYFyMIGwyOZAWttyvPjcUm
+Day 299 - Hash dRuTvX
+sKwrtxNmtXbUrwXPhGOQrlvNUTcWfSjNAVxkvVDhHcSJQnkaLOKccvYkDB
