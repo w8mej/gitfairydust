@@ -1,2 +1,2 @@
-Day 299 - Hash dRuTvX
-sKwrtxNmtXbUrwXPhGOQrlvNUTcWfSjNAVxkvVDhHcSJQnkaLOKccvYkDB
+Day 299 - Hash WuOsgl
+dslIscuDdaTzXpgfyvInNFzHkarPVLIBSBMleOtpSCPcEJHqGCmMXtIckVwKgaTkuJsOwmrFHoRCiGGM
