@@ -1,2 +1,2 @@
-Day 299 - Hash EZCkUN
-CXtYjJjKeTEeEkdCrhiNzQUEKuvqnHYFeQuDUwsoISDtOstmvDVWodxUtEAxlDzONphKJReSSepykrvoTtlJvEWgMRuvHQ
+Day 299 - Hash MAaNDy
+abuDYQjhXbQFbmXkHnroprzagXJlplIubFjGRbXHByEtiBjOEutuGTwOe
