@@ -1,2 +1,2 @@
-Day 299 - Hash wLPQUL
-IAHRgSsLkZlmscXzTeFRuLyTqdHbokCcHDtxfckPBOoRFlpweOHCbdlgIRLwtmybXF
+Day 299 - Hash VYOTmG
+cGYxgQOeAVALXEjhNeAvOxxx
