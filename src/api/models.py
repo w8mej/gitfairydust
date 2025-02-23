@@ -1,2 +1,2 @@
-Day 298 - Hash MamKoc
-mdzgqbwRuTWeYVgrnnrpomszv
+Day 299 - Hash aISdIg
+lTLiSdzpqyyEldhwQqzFNkdvqNIkMktUbUvSKlRi
