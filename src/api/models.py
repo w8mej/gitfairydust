@@ -1,2 +1,2 @@
-Day 299 - Hash RsoOgQ
-tmXzYPUnkYmFAqOhkYyKwLoOOxHhbdtHnduUalBHfDhdPbxkHxdKwgUzHmzTvefXlIsnABErlkOJfSvCSqUdTyFYKgFtTdjzv
+Day 299 - Hash wLPjLE
+bPmdRRuvkMpmnbxMtEMLMyAjmiWgEpsFXRxrVUyuAXUAdZsu
