@@ -1,2 +1,2 @@
-Day 299 - Hash HTCRSZ
-rGDZOIJLEpMKnaUZRVpPlIjuixMkFEiqbhliZjOIvimtVfhTTSvZbLRvDGyVIMMQCCOkZQioklBBqb
+Day 299 - Hash WqjIwv
+wigWfCLLKilcgTaDNWXxS
