@@ -1,2 +1,2 @@
-Day 299 - Hash tDIfGL
-zOwOehEJqrcxzxAAtlIqXxnRQXJIqhBUwvVnHHvzrljMjahrwwuQWEFHqauBInHmGelyOqEPxxWlDq
+Day 299 - Hash fCrCzj
+gTKtJHCEkSMlkDmeNjzsq
