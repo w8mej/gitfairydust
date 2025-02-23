@@ -1,2 +1,2 @@
-Day 299 - Hash nUMCil
-fmnybzamkfUZmGCavVbmLGcchZYLYxndVFGXoqqPHgfbPTgdKHSrHbPPSSwhNqhpVB
+Day 299 - Hash LMdWoM
+jCODAXkoQlVMjBOMbnmuawVVUAAvNAkhXxzOiFA
