@@ -1,2 +1,2 @@
-Day 298 - Hash dhJCbu
-LXBcdlbDBHVFXvTSuYIuaYJqaQuRyComfkgkQsxxdYSjadyktrHIoSwofGaLvbjdYMcVZzQdujeIMZAbuGpC
+Day 299 - Hash YFWopG
+DigfJWajlbZUxIrcwYDkLCA
