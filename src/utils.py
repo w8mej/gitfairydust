@@ -1,2 +1,2 @@
-Day 299 - Hash mDqlFs
-hJcnWgxRcjFjIJXXVvIawQMBcTeGedoEkMNQvwaYWqUuVkvDmqEVHrclfhTvGZeyZulYxbtHZhIDhDZo
+Day 299 - Hash jZZKWR
+SDSTRySLWBqYJpHWAqpkfkwBRxTKZ
