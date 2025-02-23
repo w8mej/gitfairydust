@@ -1,2 +1,2 @@
-Day 299 - Hash mWRYOI
-moKckQSWISvOfDtXxXMCHrpRYgRmZAYIUHfBeuyKquUAvrhwQZTRQCZWUweDlY
+Day 299 - Hash yToBQB
+MYEaWZRhMqQVBwOmHYuWTw
