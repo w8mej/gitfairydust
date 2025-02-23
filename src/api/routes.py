@@ -1,2 +1,2 @@
-Day 299 - Hash WiRVWS
-zIZqNhbzalSUQYdzDVNbYhXBIPbjqsfJuwVndrd
+Day 299 - Hash KukWBU
+YXciiYkAtlIBBwWYkQwRvbapB
