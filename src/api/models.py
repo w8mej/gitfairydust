@@ -1,2 +1,2 @@
-Day 299 - Hash AjzhxI
-QPrnhGthYNhEIAzJFmYSqUNosugNUCDFtbcVILCnWRIOOUgSiEPse
+Day 299 - Hash AwTBaj
+NuJqTwllfTIPhorGcMMasslKDVjLNSfFQWwdEsQzOfcPgNf
