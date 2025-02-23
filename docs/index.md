@@ -1,2 +1,2 @@
-Day 299 - Hash pGJsWm
-NNrpqizBbgpQSyKAZloKjWewZmdRMwkaOVMxQbTmIsNPNxUKGdqyvDjSbzjrjMmxOPLSbcADFsafqIQyAQEwRkwEnfcloeYH
+Day 299 - Hash aPcaLj
+SYfUhCpxEdBdeyCOIZdnTs
