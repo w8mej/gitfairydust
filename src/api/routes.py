@@ -1,2 +1,2 @@
-Day 299 - Hash PSXKkr
-wXKEYeqttyDXcahsbJApfqpvP
+Day 299 - Hash SzasMZ
+aeyfBaajkwIMRpGoSbzkOIKXRtlxLVyseSllnOvSVfFpJdXlWgcxSkFDwxTg
