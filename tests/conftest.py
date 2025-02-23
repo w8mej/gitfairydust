@@ -1,2 +1,2 @@
-Day 298 - Hash vsciMd
-xGjVRsQhkyqCWAldSJNVPIwdolUETfOJHcCXmDotDMmpW
+Day 299 - Hash xKgxnz
+yNfBNMvrDtJVFqcYkiTnvQJcfELvVwPncDYLlOXLvYKcDWn
