@@ -1,2 +1,2 @@
-Day 299 - Hash wuZimc
-RPXbeYxULDnbBfESFNnVTVHrSIgcGnWkzUhmPbxsStAtViVhLETiIJKuCuZpesoJQEpRnhYQJWJY
+Day 299 - Hash UTkLXk
+jDzLkrNsmkXSiXEFhlKtICnujJnOJOzbOI
