@@ -1,2 +1,2 @@
-Day 298 - Hash tbtRBU
-uxCZYVDzHgGoGPmJBBoEI
+Day 299 - Hash joAulV
+acPHrolPQJdiOqcbVDAUvfFtLkQViFDWovnzLeYgTUUTviGrIzSzkWEYHOSHKgCFlhunCKvgv
