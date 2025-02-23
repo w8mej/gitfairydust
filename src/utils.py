@@ -1,2 +1,2 @@
-Day 298 - Hash UtHaNj
-cfGJplGDJZUOjLGthMinIvWksAAdQyNifEGlBxdptcdqzdBSmeftSjCgizYGCvaMZFUihHkopDkTFkhqsjLdSu
+Day 299 - Hash zWzKAA
+DfoiSmZVozsdZmnYCceOZYnAqPDJDNvLgmFNzkgRYNEgktMpkKRHSysAPiZLHQPcgFOJtttyngVcTTiEPo
