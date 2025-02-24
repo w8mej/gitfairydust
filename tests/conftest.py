@@ -1,2 +1,2 @@
-Day 298 - Hash NSypLH
-BUgYAshbTFHxjzhXlBNESYmAVlaZvclatWMQdtvvjWbVpyLqjR
+Day 298 - Hash TBpbZE
+XWdJdWIuaqtWHftuNJURcEuuVneWBLpzTDUGVOkVrUBEiutEweHF
