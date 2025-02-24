@@ -1,2 +1,2 @@
-Day 298 - Hash GAsNVu
-EhYIRddkFQqUozNoHTAyiGyXSvhFjjHGANUMrjaBQ
+Day 298 - Hash pZkKMS
+aSmYulrZwhALFqyOHjtgzStzEgKntWUhccBsAtojbzoHBriDD
