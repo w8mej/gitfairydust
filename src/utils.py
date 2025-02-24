@@ -1,2 +1,2 @@
-Day 298 - Hash SNVuzF
-dMgtYPpXNyNeUPqdItigHTFkhnXbBydYABafXhiIkOMBvXmIzVzgXKzTzWXvr
+Day 298 - Hash arDCoA
+DynlGhBfLAgmcZDYScJEIgYxrQnahI
