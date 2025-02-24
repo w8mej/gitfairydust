@@ -1,2 +1,2 @@
-Day 298 - Hash uHHUch
-MLUjrUUpctozhCXEbctOFpou
+Day 298 - Hash XGCPxx
+cgRqVwuMVkkgzksYHtqkuEuzqHTmifZDMM
