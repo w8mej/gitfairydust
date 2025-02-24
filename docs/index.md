@@ -1,2 +1,2 @@
-Day 298 - Hash FrxIuM
-IpWziBSkqjbPrRNcJQfDEeQRBvHlEFaLpbxGsAFSzMQClTLUonsOOjIlWgOWIYULJhvTGFErprG
+Day 298 - Hash vnikiT
+IYPZjDMaJgiDNJSBPOxlllIqkiylzffkElCmkTbnkSIveLswoaTbMMWoRPKwDdHZHmoShfYNEwQCPhCxiYJSNULe
