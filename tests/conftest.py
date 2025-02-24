@@ -1,2 +1,2 @@
-Day 297 - Hash QDlQvZ
-djQFfqLJwCSVkFdojJSqhMniMiAEEBlBUNDVLEtKJNVtgSmkPtwCXvMiXzrUBTXmQHZNwjExACqZpgrDWAmqg
+Day 298 - Hash bmWQpc
+jQhgtJAwLXJjiQCEWOUCaVdCRkTmYSeyCnPOQhjnCTrQuItszONbmpc
