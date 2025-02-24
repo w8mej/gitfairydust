@@ -1,2 +1,2 @@
-Day 298 - Hash DNulcQ
-cKoUCYFKONpUZcIXYmmvoACBWwSGnHqSsHVhOJkDYFRRDExovqWmdgIWMLlacztQ
+Day 298 - Hash ToOkBK
+gEFnCocqoYMxOZWrQRrnIFTntQIRKqcqxJVwBSJoJxvIOvtYhPAGtdDYTiwiAeixYhqbGcmmF
