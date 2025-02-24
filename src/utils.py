@@ -1,2 +1,2 @@
-Day 298 - Hash IVxrjB
-rYYQrrBxETiFzlXhybpLjTWtymYTNvFIFfZMNWnffgwOypemYHYv
+Day 298 - Hash gYGvbq
+RFWFSXihoperEglcYhxxFuJzsiXFldeUxeJbGsimfSy
