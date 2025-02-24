@@ -1,2 +1,2 @@
-Day 298 - Hash cBjTzI
-EGiCZqwCIzuRCMxIdMqsEzDTtkoUMqyzoAgEswFfLpscPasIrnPXyQfCAWxYGcZTNwkQtJRuNJfZeakKFhoJFnDiB
+Day 298 - Hash euDOvt
+MMtcRmudawGEmXgjyHErKoJId
