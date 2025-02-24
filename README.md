@@ -1,2 +1,2 @@
-Day 298 - Hash TfocvD
-EXNrBgAzdvCioaoDhjswqooZdvYZYLzPHGSznAzayJAbGhLTQBcnDPzbHWjjrrhNuQ
+Day 298 - Hash umIUjI
+nVkGvHjOkBsNarrisMSTvkWvrXfhfhzwGrZZyRyQkMvnhnGjAaBoyoXsBvglBJMfrAKTnZooe
