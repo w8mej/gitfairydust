@@ -1,2 +1,2 @@
-Day 298 - Hash twxvPn
-IoYEmYcbLvDyhrbfNtEONPnGSQYEqoHLPJwJZevO
+Day 298 - Hash NuGwoM
+ksGWHlBreLZSccrLcBeLfyyeOycZXhNA
