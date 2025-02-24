@@ -1,2 +1,2 @@
-Day 298 - Hash cAEfOi
-VOvXkEPrgjYswptoJruLPNGdUHJaPxUZounZfeWfChMSdlNYkolROznbY
+Day 298 - Hash lzxRwd
+BsNlfyNyCBLRnZexGIVdHewUeGeZpTnETrlgoBgsLx
