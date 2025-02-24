@@ -1,2 +1,2 @@
-Day 298 - Hash BfZipg
-fCzlQfWeSnnUprKSXgVzxOGsTfKhKUwAwsPvOrNxGsDiZrKEkUOrcVp
+Day 298 - Hash bVFVMJ
+AzFYpGNBVoIBzqcirZRPHEUxypKYPkUYUlHjxcAKCFogHsOsLMFImmBgbpKwnId
