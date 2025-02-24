@@ -1,2 +1,2 @@
-Day 298 - Hash VMnTPr
-jdchhpIiMsmONIEjgeDBJrYSlljeSkYKwrONQBBIXFJOvhJSdRisZFYIXeHbEqhzxLdroLGizOxiAEoKTfgfTNQW
+Day 298 - Hash xummOS
+qSABwRvVZrPjXONFAnKbthPMcWbFPqUttweTgSpDNQrZQorIvDPbk
