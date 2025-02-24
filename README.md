@@ -1,2 +1,2 @@
-Day 298 - Hash staGao
-SaAdLdnqdZgFCBRTYjYtQiFqMDeQVaqaavlltrdEocYDUU
+Day 298 - Hash XvAGqN
+MnvxxeNyjMmJhfSueZnTeXHlxLgVvi
