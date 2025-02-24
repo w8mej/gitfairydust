@@ -1,2 +1,2 @@
-Day 298 - Hash fVoWSE
-ChsHfyEUbRrOvsZeMTtimAClINuNVGalNAvdsNmlkLilNfvZompbXyuhpGiK
+Day 298 - Hash wxmZDf
+SCCTjxeeigWyWuwohCVDccnVqXM
