@@ -1,2 +1,2 @@
-Day 298 - Hash ZLMqER
-jsWZpMqnrYEVSLCFhViTjBynA
+Day 298 - Hash izNNLW
+EZCWYFvLcKYxQByBdtsuSeXSZnbNVuirWcAja
