@@ -1,2 +1,2 @@
-Day 298 - Hash MJtkad
-lpFScnlETfCnPFfHIsfndjwkzquiwJtmiAduYzutwklmftJWosf
+Day 298 - Hash NSBPSg
+mNvbiZuGlnlfINrdVhLWwedoPqqsCYlKCwm
