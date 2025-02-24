@@ -1,2 +1,2 @@
-Day 298 - Hash ckVLqZ
-pfqjFyHXWoBsBijTWMqNISwiZLUNzMIRPxocBzeSOcPHZuexwuUkrbhKkdJOCawSRfdkOgxokRyLkOBpSPRDHuQCboRiJb
+Day 298 - Hash UtpuRQ
+ViZuVjMxRGzmywlBpWFzrEMbxMYxvloLl
