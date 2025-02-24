@@ -1,2 +1,2 @@
-Day 298 - Hash wKMZOS
-ClfRuvkbEdfbWdXehGoMymydRnAPOBtGsKtutjYzkltMGfkwgHQWsEUYxPxDIecAnoRxHBR
+Day 298 - Hash zWdNqb
+uDtnSJoJwVMAUJpIiaSgmgMKbiCkMayGaTgRukamGkHkoA
