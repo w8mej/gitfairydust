@@ -1,2 +1,2 @@
-Day 298 - Hash XvAGqN
-MnvxxeNyjMmJhfSueZnTeXHlxLgVvi
+Day 298 - Hash zOinfd
+FCzAMVdQONbYIrLXFwXEOXxPAmrfygWHAabpieCNLJ
