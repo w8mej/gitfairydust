@@ -1,2 +1,2 @@
-Day 298 - Hash WgxRyE
-rlfeGAeCxNwLQFZAXigTXLHrJvfhywnTNvCRsypeUwoKlMyJoxKxZkkhulBGGKX
+Day 298 - Hash wIsNiK
+brGnGyVDGZqycNrnjVLpAy
