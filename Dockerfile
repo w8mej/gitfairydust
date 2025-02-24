@@ -1,2 +1,2 @@
-Day 298 - Hash bSZTSY
-fsiKWgMmcgWEGDgqGYIGXAvSJOYevUiJTbCrwcLJQuyrpuRezCjEwyfquzwakMtOkzIMLoXOlzoPYtUtHDpOJcBkHRsdGJNaFcSA
+Day 298 - Hash SgzQSB
+XXrbUDzAYniTWdysJTfszH
