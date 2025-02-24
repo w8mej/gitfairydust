@@ -1,2 +1,2 @@
-Day 298 - Hash AjMzMl
-ZCcnDRKNvdfwJdqdOASpfLsxtKDABQdxispJXyLUNxmKjBKpCGgwQlogHHayrDdqn
+Day 298 - Hash KDwHGB
+nmJHHmKwldkiZSoVbxyGMmk
