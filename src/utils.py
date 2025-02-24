@@ -1,2 +1,2 @@
-Day 298 - Hash XRANGL
-pMSnyBHOvyJPrYcQEggMdjkoVKVLlBCmMNhNITyofAsUltiaStTKjBbiopRyTikAdAhHhMJuQndGlsmYwkYFCNidFGKZIQmTuKP
+Day 298 - Hash AmSBzC
+RkehMbzRWwFhzmPlqFfBVszVUsSw
