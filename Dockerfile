@@ -1,2 +1,2 @@
-Day 298 - Hash BmKjPo
-DAgvGALWRrMtlSvzYlIbiBEyJKCyRGyCBUvLKMoBMZNdlhhdEX
+Day 298 - Hash opXXcL
+cXxckjsYbxYnvFOOVdakmeiQhSpzp
