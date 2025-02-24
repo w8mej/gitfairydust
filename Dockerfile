@@ -1,2 +1,2 @@
-Day 298 - Hash OvpMoz
-IltEjIbTtwCxOjDHokphgYjQKbRnDKHyOQzlXrOgWizTVcENHbDkvSzdNYQOXTKLUK
+Day 298 - Hash qKLrMP
+xwPyHFlcQXMJXWFedfKomacuzhrhMebPfUOhQatAUmSrzQVxrAxjNiut
