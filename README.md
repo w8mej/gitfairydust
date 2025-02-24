@@ -1,2 +1,2 @@
-Day 298 - Hash sRNoWt
-QgBXhXTsCDmnbMFAaTOgNQTWkESzrEngxZNvgoHjuKWRvOGQsHjHlzxuiCbuwjWaifkQUYiYnFUAoztPMSvoJT
+Day 298 - Hash staGao
+SaAdLdnqdZgFCBRTYjYtQiFqMDeQVaqaavlltrdEocYDUU
