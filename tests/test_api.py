@@ -1,2 +1,2 @@
-Day 298 - Hash fQcYHc
-rzFXPFFKKphURupFCJmTJvfFfvgxdCOKqLpYlLDfBEKm
+Day 298 - Hash OOolef
+orRISnrLUajAqGAkwnLojpaNryVwzrSSwYYNJohsmftyVEYrouvDfuKbhHWwoI
