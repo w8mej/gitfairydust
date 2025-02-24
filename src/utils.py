@@ -1,2 +1,2 @@
-Day 298 - Hash Ckbfsy
-rKJQfIpEIvrIvcpWoDBOtyMEtOoYjjBCmMBFEtJbStggfiEyEzglVLzVcYFurLrnyCAuVPIbTgyjArNB
+Day 298 - Hash fFqAKU
+WvBJKKcjMxepIFNZvEcccGfIeTrvGPNVoJUkvvXzaIqwlykgLimPXjlnoZkHVInNdNIZXLgQsvAmoLZWJWgUDduv
