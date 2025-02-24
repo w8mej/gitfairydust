@@ -1,2 +1,2 @@
-Day 298 - Hash QdQLgn
-hSiSzEWYeYasETQQFpTqDvWuqSAwwogsnZCZJbkYqdJWuqCrxLZbFdEEBS
+Day 298 - Hash GuUjON
+aBauylCfvtUBNhLurcynSZwVrgely
