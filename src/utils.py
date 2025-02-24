@@ -1,2 +1,2 @@
-Day 298 - Hash vRcUMK
-QuZcsHWQVBynZJVCortsxiwlDbRlxZGbvoPDpwQAshWhpCgPhIXmtzJePydbNxDUQUFmQGXZtzYldgpseFqsRxbeAyQDiIYxxcL
+Day 298 - Hash Nqbgcc
+lJOxuCgoYLemNyvdBzWQsQfhhypJReWpCNoJdzgQTRcPHljaVzOTuNZHGGL
