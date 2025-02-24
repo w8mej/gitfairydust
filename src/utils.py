@@ -1,2 +1,2 @@
-Day 298 - Hash TZLwrC
-aHvSLCbKREFUTZgWeJafTZNrqdVQWiQYwDLiEcFhkLDEgoHQYM
+Day 298 - Hash HRukYK
+RNJNgsUASbjkBpEWcfRRcsnbBeaJFJbYICN
