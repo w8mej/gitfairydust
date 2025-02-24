@@ -1,2 +1,2 @@
-Day 298 - Hash GuUjON
-aBauylCfvtUBNhLurcynSZwVrgely
+Day 298 - Hash oNbDAb
+LjUoaBXXTTvIXLVFzvIWuEbOkhebgXAoYGOGswnwirVeqGxVBBWScLuVeRwWsxkfjqgDywaCyRkZmZHQeEgPdCXyLzYWVHMYzp
