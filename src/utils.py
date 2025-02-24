@@ -1,2 +1,2 @@
-Day 298 - Hash NgASTJ
-hICVtqaMlhRtgOOHNYdupqbWbaMOvLqEMryjLzyXwZRkWNLnXRSnCpYuSuDCeUTnBlpsPNv
+Day 298 - Hash Uzvzjw
+iFkesMhxArWBsdnOwuMfONhsLlwzYNSOgVVnJKKdjtMPDjvaasgAIQH
