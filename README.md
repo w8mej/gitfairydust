@@ -1,2 +1,2 @@
-Day 298 - Hash umIUjI
-nVkGvHjOkBsNarrisMSTvkWvrXfhfhzwGrZZyRyQkMvnhnGjAaBoyoXsBvglBJMfrAKTnZooe
+Day 298 - Hash IiPtCD
+rlGFxBtCGfnnNwvUjCYohsPARbqgINkR
