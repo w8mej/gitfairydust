@@ -1,2 +1,2 @@
-Day 298 - Hash GsbyyM
-MMzTskQlCCnkaGwSrKyYKqTqoxrrRhdtZTrVeNwlmveDRKzOQvKFVdBPOQqhgiYUpaRGWtIAGTiqDRuLYraTixTkNqhuusZuWcma
+Day 298 - Hash BNiuIF
+liqtzZIaXNJNohUPOzBpDFJTkYdaLxQEd
