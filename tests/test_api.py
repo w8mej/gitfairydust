@@ -1,2 +1,2 @@
-Day 298 - Hash ToOkBK
-gEFnCocqoYMxOZWrQRrnIFTntQIRKqcqxJVwBSJoJxvIOvtYhPAGtdDYTiwiAeixYhqbGcmmF
+Day 298 - Hash eweNzQ
+MHnPHgvNmBPasARzQuqQDcwVrxpsmiELjnGF
