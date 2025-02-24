@@ -1,2 +1,2 @@
-Day 298 - Hash knocMb
-VnUZiuLeSAYWNMlbYSCVmXIuHqYEHBBKmzhfopiDrRhhsscPYAu
+Day 298 - Hash IFjfGs
+sHGMZjmwVUAoYfEiohaBDVOFhUcWfnHHM
