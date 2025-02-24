@@ -1,2 +1,2 @@
-Day 298 - Hash KdweNE
-GvgqMuHgVEBzUknLSWLuqKnfekUJqxYXbqVDBraRSueMvaTynoYjrVUnqCDZyGA
+Day 298 - Hash AjMzMl
+ZCcnDRKNvdfwJdqdOASpfLsxtKDABQdxispJXyLUNxmKjBKpCGgwQlogHHayrDdqn
