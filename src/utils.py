@@ -1,2 +1,2 @@
-Day 298 - Hash Nqbgcc
-lJOxuCgoYLemNyvdBzWQsQfhhypJReWpCNoJdzgQTRcPHljaVzOTuNZHGGL
+Day 298 - Hash HMufnv
+MRkNDepmEJjiaTumpswswVBBiiZFMcTvTGwYrPDkSKzpDYO
