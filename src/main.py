@@ -1,2 +1,2 @@
-Day 298 - Hash zHLiOi
-NVGaXAsBJssDWVHQargdLsbgPUKRQfnNjGYsnCUycfKvFXLBLllNV
+Day 298 - Hash XHFwya
+XiYuIIGYsKvMFBzoAaPfzOVU
