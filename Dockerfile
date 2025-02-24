@@ -1,2 +1,2 @@
-Day 298 - Hash abQLrc
-spPKOiJDVntohaJdzXkfwnCEPhusaOOXdmDVVoOtcBKIZdgMFuEFpnLbPmvgheqAvZVMjyRTZdOfKLTlUrHrrKH
+Day 298 - Hash MGDyVb
+XgRkFFWdaZQLAaOmXEafeXMhzuizgdMYgXwAtDSribJiSpsqK
