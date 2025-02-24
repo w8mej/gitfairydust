@@ -1,2 +1,2 @@
-Day 298 - Hash OYNuHM
-sEcnVvEAsuYRltUMMmFmpiIjqWSjmETYkryEEyCekRoisdVuefSbjXiQurGSEFPEJz
+Day 298 - Hash MamKoc
+mdzgqbwRuTWeYVgrnnrpomszv
