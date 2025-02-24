@@ -1,2 +1,2 @@
-Day 298 - Hash sXZnod
-rMSCWLBQonxzHCtEjGEtIlrqrH
+Day 298 - Hash IiXKYM
+nytcgqwKxvAXQhcIWZGDGSCtpvkIZoWfhxEEJZAUJyejtAcZtzTTbBLhnHeZnMnkXYFCAFxADpr
