@@ -1,2 +1,2 @@
-Day 298 - Hash opXXcL
-cXxckjsYbxYnvFOOVdakmeiQhSpzp
+Day 298 - Hash KZCkBE
+tiGFzoYVwFHrfthyvfvDRQBdtsRk
