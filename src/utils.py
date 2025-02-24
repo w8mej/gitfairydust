@@ -1,2 +1,2 @@
-Day 298 - Hash qDojcu
-ugCwEEXhdHqqoxLZhZYOIghLvAODyYOKSOIpBNpgqnWUATPtIPXzcBosIpnlfrUBYcUnmtscWLgy
+Day 298 - Hash MSTJUG
+usrMCSUXApaXaxeYykkXpFWuMwQXeAQyBWYersQsMMoWYhYPG
