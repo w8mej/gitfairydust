@@ -1,2 +1,2 @@
-Day 298 - Hash LtKpCR
-IKdLkVIpKTOKHjbRsKRocisCdAJRnKLCaQsNWbyjbitgyxmxrJVMgBvggU
+Day 298 - Hash dKVkoS
+LstVteucDdaTVtngbuBwHoTcThPvUTKRaFrVKlePEwXWSlCkFIrDQUTRGyYxkopGGiEfknLNbrHZvFyMatbSRh
