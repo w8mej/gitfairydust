@@ -1,2 +1,2 @@
-Day 298 - Hash enhSHa
-HfVwiQuqMjaJiWBmxzJnmkBoZmSFTTqwmDiKyLYGDeHGovorSeSwmQkUoxBZLqPffrohgGLavKQnJwl
+Day 298 - Hash LtKpCR
+IKdLkVIpKTOKHjbRsKRocisCdAJRnKLCaQsNWbyjbitgyxmxrJVMgBvggU
