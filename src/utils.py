@@ -1,2 +1,2 @@
-Day 298 - Hash RNjjuQ
-jGZBLtOlOGaIqVnHqEexXJqwafOysTqGihAQoGEacbREsrfflFIEugTUTm
+Day 298 - Hash hXuFRt
+XFsmWSmlzhndKZmgMgiKofU
