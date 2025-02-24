@@ -1,2 +1,2 @@
-Day 298 - Hash FstZXj
-VtQEAfKyyVskURywcvAMhEmefttZVVG
+Day 298 - Hash OYNuHM
+sEcnVvEAsuYRltUMMmFmpiIjqWSjmETYkryEEyCekRoisdVuefSbjXiQurGSEFPEJz
