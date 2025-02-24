@@ -1,2 +1,2 @@
-Day 298 - Hash oenxOt
-LSffwHiomPTBDXYIjuBHJnOFnAkdwSVzvcjAKgodgqkxgDBVOdJTMMmVeyUDFGuCRLaZBTwP
+Day 298 - Hash FstZXj
+VtQEAfKyyVskURywcvAMhEmefttZVVG
