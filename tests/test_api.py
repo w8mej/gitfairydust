@@ -1,2 +1,2 @@
-Day 298 - Hash rlgoSX
-yPYDCsmSIqhfDKOCNHjsbVplXlRMFYBiEfPRSpurfzZvBwPceMReDBPbAeCYwKeOzfDUIkSJwvK
+Day 298 - Hash BmnSDa
+QDjwYqjYzcMwKOgnHacrGGyEyOFejvvOlrHWIZIGbzFoMgAMILuIjrTEksAqEMaoeThBLtmylghPZiGzjjaJqvh
