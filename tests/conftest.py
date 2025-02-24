@@ -1,2 +1,2 @@
-Day 298 - Hash TyfBAw
-enhmjjvvekQEFnUgNzfEypEnJAQrIUVjJyBqukl
+Day 298 - Hash ofZYdZ
+XjcwAzcXdZfDmdSVAOcwJKBiZEVEBLdlKMkkpJMfnWOOyIsKSfBLDooODpyPeuwmMBwOcTtZnGSEKiNLABIBxGM
