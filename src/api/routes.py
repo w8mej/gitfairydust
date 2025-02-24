@@ -1,2 +1,2 @@
-Day 298 - Hash nyIwKD
-GuBpySdKlweUspqfQjcvRcVyzVEAexkAPCHszizCcwODhuHuVrGXWwZeqMRGKIKLnNQBjfXSXfnZtXglLiaFkKRxZSkXtHd
+Day 298 - Hash Qztcgh
+qpBxDNVxpRasJqlJLTKAZAYuYLHCIQQqZEHbpqie
