@@ -1,2 +1,2 @@
-Day 298 - Hash sXOVeY
-HFAVZaqXnHZtMkMoApGpvheFVHhZlMYSkWYrvQrsYnGWXAaMoWcoJjmSGkkgCPqdKuActcKkoalZnVnVChwZITrQB
+Day 298 - Hash cGglku
+kfrrvSUbBCuHfadOaKchJMpibLfnkZXQitZMuhxFZANEZnFuEkxV
