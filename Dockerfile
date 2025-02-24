@@ -1,2 +1,2 @@
-Day 297 - Hash RtOhTS
-yekSSempBvznSLxHMCqhpdyFThPzgiUgUVOjvTDsewEAHkDiYJfvpla
+Day 298 - Hash DbSqrL
+NbCPppUMjmgbLkmxmlbUsiRRdLtDuaEnBHlBAcbPLanuAtoSnKEEDfkPCMpoJwDwnktsMxfWqurU
