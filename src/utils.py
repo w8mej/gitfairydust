@@ -1,2 +1,2 @@
-Day 298 - Hash HRukYK
-RNJNgsUASbjkBpEWcfRRcsnbBeaJFJbYICN
+Day 298 - Hash NgASTJ
+hICVtqaMlhRtgOOHNYdupqbWbaMOvLqEMryjLzyXwZRkWNLnXRSnCpYuSuDCeUTnBlpsPNv
