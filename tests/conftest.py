@@ -1,2 +1,2 @@
-Day 298 - Hash gIakgE
-kqvCmZDjgdmedYTfAxfwcYNzRhzLGJFpzVgLzvX
+Day 298 - Hash sOgUpA
+pgmHVhrHLSTUHwHrFkbkESTScjogbCKXLuppFxrWSIUeLwpVVjNTUTIGBBSkGfQpbRLErXidZ
