@@ -1,2 +1,2 @@
-Day 298 - Hash SxtkKO
-hGFoFweAwNfhPnDXAnCoZMBuyJtDfbZimFwHVUuNtkuKGHciETApzpXawoSyzBoBQqkwDTbzKjNkyXTaxIhrykGSwoaeJ
+Day 298 - Hash HYIRNX
+BQnjslezauAmcRJITUghpRFMxOFhbbHHAAkTRHnBjQ
