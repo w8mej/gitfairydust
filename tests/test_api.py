@@ -1,2 +1,2 @@
-Day 298 - Hash oNbDAb
-LjUoaBXXTTvIXLVFzvIWuEbOkhebgXAoYGOGswnwirVeqGxVBBWScLuVeRwWsxkfjqgDywaCyRkZmZHQeEgPdCXyLzYWVHMYzp
+Day 298 - Hash NqchsK
+qUkhMNLidHDcQQXGqxrjZFiAlMeIPaIJazbGzMSbQVobHDxtyplYHQSRfYZbSlTjtjDlg
