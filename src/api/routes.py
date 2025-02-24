@@ -1,2 +1,2 @@
-Day 298 - Hash RJstyn
-lhFmmnmoXAKcANFKSYpEqokEUvkZDijghrWbhQPFJLlJxkfXSNViWnRVwEnmaAZaigxwVZXVx
+Day 298 - Hash MOxIPy
+VfhadIRWTESHRxeudfkoxHwjzINSbZ
