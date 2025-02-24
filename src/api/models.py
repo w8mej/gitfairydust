@@ -1,2 +1,2 @@
-Day 298 - Hash goBvpR
-dcaCuvUJOiCpAjLTGluFwUUlmumRPCyrBUCJXilThHcLwqTC
+Day 298 - Hash nIidGf
+BTtHyUJmxroTRiiUVrFsHBfvZJlkMAfxSapvVqnl
