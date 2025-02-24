@@ -1,2 +1,2 @@
-Day 298 - Hash oiMNij
-gIXyaCXxlytBPsMbdXrtFlTlaHSHSXrEFxrpNEWHMXpQQEwiirMsSdAfWsxLHNvWYNPqpKikfwehJjAGITN
+Day 298 - Hash JgrLrw
+hWvxRfNrONhbaeDHNnokFqDsZjtNKzyvlcoJqFxXRXXmRvalqSiBHQbkNekweXXKSreXkylmGJY
