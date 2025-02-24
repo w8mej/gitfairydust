@@ -1,2 +1,2 @@
-Day 298 - Hash DDLIdh
-jqGzaVkPApDXFGZInDzUejBoXyDhFeELJhlkqCzDxFfxHnkkxtsdcJpCJwlYAkhHcWNaZjaauwEHkS
+Day 298 - Hash MGzJkr
+EKnBRxJGBpwmkadIzKUqdlWHFtaAKIYvWwFYFWrQrJUL
