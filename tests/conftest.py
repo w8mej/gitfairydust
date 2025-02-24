@@ -1,2 +1,2 @@
-Day 298 - Hash KxZTlu
-xgIhVkzlpSljTVobmxGhifTUYMqSJYJNoKFgEIcIHFtmONlSnhrlRWN
+Day 298 - Hash LhijMu
+GNBgUJXGSXudYnoyeXrTZGPMzU
