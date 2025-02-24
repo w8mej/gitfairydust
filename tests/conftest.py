@@ -1,2 +1,2 @@
-Day 298 - Hash olOooM
-yGLyZacXcxkMXxJnIfwTIByOzXwKhuLnhNkqWuGuzwTlDOkaGUKuxdkwbkHJWDZiB
+Day 298 - Hash IdRlMv
+JuFKkobcOiDFRVrgBXfRooLtSX
