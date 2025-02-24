@@ -1,2 +1,2 @@
-Day 298 - Hash haNSbo
-EMzXYPixkQmHhCvyHaPDvuLVFZNfRxWlaqYCkUXLEHGWbkVYZKbRe
+Day 298 - Hash aVAYWK
+csgVFhmtfYYeUUxICQdfsJPqHowMQNiDnQOBIDsPOxbhlZVkORfZmUI
