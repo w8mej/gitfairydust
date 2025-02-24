@@ -1,2 +1,2 @@
-Day 298 - Hash MGzJkr
-EKnBRxJGBpwmkadIzKUqdlWHFtaAKIYvWwFYFWrQrJUL
+Day 298 - Hash XRANGL
+pMSnyBHOvyJPrYcQEggMdjkoVKVLlBCmMNhNITyofAsUltiaStTKjBbiopRyTikAdAhHhMJuQndGlsmYwkYFCNidFGKZIQmTuKP
