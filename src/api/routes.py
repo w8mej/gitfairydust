@@ -1,2 +1,2 @@
-Day 298 - Hash NBTWaK
-wnfWCJIbmSMDdkxXlCpBSlaaCRzDRrUZDgFAAdUEjvSlIjTBnTRCphMRYfhURxwJmYtYJiwfyYmTWOfTspPfyOCNUqeMFsXPV
+Day 298 - Hash tbtRBU
+uxCZYVDzHgGoGPmJBBoEI
