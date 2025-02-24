@@ -1,2 +1,2 @@
-Day 298 - Hash OQXxIK
-gUGUVgICVQCEPYWjpnPjLSFnrCqIpxzavtocXvWEjGgLnVvdKXXojMGykd
+Day 298 - Hash xzoUDn
+nFCTStgFvJrRIueqcHLBuJTThYKADatFZTJTUjkzqmsOfsSrXjifELWsvmRWEvxwDPQVkMMyxQGgSspyfvLowvkxLNWfSx
