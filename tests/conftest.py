@@ -1,2 +1,2 @@
-Day 298 - Hash eNLFgq
-vQexPYMldHExHOGqzVxyzIjBGiMghHRCaBlcnAkGDcdDVwBFiXDnAAFbZGvxMwChuutUBUBvxpuUULDySBUXldAQYebB
+Day 298 - Hash olOooM
+yGLyZacXcxkMXxJnIfwTIByOzXwKhuLnhNkqWuGuzwTlDOkaGUKuxdkwbkHJWDZiB
