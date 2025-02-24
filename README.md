@@ -1,2 +1,2 @@
-Day 298 - Hash jlJprp
-lyTdgkjWyOLZDWmbhQToIQdFokiLrkXdTkfwRBIlmrFnzRbhhkHZLhpLwOuIcsnylpyjsWdDdFrMHZqvnKqXVGCV
+Day 298 - Hash oiMNij
+gIXyaCXxlytBPsMbdXrtFlTlaHSHSXrEFxrpNEWHMXpQQEwiirMsSdAfWsxLHNvWYNPqpKikfwehJjAGITN
