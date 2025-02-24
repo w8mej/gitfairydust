@@ -1,2 +1,2 @@
-Day 298 - Hash yFnvpR
-lBgRVGguFyvhfmnSbcQxuNOKXGmHyrcUwiHgZedpNblqSlBXmknGlVvmixig
+Day 298 - Hash gisHfU
+jPqWxmUeeIauqNOfwPSclYbLnNBzRDQkxBSwkCzUEDokJpkJGAnpRNrgdMJjDIOLotXZVSqsLRyoI
