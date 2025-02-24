@@ -1,2 +1,2 @@
-Day 298 - Hash mYwsrR
-zFZAsVqxRjjFTvTCAffuIjzbHBvyOrnEhYppXoUyDpodvsrLFbDoHaqKXZaHIhpXAYxAJnxRHCUKDZjprjubCnOzaedMaUN
+Day 298 - Hash SqEtqN
+gxqwnLOoVJYdvVexCvfyKyVdJhMgzTJQaDbQbAifhpQvXDLlbHfIOaIANwchuKOhVuKJVzAwuKPX
