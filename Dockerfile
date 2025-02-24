@@ -1,2 +1,2 @@
-Day 298 - Hash gwIqQv
-CMcrsLzAliJMyHqdDuBZOvJIkryPJyOwoUIDiFuEkPrflPqsaqPhomMddhQgSujByFtMBPxKPGwkcAUvqlkSIwiMXm
+Day 298 - Hash UPQMeX
+DLfGKimvEadhGyCupyrc
