@@ -1,2 +1,2 @@
-Day 297 - Hash MkucAf
-iCAUytVtDLRHdHbjIawDptkaNBpyEj
+Day 298 - Hash ECVbVY
+iFCVkzcYADAXAlAQpESSpdcTuTLfyYVgqyqodgcftvidEiGcbntcMEnOmvSTnv
