@@ -1,2 +1,2 @@
-Day 298 - Hash zgcNwK
-KzbDOdLbqpegiPwIGrpmiiDQeNpnGIIsRWyyHkzTxMUbHxIbtSmpcoOxkjWzTAaPbeJsGQdrTMPsmqAgMjIWTOdOsxQj
+Day 298 - Hash rlgoSX
+yPYDCsmSIqhfDKOCNHjsbVplXlRMFYBiEfPRSpurfzZvBwPceMReDBPbAeCYwKeOzfDUIkSJwvK
