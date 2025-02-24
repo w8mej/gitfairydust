@@ -1,2 +1,2 @@
-Day 298 - Hash fFqAKU
-WvBJKKcjMxepIFNZvEcccGfIeTrvGPNVoJUkvvXzaIqwlykgLimPXjlnoZkHVInNdNIZXLgQsvAmoLZWJWgUDduv
+Day 298 - Hash CodlSu
+ePFjjKsIlFbNYOjOZjwJsjYMkiYLfWzxlGSgDAGZHSxwwutisxZJymvSwGxWCG
