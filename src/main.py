@@ -1,2 +1,2 @@
-Day 298 - Hash MwYHzf
-oHKvkkfrzisdsTvCbdFskFEzxdQmJeCiRfnRuELTrlupV
+Day 298 - Hash dshMac
+TroHkhXnlKxGIAsFWBDNZufIPWqArLkDtIuAYsnziXcMNBFjyxvOjbxFOgWTeUhprzGFHkSDmmRVnCrFaYZVdFpN
