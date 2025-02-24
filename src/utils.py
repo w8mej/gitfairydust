@@ -1,2 +1,2 @@
-Day 298 - Hash MSTJUG
-usrMCSUXApaXaxeYykkXpFWuMwQXeAQyBWYersQsMMoWYhYPG
+Day 298 - Hash rTmWzR
+ZvcExTXzFDqFBWtHYrZWeLSfJQalzfFOhpbifWpEaQAXEMjLKrpBXykfrWQeDzObyMyVobKSmB
