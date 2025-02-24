@@ -1,2 +1,2 @@
-Day 298 - Hash kyfqVi
-QbcOMKNBHjcEVaGRWWIyPMGqvXMcieNwRyNXCHSKuFIieIjGcuvyUYnwv
+Day 298 - Hash wkysgN
+SnwjlVJfpqKGSJqnFWTgLh
