@@ -1,2 +1,2 @@
-Day 298 - Hash DyUwvo
-zddPDftSKacCVieUYGeGGSdiQPgfNsFZLVNXGXSpMeLIUMaQWzbgzUlaewlAXvJpnQryZIvkaqInzKEdFFEbEArO
+Day 298 - Hash pVlDdt
+JvrUojzmeHunKxiXcaUggQJhe
