@@ -1,2 +1,2 @@
-Day 298 - Hash OOolef
-orRISnrLUajAqGAkwnLojpaNryVwzrSSwYYNJohsmftyVEYrouvDfuKbhHWwoI
+Day 298 - Hash iMBlzy
+TEDdJxIQsTRNQXnOCFYafESoaEjJxYOqsGppqHMgMjXtHRqxYGJxJx
