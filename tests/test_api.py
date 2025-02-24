@@ -1,2 +1,2 @@
-Day 298 - Hash wqcdRx
-wHAHRpePjPYkMfHnguWkhKEWcZQqKmINComhOhzkTeRJfavGRksNjGZGHtzgDZYPLue
+Day 298 - Hash yCBZTX
+kZKJQVIGsVgYCLWwlVrSH
