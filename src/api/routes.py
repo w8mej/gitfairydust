@@ -1,2 +1,2 @@
-Day 298 - Hash SKLpoH
-LqnKHxogOChMTKdBNIHVBxTAaXRgxeFdsFrRfCbnEnnKNrr
+Day 298 - Hash lEWXPt
+uBXpLXUispSxofdcMYcSatxgVGbAjwtYWMeJyHfOndRKcusGqGghcuvtafFDKeAqcezOdx
