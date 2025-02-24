@@ -1,2 +1,2 @@
-Day 298 - Hash IpHGzL
-JHYrjQHDxKxAkWhhyiFlwVVmJCGnvHKhECXccHSMMjL
+Day 298 - Hash FufHSQ
+EfPMpPtpQSwtBNolnclNOoCAOtrnOMfOEt
