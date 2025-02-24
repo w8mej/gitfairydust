@@ -1,2 +1,2 @@
-Day 298 - Hash pSVqyl
-kaQFFNFRUmDFHVowFjrkULckyzsODrRGxwmCHCdJwKcSPWAXcDukofVmqHSnXXH
+Day 298 - Hash TfocvD
+EXNrBgAzdvCioaoDhjswqooZdvYZYLzPHGSznAzayJAbGhLTQBcnDPzbHWjjrrhNuQ
