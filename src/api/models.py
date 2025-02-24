@@ -1,2 +1,2 @@
-Day 298 - Hash ziflIU
-mIcfYWHLTvRCXmwizGoqGZjgUoZBkWdfawQabMLlKusOOATsdWyRJQVUCQiyetFZJzOEbJi
+Day 298 - Hash hCKGDd
+mFPbEXlDJdwDvVDJAuPlJgMjrkulNuwrHUXkpNqoQsNasNhahanQ
