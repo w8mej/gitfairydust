@@ -1,2 +1,2 @@
-Day 298 - Hash ARNQAL
-GqyqBlKfYimCqrjiZbYyUrVZCHPdPHAPynRsnYPZgiJVttkOLFJPljWeyKNxRCgNImJNNHlr
+Day 298 - Hash HTOECb
+DHtVCFAVpIBMehBRCGEqazpsCFEXEfNxvJmqxNvwfMO
