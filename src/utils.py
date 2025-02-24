@@ -1,2 +1,2 @@
-Day 298 - Hash DaiGOO
-EuBdQnsCAGqKsqdHeZhMVsTOkUpkGVXoduAcKdLxgMjJpKmfVJkBDJUELPmkkOLUxBpWsCQnyAsbpoNPLONycsadIjivZkWNdwO
+Day 298 - Hash UtHaNj
+cfGJplGDJZUOjLGthMinIvWksAAdQyNifEGlBxdptcdqzdBSmeftSjCgizYGCvaMZFUihHkopDkTFkhqsjLdSu
