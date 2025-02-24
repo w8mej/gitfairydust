@@ -1,2 +1,2 @@
-Day 298 - Hash BVwjCg
-iupIBWsYYdWQHsIQCmduncMSFfBLplFIWKBBPsmAREbitZyYJUQeuXfcosVbNAZKELFlBMgNufjwyJPrWGBpZqks
+Day 298 - Hash uHHUch
+MLUjrUUpctozhCXEbctOFpou
