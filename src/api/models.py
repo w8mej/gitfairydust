@@ -1,2 +1,2 @@
-Day 298 - Hash LpNrDo
-zqcWGRUoUBpltssnkLZTHreIvsueNBvThtLHBxLlGaQYRpHtnJkFfFzEOWhfwxKwFnKTQmYjHnQCGshsl
+Day 298 - Hash cAEfOi
+VOvXkEPrgjYswptoJruLPNGdUHJaPxUZounZfeWfChMSdlNYkolROznbY
