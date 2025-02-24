@@ -1,2 +1,2 @@
-Day 297 - Hash kHEjgC
-aFZNWYxPFmDPdPBxNNEdjsLIfeiTgjwiYGX
+Day 298 - Hash hjxJWS
+TlZZSHLpAInTtCXJGxLcNmJCyzZbPVNaWThCIptgDpNP
