@@ -1,2 +1,2 @@
-Day 298 - Hash DRDrFi
-SIWeWXFHVrrvGrAwsWpbaYJCzQZCWIQKEuLWpvEzpNyYRBYUxDLQJaaTCXpVvSbiejDzDMFZtxvNruMhhWQgeHQPzZmjaQdce
+Day 298 - Hash NRendn
+uZvmYZBmeHrjertUxHQtpvKTkHcWMKTBocRkCIEjza
