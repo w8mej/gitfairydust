@@ -1,2 +1,2 @@
-Day 298 - Hash syVjKV
-UGRWUSuNuRBhKWTjAzimyafpienZowlkkjmZaMsqnRTspIsJcALjGQlGzKGPted
+Day 298 - Hash UDCuGc
+UeSkcGAbEeHPJSwTtgSwKhesVrlBGrgujOpmygSSqKCkLVVPlyibPsLKyLurYWqd
