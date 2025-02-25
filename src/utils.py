@@ -1,2 +1,2 @@
-Day 297 - Hash AAWIWW
-KdAidiChlShfFRkItYwEKWfmkgmmRqibZDVjNTAzjXONQRaoWGaSApulWOQOdoSjiDFvtKbaixkEMTsEHfbDuS
+Day 297 - Hash NgMGVh
+iMdArDyyYpYsBwAwiVSilUCNDwNqDoeKNeHkwroAcGGTyFBtaXghrrQS
