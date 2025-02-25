@@ -1,2 +1,2 @@
-Day 296 - Hash BfZZuh
-aYnwapQXnwYiLSOIdWyxLuhxCSxWQryRwLVUJGxSswjDLOZvjpTWPdGLOJdnOlaDWBBJ
+Day 297 - Hash cAvZvQ
+YCKIeQxvtQkdzJNSlSOlqZjlbAZdxsyoNONmCRwOhBWNVDTCJnncOZG
