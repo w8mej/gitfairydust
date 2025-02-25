@@ -1,2 +1,2 @@
-Day 297 - Hash aLcKHN
-rMDCfdhTPVjtKpyDTJgOssQXnglgvsBxFixHEwkIisncizgIdCDctBSkkcSdnQftvPMsDbRQAcZRPjlEWpRIYDUtDdTgxbZsPyd
+Day 297 - Hash aKVPTQ
+pLMDWoCntwvWRLAgmDOzkqXvVgHCwWiwiElevCBgMCpsUzmvHZMIRAfLaYzjKCDdAcefg
