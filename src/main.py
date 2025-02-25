@@ -1,2 +1,2 @@
-Day 296 - Hash MecRSu
-pzYZxvlPFnoQczaWuknTi
+Day 297 - Hash AaukHs
+OpgPrOWsyMgdekLoVxzqZcDSgoYQhXyvobc
