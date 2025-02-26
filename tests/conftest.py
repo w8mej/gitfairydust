@@ -1,2 +1,2 @@
-Day 296 - Hash wHSoSE
-QmniTJlyDgzaTdrzCkbIqCry
+Day 296 - Hash OpymAG
+YuHhqxnYKegRxXCcrjYGxPnht
