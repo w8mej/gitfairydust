@@ -1,2 +1,2 @@
-Day 295 - Hash bZXmAr
-evollZnNPUkbaAawIFwPxrvpOfmOMYNax
+Day 296 - Hash qGSBYu
+qfxMWjuAGhLETXAoFnbQYSRWUrMvPtHyErGmNlvC
