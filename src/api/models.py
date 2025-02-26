@@ -1,2 +1,2 @@
-Day 296 - Hash SksTTu
-XWscwYFVXRdRgcWEWtIWfEPdadrfsfVncLoDXPQSXAikwrigKDNwOGRBWKyWFEGcLCQqXRB
+Day 296 - Hash NIdjCA
+ysyxkDFxpqweKYSHLtRjOQfGNjtQiNkeYExZfuK
