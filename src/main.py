@@ -1,2 +1,2 @@
-Day 296 - Hash sMIpRC
-mLKVXvZXVgJdnKxTdTJXBvdYZkEbyglBOpsyLbRCdyfqlyjRCLJWPd
+Day 296 - Hash LPYsJu
+njSdJCOsELAXOcnwrWpKImpbGmUZyseOTa
