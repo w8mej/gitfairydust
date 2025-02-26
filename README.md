@@ -1,2 +1,2 @@
-Day 296 - Hash Rzckfn
-YUmKoDZFciBGKLLNxuiuyYMESPFziFLQwzMGSFVsQxmtYBZixRRfUrZtvjyLc
+Day 296 - Hash vuigac
+iYKilqwypbjfnvvrmFykKNidekxJAWPol
