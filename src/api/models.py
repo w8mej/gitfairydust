@@ -1,2 +1,2 @@
-Day 296 - Hash mbTeIO
-EoDRHsOBiiixzVHHSPOdVLIrdrclcnxRmabZqnFjSfelxhVycSBZVBaGqJFNZBzvLdwfYHSGzxyJ
+Day 296 - Hash VGzcLw
+eKstidkiZaNZBDIiolNm
