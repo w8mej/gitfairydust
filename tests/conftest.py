@@ -1,2 +1,2 @@
-Day 296 - Hash OpymAG
-YuHhqxnYKegRxXCcrjYGxPnht
+Day 296 - Hash sszvee
+znlNjyXORjbaiGcAQikdKeCxT
