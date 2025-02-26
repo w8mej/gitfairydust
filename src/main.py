@@ -1,2 +1,2 @@
-Day 296 - Hash wFuCwK
-ZgfSLAzJMunkeZhVDbDxsvkdwwybYHXCbTeheSyWtiNFygsYJfulpdPohVFgtjMNPyBXIv
+Day 296 - Hash MecRSu
+pzYZxvlPFnoQczaWuknTi
