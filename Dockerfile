@@ -1,2 +1,2 @@
-Day 296 - Hash LWXCIV
-vZIRKgjFJWvMeSZBSqLdpxJYpTZyUawqoozfBuIrmC
+Day 296 - Hash rgrbBk
+rwyXnulHqWsugLUNcSuqJiRlSaAyfJvzD
