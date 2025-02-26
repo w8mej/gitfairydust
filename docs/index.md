@@ -1,2 +1,2 @@
-Day 295 - Hash VodUol
-YeDJifplDjWyqdqaFflXLSzyfboVQrTOJlNnEWBayvyQNkTBTjSvBqiRjoOFirsSsbJQl
+Day 296 - Hash OJQCQq
+XmHzQLAsNlnGzaRCDthANoVLIXrKCXLaapINHFBfUKpzzXhnnco
