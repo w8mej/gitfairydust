@@ -1,2 +1,2 @@
-Day 296 - Hash fiERrO
-pWTeeTBFcNVlxDZZUJDZ
+Day 296 - Hash yHgPZX
+HowxYbFYktIDANsWCpYDHYUX
