@@ -1,2 +1,2 @@
-Day 296 - Hash xHUVFs
-rdWgqiTtRFrJydLvIsmQcWVVRHCCbnAWAePrFnKpnunGLsFTgPy
+Day 296 - Hash SDnIGT
+HipHwJNAVBlaXhfHHKKrgXqDOzMZdZmsdDIvhbxqVeaFtHqzFZQXALAZVUpQAfSgmLXlWoOXD
