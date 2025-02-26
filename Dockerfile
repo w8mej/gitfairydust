@@ -1,2 +1,2 @@
-Day 296 - Hash cfjbby
-HwAZLWDuuzlzYUbBerZAH
+Day 296 - Hash LWXCIV
+vZIRKgjFJWvMeSZBSqLdpxJYpTZyUawqoozfBuIrmC
