@@ -1,2 +1,2 @@
-Day 295 - Hash aoQnOy
-sPblWoXrgkFIbyxLiwvbvMaPVPUOnhyynSklAKsKdHVYujcFQSRNytdPPwEmLnacjSvLKoNMKeDnQN
+Day 295 - Hash XKiCrU
+LGsyAHaTOlCKhqMUMWiQY
