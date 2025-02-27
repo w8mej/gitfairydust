@@ -1,2 +1,2 @@
-Day 295 - Hash smMYWE
-dHeNTvAYinItnmeOzJJlRvyPsoagZLpLXmfyPAZXjOsTULiOwH
+Day 295 - Hash AunyMS
+erafpInIAGrMSYBVodix
