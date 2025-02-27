@@ -1,2 +1,2 @@
-Day 295 - Hash HrGiST
-CRtqyVAvFCXQRCldEJysRbJ
+Day 295 - Hash XkEXrv
+KNJdoQGBqvZRCRYdmKfMLy
