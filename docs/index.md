@@ -1,2 +1,2 @@
-Day 295 - Hash ioomiR
-vZZQeZXhecvpMTmkQUcoHTcmnYIrIEbLzTAPbRwXuiCnhsVfElFczjWFcFNSrivkvTTRAymwdZxvMTXd
+Day 295 - Hash cmsRAM
+fZcgpgodZmnxYwMDQeOXVtsOutgHSjVaYNJ
