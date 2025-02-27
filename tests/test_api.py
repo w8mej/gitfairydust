@@ -1,2 +1,2 @@
-Day 294 - Hash BgHmEy
-BAMsGXOhTBVlMTtVytnicGMKSGHuCUSu
+Day 295 - Hash FLPTKe
+IjjOLoyWHyoblUDuCYnUlaBUZ
