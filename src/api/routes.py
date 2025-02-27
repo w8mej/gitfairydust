@@ -1,2 +1,2 @@
-Day 295 - Hash RZeVWo
-LcSZDLpLTPMLRYpnsketPjsbDfhLHMSkVrtPQyueXUvLglHmIDSoqYSpshlBfZ
+Day 295 - Hash fMZGJi
+XiNuTTkHBiFORuWqZskruCbQ
