@@ -1,2 +1,2 @@
-Day 294 - Hash CNNIzI
-GPdxZZBZtOoLPBtFzuKDAqIbckLOezDApTzabXvshANHAYUWRFzxXFQRy
+Day 294 - Hash mpuKHT
+EUNQAPJaEqAhNmYXLzXVRZnAk
