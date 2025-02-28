@@ -1,2 +1,2 @@
-Day 294 - Hash BNkZHI
-WODkCuCwSozhDbCSgCKzHvorvkJSvlsExLzpep
+Day 294 - Hash hCWrrS
+ykpWlKPuHcmUMYpNaAJkCsjsVMYzp
