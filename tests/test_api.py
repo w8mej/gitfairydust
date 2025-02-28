@@ -1,2 +1,2 @@
-Day 294 - Hash WGXZTu
-ojNYbpXrVnNwQoRlmqLnLZMhpqoZvTbixAMdKRUZaudFoVcsvhTJwKG
+Day 294 - Hash BgHmEy
+BAMsGXOhTBVlMTtVytnicGMKSGHuCUSu
