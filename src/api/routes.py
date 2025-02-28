@@ -1,2 +1,2 @@
-Day 294 - Hash Iauxbt
-izlQwANnVDwRuJumFuWEaYLArZtPdB
+Day 294 - Hash BgPEco
+qQGzQBQHYsMVRLQxXayEqLvOauczTSidlEFRzLvYdqTGZigLEwZBRtnsdoPD
