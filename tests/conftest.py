@@ -1,2 +1,2 @@
-Day 294 - Hash PPItRW
-OgOLJwHHGwZUIMrfDikoKAZoIJkDcQkURuMxJkDjLob
+Day 294 - Hash WZARza
+PaepJXnibhGImBWIhACqAAMtXyOxiHocPxXwqAGvIgKF
