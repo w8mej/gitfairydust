@@ -1,2 +1,2 @@
-Day 294 - Hash GhEvEF
-CzpOIYugFXXDMxLbnsBasgPSOVYSYUOMTBgtVyErQykKmOQxwYuXTiYCchogqhOtQlsJKJATIxicXMghGivFhBhHSdKfLaCFGj
+Day 294 - Hash gMCXiI
+RRPzrDrhjpRkMGEsOuevpFXlwIWsgZHjaPTykqmSqweiNaacvWKYmDEsjChtSEIlOFGGvhmBwNOYSDeZcmFbDK
