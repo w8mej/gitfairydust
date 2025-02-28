@@ -1,2 +1,2 @@
-Day 294 - Hash BlsfZU
-OUpMkHVGBQoeDLcseGBMpHWXpwaQqXvU
+Day 294 - Hash NashaC
+iPTjhupGqFJoDmoaVXEvZZMNuAofHhQMSfaiLTooPefhnwwkzuvABMfVFRzovACBfTGKCdSLxlTobUtsuVFdvsVBECIVOQRL
