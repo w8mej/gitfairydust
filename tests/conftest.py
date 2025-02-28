@@ -1,2 +1,2 @@
-Day 294 - Hash lZwUwG
-ZJbKATniIepmYXenKmzpzt
+Day 294 - Hash akLZen
+yniXrqEKWdyZNlmxsYJXyOxuCCJKYE
