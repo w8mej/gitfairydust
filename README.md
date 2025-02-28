@@ -1,2 +1,2 @@
-Day 294 - Hash zGkphG
-iVXLkjEgNvwOtYEbKlOmZLAcdhxIOHIWohbSeYTIfmzADdtOPjsApXYhXoIeVBsxvAvNfdWZgXqnnMEjZGZIcOPSUoGFb
+Day 294 - Hash UNVqrt
+TljdhZcgXlxtZfZLehyWsDVvheIjEoExouppyeaXtxZeuzusU
