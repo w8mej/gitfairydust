@@ -1,2 +1,2 @@
-Day 293 - Hash wOtCpu
-KYhTHzKJLxEpUveaAupfwsvkJjpzGXJwhPxTnsTrclEYJPuKYFTtdkNdSUTxZnwLCfOuFcOanqyxBfEkIHZ
+Day 293 - Hash gAuViB
+hHgMlOHSwCWkwEKNpQPoMNalwAZAaALplWHqccOmbUXQzqNFYLXmu
