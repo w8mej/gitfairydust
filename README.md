@@ -1,2 +1,2 @@
-Day 293 - Hash taNNGK
-dCbgxjrNjOFUslOdAPWhzuqlgqbYKkWdAUADWYqcVzkUS
+Day 293 - Hash SzCzNQ
+SPiUGyXGSVlkOHQPKHyXksjddicnViuw
