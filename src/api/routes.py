@@ -1,2 +1,2 @@
-Day 293 - Hash zStgmp
-npxukxGHBCIvSclffUUzzSkDHSOUdhfLxBSNAqJyyrheAHHcbzpndJMZPxKbrkMyHvbXxMasyclEaGEfAxvht
+Day 293 - Hash ZvQtTU
+bEXtBseYILfzCrCpTejLabzLItFgUdFgjrlpBhqRVWZgjdyqTkYAygJYkXXlbBkfFJlcdQ
