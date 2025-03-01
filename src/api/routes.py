@@ -1,2 +1,2 @@
-Day 293 - Hash NzZOKC
-AyWrLLoySSTLNhHbPZtXBqXngD
+Day 293 - Hash zSTGNd
+EHGOZlcnGMIrxMZuyTLZmoxNJdOqDHufxyKPGUzyt
