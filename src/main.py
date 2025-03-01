@@ -1,2 +1,2 @@
-Day 293 - Hash bEqJDs
-ycUNwvVOwyqXFFBQpJjCWEDFAgUuUZBiOr
+Day 293 - Hash aFfaBY
+sfCtgegvfpQwROfZELRIjwSezwcraJjF
