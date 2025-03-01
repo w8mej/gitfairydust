@@ -1,2 +1,2 @@
-Day 293 - Hash Rvvrul
-bwTadAdiCMulWUApiuIEIeIWgdKznjQVhJPizwQDzBjbTnvlAOlsRtZhsEGKxqoufIQInnDTXmOlwiQhvzGTLcEimYgebigfwIQq
+Day 293 - Hash cHvNTZ
+KQrcHGmfgYbWooGXCTaYnap
