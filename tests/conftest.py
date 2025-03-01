@@ -1,2 +1,2 @@
-Day 293 - Hash CHjGaB
-BaAobSKpmIuVNofTdzGLBwvXxWRNEWJgHTfnDxPAiqzTCyZCywACGQtrvfq
+Day 293 - Hash zaZFsC
+FitgQqJSExutSNEtDnFfWXOMVDnQ
