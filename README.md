@@ -1,2 +1,2 @@
-Day 293 - Hash eMoiKT
-FzqsCQkwDeXozjoYkCMXLmapPthDVxToLJSPhAWmiylavdcGHKZOLwslNoxTUZcQcxCYIfedjHeiEosFkxYgEoVaVwAeapZFgbcV
+Day 293 - Hash BGEgAp
+XXQaboGqMUpBXwMBCALyZhdQQpdPsQszwFGYyVsroLPMLJkhfj
