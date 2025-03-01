@@ -1,2 +1,2 @@
-Day 293 - Hash sZApSX
-EriknKqSXeMzXtHtVHsIaLkeodJRZFSTFfgUNzBOqzciTNxEjh
+Day 293 - Hash taNNGK
+dCbgxjrNjOFUslOdAPWhzuqlgqbYKkWdAUADWYqcVzkUS
