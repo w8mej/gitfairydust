@@ -1,2 +1,2 @@
-Day 293 - Hash TtioMU
-anrOCFvsJdePQrFyauIhMmxBrL
+Day 293 - Hash rRJJiZ
+wgmEqtYCTVsdMrolTOxeauSbvCHfBavMUpfpKSwtJiUZSvfKr
