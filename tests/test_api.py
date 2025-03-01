@@ -1,2 +1,2 @@
-Day 293 - Hash DpEJDA
-gigGHPGDESacitdgDQJGuFFAYGMjZHQkHCgJTXvPebgxGzQttPrsJKjhybDRtPNOirIaNxIzjxqVldnrbpVKxwTBCR
+Day 293 - Hash mawZsm
+kAOdinybuwAMgscxlVcnpMpHelUVxcFKpgIsrsLe
