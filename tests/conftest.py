@@ -1,2 +1,2 @@
-Day 293 - Hash zaZFsC
-FitgQqJSExutSNEtDnFfWXOMVDnQ
+Day 293 - Hash kAAuPT
+nYksoPTqgMcfEXVaZWJwVpjrIBIcEMfzxvLXMGMEfABvREfIoPApzGHxUxQbtNLiBecszyTigzd
