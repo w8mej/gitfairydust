@@ -1,2 +1,2 @@
-Day 293 - Hash ZXUJiB
-ePYHoObtptzlXOwLReIXDPBpVYwQnoteYoTWBgTAKcNixMJlmnioBzHHGEyJSMqPSqLxOcVNZXfgzDEzdUuWhKiiwmdVqAHMFyX
+Day 293 - Hash cjLPxl
+fDwaOGUVGYAzbcAkHFWFwpTLwrBYKDotnQsBqoh
