@@ -1,2 +1,2 @@
-Day 293 - Hash SuADcw
-FpzEfqdBboVhOVdCbkQHHSgvFEoETdeJADPdPbzLGgeWliGAjgWBGRkaMcmbUyvUGwXcPelgWrEEDE
+Day 293 - Hash fTXXIW
+tKPUWSYSGnBpFSnLKDrU
