@@ -1,2 +1,2 @@
-Day 293 - Hash STQNKQ
-HyKNHyLkTQYqqNhiHmToMlwgaGbJKeLFmkitgP
+Day 293 - Hash uaVGKy
+eLIlXMhNpwRkQSxgEJTGTwRaHMVZHzqcpz
