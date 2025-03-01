@@ -1,2 +1,2 @@
-Day 293 - Hash LoefYt
-EXpvHKNuFhaJKrNLzIqdMlvjwZkjUDUGjJjwjRnNMvpmvBKAQnZyortDYNmwxQqHEPvDeykvbgdMxkXevxGPrvNXgZGzTxyAf
+Day 293 - Hash ZArnUe
+RcwaqrLeUrCdGzRUfKOomPZwbDNIBsOiClNbz
