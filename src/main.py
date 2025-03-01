@@ -1,2 +1,2 @@
-Day 293 - Hash DOOarn
-vxuRoVpyGcfeAzMfAuqBlOERVDaXelxXeYelmElLTEOkXOLvtyrRyKNbzlhoClkoImQvtQnNLBoCzVraOnSeJSOUQDOV
+Day 293 - Hash Ktikeg
+lmHitLvjtecNXMgzKGngxxJuwlHtCTjjLjRsowBtsWCSiFnxNhdimfTG
