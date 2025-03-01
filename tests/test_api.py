@@ -1,2 +1,2 @@
-Day 293 - Hash CExocO
-OSBXmwrIClebKzMpCDNCftWCIuwKVBqTxjlwSUFTvPTHYXZUdPySnkefsOisDukFlmeuViOgKJlGmFKWFs
+Day 293 - Hash gcwHfb
+aFjRwGzOlxDNgQjycKMZtuptEZdEjLQuWtPUwrDbYLZypsXOzQubFwanAvNJcShvzwTBNtuGUIbtvHhqrH
