@@ -1,2 +1,2 @@
-Day 293 - Hash AwzYRS
-dOCMHOxBEyOwdKvKmsoxGaTwv
+Day 293 - Hash argLfq
+LbSpyWLLOvnxqrmAajfaQyg
