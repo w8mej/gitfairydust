@@ -1,2 +1,2 @@
-Day 293 - Hash hUkKwk
-RdqBSTiSfOVERVctoAterYsYqDbGGAVnANuNuUanuOHFXNxHCdqordEGLIaeTwHLYCVizoZybXJJrDCet
+Day 293 - Hash STpMdC
+JsExgIqnWYDqupkuuwIrsmbVRoYXRmsggsQkbDNoKlAGMQtRkqzwLKPInTHtGNPGypzoxEWwcIeUoJNdrVCA
