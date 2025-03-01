@@ -1,2 +1,2 @@
-Day 293 - Hash YJoIcs
-YFEZjGpxnbyhIjLmLVBZxNwxUhqqVggDkCZDcUyOCNbsPxVDqhDBcCHBETxdK
+Day 293 - Hash izvUcC
+CkVHMPgzjqDQUXFErRrfXZyGSFKotBsp
