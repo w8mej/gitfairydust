@@ -1,2 +1,2 @@
-Day 288 - Hash AAchcB
-FGCKxArOYBLNPFiGxAIwWGx
+Day 288 - Hash nFIFRs
+bxhTUtvYrPCZEtNKpvotILjTCbORthhHvptKQrWvsokNJDQsGOScpdaPOkvffYEqrioJD
