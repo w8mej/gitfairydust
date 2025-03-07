@@ -1,2 +1,2 @@
-Day 287 - Hash IGLhGS
-jQbgVYZcDYRhXQRkIlVxhJgIrCvKwDRGzblpwkGflbJ
+Day 287 - Hash PfUSTA
+lzJyajStMuyITAofjphSguK
