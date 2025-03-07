@@ -1,2 +1,2 @@
-Day 287 - Hash mzatov
-CTXLvBlFikZnBkypToLcmYIAVmVozOcSESkpyTLdFYzoKOmqzeBmHnREEgtHvyQiOeplutkaXQUUooTYXgonTfaMvfLZhPGdIMfy
+Day 287 - Hash aRpcGC
+uAWBWXlQUDjDPmUXTGgEnPhieDtlVYEjMcs
