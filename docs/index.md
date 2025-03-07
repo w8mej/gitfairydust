@@ -1,2 +1,2 @@
-Day 287 - Hash UgxaVB
-XIUjgdAdXLlTWMYXRxUHmHzoFIGOGUkpbUniroM
+Day 287 - Hash EcSvxy
+yInALozgvSAXYTAFeoqArIheaGNfJqeCgDDaAtQ
