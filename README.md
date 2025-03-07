@@ -1,2 +1,2 @@
-Day 287 - Hash UmBBoy
-CEgPWQndWCqdjDXQfVaOnBDScJgUbKhCEeDpVh
+Day 287 - Hash VCCHhE
+ybEAEyHYerPmniwekDnhvKpVAMYy
