@@ -1,2 +1,2 @@
-Day 287 - Hash ChtZUn
-HydiGTUSTwVVWPZVnplOuwldxinRRKhhr
+Day 287 - Hash lcuFST
+wMzXalinhPNjQjAnUDhyVOmDAOMiAxXjCJDfdZIFMPesjtszgQVbPOo
