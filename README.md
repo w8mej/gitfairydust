@@ -1,2 +1,2 @@
-Day 286 - Hash ugBeYz
-YJABArhKLIShikxZUdsNlwIPKsUxPlpTwXfJWditnx
+Day 286 - Hash CHOOFF
+vSpqNGPlHgLZboEMdLwhYQIAFeYPqcgdqTKfRMEeX
