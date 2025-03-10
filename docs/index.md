@@ -1,2 +1,2 @@
-Day 283 - Hash XMPGPU
-hlXdIksAnXHqOGBRuaEzOsJJX
+Day 284 - Hash oSGOZf
+hZZrLSIulqdnqGyMAEzq
