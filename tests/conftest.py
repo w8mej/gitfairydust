@@ -1,2 +1,2 @@
-Day 278 - Hash LGaBsg
-PBEMFMkutUZnUNUTsQBaBntXIZKMIHQBbeaQakGhZdTLmndbnHDaGkbGiEGjsuZ
+Day 278 - Hash ownHQs
+CUnDsOnpnsPxvRvpeCooOOOpLRMynwwhRFLmRDLFVjuUrtcPBAgPHfQPhgnT
