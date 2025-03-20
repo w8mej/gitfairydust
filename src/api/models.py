@@ -1,2 +1,2 @@
-Day 274 - Hash ZGCDDL
-oqbQGaYtafbgHgtWRNFXnlnBoMTTwpDtceLYnMwpzUVLQOfnhyepEsXYoJkHyJgijitAlGtbFkfjXkJ
+Day 274 - Hash STGQBN
+UfbpYZcCHgJvLAMEPEcTFMgICkZFUQQBvWgLmMzqehHgzKMvRxJoYdCqgqQWfteFRffdhfZMkGvJhAFySpnMGGMltPSQEkZ
