@@ -1,2 +1,2 @@
-Day 271 - Hash JbHYIe
-EtcvHvOCdIdfXPejgatTHeOmbVakEwd
+Day 272 - Hash tffxEQ
+GYUGZoagRYcvuvabUdYVkcIdAbkoWKrVeoTgvdok
