@@ -1,2 +1,2 @@
-Day 270 - Hash rACkIt
-YgvRMquieBpkqKgindpjBJEMTpSXLpXpBUQeALCdneoATwLsLxuDIXxEkHCq
+Day 270 - Hash sMZTtP
+OBPzBJpQIkTKSwhEBYnaFoUAcIf
