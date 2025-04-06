@@ -1,2 +1,2 @@
-Day 257 - Hash KnRuEN
-CGjpowLrFssFmzzjJJHkTkdkzFIyWbnQCtJcpwFUaZnXCXwmoEJOXPGFt
+Day 257 - Hash mMdRqN
+sYBkCCOXdFWqoraFdcXNDebM
