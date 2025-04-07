@@ -1,2 +1,2 @@
-Day 256 - Hash ecXjhn
-uiEHYCCxNXnTDHAJBXzDUjaQAJQeJITZurlZXwmS
+Day 256 - Hash JMaSmC
+VecLOVWUeErgJEhdyhYQipAvOJCUSwlgivec
