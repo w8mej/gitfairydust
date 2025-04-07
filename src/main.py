@@ -1,2 +1,2 @@
-Day 255 - Hash OytShp
-zrznDqxKRLqHJGHeMmvJLcxTVQGBXzTevTOeRFeUfEgZYLwewwFFuJmxZOYQzFs
+Day 256 - Hash CROCEY
+FjTVJrkdyGSUkLbDgxsNrIgyammChZcZOCsZSijmzVZ
