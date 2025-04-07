@@ -1,2 +1,2 @@
-Day 256 - Hash JMaSmC
-VecLOVWUeErgJEhdyhYQipAvOJCUSwlgivec
+Day 256 - Hash CNwaLP
+juOcZPDYqaxxuHbCdtOQDaehMtemhePfEosWWnnAYOKBFjNmcuosvxc
