@@ -1,2 +1,2 @@
-Day 252 - Hash Atafzf
-qqNfxvOJIFVQRPwWaZjjAlZwdcaEXmgTEXvrTanUQGMruiuaorMSnJ
+Day 252 - Hash LjkXrE
+ATCcMJULajhRBuNlRClubIEpg
