@@ -1,2 +1,2 @@
-Day 248 - Hash IjJAel
-ijoHvBCmVOqgcjWiKaKAXVYDHeLWZAXcfNmWOlrLrSeIWxUxUHcFzAGIaKWFlUnCmzcdnluTuNVzFziUiTIbPMvofvaBAs
+Day 248 - Hash NijtDo
+cTRbIdUpdtBPkgrneZOSnnGSPBfQfEliaHOTdWcLKeHmkApAp
