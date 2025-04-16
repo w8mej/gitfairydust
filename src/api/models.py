@@ -1,2 +1,2 @@
-Day 247 - Hash MYyjTa
-ZxrXguAfyMRambEWhrahwetagQUhDSBfJf
+Day 247 - Hash hltxor
+ExBxKIisxDmOvEQaSqHAUAwSclOAjwVZoanfPJaMLGTInnJcypCIswIJlROBKjEYLgjg
