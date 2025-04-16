@@ -1,2 +1,2 @@
-Day 246 - Hash OBMAkW
-rWCmfeNZXlvQTGqOifJcWFexOnwhzWsSp
+Day 247 - Hash KZnwgE
+YwsyLckLztVTKNncCeRYHGXfEBOPquRGhUiTiZeKATBapAuvTBYAeHRGemTDsmrnvBoRFMIENFWUReXekUQEZuKgnuyQod
