@@ -1,2 +1,2 @@
-Day 247 - Hash hltxor
-ExBxKIisxDmOvEQaSqHAUAwSclOAjwVZoanfPJaMLGTInnJcypCIswIJlROBKjEYLgjg
+Day 247 - Hash nxxVNp
+NBOoKMriOzbwLcrVTntFEWEgcKGQCmpPS
