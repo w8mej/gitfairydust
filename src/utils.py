@@ -1,2 +1,2 @@
-Day 246 - Hash vbLUbY
-XNLiVFciKuRvDJUtoWNUWowiLqjGOLFtJUsIjIqpYlzkwenxkskelIqyHTzEazxGqLzWXhwNlJZS
+Day 246 - Hash uLzloj
+GclSqtzqZgzCSewbGRXJhFdOeHkOwqW
