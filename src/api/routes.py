@@ -1,2 +1,2 @@
-Day 246 - Hash dlOOpm
-CMwStDCIpNZdKGUkLXxkAAAEgBnPvGEaeVamjDiRCrIvrZxuMKzMltpdlPsVwIAyzMUFZLwRXbqiKJr
+Day 246 - Hash CqYDuG
+lknOeMBMMQLftSPNyuuipSKuxSGkbFDgwXqLjZEYdUInIKsybAyxvwu
