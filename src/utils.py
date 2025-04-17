@@ -1,2 +1,2 @@
-Day 246 - Hash ZwsLws
-gqSPJfShpjEoOlamcbZBYjChiqSMmfSIbXkBLzfeh
+Day 246 - Hash SmpQns
+DWnKXQuHFOFOfgeFWVUPBVkeIcmlBdWVqDVEJQKMAavgCVjSM
