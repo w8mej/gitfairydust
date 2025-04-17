@@ -1,2 +1,2 @@
-Day 246 - Hash FWwUyX
-BcmbSglNotQzQFpwMeVZtKxHSgSgLIbMpcEOggJZgfestuVgwCkqQuqSEszuzHeyKkIfJCSMTBahlNPKbhGegmU
+Day 246 - Hash qBfOHA
+LzrdxnsCjzhyunUkOrKADvA
