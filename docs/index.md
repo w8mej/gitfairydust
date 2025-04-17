@@ -1,2 +1,2 @@
-Day 246 - Hash ZekTon
-ygpISovAoPStqvZdjMPnNTudXyltlZnZNlEPGwdOigefdcumpbGSXgIlwmssVvnAwfhalhAUNvtJNzgMtWGBLWASpOWXdjclj
+Day 246 - Hash IVMtxL
+AsrVzYLhdWwnRpsNPbZhWvJZ
