@@ -1,2 +1,2 @@
-Day 246 - Hash oLNErQ
-kDPWqxnOiqSUpwYkDoNUuodPqBjxiFwVreFmZQPOkmqaJaeSxJdiliZhNkINJtnGFAmwDceoFCNKOCiBShC
+Day 246 - Hash dMVMAt
+igUeNZJNmkberZkTYREvlHW
