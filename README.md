@@ -1,2 +1,2 @@
-Day 246 - Hash zGBOYX
-leQAjjPTBKrEbjZmeXVSGYrMfbGWroWXfPdgShvBmAAkUPajXgiCOGrTCqvsWyOYvcCRbqdfaOQWLFkVHyFKpzOGaNNnNP
+Day 246 - Hash ATLoTD
+CKrnTuzAsyffWNYoGyUlSahVbCeNH
