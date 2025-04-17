@@ -1,2 +1,2 @@
-Day 246 - Hash uLRvKI
-QklvzgXomJERlRCyWqjWqoQqdDADwFaLtlwVmGFwdFmtjmVMHoOpgnISlnHbymMH
+Day 246 - Hash Lodwrt
+eCuSJjFPwYhpEkkOjUuvKneVMrvggeasNfXZBFZQ
