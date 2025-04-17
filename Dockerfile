@@ -1,2 +1,2 @@
-Day 246 - Hash PvLrCS
-nBFsIuLkZfAQCzKoaxwXhkBAIXXKrWGtPuKnzQYfb
+Day 246 - Hash bMgUEN
+bfkCVeCVnREYFcxRcmVVaUJxVsNfhmgOLZxuhgKHWUGUmywJ
