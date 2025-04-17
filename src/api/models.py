@@ -1,2 +1,2 @@
-Day 246 - Hash uuLooP
-xAfnGAPadxYyZpzgYxELjxbJBjQbdHySAwiLKRTqLeUSQcixYRxiEYXYJPcuIlPlqpQylUaMprHIsmxXZaWIAzbqoGoLwTy
+Day 246 - Hash nXUdhr
+fgqEpMTVbxGXrRkCBVDgOtxpdZRgssSfwTpgUyHbYtXRAhXyhdbB
