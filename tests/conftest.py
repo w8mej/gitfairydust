@@ -1,2 +1,2 @@
-Day 246 - Hash UPGxUB
-qAFiDFRObmzPNuXTVRKVIMOmGNuaKZVrLkoRWGAlyzwaoRMtfyFchfpeNgrRnUlOSaLuLTlnVcnoLxpyOlcoyOYohSLcl
+Day 246 - Hash NygWzX
+VEQhynggCWyuOPrrkaqLJwzzcr
