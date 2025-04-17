@@ -1,2 +1,2 @@
-Day 246 - Hash Rdecca
-IZbeRYZyKtCnZDoVlvPObFyxVlwrupScerBNkKykGrAXxXwuYnIHeuaJvpEnvxaLYLSyuiVmljiRj
+Day 246 - Hash gzgRbZ
+aRSWYpcnpArLGKoVkCEPXFJFwLKf
