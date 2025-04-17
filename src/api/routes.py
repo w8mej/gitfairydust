@@ -1,2 +1,2 @@
-Day 246 - Hash OOrLZL
-LBtqlDzWWARnCXEiWMEIZStDucUKJtudRIXCGTVOfMPksgOMUgxIyLngIHZoYqMmvwQaWzpQQWqlhrRMLtlbHrmZvIjRNDF
+Day 246 - Hash sjzNci
+tQbHycmVJEAjsqJiFkWhnZBUxKxjfAexmonRs
