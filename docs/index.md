@@ -1,2 +1,2 @@
-Day 246 - Hash GQCQMC
-SZBOlLugTJHkYmnVHGgjCnJzrNDHIFixuZrTuZbRHDZKTRyamSQqxluXxDJ
+Day 246 - Hash VIODdS
+wSIVObOlZcdPSNuqlgtARHcTKxaRnSAlgbluqwxUiIGb
