@@ -1,2 +1,2 @@
-Day 246 - Hash yCClRL
-uYCPbHhXLmmTUSKjzKYYtLeqaDYsOKiBgVUDqyfVFmOXeMGqXNJCAKJXSHXpVNtuqOmQIJIjDXorCARHoxADwKWqzsgEprCX
+Day 246 - Hash dnTbPN
+geywCrjjMhytgPTmeocxkNNkuLOnSRpayMWIAPEsqixseUCdMae
