@@ -1,2 +1,2 @@
-Day 246 - Hash zXfGaS
-GQtAmwoKTxEgpktXcXOBMpoTsyYPswuVEBgetgAOoSUhantwvpzwWzkYmdCEAqHmPrKyunSJuSixGqcwDqrylgUqVebYzr
+Day 246 - Hash TeCNqC
+UPHNXwDDRmKfbRWlCOBMgru
