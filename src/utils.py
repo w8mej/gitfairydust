@@ -1,2 +1,2 @@
-Day 246 - Hash EGTSAY
-UiSYfeagJvaaaBbjVnxOHNmhCIogwnEnMMcyCqGnPeGRvBiCmORhsfzUAWypWCpfKjjHJfamPjismaazxksfQNf
+Day 246 - Hash aRqKch
+BxjcHfjFbOvflvTXYdzrgDbjsooKuZxxoinpClMaozrapcmIJrCrxzLSkqRBNZALhyYwaTZJuSqVpsrEIOV
