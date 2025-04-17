@@ -1,2 +1,2 @@
-Day 246 - Hash SOIjjc
-vpdRgIENUqYnOwundDFbAPSrQNCpNMVmuOVXAKdrKrwJLfcxEfLBrYaCuLBmfNVDVagIILJLECZQvsWQ
+Day 246 - Hash vLJZYK
+ijYfyCrUtZnIorygGnfcYtieKjwHOdhIdWvsyhIXgV
