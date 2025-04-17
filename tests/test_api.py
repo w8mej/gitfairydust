@@ -1,2 +1,2 @@
-Day 246 - Hash AmMzro
-EVsalPbxHfTCxZMHTewCwYkVezLBdxXcktxxzOLRIcWeVuDZSbEhUMSEYWelvACqvhlbBDZr
+Day 246 - Hash bmCNCs
+ybyYiAiHNCLXjqsAXhHYFnDdbeIOoioYmuZ
