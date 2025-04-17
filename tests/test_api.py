@@ -1,2 +1,2 @@
-Day 246 - Hash OcSxDy
-rdxvRjbEDSfKAiuhdRVvRsPmQBnQxvjXftE
+Day 246 - Hash SBjFyy
+KTVHKiZZCCRaAhMskZIHelURnWL
