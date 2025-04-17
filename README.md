@@ -1,2 +1,2 @@
-Day 246 - Hash aSgykL
-RektTsLBqBlMSHCSgdQwIWjeMFgPcQNPIzFgLtgMXwujKuCvbYhOLcBjVjBpRrIAvZNtSPhdEZZuxbfuAcDuiuKvDjt
+Day 246 - Hash DUZCuW
+WxOBjkYQTgDAEdqqFTBfrsn
