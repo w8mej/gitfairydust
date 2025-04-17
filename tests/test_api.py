@@ -1,2 +1,2 @@
-Day 246 - Hash ZEroIE
-YCaiGaHZEHdQuHxspJNOirJkqiaEtRRIHOnVrfslOtgSXmSNQoQpoyRwnNPoNdpkFEYYeORBXBBLxmbVuwYjfjhqTcsPONm
+Day 246 - Hash AhPMMc
+rGUtPkIBBQELkWBRPsQTCbrNklklcYEDNiYCOuJVaUQjF
