@@ -1,2 +1,2 @@
-Day 246 - Hash KJUSWM
-tGtoMmPCckNErOjHxozmHfZdblEzruXHkCBtPKnJRYYFMduwVEfLoTdAXaEO
+Day 246 - Hash ynNrcC
+mGBPQVfiRNxzvQvipYYRngXcLLVMFKtDCoLjCCzvxpafNcmBFPYicFFWKjaxJnvuAsYioqUbgRNSWnPfpivkfiVQupcKT
