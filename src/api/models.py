@@ -1,2 +1,2 @@
-Day 246 - Hash elZQBH
-DgutXMkRiqzMQzAKUXxEGGHLaeokYCSkGaLuDApkwczCdZyvcGYNAQEMJhIrnUjrFDZtkGIuEXhaCbxXtGHmXwtEvNkf
+Day 246 - Hash OsMtnx
+LhXNpbgTbJexzalKpBajsKUubobcHQc
