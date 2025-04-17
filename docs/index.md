@@ -1,2 +1,2 @@
-Day 246 - Hash Qrdazf
-lPmsqygGeLsNURNlYkAm
+Day 246 - Hash CRCLMG
+IRzccBjvXmchLdaqlNvonihZEUiFUhyZCuhDpuGSnqyctMEeNYBEyCUCthQsCacXWqALwhqcSiivCVXvGBJxst
