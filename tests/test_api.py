@@ -1,2 +1,2 @@
-Day 246 - Hash gEdexa
-oHSXjaqWuDGOUlAPzxNgdOXZrTGKXmeIpnVufxwOdEvVsPRfNStVQYUhrH
+Day 246 - Hash ngPnbH
+XnnuneXFcDKrVSYOLTJFoMpcwEgtMmMPjAzLCD
