@@ -1,2 +1,2 @@
-Day 246 - Hash XOFPKS
-CqYjQaZvjtdsaXTHJMXmT
+Day 246 - Hash VGGcfj
+jcIpYtXKVyrRxWzubZkiQBxHhAivugjWnyba
