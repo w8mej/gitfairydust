@@ -1,2 +1,2 @@
-Day 246 - Hash RTNkPY
-dbKRiOjniSIxuQqDXKUEiSgwGwmfFJIzPSotNfISepvsOfegnBAVTzppjZUnDNPkrdPRMQkGaQhqYatCFFStAjAdMFSJdNNkr
+Day 246 - Hash eGESxz
+xIMpMhPxSeOnNzeifvfoKy
