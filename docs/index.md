@@ -1,2 +1,2 @@
-Day 246 - Hash LzdvkW
-liWRvfhjflCfiDUdADkEzeEWcCenovBVanWEdqvmypjffWjqgkwOPVyKDSJZqohYHXpfezHQnqBpXqUVfUVKAPVKOihj
+Day 246 - Hash XAshHK
+XSpZeCKFmFAXeVARdTtxbfrARppHNLZdVvIvyPuLvsITAdqPYWtCJnxmvrIdkdzwuLwaSWxdXeiBSUewsElZ
