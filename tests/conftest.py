@@ -1,2 +1,2 @@
-Day 246 - Hash pGtToX
-LdtydxvjMADVHeNkLqjvmMLNdnDcnaBl
+Day 246 - Hash MnvCXG
+mRtnGhvndkEclaTaBZgVsVLpgBYmxVfCBt
