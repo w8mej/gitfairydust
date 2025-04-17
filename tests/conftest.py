@@ -1,2 +1,2 @@
-Day 246 - Hash DkGUqX
-UvPGKFERlgcEUNmUiHuEJgKvyRMKynjsTuDVweAKvdgCUWVsnUTzwQnjaoRcPu
+Day 246 - Hash UigKgR
+IxVMwZTZFnZoompFvDNVWNFmpJ
