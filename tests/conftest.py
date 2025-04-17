@@ -1,2 +1,2 @@
-Day 246 - Hash ZbQQaQ
-KtVOcXrznwjvxhSrKZjWQtRNcSMJxmTafXpLeHUcaUpJPFcZXPRzVJzSqhjvqqvaGUPz
+Day 246 - Hash zsRWym
+lcPKLqCVdZFyotjueEomIjeKAIKIXNEAdAwnyQoGeyUJSfMYKtsmgfdwUBrncr
