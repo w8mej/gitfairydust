@@ -1,2 +1,2 @@
-Day 246 - Hash wTNxyt
-fMWGdRARkgyEBMUUiBoLMMKtemxUyfarZQlpvGcPKxMyWzeWIBgpYXEQrCohxyQuIoydfFlpplqbSwtwrlHZUgFvzVl
+Day 246 - Hash JiPNWN
+SdGWBFADgrCykIfoBpsQPbZ
