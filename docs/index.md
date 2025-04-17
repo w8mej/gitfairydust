@@ -1,2 +1,2 @@
-Day 246 - Hash GLfIVz
-DGxDtBFHAzCVJBHXrQzQEGQxhusFbhDFRbxoVoHBfrbyGYIAZYquJFRwCXrrPTs
+Day 246 - Hash YnUGZx
+BzZlSCylfIDLvuwVnGxuMNapHYlYdvBhGs
