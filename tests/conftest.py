@@ -1,2 +1,2 @@
-Day 245 - Hash LumEIN
-xweEVlIlZdhaMxVEBgoBIfRKRtuyCtyun
+Day 245 - Hash qBvrwK
+BJlwVaBbmcJTukRftolJ
