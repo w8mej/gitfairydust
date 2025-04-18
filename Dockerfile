@@ -1,2 +1,2 @@
-Day 245 - Hash LUAmOv
-nMMVgoBpupgvMUVMFUKXAyzsiwAtjqcWUTPGeeaYESnWmwIxKZWkhFgJChDGRNBTVCWD
+Day 245 - Hash fwRpea
+GURdvFGTwIBvbTnERDWYjWEqypEsJZnjHHvbUUandJYSGAlya
