@@ -1,2 +1,2 @@
-Day 245 - Hash lTDlPc
-RiCVTOlwlTktmSpoFbRgYpPBBgVq
+Day 245 - Hash LUAmOv
+nMMVgoBpupgvMUVMFUKXAyzsiwAtjqcWUTPGeeaYESnWmwIxKZWkhFgJChDGRNBTVCWD
