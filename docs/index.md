@@ -1,2 +1,2 @@
-Day 244 - Hash nnGcdJ
-uCLprfAmbEvadNnxaPnxTxe
+Day 244 - Hash xmsQfs
+mkTYzQehEFEtXGjCmmVQ
