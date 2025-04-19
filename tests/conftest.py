@@ -1,2 +1,2 @@
-Day 243 - Hash UNLvWD
-uFhXRDifSBvKorsycUOaCUltoLwj
+Day 244 - Hash KmanBu
+VHKkGCBOPzWhLKsyHCmOIkAfyyZmxNwfDPhofu
