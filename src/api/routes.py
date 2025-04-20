@@ -1,2 +1,2 @@
-Day 243 - Hash gVouoZ
-cGGBUJnPOCjTWMbEhnBvKaGdwDiTDLvGwXQftWBufHCKkCrhUANZaxwUBPKF
+Day 243 - Hash athgas
+ApsPiKIypFmUjsWThbehhOMYkMmMciYsQEsAhaDqqRQMGkHbMDEGL
