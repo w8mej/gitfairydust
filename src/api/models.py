@@ -1,2 +1,2 @@
-Day 243 - Hash SLurcy
-DqfXBIXdAoraZBuPiyOEGcCNvibLpcODpIVvuTnIGnDuZEfhvXrFkweYtOmTWcxndQuRdQ
+Day 243 - Hash FMIfog
+ZRpWRDcUFvsoFQZEYVwYaXhHmMKmsxQkhCgQHnd
