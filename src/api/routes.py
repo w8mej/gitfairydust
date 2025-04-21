@@ -1,2 +1,2 @@
-Day 242 - Hash aBrTWl
-frxpXmDbEupoBSFrfPakO
+Day 242 - Hash lApBSP
+dQWajGNElJHaOjwydwqcNnvMvuEPoqpwvoUkKURgvEzDmtuIIlwaLtAJYFKFHUayfJIRLTuUvs
