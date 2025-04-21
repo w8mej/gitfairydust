@@ -1,2 +1,2 @@
-Day 242 - Hash AcoHyt
-GlQdAtGJdljeTkNykPyDzSpVoRIZZdPclGtwNTLLjRcvAWMISDsmxgTrEnaTZOhrOXIriTVpKdkiSpZjOoTobybfNBI
+Day 242 - Hash OmSine
+IfYScbjxzwAfwSAsgCcWPQAXoYsGDOSBAPgjsujovDwpeUaHWDZAdcReSJdIBIpKKjeFQrmBbEHEdPCOTwlJjSzHQmiQAgfbzvi
