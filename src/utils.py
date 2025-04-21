@@ -1,2 +1,2 @@
-Day 242 - Hash ZSThrA
-fXxfDdfkcYDQhdwueITbdeZMuJ
+Day 242 - Hash azLrIZ
+BMBOBBhAJuWzCDcdNOnPWzKcEDfKonYMbWQUxIxTTkOlhteHmbBddUcbZBttHgooUYWOyKbneGnJpmdH
