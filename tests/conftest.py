@@ -1,2 +1,2 @@
-Day 241 - Hash Bgntoy
-HcaEswXhChVAMETWsludloMdiicPQqFuZQjPPglWfNNBRwxupCFyhuAkiyYFqbMwrkHPtzmMbqHHeuDmfuZnxjnT
+Day 241 - Hash MuRIgC
+zIjNNIxWBAwdhUxTorypRwPObiXzythXufkmJveCKZOSzvnWvaWeEAyjmvCtaHg
