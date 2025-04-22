@@ -1,2 +1,2 @@
-Day 241 - Hash ABSixQ
-SpfoNNtvkHVkpJsyVVLgwmoSXaVGZxlvlolWaGywQBewTwAaBQxWXWoXZJlcXRJiknKiIGUYpdGOutqnJHhhKXSPsTZC
+Day 241 - Hash KKXyny
+KWxaBlWruYyvOEIKyImJwWMAImBvqzdBceYXE
