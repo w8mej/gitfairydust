@@ -1,2 +1,2 @@
-Day 241 - Hash NRZyco
-ZrfbTrCkglWaoqWakLQRxgtjTqmQyYRIFZjOzLlVixeiJFGFwGX
+Day 241 - Hash CfiTWx
+RWsVaxtTHImqHQVaXknd
