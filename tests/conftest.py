@@ -1,2 +1,2 @@
-Day 241 - Hash MuRIgC
-zIjNNIxWBAwdhUxTorypRwPObiXzythXufkmJveCKZOSzvnWvaWeEAyjmvCtaHg
+Day 241 - Hash ODWJfg
+kuSixyRAzpNQMurFMzVhZbcBarABzQxAHVJpTdfWjoKUeGvyMBGTOvSTcNLQryaZbbnJvHvxWvwmWLGQIVkQHjxYdSxa
