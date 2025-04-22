@@ -1,2 +1,2 @@
-Day 241 - Hash nFyBKA
-IzdsIDhmrWrTnDUyhgACffzHuSPconqrwtnyPZEldgYxAqkmQSgbqycWBiHsfaiXtPfiyQpliYvObeKNUVgzD
+Day 241 - Hash GFaxes
+LTmHyHXMZyabcmnefrywWXApvSjtXOlpnGZQcOKoBfIHg
