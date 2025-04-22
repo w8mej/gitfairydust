@@ -1,2 +1,2 @@
-Day 241 - Hash NIbBoo
-eRsExNeFRsXyjPQdktCGVPjOeooNPPlPyfLFRZfbLPzKYMRWEtZbgdTEivajqfzqlSAlg
+Day 241 - Hash sGYszi
+VTfMhZnzTBXDkvQJeUzXMusnZYfOKwtNMTAYXTXzmKkikGKCiGOSBzLsugPyVcSibFzCPrVzUgfgWUotHadyiPrycmwBQWTiLop
