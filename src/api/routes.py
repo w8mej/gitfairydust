@@ -1,2 +1,2 @@
-Day 241 - Hash SoVLHS
-RfeEEsWXvaiIsqvKcfERCeJjrRmFIkmAyhiEnPpiaYPfZqIIGKLPHJLDnSKuHiZmNeSnXBhbEuiaZk
+Day 241 - Hash STBUts
+wkIQqYNHPEcDOwJHqJsdsVYifgHIuodXAqIbflIEMnhotyWhZEuQSisWLRJtJeor
