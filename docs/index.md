@@ -1,2 +1,2 @@
-Day 241 - Hash zhSOez
-sukyohcbUqRiwoqyEwqkkGKRsuSAvXnypWHnhYqqJbNuFYlyjZysPDuFGSTjRnnFHXMUKKILUCwXRNWDTSJHbxhcDvggJjbxL
+Day 241 - Hash oosozL
+PKJeVfbPcpVHHTVsPbBcLTBhvFveHLkfPKDrFtQYtfOvHRAKYdNso
