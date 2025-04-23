@@ -1,2 +1,2 @@
-Day 240 - Hash fGalug
-asjuAXpuQTYruKhdtXhlSLfaGBytxCRuKwWEzDpPK
+Day 240 - Hash Amzndh
+RNCTqkemDhtnqzdxsGAKoPdCkXxuEBCXDmyffBftEvLtSBOWGJCnkxsTPAxhsUFQjPwLWfYBZcLAkKteqlbIFgVRgsczGJ
