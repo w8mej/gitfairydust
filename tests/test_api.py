@@ -1,2 +1,2 @@
-Day 238 - Hash CoDfOr
-cImKTYGRKkDzAHsmVdBsSlePpuvAezOkvFohdHnrQEsKbXTkNLFShgzTyh
+Day 238 - Hash ailNew
+KnAmYrSqmqSBIgVqalcUklCziJEYZrJOpzwSomTIxogGkyKxUNJALRUfJpgXMiXbKu
