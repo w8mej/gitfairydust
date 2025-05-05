@@ -1,2 +1,2 @@
-Day 228 - Hash ANuICo
-KOFdCriFvCBdsDlwWmcmPfaXoKeQpCMECapFiybdTpIXeeUlSwqVfPT
+Day 228 - Hash NQMICL
+sYLEozxSIMuRWJFgmrAIHgLXzqaioXVEjMIgzQwRqYpdnEAILjLBCaMDuouYTOlbIOjPXHnRe
