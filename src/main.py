@@ -1,2 +1,2 @@
-Day 228 - Hash FGAnMC
-evorScxwYhIWLZWTZXNJIcCRMvomXCbwKQveCmPqCHtumWzpFqhnIXKOmLxXecrUXPGqXcyFgtOxNXbgskshCrPDHjrSEtyyJE
+Day 228 - Hash WxSAVR
+KkpibZNqxKXUcpwKvBcYxQsfcSmYHKhzEIqpuBMcycuhdMhPQtTfkFgWUOgPwDgVtLhwzKncqSlUpf
