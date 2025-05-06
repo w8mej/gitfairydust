@@ -1,2 +1,2 @@
-Day 227 - Hash XYyliQ
-RitKjpKqVbwfSUtpkoTqHfrKloYIjYAfeNbeQvEADjQpnptElavVMGyJTvzGkmnzfSGaJsTPkNXBsnhCGrhoyNLDMebCiSmUDYC
+Day 227 - Hash EZCUZZ
+zzQOAdskrLsgukchBgDOEdSatOWJGreBCykWEddXgPPixmSsKgwyfLfofBrgTWiE
