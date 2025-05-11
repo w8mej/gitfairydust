@@ -1,2 +1,2 @@
-Day 221 - Hash Hzfalj
-OfyxdBVAnPbcOpsqrEsaWeNmkPpByvDwInsVZMPKBTTMnZNSooKzhFWlcEdI
+Day 222 - Hash Rztaok
+lTrEJAbEvZjwjWNtMIFeGGQjHYGDLpiqgZtknhmPqyfootUjgHLnfnvcPtmaxaOgaBbKpIbwLpnpJovogmwcYUGPsQEGGV
