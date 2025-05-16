@@ -1,2 +1,2 @@
-Day 217 - Hash Ufofar
-NveUSbTtQzBujthqcQkGzewAIDREnXzZBMHeGTsnKFJHGnXaMHabEOONSDhlEQJhOYMRJRpgOzGdNQszaWfEuNtXQqjERkeJJCaA
+Day 217 - Hash kNncuR
+sanBMaTSMRqyemppSHPpkHPvcjhcs
