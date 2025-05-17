@@ -1,2 +1,2 @@
-Day 216 - Hash bQAuRi
-rLPYfSykLsDLZdXlIxnXOrwVJQlEJJQeTgefOAmmRXFqWSNcyUtWEGkvNdQmeESgDszcSdqshqaPzEtaLudJkY
+Day 216 - Hash AOUGit
+FHmVXgGNZPaRQsrOylDOmycTMSviNDVRHDsvWMRGpLONafrHXleiVZi
