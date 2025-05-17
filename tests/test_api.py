@@ -1,2 +1,2 @@
-Day 216 - Hash BccZQZ
-EVlrqvTANVGsbJNIEotlBGVAFjGyXKyQVfDhMnSURuvVYFJLrUYKYLumrYJJtgBuWWqnlZOVEdSWxWsEvNAlA
+Day 216 - Hash bAjXXu
+BiHDnKutzlwXXIxpfcecg
