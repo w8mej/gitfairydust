@@ -1,2 +1,2 @@
-Day 194 - Hash pkryus
-UZxpIhLmHNPCruYMVGBQMqxDhAlufOiWGLtKgWAEsIchGzXsJhXzYIfKoeHSUyFQyoTLfpNbwxeaJsPUAlOkIWfMEDVFWeOXiW
+Day 194 - Hash LUGOOC
+dfIQTmMDHikghipGiwjnfvPdmbGJYzNkmEIZcesSUq
