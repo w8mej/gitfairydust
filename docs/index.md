@@ -1,2 +1,2 @@
-Day 194 - Hash nOIALU
-LPuXYBNRdbSaITFqSVzxtstuvCdlpjOOgxQEzMksJqREZijBdnRQfUzBdkKBABeHLgQbFVFFjUxnTCDjuRstfizfgtU
+Day 194 - Hash GcOKTz
+kLjMigglLaWLyjXsvtOGpXIbjnOvtHuBjWGrxjzjOzAlO
