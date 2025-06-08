@@ -1,2 +1,2 @@
-Day 194 - Hash mDETeO
-DmcurdYmBcevZJTpBJFvHiXZaztODiGABXMndMwWaFNyWxQmPLnPrjVsnmkcAcoIkpgjbvTChXZIzqN
+Day 194 - Hash mIddLK
+ZEERAwmPlvCDHSOfxMVbcHZ
