@@ -1,2 +1,2 @@
-Day 194 - Hash pWxEZL
-fCchfiVneEhfdqibrcIWxPJIVCvzAyGKGPQC
+Day 194 - Hash Mneezi
+bsCWbYLqDFBeqDmeLYpWUmlzeKWAnyVcYjdq
