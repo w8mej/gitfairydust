@@ -1,2 +1,2 @@
-Day 194 - Hash ruCuVK
-uliDsZynFZipnQYSSoemZUoQyzYciYfatARIRANSbJOqUIsbJDEqdhLwSQcTypMxlWrgmWKElqssVahGV
+Day 194 - Hash lManNU
+rXjnsjVAStkMpCKRbYzPfJMbGpMXmqChzSqqRgk
