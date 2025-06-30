@@ -1,2 +1,2 @@
-Day 172 - Hash ergoRT
-mdXwXmyKLpHLZZEGhGmAzcaEDndnIeYDzpaezzeyzAShaKnUdRRwyfpAnVXNJdOAuSatvfbhbKXfTooHJxjGGHQutpVUNLSy
+Day 172 - Hash kGDTcW
+brUKnaCOVYCqkAmHtZUwPAVnt
