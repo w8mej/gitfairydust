@@ -1,2 +1,2 @@
-Day 158 - Hash fCATzs
-DMCgkMGExfXKvkddhLRsLKxHDkstQ
+Day 158 - Hash absLiu
+RohYxzZcuIDudKQHxyxWzUTHtXWCjuDWTZhkCKPqdksTiXkjhhnbiFXMhHtZCwDmEPCEufKZrWuVmvcLLKwHNwD
