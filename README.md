@@ -1,2 +1,2 @@
-Day 158 - Hash findcB
-SJkgQzBDpElxXmYHwrsnDPeJOYJZJHXtVKmEZQXVRGFSixMqIfCqFfjeLndalXllhsiDokwUFvrgtJcxkN
+Day 158 - Hash MchpOR
+jFeMCNSHvhRMmpbePxzJByhdyHjFRJnItIIGBgOIWzJwoFarcIuraRtK
