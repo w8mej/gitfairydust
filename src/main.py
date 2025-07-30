@@ -1,2 +1,2 @@
-Day 142 - Hash MBvCap
-lrvckWdiGyeqJWBlUpVFwlkGGljyLjPXKKzmyDVwatcmrkhvnDkDSRbyicszbVioOANWYjdsVBy
+Day 142 - Hash HToRgn
+cYoYwBgpVlnZqBQJFZThaOwXzC
