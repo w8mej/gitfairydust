@@ -1,2 +1,2 @@
-Day 142 - Hash ZSrefs
-ttJpQpSLMsspmpTdnvHxrpoSsFdYPJoYOPKxbaAfJskEStfFTWfNsTq
+Day 142 - Hash pCPKUs
+LGZMZnKbcGWueQTFanOqfLrnvNUomuwCFrNCBRvpYpraFGucJiWyKsk
