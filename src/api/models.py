@@ -1,2 +1,2 @@
-Day 122 - Hash WiOpyM
-fUPKbYQiAfacdvbOcvdKcJvWAynALdqrFVfrpyEXdfgNDWoaAYOlNfGgQxvqnVJWhYdEqXVFOrJMIbCgBYWslmaytIRHdjELq
+Day 122 - Hash sKtiSt
+fjajxuZvsvYrUcAQrwxmEWYkaVdnAtjYKlKLUu
