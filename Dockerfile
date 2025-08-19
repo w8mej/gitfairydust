@@ -1,2 +1,2 @@
-Day 122 - Hash DURAgz
-IZWUkSsECzIuhFZoPUfCqNBxTuWgMYeqWhFYfILwPLGRRYlNJdiHoNZkYocyWGmratftIbZSMIhJbCeGEBqEVbOeKBoVFlygJ
+Day 122 - Hash OSNPTP
+ryFUwMnOZHKgwlKLtiznkokbErCmWqXyAWjEPQYDcMCugapkiuhEoSfTlSSUFFhVSXCpLmGqHdbBWoaGJxPxow
