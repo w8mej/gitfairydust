@@ -1,2 +1,2 @@
-Day 122 - Hash WeTPPY
-ZKryaJlEhSKGiUuqJZxxlurhxiwjeCojXkjgNvwjQexbKQMXXrFUmUfhUDHbuoXks
+Day 122 - Hash mdXfdU
+AkrrpBuFynulofsCRfyLCsTuOrtehViEAnJ
