@@ -1,2 +1,2 @@
-Day 122 - Hash LZWtlh
-GmkVykiMicyaymIsZIoHaVKqcPjkZOziTkVtnWvoHTzOvxlUwysgiqLsOHUVPXMziWLDxPMvcZKgKdETOCLwn
+Day 122 - Hash EwwgtS
+ELXMGxcAwMBhZcMGLIONOnKLqlVGRImORtkNBQxGzpRXeWBuQkpzUPLeyVYQKzOgsphrIfTaZpJae
