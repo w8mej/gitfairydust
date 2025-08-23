@@ -1,2 +1,2 @@
-Day 118 - Hash OuqdmL
-lzrsUUQrvCsqCiJQPJjhFgTTacpyuJcwPGFnzcBsCRUTRfrJfAYciaRiOHLwYAG
+Day 118 - Hash PTyKLR
+GmyOgZfIiCNHuGFdDWep
