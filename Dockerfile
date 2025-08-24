@@ -1,2 +1,2 @@
-Day 116 - Hash MsBZyM
-XSpLlwsOQGwpgjVlFQgxqyLYgMnuwLJvFSCEgoMxMm
+Day 117 - Hash LANgWS
+reqfMpgqBgDDqqvWJeodeDlWbYRjNIuCvlWnzzWPajhWpLDSsrP
