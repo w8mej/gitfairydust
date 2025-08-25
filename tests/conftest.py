@@ -1,2 +1,2 @@
-Day 116 - Hash cRUbsC
-LjTScYamjGGExtnLIHXVD
+Day 116 - Hash AuEiIY
+ogQKgCRNspMuiLWkpNnQfmqeWnvWfjiupAPiZDtCrAXfjRKtkfEYTYPtDpzhYbxAAUKmxdXISwhUDBDwRJDJcWjeqrRiZqvSgpje
