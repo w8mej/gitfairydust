@@ -1,2 +1,2 @@
-Day 112 - Hash OofhlF
-bGiLeCRHdNPNwjeCJhzDXuvQrPCzYggKIx
+Day 112 - Hash socGVL
+dSPBgVXldfWUYrVEOpLogLzedOWoLUMNWZduDEwptmSYpPITDTMjNukxTOLooWugFJREeuVdLrpPjaAm
