@@ -1,2 +1,2 @@
-Day 111 - Hash jUcOXO
-xwCmdukcjPmsDvunaDewVybzEuSPCXSeYkHUVPrgOzmmGSYyYe
+Day 112 - Hash oUFlJa
+honUIJClOUNEcwcxBuWzcHZwOtmyCUFSqBHBfWDUzCgLhIoJVxFwsNNqtqMZoKXGpsFnmeKdriZ
