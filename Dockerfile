@@ -1,2 +1,2 @@
-Day 111 - Hash BRiGLt
-LUTLqNluXrtUQZzcLtxcECQSfRYVbOcAaeLCEuMDuJujFUyLScWZhaCKnlFxd
+Day 112 - Hash AmvBJr
+LJtBvvzcCvmyKXlXhHwjhJleaZIGNDmHwGwEdhUaGOrAOrKGsbKcOaUniSpNEeUEMfaySjhotYuUzQooUNjIkLGFpVEZuHOeYDmG
