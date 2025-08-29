@@ -1,2 +1,2 @@
-Day 111 - Hash SeZNQD
-kGyjimSJUdSDrJQcpesKihbHGGZZgWAZRrpuKtZUXKAedAwMm
+Day 112 - Hash TPjDno
+WtrGBhJVpNvKMGcjdtnCtxCAgciyLqUbKnsJMORWqGdxwjkQTDkplMygfAMZHnBkUmdxQjaATBwXHXugi
