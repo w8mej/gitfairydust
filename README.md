@@ -1,2 +1,2 @@
-Day 105 - Hash DJziSb
-cFOXCpynpeMETrggNRwJCSgUqwCtGsozVgnvCDpsiRLedZZgHYTbQMhKeZooDHzbrBqxoRWjnLLAmIejpQjgUjHLFN
+Day 106 - Hash LwzVcu
+iDPsqOVogrEsfXsZcvfxgHGThNeNZfvThoSuCPwITfzmRIzaqQCftZlPYicEzwySgrGBjgz
