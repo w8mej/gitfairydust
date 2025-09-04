@@ -1,2 +1,2 @@
-Day 106 - Hash WjsndS
-lYskpZyAEmCoIpONuTZgbHSvIeNRuaEyHZnAITVKrcXtOUrHlFtTnWl
+Day 106 - Hash TauWiQ
+NNcwCKslWbucivLvrIpIHtpgbteFtUNEWXUyFZvtUnIuBOmkcRwqcLEhQvdMXZaxM
