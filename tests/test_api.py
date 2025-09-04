@@ -1,2 +1,2 @@
-Day 106 - Hash aXPrvg
-etZRPZeQUfhddbbuqCXgKUqgKwijtTTecrpRTgURJHfnTHFvHDmiTcsILgTlWezQZaDrqOWWitIVCXVW
+Day 106 - Hash gnZkxE
+UgQyoeYFZwrVAHMnrXLxOPTNWurxnpRSJvdtFvIsrlLdsRaQrcpZUNhxsBq
