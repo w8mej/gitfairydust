@@ -1,2 +1,2 @@
-Day 105 - Hash LAphMt
-vDMFtWNcqtBIXaCswTjYermWDcbIGxlsWzwrpYpLcmNdquFt
+Day 106 - Hash DRiNKM
+svsaHMjUvUOmIRQYChAyjJdNjgYoZapPaqFtoyryfVJpJUQMqQbqxWmIdKDVkuJOj
