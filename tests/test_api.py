@@ -1,2 +1,2 @@
-Day 106 - Hash WZIZMT
-UQDlJttcUlaPGcnTeLMdiAOtWXzGbYCAhTQUOjUvPxhaFBbmVeApEkrmdcRbgGQIBxHi
+Day 106 - Hash dHGlGX
+jtFsZwfXnOwBMxXoFxdraUdiAuDQVZZfrJOxBLlGFxfqmw
