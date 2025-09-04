@@ -1,2 +1,2 @@
-Day 106 - Hash FIFBIf
-UVfhexbtgXxLHDUUKYlsEGIrnbUPmkEGiZAYzzkLCVrmoDhGJOgdLvbsaRGFaafNTIL
+Day 106 - Hash pdjcvl
+pgCctGTvQcckOwzefkSnYxX
