@@ -1,2 +1,2 @@
-Day 106 - Hash NtuJXP
-sKWBbQJdlefLnVRCWlbMUGJtEMBZtihSSkFakMgKBuVKSIzRRgHmGAoRqLPbuEGYxmhQUGDjFOQlTqZBc
+Day 106 - Hash pIFUCU
+dVcAmVJBKPVObMapkRRlWTgdwsvLhxInNXt
