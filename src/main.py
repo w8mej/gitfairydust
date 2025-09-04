@@ -1,2 +1,2 @@
-Day 106 - Hash MEANKe
-ESUAJLODTLfZuBJmtJHdOdBorSkrGnXgJCbbsXVfSEcRKjZrjtkG
+Day 106 - Hash MMjNqn
+kniKCtjybRTmgpQNKZAoFVKQCgoxdOlT
