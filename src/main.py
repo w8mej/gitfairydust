@@ -1,2 +1,2 @@
-Day 106 - Hash KQtXgs
-XFwVBGkFXuDNVaHlPSijbEOjPBjplCUgCROsNBoAhxGPApthlSBCUciSXRlfjglCNOupnxEBZw
+Day 106 - Hash afbbbL
+BtYllTITYppJtHYHMfUmNikfLBhSQpfnepZGqzfQEYWNBxnQmyCzNaGOFcWlqLzQpmEzkddhzxaMKcOVJQbufTDEHXewL
