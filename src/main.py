@@ -1,2 +1,2 @@
-Day 105 - Hash QAVsAz
-CgacCPdHJkWnFclJZBavVgEfuamdRnbptl
+Day 106 - Hash MEANKe
+ESUAJLODTLfZuBJmtJHdOdBorSkrGnXgJCbbsXVfSEcRKjZrjtkG
