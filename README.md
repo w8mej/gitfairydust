@@ -1,2 +1,2 @@
-Day 106 - Hash lZCnqs
-aBSnGlNvqmbtGOkgmXSIvDYTDAQvJgOsTSheiDitUJQbAiQWNcGwjFgCSmRaxsa
+Day 106 - Hash XkBrYZ
+WOsVXFDDiFwtIBoAYRXwavmggrADKMwvfMekEYeURBIbUbsnXBhIHeoCsbc
