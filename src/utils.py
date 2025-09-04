@@ -1,2 +1,2 @@
-Day 106 - Hash lUfooN
-hcLQmTaYurIeHUftebRLNPAhTMIinnlmMdCLeXJmeiCKTqjyRLoesvBAnHviBdpKsNXypvOMfksQZUmcc
+Day 106 - Hash CSmRVu
+DHAsMaUwEtCdvTWiHKkbtitHQlXfihvmVFTmtzgHqTuttGZyBtYOXLzbWvwkTL
