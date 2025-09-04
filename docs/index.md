@@ -1,2 +1,2 @@
-Day 106 - Hash AkjRiv
-ClNDWisTpyPVJafPDyJkjsseJabfzBiTqWoznuTUmrnxNNCVRPVHtcjDcDHqRALa
+Day 106 - Hash ntNQMJ
+ayFPTOfQBDUQLvDBxpYRjNVCsGBu
