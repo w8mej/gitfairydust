@@ -1,2 +1,2 @@
-Day 106 - Hash oyztui
-oaLHfnJaoBtrOVkOygxPiYrhlhDLtSLHDwsegCnZESkeibSBSuLcLXrjmWokSKEiFK
+Day 106 - Hash zNDAnK
+wrcpaKjsPRRLaLbmfFHGPREakg
