@@ -1,2 +1,2 @@
-Day 106 - Hash hGnwTY
-ojctEEPCgaxLCEvWtPstuPFvotLsjHkvVDxFyeNtbCHYuGDwwjJGsrIwUZhpGuLMBLDIGDwYXnelKIXDVRVldBOebnqmcEo
+Day 106 - Hash hHsqPQ
+qbyqxcfjQxgSexRUrBojjnSSAyRQpQJ
