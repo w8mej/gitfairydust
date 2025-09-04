@@ -1,2 +1,2 @@
-Day 106 - Hash CUYsgC
-aDdwRhjqakLeSWTNzSyjdAghuvXXharnNoLAOWkmLcCclOAOAitkDFdTotPwaisomxBfVob
+Day 106 - Hash aMLFRb
+bVwIgboatrqPzJdvVwgFoTVjS
