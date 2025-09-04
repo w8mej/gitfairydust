@@ -1,2 +1,2 @@
-Day 106 - Hash QGXTXw
-MHZLDXBlJWdLoZwrUbcXVAdTPhQvVVkmrwLmDizwGfNCOtLwAAHvjnkldsGnvoKbkqYxBLTMz
+Day 106 - Hash gJzoch
+axnFGRNYlHojKZtRhcFNXSFYWbRbnVvSYSqGfFnxsgrdxAOSWOjrUDLbRFKqerPqI
