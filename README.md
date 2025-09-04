@@ -1,2 +1,2 @@
-Day 106 - Hash VlTgts
-uSVfmLDPdWHkkurduWgcVeQUWHuHwchQHHXVvMkdXIOGZmoGsTKRYHKTeDdTQCvYpZYwsPyEXGdpbEtPmLlUVyTeakoGnz
+Day 106 - Hash JqEVxF
+tBsZtPTBDAfOdqbjhMElgppDNTosFcafsiDeLfFizNkjLSHOS
