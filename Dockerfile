@@ -1,2 +1,2 @@
-Day 106 - Hash GBUxIi
-gorXhbsfkFwnNsqHHoUPCZjRDmMnLrpCUkKrTtNRyJIdLgbFtDOOkfNOoNHmbfiWdiHSVnQviDaAvXqCCBVAnJLmDdjZbJ
+Day 106 - Hash sGxguq
+sXQyVrmeonTgbBfyZWCN
