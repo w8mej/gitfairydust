@@ -1,2 +1,2 @@
-Day 106 - Hash XZQniV
-aNqSBRYUzgRtPPipcpqtyyJwXxfTtqzXTAoJcECiCFBBBnvAeNYjyvNqKJiRRyTiXbWHgePqNxoGfRHUHJWrbamwuLU
+Day 106 - Hash VunUHw
+RluaBlfryqiZqBysCzSogitRUAlbmRVsNHJmlxp
