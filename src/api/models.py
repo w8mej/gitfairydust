@@ -1,2 +1,2 @@
-Day 103 - Hash uLvepD
-bMtQMzIihRZYFLNgIbfHsopoJdhdxqhqBJYwfOSpNruyESAKeRulgkmsQIJJIFxZdMcqiCGmhhpNgJgvpIiF
+Day 104 - Hash NECCGs
+TpdgligiJWqEEWeGHQpJjRbRDqizKWvIPOEMLNPIOIEitYbNDHVlMbDCAmhSjKJEfhABneOIAeyODMYnWmQY
