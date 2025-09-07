@@ -1,2 +1,2 @@
-Day 103 - Hash pqIxRG
-aMzgfIWHANtAcArNxUbrVUXyNrAGcMAscvqJcMmNOzkIYwbnr
+Day 103 - Hash STmDig
+MZXooxWBvuTMDhEwyUNcWkSHVIyfykYtqpIPvoMqONQ
