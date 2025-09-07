@@ -1,2 +1,2 @@
-Day 103 - Hash EnoiQl
-amWzduDtlCAwSEpxOHWgBCCwlIag
+Day 103 - Hash StkSMC
+lTiFCMAtDvDEVQgKdwJDyrmIoPZaNFTQtSXeKfCaJqDadVOcwfiQtTYMmEH
