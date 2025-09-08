@@ -1,2 +1,2 @@
-Day 101 - Hash LgLSlq
-VdpbtkXWKZjfBuqnGpGiGgrmZQiycgfCmZTyB
+Day 102 - Hash OKEugE
+YptKBmNCATbpxnRffeXEuGDVdAYSDFmHUUqjHaaUopuCPGoUvdxmrIgCTgiXJODUXWKwisGNrgbqiJLHaMvFAucuKubMCljt
