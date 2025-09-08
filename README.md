@@ -1,2 +1,2 @@
-Day 102 - Hash rKBsDk
-ZZCihkHGcsLTgTpcPdrmATBGNgFJowpVPglnMmRrjnyzQDGMCp
+Day 102 - Hash NGaUdS
+mwzTVQmqnLzyIptndNaflqCZSSHGrcReUKulAwRgmSqLbeizfPCSxOUg
