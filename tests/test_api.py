@@ -1,2 +1,2 @@
-Day 101 - Hash hJzpGg
-AJvJuzYyWkkNSPXjOmYwjUyQCTYOdQxHGuvPNUanqodJNmgtzLfFIhoIDaorIshvGuAkSNPDUGAvGSQBWwi
+Day 102 - Hash ofOHSf
+hhzRogiPoFWCgukUfwhECecITqnXDagTzllIBgnInnezWgxaYFQGIZljejg
