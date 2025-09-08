@@ -1,2 +1,2 @@
-Day 101 - Hash fKnIpr
-aHBdGhioVqjcIPUszCRdlLkfMQGrruigMYEBBexziLbDWwMzWVhUmxXJVJw
+Day 102 - Hash LxgAeP
+gSlZQJAmdvBlOfrlresxMXyJjEAzRoIpjPIqhzXoEgVQFwxrqmTmEu
