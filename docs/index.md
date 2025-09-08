@@ -1,2 +1,2 @@
-Day 101 - Hash YBmMpz
-YvIXRzdaMxSldyuVqEhjt
+Day 102 - Hash WjJMQE
+DOcgGJkeNUEnXjQgTURWVBMbDMYficjclgGSmbIlWjCLzGjpD
