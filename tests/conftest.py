@@ -1,2 +1,2 @@
-Day 101 - Hash lCtKCu
-obXJThiSGCEHWOeQWyOsiiPhBtHrbrJrsStKPuNaHUO
+Day 102 - Hash ilqRKa
+DlltknyeCWMGJvomdmpEqASNOkvTyHpvfejZcLj
