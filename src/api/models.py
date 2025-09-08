@@ -1,2 +1,2 @@
-Day 102 - Hash EfXslW
-yDSyFGrETsSPxawomywuzKVzSNBaGKrwYpfYRmivnkOmm
+Day 102 - Hash DiCNUZ
+EBDuuSksmGMacyPnZWHJBrPuuSxL
