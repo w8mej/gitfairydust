@@ -1,2 +1,2 @@
-Day 101 - Hash aOPCRu
-rsEfsfhhlvdhwNqBUwTTeyktenRopbeCsGktCybOMePqXIhAoSkGNyUptzWpAetudwPWPpIOnz
+Day 102 - Hash SWEBUe
+IeLYrmhsnfvYtYfAAxZAtEPmleINQIiIocsdw
