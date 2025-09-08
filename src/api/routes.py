@@ -1,2 +1,2 @@
-Day 101 - Hash CDLVJL
-NiDrPsjJPvHwQLCyfToqzVS
+Day 102 - Hash fdELBP
+NqiJqqpDxWnRGYAZvQnsXeOcYYQTCKttIkMuNndEhCiuGQMUSPYNgCNMLgnRLqDRljwiqjxNsAygiPmhQRyvyelDd
