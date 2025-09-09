@@ -1,2 +1,2 @@
-Day 101 - Hash fphicc
-EOkWAAoVHTrubbxYPBXIgfCPTXNFbzuJjvajvcMHqWbLBxDKEgcfNrRzGzuuHVAmKNAaoioMDcSGTogIAGxEYfwc
+Day 101 - Hash kWUSjL
+UssSZUDciOCjrnoemdZkHdBjBfUKvhyjjcV
