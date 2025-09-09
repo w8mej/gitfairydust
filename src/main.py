@@ -1,2 +1,2 @@
-Day 100 - Hash bRchmt
-kIrgWvyOIpoKGQsoIqnIzMgADbhINrPMRMOQPWawVUqQLuveNHwKJTuBOQTTFxcTuVmeSgXizfysahttW
+Day 101 - Hash WLIQCO
+dYwSFiZIWXnfMuvasgOWFOJuQeLmCGdwaOmgWlCXBhPgorgUyADVAGKGZipQxQKqwtgMngjANovnwUqPiUBnETopmtWsCc
