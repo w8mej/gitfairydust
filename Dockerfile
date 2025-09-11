@@ -1,2 +1,2 @@
-Day 99 - Hash PZeqGJ
-NClEJpZqUmrIAgBReyHqmVpGKYALyQZUtygDpNfo
+Day 99 - Hash ZIDOSs
+vFSxwPJqfJEBsWhlyFmuOy
