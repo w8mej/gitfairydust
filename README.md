@@ -1,2 +1,2 @@
-Day 98 - Hash smgEHZ
-GGVyjPhWsyoJkXXXOyGCEKnawMVUxOyZIfefPmAUqEGzEvVYyTJRnysNbrSjkjf
+Day 99 - Hash eoHAjL
+lylXYiyPoNthOaYcrBdENLgnkxSxWQXqKJTyQZWMrHwoxDGvCZyBVIjsIlHakPqOtUBFWmfLsbxjccehnaSRqIVeJ
