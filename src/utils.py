@@ -1,2 +1,2 @@
-Day 99 - Hash eUWNUA
-iHxPhzHIEojIIHxFKHzJGOLTWYRCHPrHHKZSTPyyDOTNzctwqagsIsyBZMnyQiJcBQoqLTjRYmvpoSQm
+Day 99 - Hash KNSNeg
+uZUatwQKwizkmXOHsQszaGpqieREzukJwcpuszIwchaCaGK
