@@ -1,2 +1,2 @@
-Day 98 - Hash qjVKLQ
-bvlPZkrvXzYRbKcukEAQgHJHWhggIOEsRuPqsWXmKjisjJYOPxzskIaDCyFBfopvpVWzailjnEPNAQLDiezretMBqNOI
+Day 99 - Hash bzphah
+mlOqejRbAZXSzKLwVXtXGDRcsmUeWDCHpapwKbdwaNmZBNqcHWLyldSzlHuskKoNuLrGTugSrjKTPerBOFGqFkglCWTBjDub
