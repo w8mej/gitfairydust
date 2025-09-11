@@ -1,2 +1,2 @@
-Day 98 - Hash lDqSMI
-MIMJNrrWwtkUQRHvKTBPpTpjagCXZnkLEfuDpWTVxaKjRWZYeVpOZcsnijOfUEcsyfRlOqXQWcEzbWj
+Day 99 - Hash NMBQsz
+KXyzFXzVuOZVKiGiQJZpEErfWxEyamBWCicxJXyydfYrAYrHlIqjvKBsdCLxTUCik
