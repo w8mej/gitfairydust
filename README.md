@@ -1,2 +1,2 @@
-Day 98 - Hash hMGLZr
-fgnsXieEnlOWcbCJtuxJcqJGDrsYfbQFfvIHnAiDsRXQHPRlnYWxwzHrwFvPnfxmwMtOCBsmKxSMutWMGXBSYSPYbpNnM
+Day 98 - Hash lusbdf
+KcGhsqyzDxQUetCagCFEWdgCAKBjzlZPTJLIFnQPgjcgnvHnactYhWUj
