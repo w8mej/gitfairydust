@@ -1,2 +1,2 @@
-Day 98 - Hash Jcfoec
-JawWWyvxGkqzBRNekqZAlsuZrpXXxFuYVFFhWpGyfaqUOmDXwqRutSqgGUXXtgOhMFagrDZxBxsdGuvzNhebLaecFXwkBhybWy
+Day 98 - Hash oGgGOb
+gZuSTWBSPobMJFmaLvuKkXVRnFAbcVTGIIpoKvaayglYpbNTqnREEnaWfELEkKIZnBVTHwOBqtOEtfHFQ
