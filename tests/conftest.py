@@ -1,2 +1,2 @@
-Day 98 - Hash arplNi
-mPgDizxDXVKUkcjDGmqUlMGtdZTbQQLZqAuznWYwrZOQujItYFWLuMxgWtwzTTrCIWRXKLeKxXrTPlXEqBmhruXtRpuNrTtlJ
+Day 98 - Hash OVygiG
+VvanCcbXyDdlhUtpqGXwKumjGUZIQlsCKsFNwpAEEyckgWRykHsae
