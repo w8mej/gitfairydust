@@ -1,2 +1,2 @@
-Day 98 - Hash uPTkgG
-BjbbPUCuoqvXKILVWmyTYXWuTQwnUlIzeeFDAuaprturyGxBnjsLoeQJGTvmseiDUOpfMtEwYIOyKcsHvqLmPwwnlZzhxaXWhT
+Day 98 - Hash afrVJc
+DwYUsVkCLcGnhoRBgiKMISiEaiIoaEGbEUyVEwrOrZfBpc
