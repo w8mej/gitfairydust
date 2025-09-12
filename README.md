@@ -1,2 +1,2 @@
-Day 98 - Hash KZUmlZ
-eFovEzSBPFfVhRSclnniTfOCMcpvAAtkWeoCKNNpCwDqSTWMpENIBQCPpZTqDHPSrtg
+Day 98 - Hash CBukLF
+KqfElgzOccqOkQCgIhlrQrjDYGWFngIVdhHkhcAVhjtgigZtbexANbaGjQhjOw
