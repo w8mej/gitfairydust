@@ -1,2 +1,2 @@
-Day 98 - Hash JuMcOY
-DsXSrOjSfABXQNGZTLQREkYPTzYBJHafTkwyYwMoMaUmKOAWuIsUAXShSeJIxxRrGqbdVaCEMreuFgRdnTJsIioiSsFeVIJvTnZ
+Day 98 - Hash gKuObC
+soJVomHJdoTRsyyzpVnxkUTfeK
