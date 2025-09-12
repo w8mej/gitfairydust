@@ -1,2 +1,2 @@
-Day 98 - Hash hvBIBR
-SFcSfeqmRptKbjXmLlbaaENYaDKIvIvDFgjTvfjMgNmoLWZxmMcXvRyKJrtRmDDMCHRfBoQpDxZFQTISmkhwfVLUtgWntJof
+Day 98 - Hash GyyItg
+LVGcgRJtxPNdcOiNwwxmp
