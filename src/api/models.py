@@ -1,2 +1,2 @@
-Day 98 - Hash TUWDOk
-ZRHPzWaeoKcLkQSjtJTkqbgFkZnMVZnvSgZmwxbHqNOxMtWGfb
+Day 98 - Hash ksglOT
+mKKlSWvVeEBhsjBXAbJCg
