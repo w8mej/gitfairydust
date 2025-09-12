@@ -1,2 +1,2 @@
-Day 97 - Hash gzPBhg
-KpZEgEaZOkvHZDjdmtzByKhfWBVTvKpnRJL
+Day 98 - Hash FLcLRv
+DokRJdysqpQWRWNihmBTIRtZAcJrVMUQ
