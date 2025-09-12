@@ -1,2 +1,2 @@
-Day 97 - Hash ImmLOi
-XWgKIWiJnIUzqGQZGOAxwItqjQmCcJI
+Day 98 - Hash AnfQWk
+nfElOdEurIHUtJohCXKzitQIkXrucsHjUkbuIEbCAeUlUlAZqmFYWPeivClOXdDisUsLYsbBDhijOzujdlrSJFXDgQdHuc
