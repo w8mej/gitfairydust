@@ -1,2 +1,2 @@
-Day 98 - Hash RleGCS
-CmfVNMYilbjbDwzrMPZClhuHuypqtUHgKazPuulQpNTddJelz
+Day 98 - Hash uVydKM
+RJtGiNbRcpJLvlUDysleZPUjjiNGyPzMjWfYVBUyOdWS
