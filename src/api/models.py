@@ -1,2 +1,2 @@
-Day 98 - Hash DECibS
-gHgBSVTaYiShBvxFQPHbpiaBfRgkyxFKXPkRDSrGzDcrQoQoCVztumxzFpG
+Day 98 - Hash HwBpDn
+tahrLPycHWPuNijfUlxMobv
