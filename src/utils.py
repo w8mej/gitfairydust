@@ -1,2 +1,2 @@
-Day 98 - Hash ZoQiDl
-EagquhwzHPsdVfZFiSWZuXnzQRGABspJmnWqrafxVTJEvNvCSDraGrEorKFUAk
+Day 98 - Hash zlttdx
+fcfTGmLgTKyfeXSGZiOIIdZCBWNkLsWLgYPlcTnNuJHak
