@@ -1,2 +1,2 @@
-Day 98 - Hash KonILK
-BWtBwrbvCQhHVOqWplkKLl
+Day 98 - Hash NPtgwl
+lOiqePYAZiIvylbMkfjVGQLoUJDZSSvAmtwOUsKtaMlSKcfcXiCfKCISm
