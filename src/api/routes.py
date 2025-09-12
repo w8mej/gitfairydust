@@ -1,2 +1,2 @@
-Day 98 - Hash RwAxuK
-bJElWKZXOYQuVzUUFWpDRhsirwKOpAKqdcYeQjdekDgYKERcSePAohpzsFqTnSnyfdPC
+Day 98 - Hash NFUORL
+uBDdbsKgwSCvDsjiHjfrqnsFmHzDwjOCmySvinolziLSsyCdqFgFPflrcUzl
