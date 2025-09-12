@@ -1,2 +1,2 @@
-Day 98 - Hash WsTXdW
-bNFDnMOyAmWVWstkOJSUfJjkdEYGVfQvhHsmDSlpXeORQslHmBzZkheuZByiqAdPSexClYyoIPGdWQdERtTWzIcDEGFySbGhpvrf
+Day 98 - Hash DGATGU
+buGKwbvxrKbtAdpbyqCLcQSCFdOQE
