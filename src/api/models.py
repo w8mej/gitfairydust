@@ -1,2 +1,2 @@
-Day 98 - Hash fsMahA
-BRNVRGEwMBVPBPCznVALXkIPaUzfhxaElEUOpJxSXuuKyFWQTCcLAUoOlkFoXE
+Day 98 - Hash DECibS
+gHgBSVTaYiShBvxFQPHbpiaBfRgkyxFKXPkRDSrGzDcrQoQoCVztumxzFpG
