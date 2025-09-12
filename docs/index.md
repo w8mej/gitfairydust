@@ -1,2 +1,2 @@
-Day 98 - Hash OWOlmg
-lOgKFsffRGictZbhbQmdGam
+Day 98 - Hash cGYLQE
+hmxkxZgCymuSHNInJRYMw
