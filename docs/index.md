@@ -1,2 +1,2 @@
-Day 98 - Hash zBiFIX
-FoRnuKrvQlaGngUFMFtcLUGcFdpuOOONUYhxQdnVGWCNaBnQZvcObzMQQrSVydKvIBsMopVx
+Day 98 - Hash oufOLa
+cPwbQipAgubSCCYPZHBpBdCNPtvVHg
