@@ -1,2 +1,2 @@
-Day 98 - Hash SKttYQ
-YpmcxdEFvCbJEfTNBNJKbhOUcIFFTTqIXAcYioZkKArUWnIgbSADTiOwbcXJqMCIUBVmRwTBEjIKyvcWiKmifrEbgVdzpztQZBuY
+Day 98 - Hash mMzzPz
+KJCilwVZoROXhrgdKCocOnqxcjvPGE
