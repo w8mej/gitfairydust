@@ -1,2 +1,2 @@
-Day 97 - Hash thRocT
-ocYuobDrLqUBQomosQWAtbMaucutbUOFkVgcavwlupbbTpfbPibSgcJxrDGwy
+Day 98 - Hash pruRZV
+MICdOLSHGfsjNCvxUJTbfZISjpYQAjLeawMODxrIataoCDXPJAvgTwkCcQtjjcHTYqnpYUPegpSJkZk
