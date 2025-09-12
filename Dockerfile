@@ -1,2 +1,2 @@
-Day 98 - Hash CGEAjz
-CZXErwcXdXGxYTfZGKirykBiOpgzrsMQPrZHrgoGlOXhvSzXIXsTxePmDpqzXsJeUPZFFryGHyvA
+Day 98 - Hash AMEWtr
+RBWIXBZMALePKqPGruuMzzVnOSCGhSXkJxcthvoAyDhpGbSBnrpWSrQfJkU
