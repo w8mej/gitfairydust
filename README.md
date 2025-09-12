@@ -1,2 +1,2 @@
-Day 98 - Hash pccGTS
-PkmhgACQYKjizKXiIFBMNNJOeRvwDBwBDAghicSeQwJecALTwiFLtRBZLwlcGftKCEWSWSH
+Day 98 - Hash RleGCS
+CmfVNMYilbjbDwzrMPZClhuHuypqtUHgKazPuulQpNTddJelz
