@@ -1,2 +1,2 @@
-Day 98 - Hash tBhEzZ
-UfQYqcuDdCPUfHOHwnmovbiPoPYAvdaboalJpqzVomnEdWQzTDCsxiiOgpbpetjToPQPgmJOEHkxolYNeFVxTrNZBsyTnjqrY
+Day 98 - Hash sTBDct
+lJXNJWRwrBLXLcLXjtOTPvXJEYcwMWAuuaZ
