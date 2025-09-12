@@ -1,2 +1,2 @@
-Day 98 - Hash Lerkij
-SsOKqpjXcFqAhYrFHubpFFSABQEfIePQBdUrxFmaroFUQGgTDBeJCAmBlzDlWiLsAqsyVSCXgE
+Day 98 - Hash PQdLxr
+XqjmBmBLvJwvvaksdSEMezRndDEGv
