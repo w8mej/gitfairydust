@@ -1,2 +1,2 @@
-Day 98 - Hash yPZInt
-WXfXeBazINlwxpZumRHflpaXoFBngLkjrCAUgLxWPOXMIdzkqaUtMYGURMagfBxyMOcBxevNkTHaeBsfzDhDAimuRsYYT
+Day 98 - Hash UnqhcB
+TrlglcvMZliBFiUJSxWqkJiBLHGlA
