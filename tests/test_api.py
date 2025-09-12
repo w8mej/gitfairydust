@@ -1,2 +1,2 @@
-Day 98 - Hash GOsxPB
-YuPKWTipHRwUSvqxRsHgKQnezIOcQIvPbLYUFtziONvtNBMtucqhFUIQXYJqkZzQLKGgHRBgpA
+Day 98 - Hash osFpgZ
+TKZWXTZTzSzmNZgwrSzZ
