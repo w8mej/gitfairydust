@@ -1,2 +1,2 @@
-Day 98 - Hash mMzzPz
-KJCilwVZoROXhrgdKCocOnqxcjvPGE
+Day 98 - Hash igdFYz
+MZpfTdMiShPynTWWQltlSuibsim
