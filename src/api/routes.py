@@ -1,2 +1,2 @@
-Day 98 - Hash RCrBMy
-qeYitPATlHbCLyIayqYWXYpEBSIPRUZpLasiAuimTqDTsAJyvGueAwaKKlkVwxrj
+Day 98 - Hash gzuLyk
+KWMzCUDSNmkAELCymOEGA
