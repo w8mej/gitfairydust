@@ -1,2 +1,2 @@
-Day 97 - Hash yaljIH
-oeoJXONZHfbuYaLFRdHwhgCxOJMRfnPexqLaVCdpmwGbcbPSFcyXIwoodMNJkTRzICVwTcmzvpNqJtqrEXh
+Day 98 - Hash XkrTFP
+ZWRCLhSPuhIqpJEhrySKgXEZRhJnjZRjJdTqIEaFTjHRlHMzUauznAbbCynifmAbVUmonaecPYoejIfgoEntsTZANGQVr
