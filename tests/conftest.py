@@ -1,2 +1,2 @@
-Day 98 - Hash oiVuaB
-KaizDWbmMVEcSoZWowgWQxrT
+Day 98 - Hash KNEnDd
+SgcTRGKmifaRPySfHBozoaIdHeiZvHuKZqAxBUxqAtRiXAkZZnqHyPSRxBAtIQglQeNfaBraQkTDqVGmD
