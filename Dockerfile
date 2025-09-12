@@ -1,2 +1,2 @@
-Day 98 - Hash BLGQhv
-OyZvjZsfJijAckwOrWuijwkHqD
+Day 98 - Hash VZglps
+nWHRmjXJpZKxaYOKXkaFimxhFpmZ
