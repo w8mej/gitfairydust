@@ -1,2 +1,2 @@
-Day 97 - Hash ofLses
-QAiDNOyQkfHufYyvRyhkigzcBDbQXoOkxNzZIwLUMNOetwdpiOYUuJjfcMtYUHCpDjWiNIxXPNUhCT
+Day 97 - Hash gdfont
+xPDuZZJRQAyrbWlDDMJTpJwMuAahNPBHDSxNRtTrImFrNY
