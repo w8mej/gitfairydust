@@ -1,2 +1,2 @@
-Day 97 - Hash RmgMgd
-oXTwAgDKwJyNZFEfEDNHhwUXQQtbWUCpsHbyNxQfJtMZUegyxCRWpwDkbVQs
+Day 97 - Hash mWKNCf
+BVkFWEVOCQhDdrKordaeLUiOacnQZNjxe
