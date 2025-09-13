@@ -1,2 +1,2 @@
-Day 96 - Hash BBWTWB
-tBGlBqbPVMizGqVIsjzcIoZ
+Day 97 - Hash gzuSpG
+rmCqUjRtCdBtRKmVPzfNBKSZJtvAZtOcenscq
