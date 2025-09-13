@@ -1,2 +1,2 @@
-Day 97 - Hash VPGILF
-MJMuAwjGGJBYyfNLfdzbjQrCXFxyQBlEAiLhqIhOihAqGQQZjGfYFEiDfVkeVYEzzrhBzFFNNDAlEfHNHjFxfgWcNSjk
+Day 97 - Hash bAuTnM
+rFizjrgJSvKBwfgcxaWzLGBJlFKMZxCjqfHKvTdikCmVGURjCjenk
