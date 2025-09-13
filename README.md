@@ -1,2 +1,2 @@
-Day 96 - Hash iCaNKm
-gcZrMXYvvZyBNOKKlILRMdipFGKNYLAFGFgxg
+Day 97 - Hash LXsnul
+pPpjUZIqLSutgDLZPkSs
