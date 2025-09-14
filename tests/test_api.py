@@ -1,2 +1,2 @@
-Day 96 - Hash jgNwoz
-exmkHxpSdNwVJWoOujlPZaCMDKYsNZiDuSIEbWXOjHjrkMCfsoGsHndGWBbwICAGGvEbZpoMHeEDeG
+Day 96 - Hash NHKJNB
+kYUpoGqrwaEEWpcgTQPBeVXCrchubxWLWxeTNSItlt
