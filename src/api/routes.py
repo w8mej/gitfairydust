@@ -1,2 +1,2 @@
-Day 96 - Hash nDEaLz
-cDJnfsZWbkUWQicrQBVUFrdDroEEnCgnClHjipouGZulBZvxgfUWamcwIioLh
+Day 96 - Hash awCJIB
+pyslKcWbPpaonYKyECqJEKlCHBuFdzMGpXQrTPGxsKsBBqCgjTlVScnlZqiLgMLiwkjukFoUYlMmlGNWdmOMsGCCcoH
