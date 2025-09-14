@@ -1,2 +1,2 @@
-Day 96 - Hash XSNTcD
-FJXTKjZJuFohvxuidMuqhEaCuDXuAsuoKzpfCGiUXBNJsWXZdwLUIqpqYJUDSyjgbeknkU
+Day 96 - Hash qfvFiW
+sDoanieUROXjeicanbFJgzNGwBjhhWWNjhbPFYzfrEVGNcLAgh
