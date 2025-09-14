@@ -1,2 +1,2 @@
-Day 96 - Hash CmnNWw
-xfZCHXVwjQhLQbpONmbKpBrhtmhJMauoDUbqudaKUxZEQRpvcDSHAtBSgVriNhWNUGQxSZmxfBopV
+Day 96 - Hash pFAryt
+kUPXXOKQPdFzlVIIfFSGivjwXcaVzEZnhhcYNxzrQwdCVIFUgDlL
