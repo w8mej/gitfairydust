@@ -1,2 +1,2 @@
-Day 96 - Hash qzRPMQ
-jMUtyuVSiqGQiuQSyOPKsXPrfPug
+Day 96 - Hash CkJuQN
+hzXAmAuINpMmasGoBGEVlVVBBoeTtJFjmGugTLUhNbcVFkwZmZBklRqdnNrEMmFDXCxptRArSDfDdXlgETgvOWYvhKdAUVbHnYfO
