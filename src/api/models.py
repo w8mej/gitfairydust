@@ -1,2 +1,2 @@
-Day 96 - Hash vCcCIo
-yJtswpWZdOlVEdVjgscYJsAkKmpCjPkYiEhKabUjUB
+Day 96 - Hash OoLzFK
+OBvdXYtFQolbQZkQQJjLiJ
