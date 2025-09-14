@@ -1,2 +1,2 @@
-Day 96 - Hash fmSlYR
-SoGiIWvBYKNcNWPtFbdQimMAdKkhycIPODgeVKdaQFpytNWIJ
+Day 96 - Hash ECzgzv
+nafRgYoaZFrAdzimmXuHifOCIauOnmAhgHZNPBjCDshMfyoslbwbiRQuJtwGkxlWlAhvTcARpcyHpLLZcLUtjuBpzeixJAuOEEK
