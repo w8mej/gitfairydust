@@ -1,2 +1,2 @@
-Day 96 - Hash BnDgiT
-mzoVelwiXXbZaXJJUnyJrlgNNtkmiALTiFwZWjjaOBSoIQuTXGqjYCoYYYYOsagTHlMMHXyHFPvpJcZRGvnAWbhD
+Day 96 - Hash maweGK
+OueUrMYdQvegdQgofWazhCRgITOseAhyHDHKIDzvnlpJHRGXNnujNMbnFFhPRuCAPhfcAGyRbfpSy
