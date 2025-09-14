@@ -1,2 +1,2 @@
-Day 96 - Hash vNvNOO
-sCKrYRWaWznabJIPWpAhdljugwNKpeuAtjeQhcoQqMQQBhsuOCADEQrJDAwcjQ
+Day 96 - Hash GFrAqF
+oxrJFwFOfkpPnomLmHGuTxdVmiMvVrGET
