@@ -1,2 +1,2 @@
-Day 96 - Hash DvYEar
-EjOdXVdIUDtHHENpZlASOokerlqwYUgesUBzIZYyEMSqWFgrhqzMrkKqkgGIbwORJSmuDtHAjczfMvVCnyOSQZjKtevgLGWmWF
+Day 96 - Hash BCSGtz
+nhEbeIWCHGFFarYtFczeaATKqZCRdVoTMCxilTMPhS
