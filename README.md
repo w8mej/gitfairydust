@@ -1,2 +1,2 @@
-Day 95 - Hash XkShqo
-tAjqTGonYjRFJmEvNpSRIKlSMctueusSZCxhBYyiiWrDhOaRwllAvcSdGOKNeyuNUJZZLeqeAsOS
+Day 96 - Hash jFyCLm
+KTZcgwRVeqhqPhveUILLcTvXIsnGyTofhayQItoptrFPiXyDjjkIgXOBIfjXEicCvcuHWLemvWontbnLCgUnGIwp
