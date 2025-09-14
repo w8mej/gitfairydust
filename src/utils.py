@@ -1,2 +1,2 @@
-Day 96 - Hash weoMiT
-mtktLKVJtamRGRDfVNCjPvysMWHSAxAoGGXbKsVtffygGxOoyNXZUKJZjJdKxWKFnMErhIab
+Day 96 - Hash BBWTWB
+tBGlBqbPVMizGqVIsjzcIoZ
