@@ -1,2 +1,2 @@
-Day 96 - Hash uuGLgh
-nOwKTMjbSCWspjyXCeYJVUqzzHyCReRRJtXHKPhSOlHTUbYWmJVqNsDa
+Day 96 - Hash ifdWGm
+yqAkdyrEbQLzMRnKMpymLDCSjprjSCvNDbFeIV
