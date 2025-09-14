@@ -1,2 +1,2 @@
-Day 96 - Hash ioFqYP
-DJOhLGfLhIZmCkVJShxJAaXVdldJXRlwCCLBEDMPkkaUdUPcrfwgvao
+Day 96 - Hash vtuERL
+ttQgoBSarWJXtkJBnIZfrVjFFnFIDhqHqCKgRLPcIjxAOSykfWZMGtJYtrGdUZlAxcSAqDpRQhqZgEvYoabpAoyT
