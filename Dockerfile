@@ -1,2 +1,2 @@
-Day 96 - Hash kcuuDg
-IJtLhbVjumDgkEGhJvhCxRHJFBYorQFdNafNTbuutBftdSlZpTUdgQdAiosXGWwGdCyYmRoKYxqgRzrVClwa
+Day 96 - Hash ltspZi
+QWLAPPYShWOvxHGWeaGGs
