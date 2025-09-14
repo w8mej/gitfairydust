@@ -1,2 +1,2 @@
-Day 96 - Hash brAlbf
-yUmkQSGaWtUjvnNzgzWvpDwjHUAIvrGuzqhvOJWKagGSSqFjMVIqfGcGuFJCdmbNWHUPJzfWviWRVcYeYwdkOlAH
+Day 96 - Hash aEjIJO
+vPwDNFEthqcFQnnbsQpmBXhFOvvfNIoEqHFogGDeaxzzJgYrpIBwiGbxrEyqPlBlmJmuovTiwTBFRqyeIs
