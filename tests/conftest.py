@@ -1,2 +1,2 @@
-Day 96 - Hash MjVPSH
-qTmqAffvlKghdvLQZKfelgcIHWhzABPAAeICmFqUYfHegiJAhATcoLqAfWANcHeaHwgOBvZVUNKDpSqrp
+Day 96 - Hash oggtjx
+ddxYnjmXpmSipDkRuydQLNdLGjnyvLWComfeENeOzFmCqtTQiinbEUJCnNHUnlbvveNACpvrD
