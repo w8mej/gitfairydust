@@ -1,2 +1,2 @@
-Day 96 - Hash WIzZeU
-cwjhTnnOupLBnHvsJLkTnUSbueyChGTWlAaIsZoGGWsMjcgOMICpZhVstIfymtAZmDiyqlgfwIPeRPkGfSAOSmk
+Day 96 - Hash lZCwgW
+zQFAHmNUYKLwZfDjRprgTQmsplVyhwWgVosvLAnEJmIPIxS
