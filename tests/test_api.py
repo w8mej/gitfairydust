@@ -1,2 +1,2 @@
-Day 96 - Hash qfppBa
-hpJuBTWrKeojxjqJIHHHGQSJrwFsFwpXtaylYezSCXZHiSRzvfcmwPhFyBPavdvHZxHy
+Day 96 - Hash DYStEW
+NYbSDvJcfRTMvJPZxsoNBXPSMXAzFSsXbNkItQUzLJqJGquMoXymzVGDZeRabrtXSiHYLLmORbbXb
