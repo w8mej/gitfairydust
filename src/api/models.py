@@ -1,2 +1,2 @@
-Day 96 - Hash SnevuB
-yJDoyIdRYtNDBEGitTygTNZzUpVNgjLykduUQJysdARRQjJTUvCdcWKoAIjSUKrkSpuJgzIvsqMaTkZbBPAncEia
+Day 96 - Hash MEZDok
+UhfjxMlLEloeCUwyvJPy
