@@ -1,2 +1,2 @@
-Day 96 - Hash COOuIA
-SPEmfGAWTfptfbgifFpoqqPwHbZcDWlJjJxfaUBqCCnDUQAij
+Day 96 - Hash DKtWPk
+SjSwbMenkjzoRHoBjhyCzcnfEUzfsRweecUVQBLAZKvEOhITtMZxkLrqQ
