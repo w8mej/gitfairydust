@@ -1,2 +1,2 @@
-Day 96 - Hash eLPCSb
-gNjAkAkHtcvYiAydioTBEcfKdigxSNTzcokJzBWHIKTiRUvapzjHmUUNKxSveENaTnybDAXkkyhWkONTVNFHrQlXwXur
+Day 96 - Hash XyspTo
+jdzuGSsUwtahhDahioMyKItiVxKcZjTG
