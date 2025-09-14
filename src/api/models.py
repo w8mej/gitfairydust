@@ -1,2 +1,2 @@
-Day 96 - Hash MEZDok
-UhfjxMlLEloeCUwyvJPy
+Day 96 - Hash MUWeiI
+AgJHWmFlhueDRfLcEeVFwHDfDjSbpQbTLGZbQeMfvFLeuwKjjXMxy
