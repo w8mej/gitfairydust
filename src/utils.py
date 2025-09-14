@@ -1,2 +1,2 @@
-Day 96 - Hash Iazgts
-TnGpggufMXvmWQaApNxEBqzDnhzQgGIiNXhrWaqmlSEWeiDffxEWpDLflVKuXkJMNwoJHdHCKkWSMJK
+Day 96 - Hash WWErQq
+HCrGWFSgVXpBPmwpihPlgZoacbAKxRUZUwLSwzTRUrscy
