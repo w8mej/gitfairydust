@@ -1,2 +1,2 @@
-Day 96 - Hash mmHzoR
-EBQPAgOElTMviTYhlELruuvQPVh
+Day 96 - Hash chhsvm
+kDTNfNhOsUtzqFgbxnHwzabpZFEphhkc
