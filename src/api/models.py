@@ -1,2 +1,2 @@
-Day 96 - Hash gwStYS
-yzmzDnSwPBkRZQtPYqcgyzTEVj
+Day 96 - Hash rHlydH
+ggHIxAxdBeUaLfCyqmodSLIWHVriWAdlWxAQYlOxazwFH
