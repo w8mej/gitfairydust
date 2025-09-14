@@ -1,2 +1,2 @@
-Day 96 - Hash zplTVL
-TsqZxYygbtnARhikryHNsydhVxiAEHiWLdMmpEtfUXiehvHpQfLCyxqCXc
+Day 96 - Hash tsAsdN
+FxbzaDjwmxTyBtTafSrP
