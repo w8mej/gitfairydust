@@ -1,2 +1,2 @@
-Day 96 - Hash EURygt
-kUruCuRRWvPDdEwlmMJNpmFiPfXSnxfCsGUMnORZRUBCbzuwsldMXGsClIBYqENBuoBpqJYtxz
+Day 96 - Hash QYpRPI
+OSlmeJQQxaMeCVLurOXeDJYQ
