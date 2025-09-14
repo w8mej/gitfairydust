@@ -1,2 +1,2 @@
-Day 96 - Hash ZnoWfc
-EBGNJVaAaTCfzBnySOCjUYgFwpHChWTeQmyXenVWJqIHFJtygvaurtFRjuCmczhgaoIfarCcwn
+Day 96 - Hash esvayT
+IVFAvtXuNiqlsujmLdzspJdGZ
