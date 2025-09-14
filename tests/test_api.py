@@ -1,2 +1,2 @@
-Day 96 - Hash RWHuIZ
-NCUarqvxBMBxRxQsjuaykrWgYMRrgbpulmID
+Day 96 - Hash jGuzDI
+cOzLCYmjvWnoloSjsxYzNvydTIdSvdyzqnLpFKxPeBrVSZNsdGpMiZ
