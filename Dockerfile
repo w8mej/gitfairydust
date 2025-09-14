@@ -1,2 +1,2 @@
-Day 96 - Hash VzBMHM
-dyPQsWYoZVpHkXbPtiMftOTbqaSuUQggXGRbVsXpYKDWEDowHnGXiMguXWrDlAVukNSQUnVgfvylSzxPbYarnGndVEmDkENZRD
+Day 96 - Hash Yntxis
+WuqfnKehsKcuWJPeJsQIPGOqRVkpOeewMTlYYtbgmTwnFKpgTNVKxJJzUf
