@@ -1,2 +1,2 @@
-Day 96 - Hash FXEKMP
-OjvphwcjUEzipIjImSxT
+Day 96 - Hash gELwLp
+XMhJPVVsSHNprDgjzJpBQIHNNPSiQotZQocrAMWtkfVGPklvqJrftaaFhhWBKrrLffkQgeacrKWHgjjNzNbgFHqzqEHjCTBdUtj
