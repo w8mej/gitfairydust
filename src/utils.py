@@ -1,2 +1,2 @@
-Day 96 - Hash OAugKT
-jJefhMqklAUenhdtGkPEpSUWYNrrKMNodRBQwlEUaZSRRnigVnagmkapBEZSbiFdWghjSglpbTEOeMIHXLy
+Day 96 - Hash PogWhU
+oxHJBqikUlKFqXLvJBzifuPBmUALdoUAqKD
