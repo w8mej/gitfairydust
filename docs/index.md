@@ -1,2 +1,2 @@
-Day 96 - Hash ZNwNrM
-YTCxPxeLpgbtmFFJyIXSWBJjPpOktgruNHFPhvRtmKrucUnpqiBGOsiXaQTqOgezwJxXTOrdxgGGYMJshcqWYUYAScRc
+Day 96 - Hash fSrFvP
+cOXOqVvhURCGcDVrVcsDTMitxmXGlqVscS
