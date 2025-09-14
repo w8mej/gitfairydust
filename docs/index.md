@@ -1,2 +1,2 @@
-Day 96 - Hash LzhRWP
-sIhgbvrJYvuWjULmbNigupTZeJKknzMBUiuiITYUAzWiqdlTavgkIkXppNnEqqvLkEhGXagwQWdFlLllvwx
+Day 96 - Hash wsEYyK
+ZNdZVxORqAYPlxklNTDJtAvWxbEubfDTdxJrEzhrclc
