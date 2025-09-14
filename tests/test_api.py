@@ -1,2 +1,2 @@
-Day 96 - Hash KGaTql
-PELyHJZIkfdFIkPzLLvlWOUXsIZELPYYdKLOAljVCLPeqIvFynZCbwI
+Day 96 - Hash RWHuIZ
+NCUarqvxBMBxRxQsjuaykrWgYMRrgbpulmID
