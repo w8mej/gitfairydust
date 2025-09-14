@@ -1,2 +1,2 @@
-Day 96 - Hash OLNiiJ
-vgHzMrLQhgGaxNWnmnOFQRlyGWGCroWWxYCQnprFzoxxCnlsUOBSjnuWOlJddEhnDsQuyXEvIwUjhAgTUPMnpjUjqSAcYLOD
+Day 96 - Hash UntArT
+URomOvdWHoBjmoZwICLiVmjmuGpLYqROVNUVpQxnEGhPdrUW
