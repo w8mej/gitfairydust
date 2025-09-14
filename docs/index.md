@@ -1,2 +1,2 @@
-Day 96 - Hash iEbdts
-iDOoPJwANNDcUDqJrNKeRVAADvWiEUWYrBNRIjGtf
+Day 96 - Hash LzhRWP
+sIhgbvrJYvuWjULmbNigupTZeJKknzMBUiuiITYUAzWiqdlTavgkIkXppNnEqqvLkEhGXagwQWdFlLllvwx
