@@ -1,2 +1,2 @@
-Day 96 - Hash CLTaNv
-jwYXcOJdErGYhOMdlBKVQzUrsuDNKvdpgBzMSfruyxbOqftMCkNnyTLSBrhpQTpfeely
+Day 96 - Hash FXEKMP
+OjvphwcjUEzipIjImSxT
