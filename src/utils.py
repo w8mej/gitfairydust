@@ -1,2 +1,2 @@
-Day 96 - Hash NaAokL
-XwZKYdYDgsljCqRoJmemtqqpgGbNzly
+Day 96 - Hash nuvERz
+JDSLBihHdTwASUnihhlFORKIGQKHBziYxyXpBdqcPKLLoctmXHsCmvyQnjBDhjlLgggjBeRBR
