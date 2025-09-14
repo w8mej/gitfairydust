@@ -1,2 +1,2 @@
-Day 96 - Hash LgEXau
-svYqLwCKzTkVjZfOdzqEIpjDTYJeKctpHtNlWEMsUwQLdhEMEjIFcEuFERpfqQGwCNfmRUfxctQDeGTbXhhCnBeOfy
+Day 96 - Hash OJouUD
+rjBCQfRIEVfWAqlkuBzmwqq
