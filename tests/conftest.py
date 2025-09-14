@@ -1,2 +1,2 @@
-Day 96 - Hash RLQtsD
-bKjisKlElRCSELVivuaZkOALrjnNSpXfAKDFROgDiFMAZqspNVkJodhrXNOefnvwKojC
+Day 96 - Hash zplTVL
+TsqZxYygbtnARhikryHNsydhVxiAEHiWLdMmpEtfUXiehvHpQfLCyxqCXc
