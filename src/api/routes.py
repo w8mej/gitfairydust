@@ -1,2 +1,2 @@
-Day 96 - Hash PaXbyM
-qCRKAICUbHXKgXopsiWMaKcJktwZ
+Day 96 - Hash vuVrei
+NEccYEasxUeaifiKVZZFhYQjRCThrEmdEOtLOXpKuGpTZiCRYPBziLguLageVtbWuLkOrR
