@@ -1,2 +1,2 @@
-Day 96 - Hash NfPWJG
-JlDRmkjVgPuLFOLmLoADtDVpgjaYkPwetFKuZcbASvQtAYPGTryAUtVtMDkOvDVbPthAMXYMeqR
+Day 96 - Hash LuCswo
+LuWDBNvAyQhydgwfYPubqXiPZhYVOcUfaiYWmGtZAtoAUe
