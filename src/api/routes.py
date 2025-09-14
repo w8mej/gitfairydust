@@ -1,2 +1,2 @@
-Day 96 - Hash vuVrei
-NEccYEasxUeaifiKVZZFhYQjRCThrEmdEOtLOXpKuGpTZiCRYPBziLguLageVtbWuLkOrR
+Day 96 - Hash yEECAm
+ZiDbSlbyuApKttjOUCVnnNaKDsTCUdIiqeRlxZfFJGjIRfrhpGWNnscgZzsy
