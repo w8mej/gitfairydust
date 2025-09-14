@@ -1,2 +1,2 @@
-Day 96 - Hash hUQJKL
-stPUfLMesydOAtuCmxNCEgLUkkaOXeBhdtrDLrbaqquWsRzZWtnGUBNQKvYVqaCmfaKUBHUEvb
+Day 96 - Hash GPTwab
+bRvhYPnwGutMhzhzwPWUndKhhDQcmGPNk
