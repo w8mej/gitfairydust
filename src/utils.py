@@ -1,2 +1,2 @@
-Day 96 - Hash weVgmy
-YfxggEWjIWhCsTXgZKprcPD
+Day 96 - Hash FrToEN
+nzfVzPZCBYdInMwxeqxVDnLYuXkPTLuDSolyzYZWnJErahfiyB
