@@ -1,2 +1,2 @@
-Day 96 - Hash otfPto
-ZjpaHTLGEmgJfiAnDUrFUQtecGSwodUVtgxsNPRQGESzEfoeWoYrCzjzy
+Day 96 - Hash VPznNK
+sjFWLepyuZleNlIRgHwrFNEhnwkxpTiTtzKxOLcIrnl
