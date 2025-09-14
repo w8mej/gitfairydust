@@ -1,2 +1,2 @@
-Day 96 - Hash JiHdgS
-qaNXsoLjhbkIemrZeGjBNyRQVoUCFGvySHSECHfDbpoHqIhKEGreypsXXEoGzeWJDoZbVSZcHmXsi
+Day 96 - Hash FCJkSo
+MNZUfGjRjXXXVRrAdJTIHYBjbPMvnkxcpsjsYOpbTrx
