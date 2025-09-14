@@ -1,2 +1,2 @@
-Day 96 - Hash zSTSPH
-gvuXcRmxQMGmRiatagWbMiL
+Day 96 - Hash KTNilx
+EylGTUcJEhlQTluNolMPbZynIQVmBwm
