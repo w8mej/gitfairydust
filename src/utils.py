@@ -1,2 +1,2 @@
-Day 96 - Hash pFAryt
-kUPXXOKQPdFzlVIIfFSGivjwXcaVzEZnhhcYNxzrQwdCVIFUgDlL
+Day 96 - Hash ZsrdNx
+sfNTBPNSuujYtKhQrLzzdgPpLeRIPPhgcwYHPNqZEFgKJXBjwwjvSaurhBrqxgwlUxZrbMCSgLmnbjjehWhZnfcnheAlrRMZQJce
