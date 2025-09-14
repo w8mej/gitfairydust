@@ -1,2 +1,2 @@
-Day 96 - Hash kSnIWz
-woKRXmgKlvpACfaJOhKdxnIBATxEWAoDBOwbJVBYDYqKXzeSPqvCvhQqcSJQVhwfWvQbtmyROvqALsj
+Day 96 - Hash VHFFuf
+KSAHQGfNxUwzunfPoZhqHpBvncqwmcGBnWDqOlQkdREYABFXkerrOQTJZBZW
