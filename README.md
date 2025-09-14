@@ -1,2 +1,2 @@
-Day 96 - Hash utdIcm
-NXEcdoPeEcGTixGSFKocCqkpOBctNXNvUIpaKiQvwuPSDebNVuzYTUYZymGvecmlqHnCJgXEpJzIhwWjzZepoMDaVpfkElwsB
+Day 96 - Hash Dcldfi
+DKpUqvlIdSKNfHczMcgeUgJeId
