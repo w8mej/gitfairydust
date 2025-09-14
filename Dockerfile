@@ -1,2 +1,2 @@
-Day 96 - Hash agNUzn
-CpoqNWXwNECPUsACREPBKjeIVtKTOsnhWKefJqqFULKfsXEPWwCYhTvscmKfLgXSMgVoojuVZsoDbKdleTiUHLPFHCuBvUyhhhTt
+Day 96 - Hash LBQeEX
+rejjjLpJEsKjQNYgHAyRMAxvGJwFLKxOYAKtwbPohNICu
