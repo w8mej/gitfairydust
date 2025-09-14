@@ -1,2 +1,2 @@
-Day 96 - Hash mwSREs
-LSpDRNvtffFFvPfTbmoysezbDgJwChIWQivwsitQDKnIwgjtczejmkOKSiKvzeIBkphleX
+Day 96 - Hash WIzZeU
+cwjhTnnOupLBnHvsJLkTnUSbueyChGTWlAaIsZoGGWsMjcgOMICpZhVstIfymtAZmDiyqlgfwIPeRPkGfSAOSmk
