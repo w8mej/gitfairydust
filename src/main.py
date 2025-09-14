@@ -1,2 +1,2 @@
-Day 96 - Hash HYSzOP
-BoKwsTuzDdCexeUVsgVGLgrgdSZmFOhGGNHgXkUDNtAtWfpBPhpHH
+Day 96 - Hash FsPpZg
+MTIqXhTmpGuezdIEibmkCTZUrIztikmXLtoZGxyXdoJuYiXNcUXmziovuIIorHMRCupR
