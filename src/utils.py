@@ -1,2 +1,2 @@
-Day 96 - Hash zoZfzd
-EJqgCKUNJfZuZFHGTNJqaWANTPMQzeqFyUsLBhspJroZqhhIjXkCWJyoKYIhWjId
+Day 96 - Hash kpmJgz
+qldtTZoIRjuzJVMptbBDEVBaERvzIcdpPdkPJVptUQtbuvjsqGVvZce
