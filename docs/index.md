@@ -1,2 +1,2 @@
-Day 96 - Hash JYZYLy
-PDjQliiGgXfVjqafaLPQDgDvltKZXrZzh
+Day 96 - Hash ReFjtp
+sxUYFiLoqwaBVHMVdMvmQPaGYQAcUIDdNdFjxDlROPSCiLiAuJOqXfntVDgqBgHcTzhZyQCowVLxEhYZNCBRY
