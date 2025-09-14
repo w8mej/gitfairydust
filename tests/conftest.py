@@ -1,2 +1,2 @@
-Day 96 - Hash UntArT
-URomOvdWHoBjmoZwICLiVmjmuGpLYqROVNUVpQxnEGhPdrUW
+Day 96 - Hash nGXHSF
+hSoxiPjIQxuLOZDvDWEuDtBslUTGcLrlxWcuXmNv
