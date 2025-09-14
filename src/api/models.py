@@ -1,2 +1,2 @@
-Day 96 - Hash JuMcro
-ebthyNVSsnTGDAzLaNMdNq
+Day 96 - Hash RnEWvq
+RqHuklKEIBQfICQzfIgMBhGQKqEVPHdGXQFDbewGKuuYdEsH
