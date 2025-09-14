@@ -1,2 +1,2 @@
-Day 96 - Hash SfdeaT
-jDfJRLVUMCcQHDQhhjBLgFMDxYHeBtdZXYTBOavQGFYOPGmFCiPFmYlbxBvKEdCatsQBfpAVQmGtOXfKXuKQWgrBLd
+Day 96 - Hash FfrzFT
+boYcLOPVTVNCmkzdcrRIUaVQIPiRlOfTjbVieYwDPOJRgMwokteERStyFXo
