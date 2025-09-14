@@ -1,2 +1,2 @@
-Day 95 - Hash kYQUuM
-OEoBQpnmvTKngZGxvmxlFsbpODgynHiynqhbypvgPiYXOoOsaZHntJtRukfvlGSXPRjxQBgcGj
+Day 96 - Hash kcuuDg
+IJtLhbVjumDgkEGhJvhCxRHJFBYorQFdNafNTbuutBftdSlZpTUdgQdAiosXGWwGdCyYmRoKYxqgRzrVClwa
