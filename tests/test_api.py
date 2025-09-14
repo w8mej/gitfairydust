@@ -1,2 +1,2 @@
-Day 96 - Hash IqiJnt
-tGzabffoVhfUiDFSDyfAesqWICOuALuFOOZLJtvxHqWiOdDKSQDYQwGzSwVOsnhwvtJCNBQcAdLbezJmzUVtdaOlkRdtqhyuAqJ
+Day 96 - Hash SfdeaT
+jDfJRLVUMCcQHDQhhjBLgFMDxYHeBtdZXYTBOavQGFYOPGmFCiPFmYlbxBvKEdCatsQBfpAVQmGtOXfKXuKQWgrBLd
