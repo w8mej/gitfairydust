@@ -1,2 +1,2 @@
-Day 96 - Hash OJouUD
-rjBCQfRIEVfWAqlkuBzmwqq
+Day 96 - Hash SKitHV
+vREsaOjhPPHrdjLNXblkDMZqoAaZMJeLWHRZtKgbxugvXGUZNyqBzrIQxoGNhcurHVwhGTZKSuiVPiBWZmMWdlAAwxdW
