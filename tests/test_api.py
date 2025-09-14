@@ -1,2 +1,2 @@
-Day 96 - Hash DYStEW
-NYbSDvJcfRTMvJPZxsoNBXPSMXAzFSsXbNkItQUzLJqJGquMoXymzVGDZeRabrtXSiHYLLmORbbXb
+Day 96 - Hash vgUNNy
+QejhZioOIJPLUrmzyTTOTGObUQiKttUEAveFltpLxVTKEDZrvDDRDuUsuHDUPLcVtkYGznevgbbglGCz
