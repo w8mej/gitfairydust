@@ -1,2 +1,2 @@
-Day 96 - Hash zarQLd
-SBBhOwfTlgTvkaLEWriOcOkAiuGRWoizwFhdLAB
+Day 96 - Hash ADEnsM
+urpvgqFHdXfzmVkTybfKgU
