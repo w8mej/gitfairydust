@@ -1,2 +1,2 @@
-Day 96 - Hash yPqlJs
-MhMkZHaIykRGZdXUebhrZgYHKfYSnqAKofQtPLwXxNQbpxiKLthus
+Day 96 - Hash iCaNKm
+gcZrMXYvvZyBNOKKlILRMdipFGKNYLAFGFgxg
