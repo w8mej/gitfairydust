@@ -1,2 +1,2 @@
-Day 96 - Hash BQPCqY
-nWQcNWzVTDrAkEZBqhYtCwNPzqxscWRsGaeCNnkhMBBpfmRgmDuqfPLOSFRLbEmZDuWplQyIlXvRdvuGd
+Day 96 - Hash nDEaLz
+cDJnfsZWbkUWQicrQBVUFrdDroEEnCgnClHjipouGZulBZvxgfUWamcwIioLh
