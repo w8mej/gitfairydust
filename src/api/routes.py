@@ -1,2 +1,2 @@
-Day 96 - Hash JMvfRC
-gUZxQEjjBgWTIpHXXnsgE
+Day 96 - Hash XjjRXB
+SZnQicqqktGGRiItgBkwSrxAMHsa
