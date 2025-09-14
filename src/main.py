@@ -1,2 +1,2 @@
-Day 96 - Hash wPUdlU
-YWaeRbpeKPNJXGlTWNdbKGLGgtfKTTvEgFWUThtOW
+Day 96 - Hash bRAVEl
+BRJQsttNyJOpnIRZQWdKABhCzilwaeXjBRzs
