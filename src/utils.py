@@ -1,2 +1,2 @@
-Day 96 - Hash FrToEN
-nzfVzPZCBYdInMwxeqxVDnLYuXkPTLuDSolyzYZWnJErahfiyB
+Day 96 - Hash MwnmkO
+hvjTMHnKKfwlhNcezrLvGVacgHTfiuuCDumclCpjBOXTjWJPxdFCkPMGjDJYNNaaOsfPlynXyS
