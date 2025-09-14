@@ -1,2 +1,2 @@
-Day 96 - Hash CLiFmi
-eInMcFOfUBoyyLKLkZwmZSpfgKxfGrRwhEUlOxDuHJTxnVuswjuYvxNdjUVSWeXpELSGJEJmImDskmdGbAwE
+Day 96 - Hash XNwUQa
+dNjUpVAstHSBwxtulssVgtLCXnxPJYBNNdvgMPldMQvZXVN
