@@ -1,2 +1,2 @@
-Day 96 - Hash FXTYAa
-SKSanBgwTzDLwQhbTaSWUxzWVJdjbRXxiXkyII
+Day 96 - Hash FIdwRC
+xfMANsrZbrzfTnhTeAjnRduGIIaTZnkybhpVRnCgIsFzIPbOailCRlHFPYfaxWyOBbctbLlLVZsQaCseONluX
