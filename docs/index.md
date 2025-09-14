@@ -1,2 +1,2 @@
-Day 96 - Hash ECzgzv
-nafRgYoaZFrAdzimmXuHifOCIauOnmAhgHZNPBjCDshMfyoslbwbiRQuJtwGkxlWlAhvTcARpcyHpLLZcLUtjuBpzeixJAuOEEK
+Day 96 - Hash vFHVPg
+bNVFztLCTziPlzTYAPDoXxXwdEEIELVnbZcrNisjAARfpOdZknybDGLwnyxkCOPaRINMvRrbfAarIGdootQMjGNYbRbKNjuJHMTD
