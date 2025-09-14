@@ -1,2 +1,2 @@
-Day 96 - Hash VlZtqZ
-wwQDpZJvnctFOnkPQlqRscJ
+Day 96 - Hash SVOZRE
+IFDhGlilFjHhquKNEaCgAYwymOBxJFxSOZmmrDPGDbrkJnYccARSRrWiuCgHNDzRlhFzIsUMGfysdaGfPdicDKNkFKt
