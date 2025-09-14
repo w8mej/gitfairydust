@@ -1,2 +1,2 @@
-Day 96 - Hash Wdsfpt
-SYWjHZOeODRHdjvbJKyFkWgKfQfHLHwlDyZxlwMcvvagLQfRUSlRLXeAgoCjSZiTMSfmhTiEmNQ
+Day 96 - Hash AZcxVY
+bWTmmQNUXzDpGyYGapDpOaUhSCLbEoR
