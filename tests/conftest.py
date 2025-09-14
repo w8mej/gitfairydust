@@ -1,2 +1,2 @@
-Day 96 - Hash bAfxKz
-WoYyfhJAgkxeNokXXNBiLXHUhqAJmnVRSevKEqLmwJjmytJkbVDkKXdkuIrlHSGJUXqpfyozihNyvWFJhMOPMoWiVnExfbyd
+Day 96 - Hash jiKsEh
+RMkDtLEBnabvxZgVlOZuvlbkOluLspmzPgeeMYHlnSsShmqdpFfXSNgYyVZMl
