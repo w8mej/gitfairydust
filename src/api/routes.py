@@ -1,2 +1,2 @@
-Day 96 - Hash fiSIJu
-qIryFHYQFUMzYlgHKoydOSsLTjbBdWEhhHdIuDkcThszmSbnpzXJXtjcSKZYxQHLrFMyYPsbLLDNazjuGljTABYRuuwNyfc
+Day 96 - Hash FtPGNE
+lEoilDUVDnblsuzhKBOqlNderIJrLDajCIaAHunlOBOJLqiUqpdSFoSQisIaCEFIxHWvCQxWSGs
