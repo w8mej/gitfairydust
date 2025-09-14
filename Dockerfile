@@ -1,2 +1,2 @@
-Day 96 - Hash CMFCnZ
-ezFGZUMCwsfYzjMfXRbVREdeHWTmPJATOWUjfoWLy
+Day 96 - Hash zzxxmx
+VKGJTtWtxwijMjNTTHkCzIVRGJJEpTGKWgnneMAVPhUMUWYDjSVkjOdMGJKxeVhPmrqgQKxOtQjedmnGSWiB
