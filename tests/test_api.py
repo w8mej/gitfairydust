@@ -1,2 +1,2 @@
-Day 96 - Hash ZiuGAS
-tLnXVxNPwRnmByDXYzdcFYSAfnTXXYoAKHsKhLXYbNjJAEgjYDflWvUChWdQnHmWhBCcxChsPsERGjBtvLtQuzEUpWzQCvcpna
+Day 96 - Hash qfppBa
+hpJuBTWrKeojxjqJIHHHGQSJrwFsFwpXtaylYezSCXZHiSRzvfcmwPhFyBPavdvHZxHy
