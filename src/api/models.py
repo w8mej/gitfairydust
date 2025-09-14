@@ -1,2 +1,2 @@
-Day 96 - Hash pnSMyt
-UFfOCaXwjMXZVDiYKXidjNcfNqgvQducCDhFuXDHgIkVFMlxxbmEHGNiFRrXzZbccadELtcGWzhMglnvjCgDnxqJVicqUsmr
+Day 96 - Hash ohAZEQ
+SgUGTyyZTYmVZDfyIkSfFVapeeUKo
