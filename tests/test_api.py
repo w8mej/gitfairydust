@@ -1,2 +1,2 @@
-Day 96 - Hash VHFFuf
-KSAHQGfNxUwzunfPoZhqHpBvncqwmcGBnWDqOlQkdREYABFXkerrOQTJZBZW
+Day 96 - Hash zoFLvC
+APhBaQQqBLrKayijYKywQQfpXSnpoDfDSyFmfyhwyDcYmNPpfCQsqdGasXknaHpsoZejXTeSg
