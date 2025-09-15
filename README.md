@@ -1,2 +1,2 @@
-Day 95 - Hash tzNasS
-AeeuGwnGgYiCzaeCrpmTTqxj
+Day 95 - Hash JajcFJ
+kKhQVOgCBiKokDXHjYyWYdZQFSWTFpJjnyaUGDCaXl
