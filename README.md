@@ -1,2 +1,2 @@
-Day 95 - Hash RusPUo
-yMdgZvPFfGPTiYDOHpmUwtJWqoCuEsrUyuNUoJz
+Day 95 - Hash MrZXYJ
+CupfYxaMckgisUdfAGqHfzdsWBdBZHUieUFdnXXWpmKZoqVEZZphUI
