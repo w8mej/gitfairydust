@@ -1,2 +1,2 @@
-Day 95 - Hash nTLFFi
-HBjjLQUuwugwNpXlqRReDhsdzTtKgeIQoMlsNMhqGlAwQcGFsqmlGxnXyxYQ
+Day 95 - Hash Bmazby
+FxrcWkcEHbuZRvFnTDMTwmABDXPqyjYKCevwEU
