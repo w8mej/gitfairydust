@@ -1,2 +1,2 @@
-Day 94 - Hash vvPGoI
-CVZDTpshVbjdXLosUjisiCCWVutsS
+Day 94 - Hash BmMWiK
+zxecSLDohdSjtZrUukmdvSvmUOBCUAuGPqTVKZUDGjvIuYmfnGOIlFrrPCFIFLDWpcJWPyLVVMoHN
