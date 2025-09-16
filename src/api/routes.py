@@ -1,2 +1,2 @@
-Day 94 - Hash zARXGJ
-rjhafPlBtLvaXDJZulUwDKjjbCxRYGjpBz
+Day 94 - Hash EIsTov
+XjWttdQturxwnmkYIZSVuAFjbxQQDiH
