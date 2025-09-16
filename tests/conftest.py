@@ -1,2 +1,2 @@
-Day 94 - Hash UirrSi
-viWNwMvGIAkhkBwFfkSgsNTduSTLVk
+Day 94 - Hash sNjoTF
+vnuXqTBCwRmbULxQawnZKybLoqngQIdZfGhtitzuqvRzjEkkvjWFaaZLQcjCmKhvBvZRSgwtMpxsIGNJblUVOIGVQkSPrNqe
