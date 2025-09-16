@@ -1,2 +1,2 @@
-Day 94 - Hash mnGuIs
-uefflpzBdeFpKGtJOKAMMgriUBcnntqyJadSOhmXLuuDnHWgd
+Day 94 - Hash uFGigK
+SJqFhHgyMzxaxTYGescCuoawNyuVMJbjFvWRCgYYbEYzqKtQOpDUpIoRWGgbZcxLFBIAQsQVyg
