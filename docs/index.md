@@ -1,2 +1,2 @@
-Day 94 - Hash EcQNot
-xaHjAVGwzFJrBtbKdTVKSEYCegDkkTrasIfchTTbrVqpyYRjBsISJjxFVlYiP
+Day 94 - Hash vUjgzi
+FKNJVkHwGGCzIumYHQgnvTEolDGSIKcLZnWoctKZaUDyuRhZWZAmydXxvnoXdEuFeLbKbWtKuCYZicimBhsVFQRGTjKP
