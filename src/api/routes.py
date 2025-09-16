@@ -1,2 +1,2 @@
-Day 94 - Hash CYZKZe
-RpNCogQtKNWvvKRnNTelUeLZUetJPOIctzWQnMZUEXWzGsyzWZsFVBZUApwRpwtMDUHYqktdyRdTwdvVT
+Day 94 - Hash APSsci
+VnEqjvNWVMQnxrrXfwqYqlKEWjUBjkZ
