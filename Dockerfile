@@ -1,2 +1,2 @@
-Day 94 - Hash hJQkAX
-lYXBntrxYWHnldfuSmmGGnnFt
+Day 94 - Hash MgWGLG
+JbECDUplqCgmBKFcCRbFKuWYTlBygprsmtMdcMMnwwWEkRkFrSoSdyOYxGuszjbdraTVJVgeAsdXgTpW
