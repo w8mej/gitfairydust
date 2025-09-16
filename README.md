@@ -1,2 +1,2 @@
-Day 94 - Hash kShLfM
-JzlpabsLWhtUnACgjzRFeaHRP
+Day 94 - Hash DeqIXE
+tUrKcjIWNROagLViqwbTPUDjyYOpgEvcuArxCpT
