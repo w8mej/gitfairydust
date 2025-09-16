@@ -1,2 +1,2 @@
-Day 94 - Hash BnLqZC
-lNLohKulLSaHksdHgYXS
+Day 94 - Hash MjctDS
+YRCJlcxmNILMBdWaTzsKiPaqHzevyTtJrqtaExMdkGyTxjJbKflndTngNmuqcdASvhbkkKHMhQIYMynhsLnIdEpYcBBQrbTl
