@@ -1,2 +1,2 @@
-Day 87 - Hash smNVZz
-QbfAfKnohoraoLFWiLVUDloXZqkuKzqZAMPWaQzhsr
+Day 87 - Hash SQBifs
+wndTuSKuAlsPhONudrsUgqSMZfUGzVyLkBsaBuuimle
