@@ -1,2 +1,2 @@
-Day 85 - Hash jmOaba
-qMIDDzfFMrjNcMfgpSWKuabTkSngwy
+Day 85 - Hash LZWCJS
+FjQbTtLQQgmdKFGHSkjXhWJZTyNNiwSDSarCznsYHFSMbUDfJfuulPpUPVENZumKdaaGZuTzuiMAgguxeawjklfePPwSe
