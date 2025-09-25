@@ -1,2 +1,2 @@
-Day 85 - Hash LZWCJS
-FjQbTtLQQgmdKFGHSkjXhWJZTyNNiwSDSarCznsYHFSMbUDfJfuulPpUPVENZumKdaaGZuTzuiMAgguxeawjklfePPwSe
+Day 85 - Hash wXzLAD
+xnAotusKHWYrqbbvStQcBvBgtDqJtUQVdNqnHSqcXEzBgNSi
