@@ -1,2 +1,2 @@
-Day 81 - Hash tiSDkN
-HLIoFxRcLBKfoPNNOFkdvpujXTwdZeaDOeSpSSHCXrltPphNHFJsAFJHZSKybfYMYkFtqBNvmetu
+Day 82 - Hash dgSaZB
+OffVnXFNCVMHJumaWQSKJQrfmjuxpOOBoTPdIjgbfitHNwKrsuXYtRfxcbpgYcwxuOElSRiuTBP
