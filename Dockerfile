@@ -1,2 +1,2 @@
-Day 82 - Hash MinDXJ
-doHRKKzicYQoZCaQScTHctGCxfVQqmeGwWvkbmTYqqETEPtJuDkwSPmpbwQSLcydGKRMhUfzdWjDOdnBWhWSwrylMQiQVohduox
+Day 82 - Hash FQaxAb
+xKCKcdssOvrWCLRKnfmQDckknGBNbGZq
