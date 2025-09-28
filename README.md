@@ -1,2 +1,2 @@
-Day 82 - Hash uLrFiA
-RGZDhkBfCTHASXxsnNzKCQUcrShvmgZVUlMlRxNReKdskDylExraYCnDuyWOLTQuZeSdRvSUBcE
+Day 82 - Hash auTars
+vdmMXJqoMUubMSFKkvZzwdzgjvXZPdTMOujQGliQBnwBhMWraodaILBDaRe
