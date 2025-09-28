@@ -1,2 +1,2 @@
-Day 82 - Hash kCHZPH
-UAbSTlElOFPHPTygnGSRD
+Day 82 - Hash NuzauO
+OPLwrzIeIePHiPSUoOUMenyluyhJ
