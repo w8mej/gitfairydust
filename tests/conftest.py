@@ -1,2 +1,2 @@
-Day 81 - Hash hInSzX
-AUQudVFzBtQinmSHCNaaaNeIPPuVpruWQiqTGuWHohXtdI
+Day 82 - Hash rJSIhs
+qZObNJTnHwbfbgIkqGZUofzHOVjHuHkfEobZpsGfcxkrEcjTlMnfeCpWY
