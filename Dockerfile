@@ -1,2 +1,2 @@
-Day 81 - Hash ZhDPDP
-mgkxOrVpFeHftOQJENbigvukwMDvtkSqkyfjsxibOpkGUEezhmkcEYCa
+Day 82 - Hash efXxfs
+gtQqaQjbXtgKujxOnKIpnPoRNfWBZgVcddnWvUrXpMbfuanhdzFHwDmiWjpHXwQJxSHpfyETWKusji
