@@ -1,2 +1,2 @@
-Day 81 - Hash HaChac
-gycMNKEYpSrlRpbALmOcGIakfrfYlEpsXBKWPgJsVOTbcDfxkuPfCHXDGolkqFVnyllkyjrPGUoLw
+Day 82 - Hash JccawE
+hKdpdsDfQtDmHmjcCiXAaLfJdUjTskolWCcRroAZLlhUEcDLTvQeyOawqHHvHNLhmqxJahhmeXl
