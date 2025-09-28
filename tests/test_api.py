@@ -1,2 +1,2 @@
-Day 82 - Hash HquzYE
-qKhddtdHyIwhsDQillEyRSLqBILRuPcGDIhPlHDmHUKFVrutpEtkccCedJPJomOowYTbmpr
+Day 82 - Hash Awijie
+olvkIMNsSrdPCeoKTILbtxH
