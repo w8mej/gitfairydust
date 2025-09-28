@@ -1,2 +1,2 @@
-Day 81 - Hash dUrqqM
-UVJSnBApnPUUVwaZMOCOWVruXGFqaBSBaF
+Day 82 - Hash KynCgf
+SgOkpohODMhGVbCSzJqqTvgxvmdTykBzRVnGYvjPZuLEfNxiiveggjlBZqyr
