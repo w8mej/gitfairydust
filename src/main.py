@@ -1,2 +1,2 @@
-Day 81 - Hash uNsXtz
-pJCQSwfUfDxjcIDBKjyCoVWsetJNUHxQDBZzIRBhVijCeIJEVdJTAXxs
+Day 82 - Hash LogLXv
+sePqPCPKFknjohEgUoaXbXmSkOKhchnENdZjJTqHPvmBxWkKiaMVrZgbqKtCSGdhYdFCnrVUpCkFbmrbYJkhGwSpKvClF
