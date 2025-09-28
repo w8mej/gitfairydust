@@ -1,2 +1,2 @@
-Day 82 - Hash TOoLrC
-TmwjeMfTINeKFcgMZPjYGesYcnRr
+Day 82 - Hash CLnZFl
+KeyrNlDdQmqgZiSpiInSFLOxYZMOcZUJdLFRl
