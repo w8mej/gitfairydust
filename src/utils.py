@@ -1,2 +1,2 @@
-Day 82 - Hash tLoXmr
-oGOewgMGgCBRBQkShIWuMKHBtVohUGTJQpVTdLXJJQWeoySrBTlZnNKZiEIGVX
+Day 82 - Hash efHfgD
+AmtMdvctftexKtdORBKTejxVHEoPItHwSvWgP
