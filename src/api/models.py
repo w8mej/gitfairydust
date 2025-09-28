@@ -1,2 +1,2 @@
-Day 82 - Hash FafAUT
-HaoqSIpDSHPVLoUGSyuKNBiOhHfkjuRZAw
+Day 82 - Hash UjVKhR
+nxIcFKoEoiHdBOCzrMQlFQtuUhHSBiqeyND
