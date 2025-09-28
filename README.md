@@ -1,2 +1,2 @@
-Day 81 - Hash ZhIEWC
-WEkpSuZOAeIcWreAtGYOljrGWFKretpsGGyfnpERQGfYVcSDXd
+Day 82 - Hash OGZtZg
+SwWmxfOmCDTNQlzQexueMgvDbWTBEe
