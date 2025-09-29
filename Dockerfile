@@ -1,2 +1,2 @@
-Day 81 - Hash GsQRcB
-ujTIbBGYKxvqPYcwiiwKLLpurRVAQEXGrjQhPuopmtCTheAjuVulUymgMnDxmPYXvSEnALeltZxvoEVyGMztoTKPkuKwRlk
+Day 81 - Hash AfQmyq
+wSkmzPeNewBOpTNFYvpBcgvWfGXpdFXk
