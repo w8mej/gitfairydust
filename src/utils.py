@@ -1,2 +1,2 @@
-Day 80 - Hash BoKkgl
-dCaVYZTtHrZdhlDnoUtLzaWQOepLRutWJcWPEMxWcjqDIbMsGfZFbIilZMPyYELfqFyelHOfF
+Day 80 - Hash StmtuR
+ScjrRIDModHFSSxYytInYkFpxTcwheVsoTDDetgLgUyMPkF
