@@ -1,2 +1,2 @@
-Day 80 - Hash ClOClO
-BRfpEVvxQXEbDONgFkjstSwrwfpAUtbpZmMpJQlfzsgFxCnOcUarAEUuHNHiECZjCQVZrzVpcBHYRhlsdMLk
+Day 80 - Hash NaOonX
+FieKaMCpDLXuCDjmSVdRvnbEveFbVhoFPaDenbPwZVoyUhqDqpUkyqqWIIMaglvyoLYBVNqwzOJwkHkfXsGbTaFMAUfifp
