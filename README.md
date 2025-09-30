@@ -1,2 +1,2 @@
-Day 80 - Hash VGXOsD
-ZgKykbxXQuoVkShLMvnrpHqxSvTbPvZzLc
+Day 80 - Hash xorNET
+SXfevrNyPUWHZBKatcBPrTfMowvHbtgaDgZRXRrjOUyFErZWXdlYcF
