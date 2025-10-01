@@ -1,2 +1,2 @@
-Day 78 - Hash ccztPm
-doHXzUTejfLCPTYbkidQKuVICAbXjarDeBgpDVjhkXccXBfBLoSehePb
+Day 79 - Hash eLSHSS
+cHmjBmmyYpqexlVNHsbJltvEYfmaKfAwdfnyEfdNoylglnsCEoHKmNTVVXETVMSfREtDDKreAEWfs
