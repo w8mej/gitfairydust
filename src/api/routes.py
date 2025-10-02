@@ -1,2 +1,2 @@
-Day 77 - Hash IhvBZJ
-tqVJdYKsuDLMuNifcYxAuHdrLRuSbfrBmJSyubfpjiqIfoNSzvHTvpGWElhgsLsfWCFLFUqMJ
+Day 78 - Hash MUZVFb
+LFvOSCyvqNPgBkUIVJvrvrqaCgopWAVrSbEeWdjjKuCIJxSZGCvAwnTFXKPbTXyvoFHDs
