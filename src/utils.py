@@ -1,2 +1,2 @@
-Day 78 - Hash lIvOWI
-DUucEcorqIFVVCoIeJKHJnMhsQxmCORzRcyMjGQAGbClGNAcxJqlDQNMKcGbdTlgjqSLSqiKEgvbcdQSYRDRDFnihpkfnpqcYSi
+Day 78 - Hash dGWHZf
+vySWFtWFvaBwPlJcrCffyLZgZJGEzVaqNRkIrCQnHcFcZwSCwfBRKwVe
