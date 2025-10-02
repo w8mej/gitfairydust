@@ -1,2 +1,2 @@
-Day 78 - Hash waDVNc
-PhjIlnyAZnwJdeIkJNRCTvGsXJkmTrIDuZZdbnXztFMfKNraVEWpMbDLiILBBWOmgHUUVbnlCvHEikogMbscJgcftEvnbHjQSV
+Day 78 - Hash ZkVWNp
+EzCSBqyDKSjdGYwzFojUezemGNrgQftlIn
