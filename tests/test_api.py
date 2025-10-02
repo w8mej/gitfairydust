@@ -1,2 +1,2 @@
-Day 78 - Hash hSBuCO
-ObrViJXGirAmuwvdGMzwvpzDeOnRpQEjIUlxHJOMBGJnzwkzibSOTmDzwNGxMVkFjOhXHdxrRZPEsnopdkbukisLfwtCBZ
+Day 78 - Hash CCrcst
+CZNUzDROGVyhckgwmvbIydVKkIbT
