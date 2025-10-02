@@ -1,2 +1,2 @@
-Day 78 - Hash eRmiPy
-CRyjfLzNlbevhZIaKFlfbEkniySYLwnwWCOdvCkiVmNlEBMILqrElxIJkOfNvdtchqtGRgOsZIXDoamkoyOHnpFgXUEG
+Day 78 - Hash gDJqem
+GzbqZLyOcUWcyRGUaQRXhfkxjWJXjwPyLShAzpesfTK
