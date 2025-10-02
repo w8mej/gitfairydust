@@ -1,2 +1,2 @@
-Day 78 - Hash qmuOKL
-lGGMBhKFZhmEMYoRzzfnogJQTZhLsbzztkFGAMAjleiNaTmwgSdPsZFmOGiFtsKEAFvbIDqPO
+Day 78 - Hash LjjIjV
+XMsrLhggfswwPlqPOrhKGJTaDNPCvDRSRLSDBTXI
