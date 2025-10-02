@@ -1,2 +1,2 @@
-Day 78 - Hash dRiLlO
-sUSJglqHCbMKLJyLtYvcLKUJeKPJkwQwBOkgJhCcahPFiNCfyCVimqkZbYgGfwxbAeOerseFeeSTrhys
+Day 78 - Hash LipyvC
+jgxrfLkjpTLdqFnldLDojoGdqZsbNNRWSZJJopZplUMfW
