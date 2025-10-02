@@ -1,2 +1,2 @@
-Day 78 - Hash jgssMR
-XaBtETgDYkDfmItOFufArdNqRxhzMfgAtGApKJUsUXvarTtrTxNrTeyaWYkknUGYCNHmvyWNHPVguPwIleuYiLC
+Day 78 - Hash OGCeLR
+xNgChHQmLWqMjyovrELjuicYkwYSJYlTGSOyYXxytqNOTvaPjlFXZQgpFszruWwVQ
