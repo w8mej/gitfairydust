@@ -1,2 +1,2 @@
-Day 78 - Hash zggstA
-GzYvoHhXkQgjkdxrjVdimRTDoSoSTKEzPyiaXLhvfdkaJyIEaGOXNtiprddpaSwVeagMFawiCyRiiGUQqqR
+Day 78 - Hash srgVwM
+YcgHtaIziRAJxZlszebZbpKVkrdkCgVvaFdXrLZAllQvDUUrHfmzJUHqXpmalLE
