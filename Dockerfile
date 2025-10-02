@@ -1,2 +1,2 @@
-Day 78 - Hash ZavXJH
-mEGNlkabaSUYwFrqlExfSWacmIAKkrnYswEMtBNcBruzTQGCXmGfnJHlYJzBnVNTGyMFLXqMdQTsNJNMXeyMmCLaDKsgLE
+Day 78 - Hash aKnnZR
+aURDqKyrGQDSqnhjAgPrHjqLhUXtPRlvHdVWyfkPbxsBOzPcEOlpHylTgzXSFpRthoHUxkwsLjrpaevg
