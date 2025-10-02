@@ -1,2 +1,2 @@
-Day 78 - Hash YkZTFZ
-CHrFztaWUcoKvqjTzWoVfqjUdEUEtyEAVScNCuXXyViqZMIriqEHzeXMcRUuKCnYSAUMyOhrnPocpTVIVlAyKpWxSAwcilIFOJM
+Day 78 - Hash djerkh
+gUwhTkwtxGPaoqAhTcpDOwCXljpbPCgtMYaoJUbYJdLftFbwMbBZiuN
