@@ -1,2 +1,2 @@
-Day 78 - Hash CgXjtE
-aFPzQiKvSWwxwvxDRqMoGZLumdVdvyFLvjQukxdfaLqizvtoiqFXSgWWNkTIWukGSkkHKAjcUydiwhOeVracbSGCsrtCxLywsCkZ
+Day 78 - Hash cZFPjw
+ZDDhwlxoclolUsTnQUsSTVwcglminCFnBCyPfurEdvnMcFli
