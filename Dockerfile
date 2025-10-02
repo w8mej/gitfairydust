@@ -1,2 +1,2 @@
-Day 78 - Hash aKnnZR
-aURDqKyrGQDSqnhjAgPrHjqLhUXtPRlvHdVWyfkPbxsBOzPcEOlpHylTgzXSFpRthoHUxkwsLjrpaevg
+Day 78 - Hash VsyFgN
+oAfOzdPGSvTZNsxoFHBcgkmQyWIfhx
