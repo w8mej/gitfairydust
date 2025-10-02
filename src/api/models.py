@@ -1,2 +1,2 @@
-Day 77 - Hash AsEAJU
-CCEvBfkMbHwVvFRaKzkJVxPn
+Day 78 - Hash EmlRNy
+dAzmBmBTqZHxZSDHOFuvvCjqpswYOjOBKngdXuVktSkDpZFMBVHCoUKEuwhLuEExtWmYBatMfHSoPnZYVntUbjs
