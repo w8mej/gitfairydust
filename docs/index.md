@@ -1,2 +1,2 @@
-Day 77 - Hash LWejsB
-CGsPqIflriDEvYICEWZFsRyhhxIoSG
+Day 77 - Hash hgcbxb
+onKWAneibcXFdTExaQQfLzHfpdhPOIdehlChywrgHEaEMUQveQJIfvrnDRhLnLqYaUaLxcjwNhZMuCLTpzFneCIAwmY
