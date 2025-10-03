@@ -1,2 +1,2 @@
-Day 77 - Hash bfZIGE
-TiHCrooPkutuaYjUINrSCsBQpdtBnjTbxnqEvXDhFhPXTukDdvYJ
+Day 77 - Hash OISCos
+TQUYByOBUiMgXSIQMAgYwCDrEdF
