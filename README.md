@@ -1,2 +1,2 @@
-Day 77 - Hash VJMpTs
-lzmLtTZOoFIapCnDqMCKgYgcLsnzipQVPCQzXMHfAePTYjRhLsSpQKgwNWUytJfeMmSyMq
+Day 77 - Hash RJZUlE
+bMgLyIGqIEoLJacqXwzbiJOTSJA
