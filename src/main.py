@@ -1,2 +1,2 @@
-Day 77 - Hash hSPLRf
-VmuIYbYsVoyLwYlGySRrrdhOoNodqoMMwrKZDsoNUzHklkQkDBGSOsuzjIxUbZ
+Day 77 - Hash YHzCdA
+TscWyfFKXSFlRdmvbGXGiF
