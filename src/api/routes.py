@@ -1,2 +1,2 @@
-Day 77 - Hash LKaWVr
-cAotafmzPNdBWaoQBbjQbHVHqBwHdUAKZfWDbHwzNTJZIyDbVhRczpeQTYvOLDrnrVOGoLYVfjwmFjmK
+Day 77 - Hash Mcokka
+vfnOuxLxMeOdpAIYsvKZCnCnPZLhelModaCmvuJavsKzXwLdApFnhXiPUCTMrrukvPUDRsaPmNQqzNScrOwHQJM
