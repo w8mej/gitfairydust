@@ -1,2 +1,2 @@
-Day 77 - Hash ToqSTQ
-UAUFPsKWvlQfzwkiiQszVGWmUZIVqQWjbRSCpnfChvlFdQgdJWCefjFeOCJAXrSCOFXVDbdbXnypaWteWHuIyTzPuwTRFjrFuwK
+Day 77 - Hash IDrLCA
+MrkwKKIuAqUVgaOycXgcEzYyGuZADvudGAhulJJuwHy
