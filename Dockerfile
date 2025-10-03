@@ -1,2 +1,2 @@
-Day 77 - Hash RULUGz
-xJDRaxRpMgOYynvUcAkSSGUciSjUQgIoGSFLhNjDbOjeSsHwgUmPIYLYflRwVWejTCybVX
+Day 77 - Hash aLsRYQ
+VWvzlAyTaOESAhBPGNFyvVWnTGPcdUEYGOkYSXjsGrJrR
