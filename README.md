@@ -1,2 +1,2 @@
-Day 77 - Hash JCqIgM
-FCTDiKeqVPMtXlYdFeNYPBqdbJhxEhlbaQqgBBDddthBBafQlAqwiiLKXKmqeZOBWNS
+Day 77 - Hash aARGNY
+cKCqfmYDFijjVjVwqjWbXtbKFLYaZGJjnZMNgevxmWvxjsFqXnklvkByuusMMmXwiBrIBLPbKwdBMBbK
