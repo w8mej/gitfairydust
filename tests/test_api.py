@@ -1,2 +1,2 @@
-Day 77 - Hash RDyXNO
-cxciHlJBuNVPkXYXZQoeSuGNUynaKNetwMAFUgexgkhzKizWbXENWmhIhlLaEVQSOvRUiptLNAtsckkUctCTVkfVqoTlKcALX
+Day 77 - Hash wRWGet
+PETYRpirUOzIyefuXMhbDsxwziGUujlbFmbFSquSGLWEpisjUxfXAQpjJedqFEqmirsKIMhEWPZdPVXk
