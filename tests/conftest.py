@@ -1,2 +1,2 @@
-Day 77 - Hash KuJnCo
-kgogVQBmitWBrKZmmJSZZbpOqwgGenHlMoSxsCtXornaFgfnANhNr
+Day 77 - Hash sYrgTQ
+RraFsXOFMocHNGkwoToyckjXqORSpbatptSSBsRLlxMsxrKqxnKbDtswSVvnLHCrnfaYeTydgcgxcsy
