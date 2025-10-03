@@ -1,2 +1,2 @@
-Day 77 - Hash XDAIyi
-MKeLwsZMjYIBFeeDHOuRqamWzWwgZsVYPBjMnNaEdjAML
+Day 77 - Hash RULUGz
+xJDRaxRpMgOYynvUcAkSSGUciSjUQgIoGSFLhNjDbOjeSsHwgUmPIYLYflRwVWejTCybVX
