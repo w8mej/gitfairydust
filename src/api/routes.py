@@ -1,2 +1,2 @@
-Day 77 - Hash Mcokka
-vfnOuxLxMeOdpAIYsvKZCnCnPZLhelModaCmvuJavsKzXwLdApFnhXiPUCTMrrukvPUDRsaPmNQqzNScrOwHQJM
+Day 77 - Hash yNsVcu
+soMFSOmVJlKPhoGmWZBQswBDKdBGJcJgsracNOZwVCYMdjFlggLxm
