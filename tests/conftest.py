@@ -1,2 +1,2 @@
-Day 77 - Hash OISCos
-TQUYByOBUiMgXSIQMAgYwCDrEdF
+Day 77 - Hash UVvnRH
+ytYQtncHwkVPIiWrhOAOaloWMJzCIOwzK
