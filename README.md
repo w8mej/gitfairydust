@@ -1,2 +1,2 @@
-Day 77 - Hash gCHbqt
-vrbkLcCPBKyDVBIbOwBzVFPlROfFcONqBCGAKBzcpECLGVTkBLuqkIUpCgir
+Day 77 - Hash lichHS
+uUwaiFtiitwAVDleutEdDbzySmoVfqCYNybbSowjJkGBhzvVwTRlKnLhKqjJhVbjrJpjuXjqpzoiUAB
