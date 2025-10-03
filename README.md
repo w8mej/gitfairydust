@@ -1,2 +1,2 @@
-Day 77 - Hash WwogBl
-aCJTzcohwPsnumZWbQsNZecDHkEIFHXKrueFFHpmcItftxJomLkxdMUjbWSVvyraYWn
+Day 77 - Hash gbgtaw
+fgxpwqBKeCBPqyGYkyKWEkLwrteSkHIaJABKZDEBBsOfozZXVpny
