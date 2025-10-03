@@ -1,2 +1,2 @@
-Day 77 - Hash NxEGRN
-wfUvMdtAWxddbVrQuRHEYyqQURPWuVFFfHeVqqGCpGusrwIHUeewyzJzNAlcJZwJIkpWij
+Day 77 - Hash LKaWVr
+cAotafmzPNdBWaoQBbjQbHVHqBwHdUAKZfWDbHwzNTJZIyDbVhRczpeQTYvOLDrnrVOGoLYVfjwmFjmK
