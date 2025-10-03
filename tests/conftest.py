@@ -1,2 +1,2 @@
-Day 77 - Hash nnPwHP
-ovzPBvGGFXAgUTnaDwTXUMttEbbJVPXozbqBftDQcCoRnxuLtnrLtWqHuVxyjnCmLujtYyD
+Day 77 - Hash KuJnCo
+kgogVQBmitWBrKZmmJSZZbpOqwgGenHlMoSxsCtXornaFgfnANhNr
