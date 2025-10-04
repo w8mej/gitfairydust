@@ -1,2 +1,2 @@
-Day 76 - Hash YZylop
-mkqqFxPyeVCvLLcHrpWCGgCyvqaiDQH
+Day 76 - Hash jOQPzg
+nJmMFlJVWEAdwQQPunTSxDumuYzfOkaASGF
