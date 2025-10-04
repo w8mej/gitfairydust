@@ -1,2 +1,2 @@
-Day 76 - Hash DVIStK
-NTwPUTIhTIHEGwdozrxaeXylawBnJGYGrBMpviVaElueYawI
+Day 76 - Hash kDzGEj
+ObOSQCBjuKzAmWAxCcOXRIYqqidwV
