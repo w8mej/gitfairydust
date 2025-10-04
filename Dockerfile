@@ -1,2 +1,2 @@
-Day 76 - Hash VLrVqV
-aZiMVkYKtWfNcrgMWexeMVfucz
+Day 76 - Hash gIrZnf
+SckNMrLUJpOvWXUcxlPAfaXxrzshBakGTzIn
