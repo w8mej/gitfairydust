@@ -1,2 +1,2 @@
-Day 76 - Hash WuGgdt
-sMYeaxtpsephnbPmqsyiKzcgerJzhdituTDXcxcISrBChSVoEggGsvNXMqdJNFRogCecuDudIBz
+Day 76 - Hash pMozGC
+wfRuMqIgXXlpWdQgvNcz
