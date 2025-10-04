@@ -1,2 +1,2 @@
-Day 76 - Hash VGXYSz
-tBvpXzgYqJWYBOiGaWxJLYbbJkgsymDzQadtEGWdSCPaNXHudMaqzRpEwTSbdgCQVRuMNHxGuuhPUipTPVqQdptHhKUb
+Day 76 - Hash MyqcLJ
+LVLHXuePGwJDmiUpVQCIFFLnroUzJJeSOCQDBcRZenU
