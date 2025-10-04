@@ -1,2 +1,2 @@
-Day 76 - Hash BGIgZP
-HkDigPKzZZXWudvHgFGnakgRiKmfXmtHYNGCpGiWHjFMkzhPtYGAIghfaitdWpiPs
+Day 76 - Hash EZRNJA
+ZTgGzNyvvvpxXkUlfsWK
