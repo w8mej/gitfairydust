@@ -1,2 +1,2 @@
-Day 75 - Hash NnjTAH
-JXHdtvmJKgZTxglaNttYqMialYP
+Day 76 - Hash PMjpPz
+zwMMmvbUKeDYQYBxJeosxcZ
