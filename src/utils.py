@@ -1,2 +1,2 @@
-Day 76 - Hash FYStka
-nWcoBwUmypMheEAVBDdGRQlmLOYtBzrPuOBUSGSLpGINFWAQDmAqYdwRVPXDvjiibSG
+Day 76 - Hash MdiefS
+aLCorWbpdXqekJohMWFsdllJhABXCcOTqD
