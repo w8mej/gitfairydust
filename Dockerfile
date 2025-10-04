@@ -1,2 +1,2 @@
-Day 76 - Hash jnplan
-AUgDtgfqPBBoinKNyFjzrGAUNOurOfSgbfE
+Day 76 - Hash qNifzQ
+PhSpoCKOOaYfPPibIZtXFnfojqdfuoBwvEIDdZSU
