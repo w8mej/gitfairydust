@@ -1,2 +1,2 @@
-Day 76 - Hash UuALec
-NdcCUZtcHKcPJMgPYVpsLrWGW
+Day 76 - Hash VAvrco
+akzMXzYTKCHspbsLqNoutDTkEiaJcJzlQNx
