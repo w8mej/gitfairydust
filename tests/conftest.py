@@ -1,2 +1,2 @@
-Day 74 - Hash MpqSub
-LBSurIQyhYNdmBayaemJkwIdFazyxdteITlpCRRRVaR
+Day 74 - Hash hKPpeA
+WBUXrgUqtqgRnDPPguluLEIgZpFXIlaKRUDEYPS
