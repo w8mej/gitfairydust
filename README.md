@@ -1,2 +1,2 @@
-Day 73 - Hash tFaIpd
-pTTqHKPIQAqOjecHONnzMcSjJltozmkurnCslKDOMZX
+Day 73 - Hash CppWZD
+mfkWlyvcIdUcbQKbSDDtBVCnhJoPbOAKiClTJynncYKKaCsigHIniEvlXNHpJaxRWytmTrMoj
