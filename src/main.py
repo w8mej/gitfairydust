@@ -1,2 +1,2 @@
-Day 71 - Hash vafzQF
-gtglaXXEmdmngiqFKpRdRAngaEouCsTtKinJNPQBLXvMcEZPXQDPImgGZfPoejeulqlwvvvMBtR
+Day 72 - Hash BQYZTr
+RBwBejlOxIKbtPDNUAHpugmZadRFwhufbUJRwwuCPHJCFTMEEDOasktQHPhdQHASinEan
