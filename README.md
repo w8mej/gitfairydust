@@ -1,2 +1,2 @@
-Day 72 - Hash MatBQs
-WLDRdkVEYiyaISFYNEjLtMnEaxPWfnqPFAwAdvyDhNNSdxVROCaGoaRPzMeHmP
+Day 72 - Hash mOSyPD
+lOegzgzMopvyqMfDIdfNrycbUSxokLjnHyWdxkapoQ
