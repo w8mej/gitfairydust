@@ -1,2 +1,2 @@
-Day 72 - Hash LTiKkB
-LrBIYnHqyRuNPfrBtoonbzRQpvEeCLwuhjfaYlelPjVdwSHaXWUXUPtWXzXjrmVfhUyQGsGnZinUDPsepbyJcTs
+Day 72 - Hash arityN
+hxpXPeGQsSxNAwAnhZZRjPJmRoPIRopFUSGVgYJtvCGoOxlVYieIIZgduDXQfnaQftfrStlXODenup
