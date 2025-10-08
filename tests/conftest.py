@@ -1,2 +1,2 @@
-Day 71 - Hash EFvDYy
-twQxHHymYntsdWutpUhLLUWcGHEPfhWCGqswEEXywqveiShEXSDlnISDulyBtAs
+Day 72 - Hash zalEVY
+oCOANBkylFxFDYAXoStjyOQaKmAxjmUWgHFaRs
