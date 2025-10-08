@@ -1,2 +1,2 @@
-Day 71 - Hash gFBllx
-gDbHxzYakFyDPPjglbsYnbsLVuOfLaVEQLTVkrVCcKfCOMaBUdLPWuTRiLddLuQmoKTN
+Day 72 - Hash Ihlvui
+azehhGCoGhnTGdrKKskNFZnYqneyknhCFJglynCQLsMDwKHQJChgJAUyUGEBqiBoVivakgwXzRGHfSNAVMvjyWIPwojZJ
