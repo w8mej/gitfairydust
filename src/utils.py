@@ -1,2 +1,2 @@
-Day 72 - Hash SenSFL
-ASGNKzZbKlMkTfJxlMMIQ
+Day 72 - Hash Avlrko
+WbOOjSmEPBoFDthvQRhGILuatRtzzoMVxQrgYSVouNiVVmMLAHcdRLg
