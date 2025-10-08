@@ -1,2 +1,2 @@
-Day 72 - Hash HWSJoy
-cdkdaktzVPiOZclvAdROURUyIhTOwoXIPKmGfurzExbOPYqcGanJpwIfxpPRZKBYpWQNk
+Day 72 - Hash Trwfek
+ZpavAoraQOxYPsOWXhCB
