@@ -1,2 +1,2 @@
-Day 72 - Hash FMaggr
-hxHCbAAElqTiHjoxlGeGpVUDAnoyakLayBvTYFQirjORfrLENsZewhXvKQvceqbYekBWbAEtRm
+Day 72 - Hash kZfVRP
+KRueHLMHWkuKJJZGzxrhuWnxcFjnsaLSiqLrhqcpchXUArusLqfXswFcut
