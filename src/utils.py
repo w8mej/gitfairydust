@@ -1,2 +1,2 @@
-Day 72 - Hash DPsOst
-KuZFpjCBgceqgIIAfsfAjvInWWMfbGhfyqMfNPTnLadoGZmlAPhnNepGYnZtUSobggTBrqNnx
+Day 72 - Hash qgzJFJ
+XQAEkaCwrcSFmFDftWbtqtAKrHFmOImvSMACBTyBQxnnNUVSXKhnpzvEsgkj
