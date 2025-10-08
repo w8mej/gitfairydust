@@ -1,2 +1,2 @@
-Day 72 - Hash PsNwAP
-QpJqSAlGxLScoEPnohvaQOurSuxzVAzODA
+Day 72 - Hash aamiyu
+oQGzQrFfywMVzajXaimOepxJYOIhf
