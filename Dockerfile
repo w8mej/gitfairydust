@@ -1,2 +1,2 @@
-Day 72 - Hash AhrRrs
-LOOhqJSVIHPPjNkRwLWsGtz
+Day 72 - Hash GOfzzz
+VUsxmShcuqYqfInwtidywXVFNAzgnQtnuLYTbzePnxyubnapdUOjrSCluLhJEyfJwbxtnnHejCjqKXcEjkm
