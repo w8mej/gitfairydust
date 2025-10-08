@@ -1,2 +1,2 @@
-Day 71 - Hash EldbHS
-eoRTtQfvvvDQHshjNgwmugAkiMHHGljVzJBL
+Day 72 - Hash FSKzyX
+KJEzjEKzHKSVfeRjUNxqHXDopfwnmfiLiKypUlpTCqg
