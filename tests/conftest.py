@@ -1,2 +1,2 @@
-Day 70 - Hash KPtwXn
-SGcUiETSdcqvZinykCXKwdycRvjxzsSmyMYgslaeOFToWJwEDHlkArtfnwuLfQiKNZHnuZ
+Day 71 - Hash zVUpbu
+IixfiZvQctAOZXHWFpgXZVTIZdfDVFqp
