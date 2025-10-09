@@ -1,2 +1,2 @@
-Day 71 - Hash MqlBBj
-TpIRkXTMFEAOnGGzMsQQuZOUPhbNMxgrAlJfRcYNNwfmhnwcYWU
+Day 71 - Hash euVwYG
+AdlGvEFzIXHcVMmnYbMWZLPlMVRvSGfZo
