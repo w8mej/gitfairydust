@@ -1,2 +1,2 @@
-Day 70 - Hash MxjHur
-TCPBCmkDhJmThCsMBoFrblJHveafYxOevwfXAmzsvVXWPFTIOoJwXwKNLzrXdXgp
+Day 71 - Hash aQlMPx
+KVJDoONYAvDhbCBjgtsBEcZrnMwhMoEjxXSdUlvrh
