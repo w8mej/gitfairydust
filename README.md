@@ -1,2 +1,2 @@
-Day 71 - Hash umaTsX
-NoFxncCeWzOtOBuHMLWavKbfHHQmWZyfRTCHwvYdfODDjFaBMoSAxxpNNwrKPq
+Day 71 - Hash LawHSn
+foVJODDBzOYWrUqdSEWYbaMTgzfyFXnc
