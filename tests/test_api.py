@@ -1,2 +1,2 @@
-Day 71 - Hash gPQmLC
-oCsqsoYNRZJHBgiXfvhRgVUXhKcLLPYFpMKzkVORFlCEPKSFkWUQeNMgEeNAASRwqXytqXbbVgRwEtUmniplZf
+Day 71 - Hash NXGPaG
+vEChzRtyVtklNcGMwzSiP
