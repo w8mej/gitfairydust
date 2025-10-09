@@ -1,2 +1,2 @@
-Day 70 - Hash LNLpqQ
-fWCTIVVgrzQzeAkEVaaeHjGMmICoBXcMNvGcBklwJmwmUlXMoBzRyZGDGwxXeQXjqPSJbfKCGphmkgLrZkztdWymsLrdSF
+Day 71 - Hash llvXoc
+PIkdoJvnKTQkORHKRAVXUyPwbcizvPtFEWlqrT
