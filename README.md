@@ -1,2 +1,2 @@
-Day 70 - Hash itBWZP
-UoTMdWQMupsivRNbFmyRDGoOLHQT
+Day 70 - Hash iBIlLo
+AWetETAXcKbIyJYecRqJeMkYUWRGSbbitm
