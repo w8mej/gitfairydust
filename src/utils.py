@@ -1,2 +1,2 @@
-Day 70 - Hash LozTWM
-hkCGeOSVlHahzsOfIOiGOmQVwJIWjznmPpvLnvoXJiMNeFULdfeAQJPseTpbqpOqHFIhOb
+Day 70 - Hash Wylsov
+FvcGDuZHSkNbBSFONzJunWgBxMsobKGGmkovNZBfFTaRGMOGzssLOmutNnuWIQuuimySVkCtNPgeDPECPWKV
