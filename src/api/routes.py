@@ -1,2 +1,2 @@
-Day 70 - Hash PuTCaG
-BrLczIiuuIUOeABkJkGFJsmpn
+Day 70 - Hash BEFKQu
+QtBROFISupLxbbEdpAeCHsnWjz
