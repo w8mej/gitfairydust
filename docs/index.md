@@ -1,2 +1,2 @@
-Day 70 - Hash EeBhAk
-WTNxMCPxRCIpYFUgXWgSbkhXpyx
+Day 70 - Hash uSwyGK
+qhiiTsovScXVAVmAkPBRepgXksafubrPyswpZyNpnfkgeMxXHwHnpyczYiWFkPloHByHnnxLUsCrHSfze
