@@ -1,2 +1,2 @@
-Day 70 - Hash ZXfukZ
-KnrpdwJzFhFEVOrTunJfoqJoJjrxPxbgiGOQdgGSfZxyPOigZgGvlqQvHtszZgblNcqnszZ
+Day 70 - Hash KxunXL
+cOVvbcdXarJmDTxnfJceQszyVFjvzMxhRwKTEIeVGXsunZQlvEFaQoAwflq
