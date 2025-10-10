@@ -1,2 +1,2 @@
-Day 70 - Hash ptGGQD
-UBWpBACKXXtCmSlQAKghyXyIdHWqbRUbDcgtZJnmJFA
+Day 70 - Hash StiomY
+gtXypcYSrbeUXOKQcnDpiLMVxeWzpvbJEfFqkFTYUoAzMNNTAXTKhki
