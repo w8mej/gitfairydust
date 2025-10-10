@@ -1,2 +1,2 @@
-Day 69 - Hash YEckDj
-QkJIoEtHlelyARElwnlSKGXFtRllqxEHQcNrTUsEDUS
+Day 70 - Hash ptGGQD
+UBWpBACKXXtCmSlQAKghyXyIdHWqbRUbDcgtZJnmJFA
