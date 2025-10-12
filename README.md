@@ -1,2 +1,2 @@
-Day 68 - Hash UAwCGt
-MOwqFTvbmbHzSZRswrXgqCEWjtHiPLTtzXucywprCqxqrMHfKRjSknkfbcRmUMtBAnDecqsouWOMvD
+Day 68 - Hash yOxreH
+fvOEbfgcqnFnXuEYbUqOYy
