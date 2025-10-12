@@ -1,2 +1,2 @@
-Day 68 - Hash OOAVKO
-MwvizwSUGjFyFXhdqYHBYnBtcMvgMkcxBSiAZMCFqIIUwrH
+Day 68 - Hash EEsgCC
+bLCBMtIplYfGTCmIBujRMAngAJfAESfanBUTgZpIKd
