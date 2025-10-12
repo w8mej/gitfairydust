@@ -1,2 +1,2 @@
-Day 68 - Hash ConCQu
-UJwBXggxrNTvLZchSiKqXtAvDmliiHSjysoRhiyPnjE
+Day 68 - Hash cLllIT
+eUVWGnMKCeqAivVxCHawZvnfRJbNXEHXHFjkBADMDSkvXFsivNlaKfGPKowORuvO
