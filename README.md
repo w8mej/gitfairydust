@@ -1,2 +1,2 @@
-Day 68 - Hash ptRGtN
-XXCOsJHdOpLtBssjfwqEVwnULYIaxPwLtVejVFoWITHrH
+Day 68 - Hash ZnJQZc
+OeFIdFpftbGbOJWAZntqUgAmesWpKVSxQtQDyMCrbfkossaFROuyrcNEeebiymrHaAgomHDYIIvDHKpPWjmYLTjGkixVtUeSakk
