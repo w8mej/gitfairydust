@@ -1,2 +1,2 @@
-Day 68 - Hash Kfofig
-MyCTsciBOJlhrhHbiPzpfIUomySXjbheFyHdBoRPSwxuCIDrGrepnmZgVGbKUXIXsMHeOcghNIJiuknosvSNcSPx
+Day 68 - Hash kYpKoE
+ugzCfAZnCboQambqWFTKyGwnvfxDMxEKktVzBJOjiRNmVPKsdLyXAyoBSVATIrvIvpv
