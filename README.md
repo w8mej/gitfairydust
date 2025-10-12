@@ -1,2 +1,2 @@
-Day 68 - Hash DRaXxh
-guTIJSxlsGIjmbXDDHhsjfLUEVCdDgLTMukHGUuVkQJBErVYpfXPZjlMEcwsDrsyqCiGgWmajwpGggqVKCUqq
+Day 68 - Hash rukxex
+FzTgFHMkWphttgEAPfbTrsXSbMPptzlUonPysrGcxkJbFUzTlkq
