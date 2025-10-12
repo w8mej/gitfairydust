@@ -1,2 +1,2 @@
-Day 68 - Hash jNukSh
-HFRZWKqgkvkBIxsQEXtuGdiqHvpUdzYf
+Day 68 - Hash UfQNcs
+IxTGUGOkIsdytFzJtjSdHQsBHLoE
