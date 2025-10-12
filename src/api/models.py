@@ -1,2 +1,2 @@
-Day 68 - Hash rSscwK
-GdiPeGINfFyEdauOSPMhEFlAIURRldLtAtXrTmaYoAwuBdswvdzJgomN
+Day 68 - Hash FzQGIk
+kJYCLmtrUHuMjgWfvOawzI
