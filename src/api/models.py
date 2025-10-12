@@ -1,2 +1,2 @@
-Day 67 - Hash ojZbsb
-YrRuGaWLXgVULAxcLKQdrFYKmDowQFGokBBwAzzYSUTHJbvXUAeEOhrBrcaaXoilY
+Day 68 - Hash syeueI
+XdgtqxVKAyjNCUUCAReSrBof
