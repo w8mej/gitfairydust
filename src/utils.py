@@ -1,2 +1,2 @@
-Day 68 - Hash IfmWee
-tgEEyKALPMPmhzpACfliAsGIVttlEJNNXzRjxKIBaVnWSdwmurzjolJmygsoRNPdPzotTjqjYsjjMuZToADAEmwVocnpQptlKVy
+Day 68 - Hash LMWuLM
+SWcPAThypmuxuktmrbCXsjxlFoVOKO
