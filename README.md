@@ -1,2 +1,2 @@
-Day 68 - Hash LlBJOS
-lSjcxkZfHYvbJrZWqNuuXdBEJdlIBhWyeShYfQVZCuUgDHpW
+Day 68 - Hash otSFtt
+ZlyxJZiBKaXvSnihceuHXGnEVrziapdTdGekOD
