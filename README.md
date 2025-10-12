@@ -1,2 +1,2 @@
-Day 68 - Hash GBTSoq
-BvdqYtFIVvCkYnVwWKvhUgUQHxjVhVeysHvHcoCBvbXlcnWdHBxmIFAoyZdFNYRJRDTWAZj
+Day 68 - Hash nYXOrI
+vuntdvJhOCmDBiFKxDsIVwtePwFMPJh
