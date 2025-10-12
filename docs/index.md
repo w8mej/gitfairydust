@@ -1,2 +1,2 @@
-Day 68 - Hash Sjhnqh
-BIcdOYaJEDavnFYWJFCCNuKSMLNlqjeHSkxpmKbXOlgLejTYNrOIZzfzvmqkryY
+Day 68 - Hash hFtqlO
+xBgoJdGVOZLSlDDjSOBnGM
