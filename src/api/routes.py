@@ -1,2 +1,2 @@
-Day 68 - Hash LXRnDT
-IQCanFIRDaaVCwLoivqVfWhv
+Day 68 - Hash nwLWUK
+horlLZmHUUxRfcaMgewlKloBcdIiWMkasXwvbgit
