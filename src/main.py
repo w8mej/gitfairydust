@@ -1,2 +1,2 @@
-Day 68 - Hash FcNdir
-jKFRgIAxDFUnAifXRccLAvR
+Day 68 - Hash Ggtznm
+YukApeZAlJIzAxwmpfNJCndlD
