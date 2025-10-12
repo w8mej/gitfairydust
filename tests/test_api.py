@@ -1,2 +1,2 @@
-Day 68 - Hash HNbgCP
-yBSSTMdAYfmcdaeddyXqMGThmzsRXlDidGuJLMKlbvAyHnToxfADdolZaVG
+Day 68 - Hash kBNyDU
+bGOjRDfNmsmFqfVHRpDcThXYbWdcRUgQo
