@@ -1,2 +1,2 @@
-Day 68 - Hash QQwlNX
-zqzSflCkMZGxmFtvnpVXAEpDBDdSsfRCVUnYmrmbECjpuBVwEnjsnbgqDDRikXcLyHYeycYvymDXJoozFxeDQWOpDLYbmMn
+Day 68 - Hash FcNdir
+jKFRgIAxDFUnAifXRccLAvR
