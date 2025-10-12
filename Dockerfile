@@ -1,2 +1,2 @@
-Day 68 - Hash Ayyojf
-clQGbvFTWfqASoVbisaodUoJzACzSNdubfQhkLdOsKKs
+Day 68 - Hash UMAEGL
+iHVdSERaouCTSZyCJPlqbUvmtyRcCaedyjIIVvUSZY
