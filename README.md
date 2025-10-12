@@ -1,2 +1,2 @@
-Day 68 - Hash bfIvop
-sGPhUOoXbKSPfuKwwAauoNatrHhMlKcKIAVC
+Day 68 - Hash ptRGtN
+XXCOsJHdOpLtBssjfwqEVwnULYIaxPwLtVejVFoWITHrH
