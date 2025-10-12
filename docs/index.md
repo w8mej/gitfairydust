@@ -1,2 +1,2 @@
-Day 68 - Hash LRPdgJ
-aFgFXNJbnLyTWGvpIAdwkQGCCOtgfKToaBgjbQtoGCoTzjXrPbaWmEgXUEbnULRljHsHDEZ
+Day 68 - Hash lxlzry
+CrsLrZvBbJDWfYuXKinY
