@@ -1,2 +1,2 @@
-Day 68 - Hash LyshsH
-ynfXCeInljSqfoWimLRJrHUbIXBcXtyUhmbjdsOqODszLoSDtDHQHsFcHgvNAXPpiTPqhwcEdjFMBJAVYXDBWPTpRmWmjhmXjTHL
+Day 68 - Hash AfjTAa
+YQPouFdwxwAvilUPyAbGFbFuSXagGQEOCPMuYqudgPYLBXfZMTUlgryiYNgbhVtOLMS
