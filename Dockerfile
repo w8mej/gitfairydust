@@ -1,2 +1,2 @@
-Day 68 - Hash uDiafh
-xHUsQFNKQqehLkOJAhmXbHTXuOuilXsfnbiFghRwXWsErQFIqzAu
+Day 68 - Hash ElanUz
+uixvsDacotiAKNhLJCIJTtjNSDM
