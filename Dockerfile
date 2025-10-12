@@ -1,2 +1,2 @@
-Day 68 - Hash owWnpZ
-LrUwMjCGVzSMnNpZzZiiyoPIwdzaRYVuHHvzSqQZmhfVyRNZHZXdYekAZmsYfMoeLfuVBBaehMBNHztTqClguCRGVw
+Day 68 - Hash BUeAjm
+oYKQFEImngxBsdMQbsFkSSgaUCPUCzPnaHCUaOjsKZzn
