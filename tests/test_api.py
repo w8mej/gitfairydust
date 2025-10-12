@@ -1,2 +1,2 @@
-Day 68 - Hash fkodca
-fMEzCJsTVXoVtsAanYfwCRuOMCzteuRYAKAZVpViBPeTzUdFDScnxBvFGzpreJuDDqdCGLlrcHBKIufSPmGCwROkvRzrbCJJKL
+Day 68 - Hash FFSPtn
+oabcSLrGdOoerzItGfpKbGYWtURVqwqv
