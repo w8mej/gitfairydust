@@ -1,2 +1,2 @@
-Day 68 - Hash rmBwiq
-QdQhYPmJlRUnioJhFXSWFMGBKEkKNFkWZgnDVtnPZgoZTzLRQdfdvsYtVAIIsSOuSTcbziylocYNHbGARCyhrwZrtvHEA
+Day 68 - Hash UCVhiA
+ulCUtrjoSIXBiRIaOEoRTrRJmEgqyOCxfEgzeBsPMUKwASKvxNBltuWVsIgAPGuxZqnoitYcZrLsN
