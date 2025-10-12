@@ -1,2 +1,2 @@
-Day 68 - Hash kBNyDU
-bGOjRDfNmsmFqfVHRpDcThXYbWdcRUgQo
+Day 68 - Hash JgtEwt
+ADDkBWGgyTOjoYhqVYnolLUKp
