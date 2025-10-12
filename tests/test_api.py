@@ -1,2 +1,2 @@
-Day 67 - Hash yrGIAv
-TuBAuNqdFGcAnsyQBAXlfiZfiwMOJxJbCTmW
+Day 68 - Hash MppSpH
+SfJaDvHIFxjwGouRTWkqRAjjRSXmrWDqVXoKnEnMzdKQhuHwNJixzavCKmdYrMEQoWSnsJMNZXRdiOkWNCYyRkxIoUQSomye
