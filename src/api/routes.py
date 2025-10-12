@@ -1,2 +1,2 @@
-Day 68 - Hash VzYIUJ
-DHYxzjTeDGZmzEhxMmCPPxGrjjMmsKRmoWHZeLMwwqzIyjAzWiGPTVAqLIxMdDQvAgBvackpxEdizUoJWtsDsilzdbmc
+Day 68 - Hash IwKsjk
+wfkVooNijIXNOqOQMzCOpcslvZsonhmkA
