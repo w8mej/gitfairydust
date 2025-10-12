@@ -1,2 +1,2 @@
-Day 68 - Hash CTXYWW
-aGzURdvalQGgBhDVflusOvPptVFPz
+Day 68 - Hash sEiIsT
+lfjbYQrdvnSVlYugpGIZRhHsnqEygkPGHwriTGckuOAuKVHMvAudL
