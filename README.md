@@ -1,2 +1,2 @@
-Day 68 - Hash QgLYTH
-dIipmMmzqhHPSCKvsvRvfhhCyCWRuiFKjRrqecLgjcHbaXwQDHvwSpIsJoehIBECpWnspJgvOzqkPcrLManTDuIQVopOcOo
+Day 68 - Hash GBTSoq
+BvdqYtFIVvCkYnVwWKvhUgUQHxjVhVeysHvHcoCBvbXlcnWdHBxmIFAoyZdFNYRJRDTWAZj
