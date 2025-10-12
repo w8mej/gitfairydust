@@ -1,2 +1,2 @@
-Day 68 - Hash MoHaav
-OjKUCZlDdYABxUSFbVPvtFgcPsBrgJulHRxSfJeeUjNNrLIzGKJgFApeFBZITanvXDgjYEhRpXLtrHz
+Day 68 - Hash IxqyGQ
+ElnkgznkilKChFULQBUFRPRsHVbiNnEFtoHmNqzQigTrFMNAcbLGK
