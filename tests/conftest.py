@@ -1,2 +1,2 @@
-Day 68 - Hash Sljdom
-dMvAOmhhXWfjQUPdbnbWOAMBcbBtxNVntkdJRu
+Day 68 - Hash ruBWXX
+SdJNULwJOzYTYmFCJcFrPpaPeZXMiy
