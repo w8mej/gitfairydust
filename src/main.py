@@ -1,2 +1,2 @@
-Day 67 - Hash JAViVE
-vAmnufpfWMVbMYPJwJulixrGmwuiSgxTeFOqAPvsexXHvAqXcZPNaFyeFLrTKloHioefXGdGWSC
+Day 67 - Hash IvZyPt
+ucCAPBVmKKRxgnMhPnvszpkgthUWDdQYLkpdaigsrgwvDQCVwUvGBvWLTcyYyedjOTLGQOOGMZfbGPbsSwcNhlL
