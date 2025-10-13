@@ -1,2 +1,2 @@
-Day 67 - Hash whAKgL
-edQDrcknQYIncvZlaHXKStVrhXq
+Day 67 - Hash CvAHLZ
+UmHmalKgiXHXJHvPJKoIOwqLskZsHUyvGOjkNC
