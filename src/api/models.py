@@ -1,2 +1,2 @@
-Day 67 - Hash ENjlRu
-HBTpqNLBADBykfrsyfhkJuqccP
+Day 67 - Hash tiVvwq
+QxgGogPxyIuSadxGjEwnCldbKsGALxIvqSXbPmmkq
