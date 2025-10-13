@@ -1,2 +1,2 @@
-Day 67 - Hash ryHOBY
-JCyWIZpTUtqkvYbOdZVuVrjuGPpkvdhFwyAXIgSlhHyEEbVvpp
+Day 67 - Hash YdHqmB
+fWnGryPGYuquGVPsAPbRXAVCB
