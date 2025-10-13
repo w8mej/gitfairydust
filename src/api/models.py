@@ -1,2 +1,2 @@
-Day 67 - Hash OFATco
-KIGsOZCEQvAmkoENrmJhAzVUQZIfqLNb
+Day 67 - Hash CSxjsC
+RRZRxADObggpGhNSLycHXmqHlegDugkNFzCVKIiyK
