@@ -1,2 +1,2 @@
-Day 67 - Hash eJPySy
-LeGcSInWlyPeuIDKTjIlcj
+Day 67 - Hash ZjlrDa
+HchLFfgHoMicRXdJgYSTzmkT
