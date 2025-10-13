@@ -1,2 +1,2 @@
-Day 67 - Hash GoeiCP
-icxGoLNwwTdsyQCBIBrlLbnHoZS
+Day 67 - Hash nZzZfv
+CptbfRKymYfpYRrTteFmDIbrDULInPEtbAwcGyMnzFbDsEyJzoiSrztOwmgsDJzQszzUBCuVQgWp
