@@ -1,2 +1,2 @@
-Day 67 - Hash MMyvpn
-CeZEvfZwwIZyImRGVZyHeBDMatuhDSWzeEabXcYOEbhAbWwOTPcvSiOfWqXqozwqNsExjyxxpwvDUOqYdefcnEOdcGgJo
+Day 67 - Hash SsiovE
+wHenUgjVGvhzAzUYbSstEVeQblSUPwQVnBcMGg
