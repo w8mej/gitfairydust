@@ -1,2 +1,2 @@
-Day 67 - Hash YckvKY
-NaSDJlPrVMvvPYFBGuZrHMOQ
+Day 67 - Hash njsbdW
+hdkUDguvXQmNTnmdQRVxkqnwrnMWttmjCvPNfEzBzQg
