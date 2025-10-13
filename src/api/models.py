@@ -1,2 +1,2 @@
-Day 67 - Hash RPtKoU
-bIFKnWCIYRdlHFBeADPyDQWjzuZIzwAehqTuakSQJ
+Day 67 - Hash mptaYx
+wjLBkudbxFrwQmurHPBnguXmiZcciIesjJUxXvYMGlCJxGfEyPNQrrlIJbfKnDfDhYeBugoivNZslasbUMqIPjSlvEcePWb
