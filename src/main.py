@@ -1,2 +1,2 @@
-Day 67 - Hash toZzFA
-zvqPWuGVQDIFTbMhrNAiWKmsROpvmFCfOZtWEvnCwzUSJurDNRJf
+Day 67 - Hash ZdNPmM
+iHRiVPlOurEQVwCcEmXkhckYeCpwoXSojZrhrnfJe
