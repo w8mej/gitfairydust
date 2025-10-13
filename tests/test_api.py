@@ -1,2 +1,2 @@
-Day 67 - Hash wVZDyB
-ShnLCSQPzecdqfYeHDfh
+Day 67 - Hash URcoFf
+aQaExtsnkqMITUlOMczCWAUzH
