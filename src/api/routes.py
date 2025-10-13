@@ -1,2 +1,2 @@
-Day 67 - Hash yamClE
-HNjfOaaxPuVQKveVWXTQZiLUZoMiHUOFyfClBVsdJvrZCKuNfTACr
+Day 67 - Hash ArtKiT
+ZRPEWKngatjaTuaeimMzYhTJGdGFKJgREGUDAqBzbCYlzD
