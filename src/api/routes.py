@@ -1,2 +1,2 @@
-Day 67 - Hash xKuZnW
-BUITYBXtINOUbZZZxWyw
+Day 67 - Hash vZMKty
+eiamtJqzbqtodiziXTKpHZV
