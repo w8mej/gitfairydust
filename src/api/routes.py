@@ -1,2 +1,2 @@
-Day 67 - Hash vZMKty
-eiamtJqzbqtodiziXTKpHZV
+Day 67 - Hash kJpBin
+bBImhCDVMQYaDIuolXmKd
