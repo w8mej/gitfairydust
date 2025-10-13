@@ -1,2 +1,2 @@
-Day 67 - Hash smFmrN
-OawayqJDiEcCzsZwZbqXyOMdFGKeLkFURWpBTiQzdcTGqFWUCtnYXUNmJ
+Day 67 - Hash GoeiCP
+icxGoLNwwTdsyQCBIBrlLbnHoZS
