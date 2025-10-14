@@ -1,2 +1,2 @@
-Day 66 - Hash flUWUn
-IUQAYShnoLcaDCuHMuAaSWRnvDaUJjvQvTfFJWRAxLFiNPRz
+Day 66 - Hash GhxRwD
+FkfQsQlXfeMyXwWybFFlhTDAbwSPadzbUqQRhiQOQKSenuwqiTNLbWwZoTfOizzxAbbydjIc
