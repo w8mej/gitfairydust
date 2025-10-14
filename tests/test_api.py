@@ -1,2 +1,2 @@
-Day 66 - Hash NuTkfq
-FMXesHsSNPTgnmjPXCIgipGfiQNQTZWmFDgqdGgWKzvLwXeZ
+Day 66 - Hash OkAxRs
+BOfJQRRQBIzhnHzTfefrbYZllrkYTqal
