@@ -1,2 +1,2 @@
-Day 66 - Hash buQgVb
-CzXsVzYOuhBQdVGGBopCRIqdqOXnnqGiBwoGqMZlmNpALUkgvCTsoGrWGszNfkSGVEUKDQtlnuy
+Day 66 - Hash HNXqdm
+CjzzrZKTTpXBhWeFPnEUndMkkQJvEOxwSwKIBaghgXANlxj
