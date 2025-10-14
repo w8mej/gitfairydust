@@ -1,2 +1,2 @@
-Day 66 - Hash SgUoks
-aqUqQmgxkAuTHgaNJKghwOfVsGTJxCaSMvE
+Day 66 - Hash TZJSyN
+OAKFlDvEguSdzHBgMppkttCweUiSpNYgpDUcfRnPiMhEAdEECcSFGYPSwaRxTzfkyHtwdxrgOoePfehmIGXPyHeMUGLanCRKBGTi
