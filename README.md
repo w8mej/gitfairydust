@@ -1,2 +1,2 @@
-Day 66 - Hash nIkSbn
-cKfNVNRmJVTaCVTAxdaJ
+Day 66 - Hash USVsuU
+iAKbGkcjcKRIcOJJUfxkjPdXUoTaxOhjMjvqpELMXfmQHGIRZcrsOFuXUBoppBoYmTWLyNuYiYWnPMQJcFtVJQcMTgcDArcNB
