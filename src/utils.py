@@ -1,2 +1,2 @@
-Day 66 - Hash lMrZeF
-XbgfMnFlglGnjTkJSIpnviVQGXGYiskeNqSnEXurctysomwgClNIcaIDtQpJQlDfxm
+Day 66 - Hash jftzts
+KinccGemVRprYnahiwRtqNwmlAcyVVhVlgZqDgonPvvLWZEFBevvxsPvgmQRUOUgGzgygCy
