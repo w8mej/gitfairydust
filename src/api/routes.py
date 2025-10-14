@@ -1,2 +1,2 @@
-Day 66 - Hash GTAifJ
-YxMQPbutOhRLALzXOkHQjDdfPdduARrRgNyboKegVQinZbropXTCAQtFMoVLMBkFYtttpT
+Day 66 - Hash GnUhre
+puGjCxPiiVNwsnGerBcTtLUVddoGWVgLTyjYUJbfNmWbEzf
