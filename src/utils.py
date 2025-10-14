@@ -1,2 +1,2 @@
-Day 66 - Hash OLRwSU
-TIBjzmAwpMdisejgXRyZlKvxrbvXvpAEkRFqNjSbapaeFmeIwUywddkRUbGjDIZQerTaGugJxlNVqhdtzHoQyKIBgBtevlhSJbC
+Day 66 - Hash GXJcvI
+cWaCqOZtcmGaLxaHPlYLdPiRqvQYKbLlZcFSwnzEAkLHfwDryeQfDYLfeffyD
