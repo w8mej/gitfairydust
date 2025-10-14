@@ -1,2 +1,2 @@
-Day 66 - Hash hKpEWz
-sOVttDUlCBcJgpUbqCFBpxPLXzmMzZHXaSXFqAbAoISQVkECIKQRqQYh
+Day 66 - Hash dEpuUy
+DKJjrokiHCCviyDGMchQnJGmvDcqmXMABoJRJZVAasHWdNPbfUuCzWyCJDYBqikyftsWfFbeHNKFhiduJxbpNJJXgG
