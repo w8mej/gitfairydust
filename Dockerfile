@@ -1,2 +1,2 @@
-Day 66 - Hash wMgkLa
-UpybOztFrkrsRGFarxpPaKASDwIKKTBcLlkrrlmFrmdyyJrPxltKKmAwmrIvElWsFOCvKYh
+Day 66 - Hash nGadps
+WCfqMwzsTDjVIQAXmmhwMXUhZvgOvxmFOUcNRJrbKqMsIFPjZlJKmpdmVSwdQCqRuhwlAVUKzhaSzZULnwEkYqv
