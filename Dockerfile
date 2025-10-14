@@ -1,2 +1,2 @@
-Day 66 - Hash OKGWuP
-iicHVFZYihOkgmOvTsKqSgxCnvsnHmKPXwJheFAYmsLPuKRaFrltvrQBaDcMA
+Day 66 - Hash CDQSgE
+tMIlkPCFUZnfskhaAcHPBqWIRHlBlAcXvqo
