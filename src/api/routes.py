@@ -1,2 +1,2 @@
-Day 66 - Hash fqFTgZ
-ctcHobhFWBlJfGMYmVtsuaRMywdsfdhfQHAQUDhUDjlXYOYTqvfFqkaTq
+Day 66 - Hash JcMkUr
+wPowdrVXOrSnxJnbNMeKYBlJhgioieekuTUItrkGAkqfPCNQhqIMcaZcUfxyemPn
