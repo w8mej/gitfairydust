@@ -1,2 +1,2 @@
-Day 66 - Hash CoTxAN
-XRclclZEDJQndKtZJDYfPqqNZk
+Day 66 - Hash CokkQJ
+VQAAVnmwaxZOsyshFkJmusgHPsKqKSMoGIDOrfHdtcTWJqQJjAVZqWDNcQcFCyhMcnKZOqOPsGNArvQYqykzAstAIn
