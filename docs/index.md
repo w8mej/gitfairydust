@@ -1,2 +1,2 @@
-Day 66 - Hash ojuoLy
-bNrhCRGwUZfGijISjRSjeRqZkvbdimbFEtZfhBHpSLLsKvaITrvXLzeUSoYomvNcXBJaNnArsFR
+Day 66 - Hash FsvILw
+GXNZGDNHEfkoCcZlDPVDwAJrsAKQihhbCEZEpDQOiyBeRMlewTncSvHZctYXShujYXKvuOEkngYFbsdoXRMWLuztlCWIqlabNL
