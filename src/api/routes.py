@@ -1,2 +1,2 @@
-Day 66 - Hash cDEfoB
-bmYQgnOeZlTrZegDjgswSBRZRahNElSRqTYWmttvfrfgqlTwGnQb
+Day 66 - Hash SkiDos
+QlYMSgZbleWurYajobFGyzHOLTPlkfYfDWWAWgTuoARDeGgVrXGIDBIGOytiPWcaCSbTeJqAzHaBOTngnSlRiv
