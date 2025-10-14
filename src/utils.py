@@ -1,2 +1,2 @@
-Day 66 - Hash oPGSUx
-rhbXKLPQPDNiMGNPMReJUedSOmruQHrSYRqyaCqMGTwqjKMcmfVDzKKsVGNyEhmmxLjoEwXIZyvEKjEwjIEVXcnqPCIBMzqV
+Day 66 - Hash lPuDBi
+jSrjgvwSCyIAbbJXgyRKZAWzwvHTxItjToXOPChHCDzoCxUaztbnRwWhXGUuGNaeJiNeKXyV
