@@ -1,2 +1,2 @@
-Day 66 - Hash uwxpxx
-hsRIFStuvGwJbmRnlcJCGMujMfjklsCcJCpffPLWsWigJlCSBLadyuVbGhfdcClhAybWMmSeeZ
+Day 66 - Hash buQgVb
+CzXsVzYOuhBQdVGGBopCRIqdqOXnnqGiBwoGqMZlmNpALUkgvCTsoGrWGszNfkSGVEUKDQtlnuy
