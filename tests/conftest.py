@@ -1,2 +1,2 @@
-Day 66 - Hash LNAywI
-abYOuVHiShKUKvfbBDhlSJReGqnjpajABRruzaulZuYZxfAKtjepcPvMvgroYrSMxiYWjRJRagp
+Day 66 - Hash yEjDfC
+vqxJZwOleLMRFioKUWEocyfPPXqrvuoaynjOexlzqePFQgVVeUCI
