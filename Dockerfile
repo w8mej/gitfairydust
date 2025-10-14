@@ -1,2 +1,2 @@
-Day 66 - Hash tgSzGa
-rUDcmtXuxLudyBVNsSoUjxVzRtkMwuoQbApGiEjDQTFvVSfNBY
+Day 66 - Hash LLTTKS
+uFboKVxwTZXPtGZiJbNsZSxvCkBXpTKuERWHUPUySVIcgxuziafPfjHDIVZbWFaEnMLIjTAYwLUMGWRWYcPHa
