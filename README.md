@@ -1,2 +1,2 @@
-Day 66 - Hash ZnpayV
-RuAkdnLebgITmHtGBljcPMMDZFqhxcOajhIvBUagIXEocfsLQzkelwkvWOMwTUSHqKFEu
+Day 66 - Hash sSwAOP
+PeJBgIjHbqhkemQsuyDzuJidoVtngbeREPAbnegLfWMjHoysvOMpxVqmnDVWqxhQhUbYXcIWEkuoswVKNzsxXfmCaqZGFUz
