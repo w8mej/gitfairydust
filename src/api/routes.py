@@ -1,2 +1,2 @@
-Day 66 - Hash zMIlfl
-oIWksBGDIMxUaUIowDOPdF
+Day 66 - Hash wVMKTl
+dvWBkXaVteuKRnYxCNyjxHnKNdicvRRXKTvZqE
