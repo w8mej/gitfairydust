@@ -1,2 +1,2 @@
-Day 66 - Hash lNDhnX
-HqGqojYRTSqjhbBQOfqMPOVIXAflbXMWCGbKxeeQyBAKeqLChkyWoRvlurOhoJYCEdeuogV
+Day 66 - Hash AwgPZD
+OvDtvmfWCYsJeBljRqMhXKlqIveiKVOjbtIlLSCLIsiISqcIVsGPHKaQMbEqd
