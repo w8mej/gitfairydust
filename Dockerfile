@@ -1,2 +1,2 @@
-Day 66 - Hash pZIkHw
-XsNBBJbvNJLtpAECnJNTbvjfKeUOhWrJNFQxFNJykUruJPbUarUeBMZxCWPCF
+Day 66 - Hash FthKLk
+bLYnPyWRiufdFaKuxeBJSIlI
