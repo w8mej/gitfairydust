@@ -1,2 +1,2 @@
-Day 66 - Hash QuKkgB
-sLxcrtaHnAEuVcgVaKTPxqFEouqwevpwmdUvXUzbKlCKIihieCMIpZGdLosNB
+Day 66 - Hash ijFgmu
+tdEXxFjWdAsFtmEHkfRflDuHTfmHvvN
