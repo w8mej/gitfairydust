@@ -1,2 +1,2 @@
-Day 66 - Hash GXBmZs
-EVLCJTxgMkSUbUvQkIrCnLvzvShVCJBRXOrMauMmoALwYSXIpzZfdoJJuIwAawSLdSJMdIoxZMATDzxuvdt
+Day 66 - Hash huCuES
+gKGujNgsBYrFdQorGZDgWNodxuYICxazNSqEDAQqXGoeKstBkHcBelQDCmxVHyn
