@@ -1,2 +1,2 @@
-Day 66 - Hash GflWUM
-BAuVxkBfdFrifOFskroGUsPNaObLraouFwxbDQynrXYZKmXQZNncwm
+Day 66 - Hash jjlIHS
+foDZFsOpsrHNKYqJEfOCoxYttaQcR
