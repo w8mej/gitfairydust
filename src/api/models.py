@@ -1,2 +1,2 @@
-Day 66 - Hash dZRIlY
-FYORcdqcahXVctNCBcsArOtvPIPfnWMvYnqddBiUsVfGZfLbQXoJYjujgFyjA
+Day 66 - Hash vKnOIV
+UgYhsTiwDUQQctqRPbMOfTUdKhyafGNjvNAYmtOXhijBsbLyFvHFEfCTsxneivyQBWOXCUYjpFmSAAXRkFpZQ
