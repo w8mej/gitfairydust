@@ -1,2 +1,2 @@
-Day 66 - Hash topYNZ
-RCLoUDsFZhTSiZyRHveqwyKQ
+Day 66 - Hash wWAiso
+NaafMDHsbMINhsvqedUWAZSBacGqDNQesXqwgsuCSHttEwzXLfPvfDVtXLU
