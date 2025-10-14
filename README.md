@@ -1,2 +1,2 @@
-Day 66 - Hash TOwtAH
-SZSxSTqVNVUoWOBtgEUCkhHUdcZGzqsErkJrDIITLugdaWLCRpfNuatxFdbaxlrlnfDMVOGayaSsCEcUqzobbzlBBhAIkOBMdA
+Day 66 - Hash HjLXZS
+AWyqSEUeYFAMTczEepUzUEAGkeFw
