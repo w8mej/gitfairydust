@@ -1,2 +1,2 @@
-Day 66 - Hash OKPBkr
-YfpgCHsRyEOECGUQAyZVRvLdoBpHccrRKuSetQqF
+Day 66 - Hash YFJyHu
+cWZUfRzaDqkTzJTbXbOBKnbprrlSdnJSeuIlHuSHzVOBCPhFFxYSxGtBxiufvfuMeTEWW
