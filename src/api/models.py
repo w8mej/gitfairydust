@@ -1,2 +1,2 @@
-Day 66 - Hash JROYTL
-ZUeOIkayUNKtfYVgomtmhiQohBTAMpxeJQxSkxabGxpCqMJuOhPRaQ
+Day 66 - Hash LWPngr
+goZOEgekLHrndFmgWhHhxyLurcORiRLGiMKDvgxzcUbVDpeIBEuS
