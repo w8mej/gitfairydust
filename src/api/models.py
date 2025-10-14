@@ -1,2 +1,2 @@
-Day 66 - Hash fnPRTO
-AiSktEiuoihPoYswYPfsPtcPwiVVunHKpFnrJHhcyreXnNrXYMjiawBtbYPwZXcusGEUQaLVSlwlvVMSSWhqG
+Day 66 - Hash FvgkaM
+tTSPFxehLEoryQwHUQcFfPrwMlTqxYnDx
