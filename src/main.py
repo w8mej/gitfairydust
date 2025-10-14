@@ -1,2 +1,2 @@
-Day 66 - Hash TdQhux
-VnxWRtfrdYwdludjOAuPVAWettIxbxXsSgPvwYdRSEofRilFQZGzAiQMHMQiTuoGurR
+Day 66 - Hash nivmqc
+YIAwwShrwJdREcAiotoyUxKBGXQNKFYloAuEcGkuhhhuoOeUNLLuQutmoDSsolkBJJLFmHWEaFltl
