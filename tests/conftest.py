@@ -1,2 +1,2 @@
-Day 66 - Hash wTOfrU
-nndXlrKmIJtWmkMjjBtnZPevSgHclSbCOYzRiaHiBtg
+Day 66 - Hash RLkbIc
+RPHhDSzwpciaONsNEGLgGhpnEfNeHrqsCfmySANbNdhYboIVFJjZBWTDX
