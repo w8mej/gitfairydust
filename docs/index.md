@@ -1,2 +1,2 @@
-Day 66 - Hash yUsldH
-ImApmoUNVdQKpWzoLZnsurYynyPtviSrnUvnghipchhMEfTIZtxbSNHrjOQKtUHdACVfAdgzjrssGGjQBfuITdCgpCdN
+Day 66 - Hash tpExLw
+yXcKMoJRazKFLlhLTyeMHpcsnZUeSZRTfifVLlXPcJHCiIuRxTIpRKTGMnUiUhMAvkJWiHKt
