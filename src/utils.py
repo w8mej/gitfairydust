@@ -1,2 +1,2 @@
-Day 66 - Hash ijFgmu
-tdEXxFjWdAsFtmEHkfRflDuHTfmHvvN
+Day 66 - Hash wFdooL
+WFcgQtJhOBbVendOUrQYgdwjsxKqyNyzViwOxDXRQZyHeaHsIZSXRywwkfnpQjSTBQSqtYrkogBQvZTbZvvAx
