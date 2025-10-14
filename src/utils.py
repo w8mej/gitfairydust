@@ -1,2 +1,2 @@
-Day 66 - Hash mAxQDH
-rZZIBGNFXGraThBIajalGIryr
+Day 66 - Hash VrzhTH
+znFcrVymCgiIJTfUfIewAVZqKEGAVfoApwBmLXPKWaqDcN
