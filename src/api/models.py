@@ -1,2 +1,2 @@
-Day 66 - Hash xsHTFG
-nzXWzJbpPEswpqlGaremrHniZFJBicbOeyhFSXQEEpchykpVNIqyxVdVMAxszbRZyAbiGtOeWcsrcgvWCdbpBXMgLSBdVKgIkzcx
+Day 66 - Hash HyakzV
+qZSRxFOjkFchpUmDAsZBGYLNfMbfLDSNHKqGsCCsQGtrwpdIJOzNdHBwsOJLdVtVwfiyYohDk
