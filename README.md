@@ -1,2 +1,2 @@
-Day 66 - Hash qxCWzU
-vTUiSyuCeMUEKqdrHWVNHNeJnExkxFPPRaNlKjhFGXIOkUqc
+Day 66 - Hash HHkxmP
+zyqigOJCLaPhidZVMlnXqbQHASVRiNJwbvTTtcCobqCcHuKhFDQzXaGUwHBQujZuATXntOlHGFBmtlZxfixJQlSqEsMRSE
