@@ -1,2 +1,2 @@
-Day 66 - Hash tkQvzy
-BTwdMaEjsHtPNAdrxhKUQnjQhfHarOuaWZOxqCiFghaEqId
+Day 66 - Hash xzCKOt
+ogLqLaWgCvTkiUSRjKwZNcrlGHrMMaWBWgqkSEHgDmfWAMRFhcXkdxuwpSJkd
