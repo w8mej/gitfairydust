@@ -1,2 +1,2 @@
-Day 66 - Hash nGYrqF
-BznzhgclbMsaUoWlmvUoVrzOiRHHteeUxMRTstiggQihhAKMdPeIHRHgVNqFlIhXGT
+Day 66 - Hash ZzGnJH
+BzAMliMoVHABtIxsHKGowxSHMvBvAyu
