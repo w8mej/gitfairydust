@@ -1,2 +1,2 @@
-Day 66 - Hash RRAiBb
-yySRnWqlGcLAmGaowiDMOmohtCImQGADikAFyCQkgnaoLtO
+Day 66 - Hash qGCTLb
+MaRohCLGeEDaYUZDOPkoDZqbynIbyXAmwjJMBMXYFLjjGaZBzCAoznsrMQkexjdsWWUgTxkRaLXmNfmK
