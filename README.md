@@ -1,2 +1,2 @@
-Day 66 - Hash WFwunt
-NAKEoEIgYXbAElFWmIVrEvJsUtuKMwlyxnRknyvidhUeXdNWWlPDYIqKGmAMYcQsReXQzHgqvliTnZhymEJibNnyCQwo
+Day 66 - Hash hXmYQs
+RqwxqIBxIpXIhAAuYDcsfYX
