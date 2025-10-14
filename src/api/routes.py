@@ -1,2 +1,2 @@
-Day 66 - Hash osRBEc
-njlOXgbGJrbugvVeLNpTBwyctAKulyZAFbs
+Day 66 - Hash gfAcBj
+qisCCriOYkxMSXWsOEJEjBaGPhCaRQSKDnUzFQQcTtmgHhpiwUJgRtrDOiYHVtvgZGshBoHkXkAyzQUhHhXhycTZbXsbwP
