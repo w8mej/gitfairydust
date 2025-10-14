@@ -1,2 +1,2 @@
-Day 66 - Hash HauVso
-kcHRgcEHlXolggtZRkfGiQsMxnGZDMj
+Day 66 - Hash hKpEWz
+sOVttDUlCBcJgpUbqCFBpxPLXzmMzZHXaSXFqAbAoISQVkECIKQRqQYh
