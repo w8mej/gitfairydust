@@ -1,2 +1,2 @@
-Day 66 - Hash oJrcSt
-CZUlLLbOtjNwzkjnarosGAiLbYLTbVtKZSnKFNDHWOwgWhkScVyTqbuTsaaQC
+Day 66 - Hash OkQqyV
+EkEKqbIRBxgKphjUeyuahaOwa
