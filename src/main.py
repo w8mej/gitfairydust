@@ -1,2 +1,2 @@
-Day 66 - Hash oYTLkS
-lRINfijlAhGdAGrUFwHdzmanGnadso
+Day 66 - Hash gywdBq
+NuskDECFQOjpCHuqJGfTbyLpwcBQUBxblGvPRCgpHLtgLLptjzAUzTbCPT
