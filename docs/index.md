@@ -1,2 +1,2 @@
-Day 66 - Hash mgEMEd
-YbCgikAzzULVzDsyZWmQLsarfVAieqsZMG
+Day 66 - Hash iZyrwM
+lZvSYcXSeYTnUNqyMUamAUGVirgsVLcIrPuIckUgJuQMaUHZlOCFAXzLfepp
