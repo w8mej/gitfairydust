@@ -1,2 +1,2 @@
-Day 66 - Hash enSptP
-mODEvHyHPcCxoVdJYkRqEScPQhOseQKJVvDYnAYKEahJBcaqncdqOIXwDdTSevoctbOsUpdPyCcQTVyoaxKn
+Day 66 - Hash glTRVx
+qaVOdnGKlDbynZnBCrhkxMKauqtO
