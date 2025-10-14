@@ -1,2 +1,2 @@
-Day 66 - Hash tHfNYM
-iLOULVHbMmnocerGFuSzSoSNOUUgbpGOqgCVWLzQfvzVnUFNRJ
+Day 66 - Hash OkKTLo
+WOdkHCKCvrldxKcCzrsEILaiNUiBEHEvWyhVg
