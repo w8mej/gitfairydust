@@ -1,2 +1,2 @@
-Day 66 - Hash CCumZL
-GICkBuGdTwrkTwbsMVymeLWSqAtzcWQOGZBGIZiKzYbYEbmTNMLaKbjktaLStEMONaWSMjTCyDta
+Day 66 - Hash QIvomQ
+xFDuEdgdZHlnCoaiwtpzLuoejsQ
