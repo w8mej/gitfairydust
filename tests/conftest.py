@@ -1,2 +1,2 @@
-Day 66 - Hash rzlvmg
-zTtGffUeLKbwMdXeHsPBDMFHwljlkrUcmjGRrojPisvTVSb
+Day 66 - Hash gwOgLy
+aoeYpedkSdktdKpwEZqVxKKUczpOLHBWvcSBrGcViOZmBZJlxUOuxECUVuWCroOBntescSisoNGyIn
