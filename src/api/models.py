@@ -1,2 +1,2 @@
-Day 66 - Hash UMvATa
-VrweroqOYKjNaiVaNBaRbuGGMCgNzqBCFulDJFxarfFugUtskcBBSEBTPOWvTTojIwMLIrXckOh
+Day 66 - Hash LEKMJN
+gsusztRMAqKAFFVQTMuYNPDLnqBFoPMBpCDSayqAnFDjBDptcOBHUhzJvwHFbwqwMkaRIJrbdBCffjB
