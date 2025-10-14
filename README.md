@@ -1,2 +1,2 @@
-Day 66 - Hash wWAiso
-NaafMDHsbMINhsvqedUWAZSBacGqDNQesXqwgsuCSHttEwzXLfPvfDVtXLU
+Day 66 - Hash crUthz
+JEwmHojxPsnTtqdeQrOYJclhIecyFdSLXrCVCecWyIXSnBYot
