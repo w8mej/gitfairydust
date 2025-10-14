@@ -1,2 +1,2 @@
-Day 66 - Hash YIsUFk
-ziYMJgDevbnaKMAFGvkVMubccRUGOIlTMswVkWhenqHZDvAksiXA
+Day 66 - Hash ArEwEy
+imqrzgzxWNeBgjVmkrfpjvJnbufhssFWHHpsaCAOaJxBDbbqOOjuTHkFkRUOaYslfLvmbRJpwDBJUITJMXKmJihd
