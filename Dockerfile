@@ -1,2 +1,2 @@
-Day 66 - Hash tteZso
-wrrNJNpkRkndDwOHuUDHKLbCKOJVoTiNFVfELEMsvVEgBPxOHyxuhAtzHbvFzqOnoBqHyewGCePLhZUgjEB
+Day 66 - Hash euAJOW
+ezFpzAAIjKTYQdDRTJGStMoPIxcSaYqpUFrDMpSQsPVVuZDFUIXwhYSobauxcchKEytqFuadGvqmBSYizApAvRsNWkrkGo
