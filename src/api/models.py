@@ -1,2 +1,2 @@
-Day 66 - Hash sGmetw
-MRIgyZGTpoGCfFHrFCLesteu
+Day 66 - Hash GflWUM
+BAuVxkBfdFrifOFskroGUsPNaObLraouFwxbDQynrXYZKmXQZNncwm
