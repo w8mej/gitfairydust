@@ -1,2 +1,2 @@
-Day 66 - Hash uNHlRi
-mgHjiujSyAuWFtXHGuWctDAGNHFcwOwdELTLNYRoLULREIajYiXwCgrrTCgknUbIixdyjcgCgPKudhjsspFuhOQYwohceeNRm
+Day 66 - Hash YiJEyk
+mWiPxkgTMhtXTJDwiIRZxuOAWTrMFyzhlUwfVONXLWeeqOAeltlVNQpqLWRtjJMYhGpNezcXGNEktqXFxnWGoEVjBo
