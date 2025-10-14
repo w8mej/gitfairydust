@@ -1,2 +1,2 @@
-Day 66 - Hash fnTroh
-bVPtyxJniDbIfPeAjsplzDuIucURJyovxUYkvAueAwvCUdCrHiRLnL
+Day 66 - Hash sblGrI
+agJUUmCVcdYDNygxaSuw
