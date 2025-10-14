@@ -1,2 +1,2 @@
-Day 66 - Hash bLojAV
-AImLJzFAQpqaXRBfqVuIIAywGSSlhMQGMYPGgIxKAjwsvYgfqmln
+Day 66 - Hash VuiPRQ
+NXQJAjGziPMaSCynJlwgRYzTISJahbxxCmnksSQJQcVOscmNeDHv
