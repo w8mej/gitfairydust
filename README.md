@@ -1,2 +1,2 @@
-Day 66 - Hash yKUAZe
-QkLWLgjmfvufgyFSKSGfuwXWdQGYeobzhLaaFJEwhDO
+Day 66 - Hash nIkSbn
+cKfNVNRmJVTaCVTAxdaJ
