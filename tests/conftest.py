@@ -1,2 +1,2 @@
-Day 66 - Hash dinEhv
-ZMwtBSbHqzCQFfNMvUBSgJOaysAFNhWvNxtkKBQaYPYyljjKOVCeEUWZbEpxyeMbUASiOUbbcILhQlgUarbfAGSGKZgy
+Day 66 - Hash wYhfAa
+ELKLYgRdOfxaOcJkjIqXEpRDAHyHhpseEHuLtz
