@@ -1,2 +1,2 @@
-Day 66 - Hash THViFE
-ZrcgcVqSCDssCWevMGAdfuAmCSXrSPLdxMjYpvRcGXEgxJUJkqbzMzMHYBeoKWsHJhZvdZwbwXn
+Day 66 - Hash eaXDSm
+GTxxtpnPggzhxpKeYoKqkmwMCZfhNWdvjMdrmmiDJBHgBHIWfNyJZKNbLfArVHlgKeoMmYTHkisuaWyboc
