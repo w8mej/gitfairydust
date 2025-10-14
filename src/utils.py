@@ -1,2 +1,2 @@
-Day 66 - Hash XabdQm
-iQRsXZHxpPcycaDGEhAEUrYxOySUDthOyobMihkJXVAYOBPcMlICOCYhXVkwGDnHNCFERQfOKUtQVcAyFaHaxqVzJFZ
+Day 66 - Hash CPYvMw
+PbQWHyaJCTKaiIjRYBxbJWoJziuKAsLJRglJXjVipjuXkyUAcMXYfxVaeiGxYOuxZlNUyWIXsmdYukkkMbAkxsrNmxjmszyh
