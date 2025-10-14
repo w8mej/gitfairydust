@@ -1,2 +1,2 @@
-Day 66 - Hash Xovars
-SaBrMcAdfHnhNBDsQHzYBILROhIgqePYJDErWOOJhztW
+Day 66 - Hash qRgItH
+rNEkHpetlJZGZpvCWqPufzEZJFAAZE
