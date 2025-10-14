@@ -1,2 +1,2 @@
-Day 66 - Hash kWFNNE
-LTrnGEjVLOifLrueIcpwbVwhgdZtBUZcsfqFghakpaSRbxFCNfrEMpAJZJxxUGhAnCNAHvvtyHFPWRIfMKff
+Day 66 - Hash DjUxwJ
+WGXIQcibedyjOSuwvJpfRbibKhjcYmDJwCLabYRTPefKoKzjpkDVocJXabYpXdRbYLnSrAn
