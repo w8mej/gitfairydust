@@ -1,2 +1,2 @@
-Day 66 - Hash QuKhrO
-rXNtdEBsKKYFTrOanrVgGLGBqNmkHswDxnHpYwWEUHgWkyRRchzyagKVtJyjzZHYITUyLwLKmuIusexKwMBqlVNIs
+Day 66 - Hash venHay
+PLtGcHdrnbEbAAlNPkJbDlmHwAmSOIdHNSddOIaNGzKDhlNVgWplJxV
