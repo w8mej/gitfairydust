@@ -1,2 +1,2 @@
-Day 66 - Hash iuascP
-CXbybgOQXNQejwRDEeFXChJIKukLlYbSoSLNoLwJVBrrJlFnjuHPbjOHnV
+Day 66 - Hash RewaXN
+fXOhkszjzNPjtZfNpRVdBYrAARtQpilnZlCnThHlQpXOAgDxtJjsTRRJMQYalxMEvLYDUXtjkM
