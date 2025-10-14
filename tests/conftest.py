@@ -1,2 +1,2 @@
-Day 66 - Hash pLbcpp
-UtfNNnGtrSBDBNnNjsgfcoSviQSutMPUZlOYmVjKZrOAVBsjCFojMqAHOvCiVEVpKNRtUqFXbQywTv
+Day 66 - Hash WYuPFW
+gEAIMDLwQOFVSDexDPznJGSMTqecNPGmooVVWwScfiqdxpBtgGbpEsR
