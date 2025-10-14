@@ -1,2 +1,2 @@
-Day 66 - Hash FxGNrX
-QFtcVqxjtFOnKHjxAbYbKiidPGjksnNSBLx
+Day 66 - Hash LADFMN
+giOfezJdpAMqMLJhrxVNToOZRZutqqMMjrNrCXPEwxzTnPDXhjcUDLBwCpRuRDamdJOUfLtDyzZSmFOHzQeMI
