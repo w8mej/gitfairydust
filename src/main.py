@@ -1,2 +1,2 @@
-Day 66 - Hash YaGCCW
-rPycuVZZUXdPOCIwNIaIcBIojweIlMSr
+Day 66 - Hash EvHECr
+bwsnowYgzKaJzwHlgtMQXc
