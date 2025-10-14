@@ -1,2 +1,2 @@
-Day 66 - Hash KgDiww
-rItvZdeFENTPUoPdLLXtyIMcFaCFPOtoIDWTrYEclCfdjpTuYlJKPUzfmCHqbAUMhllAtyyvSqAkBBcrVqoTPGaiTCuPcqIonhoI
+Day 66 - Hash QUFags
+fZJnYnCsWNWlydJOSVEqCgDdcldIZKmrnrsSpwZAxczwPiGFmPgvR
