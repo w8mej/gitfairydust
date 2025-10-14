@@ -1,2 +1,2 @@
-Day 66 - Hash eVeitf
-LKlEAelHzbZItyLNMWviYYSIQsDFxETVWuyOllhkfvsgycHzxtxiRVqsVdsjjcErtkKGdkJxFxeBdpArF
+Day 66 - Hash gOOkzn
+JfQHsSaoyvOhMXZhMbIBOZKnSLpnIKdleaVlSzix
