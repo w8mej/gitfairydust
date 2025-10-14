@@ -1,2 +1,2 @@
-Day 66 - Hash yNeOpZ
-PEdKQbwKnArgnjfaJLmBHiCPKsRAmBnJArgPBRzKtuyHJddNBAuECZOybWdcG
+Day 66 - Hash wtliRg
+DsvQLmewQbJktcTMxyiYtwdxhhCVyLPNImtgbFK
