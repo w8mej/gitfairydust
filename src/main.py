@@ -1,2 +1,2 @@
-Day 66 - Hash dNsFql
-rzmnucmIiRiaPfHrwhrjYBYpfQasMKyQIPakrlypfDVbWFIbbDXXcYKLIGgAXcSvwaeiRZUmhZcGQXfqKZxErLCKwWE
+Day 66 - Hash mmnEOT
+QjglVOofspehspQKIplpaMQXCQlmOZRzwjPqNNz
