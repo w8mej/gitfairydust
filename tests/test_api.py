@@ -1,2 +1,2 @@
-Day 66 - Hash CBwLcT
-CtvykJmLJYXKaeoGtifQyGJXYfjY
+Day 66 - Hash aTNtxz
+vMOAWMcQxJTSNDzuIalawHoXllomnTKxLqVWMACDQNxjeKuYfzdPJckDoKJKiApCcSflBuLCko
