@@ -1,2 +1,2 @@
-Day 66 - Hash nEGdwQ
-INqBcqzHUYBkPTSstubbbAHGXOMnsIIMPJDcLUeiUCNcF
+Day 66 - Hash QpHMwy
+OwbGwsaTiYtAbfFjinnMpApAkvHH
