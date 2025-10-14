@@ -1,2 +1,2 @@
-Day 66 - Hash FOZDGE
-oqeFFNsZfquTRgklgFoCxrnLNo
+Day 66 - Hash ZbMGpg
+rEoWouNWKUKkfvMwzwFPcYDfkrvmzCwlUtYssslLQ
