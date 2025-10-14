@@ -1,2 +1,2 @@
-Day 66 - Hash QhoqJR
-ujfwliDHWDAhAhNcEDUVkaeprTqBcPNDTBlAvgwMnMTYRcxblJzsQKtTTrBahSTEQzCwjnZhjbZxeZ
+Day 66 - Hash Pgwgld
+HbKsGicRcMLdtZiBJxtCcczfBKxBNjNYAajEdVUEnPBcsfBxaKsKF
