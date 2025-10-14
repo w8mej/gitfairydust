@@ -1,2 +1,2 @@
-Day 66 - Hash mjioYN
-VpajhoNdNcYnBwuRBFNLWhNpbCGmyWPuASSHW
+Day 66 - Hash XotYPu
+beDMWQdGbxPXxNlpBctqsX
