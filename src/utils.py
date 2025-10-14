@@ -1,2 +1,2 @@
-Day 66 - Hash vWVoVR
-NSHDWLSSYTGlfgnyywoifrBOkkMlmFnpXcElOKfwtJuzvlOCLOmtpJhocruRDKdXRunGtCr
+Day 66 - Hash gWmrQx
+aUhtHvCuSrzwxLwNqZpJHaGuTcNDGFQvEXuKVVjV
