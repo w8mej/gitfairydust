@@ -1,2 +1,2 @@
-Day 66 - Hash sflixz
-twHdDXmxqZVfBpGOZFsTzFQjQrnZHaVWJGKdrnInHfXHnRoKZDRrmJaO
+Day 66 - Hash Ffwgia
+KBmZizFIFEHlLDCNtFZDkDqmHfKTUoAEvmAIsnOdQqTiGzmOCOaVKeAIzXsLXDdROxAfkIFzXftrVpXaGdZkxolsw
