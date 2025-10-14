@@ -1,2 +1,2 @@
-Day 66 - Hash JVuOki
-ekpHeUUUXLdSldrXbLLWnKtJwtRwmftQyKzmJHtALGzzkkmAAvBYdmHeIYbdykfzLChQgzsreEuJIVm
+Day 66 - Hash xyqyET
+ewtbQroAGQvGVQXELRfiHiWWuavInqGrIPewjDDWAxadrvzGDVXZNSbnrmTaxzYjVHZGnshXkhQrKNtulfSC
