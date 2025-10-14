@@ -1,2 +1,2 @@
-Day 66 - Hash aAFZAb
-jRQkWqNPMyQLcMDNBEFdIXVTZGSKKoKJjyFMCUGYIeuvqpmpabrnIrAvfOCSphtSnXABMOpRNuhxHEGpXzahkYptQcRthVVzbjN
+Day 66 - Hash wpWVPk
+hHYNZMPLvNjZsPWxVMgPcHvFKivYjMGbzLrZQdmtyHYhNzNIhuhFmDhbBNjaBgKGXGsbRZDPqdKNfcyefcXAbtTZMpksvPWYLd
