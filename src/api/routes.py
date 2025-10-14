@@ -1,2 +1,2 @@
-Day 66 - Hash HzvIiG
-XThpxWqsNfAanIzZEGNZWnluBb
+Day 66 - Hash KZHFyK
+WdQtuClyHUaMvTgpajUUCEIkondzrCzXgWhhwbVhFQhMkQxL
