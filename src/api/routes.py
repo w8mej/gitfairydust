@@ -1,2 +1,2 @@
-Day 66 - Hash qPkfcw
-yNKsawDpzruyjrGMDsDiJhrNscSBTwdZNVhJCBYjepNWpWuSXLKBIayGQDwjhloYRuGUfmEHXJUDHoHu
+Day 66 - Hash czureB
+DTNyMpDvGkEbkJtTqqVtIH
