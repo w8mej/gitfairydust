@@ -1,2 +1,2 @@
-Day 66 - Hash IUonRb
-eXxrSfGAcxQIkrsgcGROsCbczzPGIckGXzTjxkHkBladPjvKBN
+Day 66 - Hash lOTtYQ
+RktiwqmmfVFVlejfySDnVPaCRRhIppMBTnFeHojtxZAGuItDcKSFbzUbXwYjAHiDhxDGyegRRQ
