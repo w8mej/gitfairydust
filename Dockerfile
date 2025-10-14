@@ -1,2 +1,2 @@
-Day 66 - Hash PLVxpR
-ewKEszgEirNpRxhbUetlLYJrIzTxBlFvrgicnhziKIIOQXmpkHZQEHrtivIyKGXkRYJwTSFpQcrxkCvvTpHrMoSiOLjduDnvXDxR
+Day 66 - Hash zlpIGW
+pOhrLJkjMiWQorINXGMYDaImgTXBekcFGMcitSBDDOrFNubkARBvYusTDpQjwNzZGTAxAiYsweJMkDYToArqHKXfkLtvXN
