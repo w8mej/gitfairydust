@@ -1,2 +1,2 @@
-Day 66 - Hash yVIkas
-smRYkjGNqEtUQEJZiocMCnvhqEdTFiNHHUAkbypecEyNTRdxaigsbTZfrAJQWNkRueogDKnLiVoTa
+Day 66 - Hash iGdiJP
+DxroNOXGYSqOyjHMJSrPcJWqoZCtXxxnxsjGxABwYmdZVsQlv
