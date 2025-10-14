@@ -1,2 +1,2 @@
-Day 66 - Hash YQnHHT
-ppElRGsPxdsORJydYGkkePetfqjxONRnQAxszMVBTXDUkDFUk
+Day 66 - Hash mRCjzq
+AbRYKEVJVoVlIXfYAuDaPSyITUYOTRnriJqk
