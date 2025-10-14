@@ -1,2 +1,2 @@
-Day 66 - Hash VrzhTH
-znFcrVymCgiIJTfUfIewAVZqKEGAVfoApwBmLXPKWaqDcN
+Day 66 - Hash hUjGBh
+nQpQkAfppqgFSccOzWxBnDkibDuYwsQOcYJCZirRpdVUVIQKiurPDqejIbxNKkKvmhxrWJcFzIaMKdgftMezzkwGWlz
