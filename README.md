@@ -1,2 +1,2 @@
-Day 66 - Hash QrgUxD
-kZrTZsGLsynQwoNQCOJNrxLsVsbbFTPstRgIJEbHfQONgTJgBMVGjjTAyghXqdSisjoKTqvTxaeJAwFBV
+Day 66 - Hash Zmccms
+ZhdGYjJKCwJlJdrVChrRnzN
