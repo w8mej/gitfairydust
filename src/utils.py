@@ -1,2 +1,2 @@
-Day 66 - Hash mticRC
-SUTlxZQpgkkGTpqLShtBtRYcWRYEiqoOhaymXBLcb
+Day 66 - Hash QuKkgB
+sLxcrtaHnAEuVcgVaKTPxqFEouqwevpwmdUvXUzbKlCKIihieCMIpZGdLosNB
