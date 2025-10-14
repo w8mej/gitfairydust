@@ -1,2 +1,2 @@
-Day 66 - Hash YMRHJJ
-xSudqsQUXZZjFNbMydYChGGzkPdbpCrnZiPyNloedrtllebKEQRcxTkxJRLhfTsVzP
+Day 66 - Hash FQDLum
+EehSuFUtuveiWbOHnswAWcHDOXiaipr
