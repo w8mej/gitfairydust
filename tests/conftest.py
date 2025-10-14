@@ -1,2 +1,2 @@
-Day 66 - Hash WYuPFW
-gEAIMDLwQOFVSDexDPznJGSMTqecNPGmooVVWwScfiqdxpBtgGbpEsR
+Day 66 - Hash VNBYkF
+GyPRUxRRrkUhBLgWEKtZxUgrEGEjEZGrcvLkDlYMaDoVYNFfQNzcfpqwrpUgWIlPqFVbitgxCfsSKzsQqco
