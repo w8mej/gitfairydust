@@ -1,2 +1,2 @@
-Day 66 - Hash eOqttG
-XRfFJEjYQpiVXKOcDZFJJbRdsHBkdZjReOatgBluKddaHsfvOaRJBYMLGcy
+Day 66 - Hash tHfNYM
+iLOULVHbMmnocerGFuSzSoSNOUUgbpGOqgCVWLzQfvzVnUFNRJ
