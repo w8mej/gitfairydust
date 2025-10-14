@@ -1,2 +1,2 @@
-Day 66 - Hash ENswln
-WSkXwzcxbKwNrMMdCERDusSdnDTtfFrEuTWaPbPeHpTpejtLhsuMxvouYLCfZeMQxqVNPu
+Day 66 - Hash HbnAvT
+GHRWfpVueUtawOcGRZMOCxiFeiQSbumzaELYmwidSnBQcgSyJQaAlRQFWVwDGaHs
