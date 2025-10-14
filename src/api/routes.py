@@ -1,2 +1,2 @@
-Day 66 - Hash RPwrSW
-HTROQZuFgZdSRNsTFplKMWDPnADXNCLkYrTIgMJEnbnUxGUZOPPnZvdHzYrQbamUCOzQGyUQkmGnHoxKPgfyPhuzDujq
+Day 66 - Hash vtTUlG
+TUwJlZqZkjNiADZPbxLPwExdVASMScEaCtiZKTYvrryGYYmXqQvshxaFzMLaPlUZJQtzpTc
