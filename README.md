@@ -1,2 +1,2 @@
-Day 66 - Hash LecrSw
-vWGrtMmQhshpSPSeUWoUXr
+Day 66 - Hash mhpXpW
+OLdFPVvFJdYfPaSmkldQvkxwnnweu
