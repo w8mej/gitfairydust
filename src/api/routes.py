@@ -1,2 +1,2 @@
-Day 66 - Hash noORaq
-KxHicaoFgPZCtXjbQWZTCZvkNmJDpCNUBJVPRDRbvjCwaemulQAZPDFPkqbXXozEarMHKgXqlItFknqJRgQnHAuWSgv
+Day 66 - Hash XYoteq
+ajyMeOOflQeXLVbWAuMjTgioHVeCgnDSirpiMmaGGJGUvNITeBjkXSKhMPbbTuIiVYDDUHxi
