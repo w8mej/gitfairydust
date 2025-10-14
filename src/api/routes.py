@@ -1,2 +1,2 @@
-Day 66 - Hash XYoteq
-ajyMeOOflQeXLVbWAuMjTgioHVeCgnDSirpiMmaGGJGUvNITeBjkXSKhMPbbTuIiVYDDUHxi
+Day 66 - Hash vhkUhl
+TZCWsbeWiFyLoKjxwHwZF
