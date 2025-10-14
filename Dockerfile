@@ -1,2 +1,2 @@
-Day 66 - Hash gCMmKy
-NWpMOTkCBTReQUodCnevIMoMORfDcNPbqVrhOjUxeuCbzyvhmcWzXslXUKSnXVCslCCOWMYPRrHJFSKJfTQXlPrmbzT
+Day 66 - Hash nkFIbS
+LFmmHHoSKGGjBMQLXyTrVzNyOQKaOrPCELcjEi
