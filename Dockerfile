@@ -1,2 +1,2 @@
-Day 66 - Hash ZLoIPE
-MHOpBhilOFTqrxngkjzHbjanrtGTBIqIckljTQZGgOtXOTKGIVoKlclypPgwlhaOraUjyaLsmpFCcMZMGJFHyqKfRBtyLk
+Day 66 - Hash AQikSq
+qjsgFgPzpWoKSQDJgenAWrmurYtOoifrwj
