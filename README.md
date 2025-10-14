@@ -1,2 +1,2 @@
-Day 66 - Hash ZpujMl
-BZRKvqITWbvtYJswAvwRDMqVwHttPvYwOQPggMcfeiEmqmypRlmSUcxGeVmJrPWiAyuMCoaRbRcuUDjEFEYsSjHAYCZzsoL
+Day 66 - Hash nSmNPM
+VXfLDFYdKkVFNtXAEgjlTPLfdusJKFbzsZVooXKHLQYGtqkWdRZdNZdOkDKwXZGtgtukNnTESptiHpjJwHyjpI
