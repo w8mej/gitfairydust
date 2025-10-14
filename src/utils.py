@@ -1,2 +1,2 @@
-Day 66 - Hash tSRyKV
-uLhOYJRudfaaxDedVpMchbJNHBBI
+Day 66 - Hash cCUCtk
+oLHRKEFTBNbInucXMkAPKEdaZnDVjSBVYfyzOEzldxeyNhNPcbrphuv
