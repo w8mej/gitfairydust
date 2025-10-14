@@ -1,2 +1,2 @@
-Day 66 - Hash mrPwWW
-RslmbAJbqXZSpCEMCtfO
+Day 66 - Hash fnPRTO
+AiSktEiuoihPoYswYPfsPtcPwiVVunHKpFnrJHhcyreXnNrXYMjiawBtbYPwZXcusGEUQaLVSlwlvVMSSWhqG
