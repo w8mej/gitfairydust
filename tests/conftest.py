@@ -1,2 +1,2 @@
-Day 66 - Hash UQKHYM
-rScPvwvjnGoJqdYztSUxLIAJKkUOxXeOxHqnvUWFDuqFKbVlvugMmgVzEI
+Day 66 - Hash YgtdKW
+FJxnVfpwMdmfoLYXSsVAJpWxnFfqaqzyRbkIaSNQRAnAWpNmucBkskhpwLrRQksNFP
