@@ -1,2 +1,2 @@
-Day 66 - Hash fWqTuP
-CAmdgKWLiwwOvqRyDKcIeGKyFhMsAoKDnqoVUZRZzuwVWkkiCXHPntVBOTJuJfKFfLAPiNhDRKooamiyLcKqXmFvB
+Day 66 - Hash tkQvzy
+BTwdMaEjsHtPNAdrxhKUQnjQhfHarOuaWZOxqCiFghaEqId
