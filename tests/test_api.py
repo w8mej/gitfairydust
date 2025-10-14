@@ -1,2 +1,2 @@
-Day 66 - Hash EZsrZO
-fYJFPUJANoxdWAFHqufUhnCJorRsecwTOWYXNWXqaNFDiAkeWQWkFmgsxhVeUwRKHRqlpGKOOHDjEzIRRZCrKpBHrEF
+Day 66 - Hash DQVAoR
+NaFCEJceiFUjzHdOKkDoBMcWxVsifsCjhNAfKubfWmVFvLUSXoHnlYfVcOh
