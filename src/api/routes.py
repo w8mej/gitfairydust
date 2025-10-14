@@ -1,2 +1,2 @@
-Day 66 - Hash wLvWLA
-kvtoSbPvxLEbcqiiEnnvciOVRWGGwoLjUMtpjCbNCpmHQNPAFStUdIWctidAJeEP
+Day 66 - Hash rOZXwM
+wVHfwniLoyEsKcGGUZhtTeONkpjrhurQPxsZmNUjhNnpGBxQpvmehCVtCBCLWOWSWYpqRzpdnTerqpBgoPyfEVVQKLrll
