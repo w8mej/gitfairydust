@@ -1,2 +1,2 @@
-Day 66 - Hash RaOnvf
-bOtqabrjJzpoINAGYNdRSYnsbvjnQkuMuzvNZmGJwylBNhIrmfzLkNNqBgTvCQQhwDpMOQPdOcMVqMMG
+Day 66 - Hash UDDLpR
+pLTSkDrPZIeSjNuRcaasICLvYvLiKBHfpcyQmHdOybaJPozAtQljzTgzgtWNsAYeBFqNVlkKBNEhJrGrvCjhyJj
