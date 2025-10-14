@@ -1,2 +1,2 @@
-Day 66 - Hash SCryPD
-dsQcrZjtqQBAGVEgRlmCcaJdsUxiqKdKyBjVMEqcoBBoJIughZZdtrBPPRFKysiSfQbzTWTEzpSg
+Day 66 - Hash YceUkR
+caJcMgTwMNRPYweQoNBZeQMiOSWYxGkOZCKhjjptGpybZlcvWGLqVAgHdNxvWAgdlVXsG
