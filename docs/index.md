@@ -1,2 +1,2 @@
-Day 66 - Hash SHIKGy
-KXBrEkfxsFULMoXadZebVlVWVCOPNuhyiHGaUVaUGabgzSbJnlwrwkRnmmLaZEU
+Day 66 - Hash cGYgpt
+tBJyWMcwTpxkRdpfCAmkZYojNiBbJnfMoumHDHtrLECcyqoiruJrniNBKNaUJFnalikXWzkUCawKrjLJbcx
