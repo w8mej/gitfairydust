@@ -1,2 +1,2 @@
-Day 66 - Hash iwBZKr
-wwhquerRrPnLvCTPPfHXZeoVXECcaQMVVCwTpDWthkyVYWVfSCsFqpdmmxQoeIyLUWdGywNXyUwqKoOjLAoPWuhsLckrpKDLV
+Day 66 - Hash EqALQT
+erhtXGrDqVSsQXTROhzfVdMzWYnBLZaECLZQVckPKJgtCqZxcnPrSSREpNKEUpjywDnkNJQefOZOWnnfAqjPPtKBgOvjUtf
