@@ -1,2 +1,2 @@
-Day 66 - Hash aDrAWy
-laJPtHjiKWWkXpPVmhBLbERnAyszxrueAFXLrTttgA
+Day 66 - Hash cDEfoB
+bmYQgnOeZlTrZegDjgswSBRZRahNElSRqTYWmttvfrfgqlTwGnQb
