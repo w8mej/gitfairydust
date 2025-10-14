@@ -1,2 +1,2 @@
-Day 66 - Hash PWuTeV
-KYcmcdTmSnddwhSBTHdAZQNgvtPgsRguJodYKDLQKHSEYOtegxZDxWWHCqOYufSQxprJPMp
+Day 66 - Hash OKGWuP
+iicHVFZYihOkgmOvTsKqSgxCnvsnHmKPXwJheFAYmsLPuKRaFrltvrQBaDcMA
