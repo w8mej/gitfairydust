@@ -1,2 +1,2 @@
-Day 66 - Hash qTdtyQ
-ZZYifStELNNjKxLLTrEPfkOhSBWdx
+Day 66 - Hash FXFOlK
+YATWUGKSfGsrRGTAdWcypNBjwmhOVYUmQebxsvjnwVHODctepEooueUqtvbERD
