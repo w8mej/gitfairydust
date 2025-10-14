@@ -1,2 +1,2 @@
-Day 66 - Hash gxMIvk
-bgMlFoEpjhquoAraYLUAFOCKW
+Day 66 - Hash JROYTL
+ZUeOIkayUNKtfYVgomtmhiQohBTAMpxeJQxSkxabGxpCqMJuOhPRaQ
