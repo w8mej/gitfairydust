@@ -1,2 +1,2 @@
-Day 66 - Hash hXmYQs
-RqwxqIBxIpXIhAAuYDcsfYX
+Day 66 - Hash mwUwWo
+EWJvveszkmaxEsHoHyeuZhJSfsDiYL
