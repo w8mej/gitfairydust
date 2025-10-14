@@ -1,2 +1,2 @@
-Day 66 - Hash GnUhre
-puGjCxPiiVNwsnGerBcTtLUVddoGWVgLTyjYUJbfNmWbEzf
+Day 66 - Hash rQQCQX
+vVDRpVhfAmKtNfHQqFKegySRgowyqPqHghKxsdXIIBitcrAGlijPApPuTLAjyEshZPlcynTfDFiDfLs
