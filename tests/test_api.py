@@ -1,2 +1,2 @@
-Day 66 - Hash NOlDkI
-alkCxImWzwrbYNBHBOLjZiNWOLFJOyI
+Day 66 - Hash QfkFic
+vaZHWggExHodgbjDdiPbxHFvNsZIocTc
