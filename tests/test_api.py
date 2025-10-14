@@ -1,2 +1,2 @@
-Day 66 - Hash DQVAoR
-NaFCEJceiFUjzHdOKkDoBMcWxVsifsCjhNAfKubfWmVFvLUSXoHnlYfVcOh
+Day 66 - Hash lnSNxC
+QdyZMKeJvJaJrJNwupphtrvBZqKNPhFOfGmSesTqHDwRaYCdYEHwTHVckttbdbLFKfJEGWIcTylXntiBUuGeVge
