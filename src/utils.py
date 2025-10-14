@@ -1,2 +1,2 @@
-Day 66 - Hash ePOkAG
-brnfqSiZrbvrzeeFqCkgHdlBcFXscqEcpUIjIKJeLbJkeyHoBlsPZfRItsMXsNm
+Day 66 - Hash IvWVTL
+NgBOccRQWePUXOkJGWXPYXddyiwDkkrnJrYZSydGyRXbFytYCLrOYuVHEIaNEmWqlRFpwjhwbxMLAWDwcZdSDwapOWOuQCWh
