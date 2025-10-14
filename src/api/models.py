@@ -1,2 +1,2 @@
-Day 66 - Hash RegJHn
-KDkBZaVwbRJfewBMbZrQmIaqduotMJaTJShbeCHKygSrAdO
+Day 66 - Hash huBpcZ
+KHffYhflOdRfQMLVHrPQEYrlsLwxgU
