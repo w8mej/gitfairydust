@@ -1,2 +1,2 @@
-Day 66 - Hash HYXWYb
-cSfzVtvTnSrKvJqxcXknMAEMBeMYoEebvHDHmDfKLqGsWSRDsZLeGOzEAOwCfKCuDCkHOMfBkUshmGyvyHhInRPVoqFJNY
+Day 66 - Hash JVuOki
+ekpHeUUUXLdSldrXbLLWnKtJwtRwmftQyKzmJHtALGzzkkmAAvBYdmHeIYbdykfzLChQgzsreEuJIVm
