@@ -1,2 +1,2 @@
-Day 66 - Hash jftzts
-KinccGemVRprYnahiwRtqNwmlAcyVVhVlgZqDgonPvvLWZEFBevvxsPvgmQRUOUgGzgygCy
+Day 66 - Hash wAuHAG
+ZCTbuYGtZKpMzDKdjHGrAyPWRCtstAIGAsgozMCDuqHKPZsGDzpyuSzeilViTjfkcwkyYPsw
