@@ -1,2 +1,2 @@
-Day 65 - Hash bFrNtS
-DlnxIzCgFWGHqSDRKCVlrQHgDtTjhzeimNYkEvOPkuTAyYHzbTlVVjEZOSQGxiCyVhQXcHXbQETCYVwRxoCEeSbHYIHGkwFJH
+Day 66 - Hash jfQSoz
+nIjqpchVHmYAYkArGkikALenDKsvkoREGePUMCfSXpSTLHevQYVp
