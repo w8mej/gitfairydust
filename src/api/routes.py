@@ -1,2 +1,2 @@
-Day 66 - Hash WxLJVN
-algCgwQaKBmrWsqbkPzfLjPNYTpyrvPMjmNKmfqLDEDSEsDDmoukjxVbxfZAMmXEKZYQZEjsNRTahijmzUA
+Day 66 - Hash CxTOTD
+uMXzGWnKuvssMVYqvWDSZgcrJLwRQW
