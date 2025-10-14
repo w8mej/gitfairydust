@@ -1,2 +1,2 @@
-Day 66 - Hash BVLUZH
-jSuwgucceSSXGCxoJJEtNlhNBtqZPCvnczwnouYdWpfLoNeqENOeGp
+Day 66 - Hash oHZOnM
+eSkuswKkSiYtYjdpTIsXAYoIxgCFnGJEfgGqUIBTQQnSenygNrv
