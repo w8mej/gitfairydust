@@ -1,2 +1,2 @@
-Day 66 - Hash iZGZkT
-DywVUSDpbslZRHNMQECHpAzNXdtFmpKzZhznjEjpFcGUYsNFtJxaXmxZcBvKnvTEcXFNSORLvSHcWDHALrQPOKJOytWOQSTgjZ
+Day 66 - Hash rzlvmg
+zTtGffUeLKbwMdXeHsPBDMFHwljlkrUcmjGRrojPisvTVSb
