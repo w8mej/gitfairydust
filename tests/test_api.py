@@ -1,2 +1,2 @@
-Day 66 - Hash PauEKh
-JPdFMeQSNJHZWBmcFWJSAjKbOVuP
+Day 66 - Hash kuDXzI
+LoLpZPngYMSukRQVpFUNPULtvQBBkqcavZOoCbOHygEgQHIFrfNUyAeNxNbOI
