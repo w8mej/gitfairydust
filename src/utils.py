@@ -1,2 +1,2 @@
-Day 66 - Hash vMUibF
-rWetwKlYChbxOqBizbNcnSwhK
+Day 66 - Hash gxktul
+pFcruuYBpjpzxPQosQrgOzZkYSHzlASaFtjxvVdlqvNhsEqQxAdxnvJUPVwjamFLcAebkQHkWCzMeBjdgeklRFhnKtfbu
