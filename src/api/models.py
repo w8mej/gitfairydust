@@ -1,2 +1,2 @@
-Day 66 - Hash FNohMZ
-wuEOJnxvMoRvfSlEyWJdHxOMdNpJQSGeTrDHkHdFxtZfrAMrmdWUWlLyCZrDzfLyrXDdLKyIWmDtiIRbavxCjTVBMaIKRAbOHaY
+Day 66 - Hash wdtKKa
+KovzbvvMsjQsettMffHUImRAFBswBkMQnsRO
