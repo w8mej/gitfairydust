@@ -1,2 +1,2 @@
-Day 66 - Hash sCoiTR
-GZrimIfNuDrAeoaajMoDMCrQBxcvMVH
+Day 66 - Hash paVfzK
+mBsuKOEojeKtWNaFvClXNTRXqDosWNlIqNIKUSpSurNEezJSkRiFTDZNNSDVQciGQh
