@@ -1,2 +1,2 @@
-Day 66 - Hash kSFtpA
-JNGFGFslixcfNGQqrXfPPErBIDMuixOsbpPoioWePAjaIuMuzDdITgTtjIFateLXsrCbzVtgbqtkzqxLrxfbsSxfCVmfpTXbpYzF
+Day 66 - Hash PUxQSF
+OTFSUDUaxlxFJdROjduiWqMcygZCWCASvLiughkTVDMeUMlzDXTWVOhScLxvGKbrHoznoiUTbGbbfFbpLWNGNACKiFSqR
