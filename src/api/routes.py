@@ -1,2 +1,2 @@
-Day 66 - Hash nEPkuU
-KKjKPmHpISaZkXOsZrpDDJXtYudvyBiMTHObdMFgjmrh
+Day 66 - Hash qIZZTK
+IuYSqWjVGMVCiBwFFbfjjZRtFxIymkmPlbqZqcsExDsddwEzHWnpmLoSETnOaUCIGGxlEZlqfqamAQofVdaVHI
