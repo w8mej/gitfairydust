@@ -1,2 +1,2 @@
-Day 66 - Hash zvXuwX
-NAUzkiJpywmNFrSburjfKhbcjRJVauGoDmFHfEAMPgGhbZnErXXvOeYFuwORvCszoVWvIECubRmZLUoeCF
+Day 66 - Hash UQKHYM
+rScPvwvjnGoJqdYztSUxLIAJKkUOxXeOxHqnvUWFDuqFKbVlvugMmgVzEI
