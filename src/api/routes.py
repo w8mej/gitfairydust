@@ -1,2 +1,2 @@
-Day 66 - Hash QinIZM
-yjaRxJvGDQFCHrmRIhYohntMYELVPteoNurotJkqgNWlEaBkkWZLyfCpevqBFuSlsila
+Day 66 - Hash osRBEc
+njlOXgbGJrbugvVeLNpTBwyctAKulyZAFbs
