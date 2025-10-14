@@ -1,2 +1,2 @@
-Day 66 - Hash SUYHJZ
-fxzRMbbChAPSpMshwjdwmERLQUsWlJkShzDPCkBnJZvXREXEJmwVZyVotBKsaXuoLMjRJaRvMduZTE
+Day 66 - Hash qrBbyj
+SOyeypEOtTFSXHuDdNSGbqvOPvFhhetivDJaspmBwhltlNWsXwdiJmUOhlPtWSOhKNNrMRKBKAm
