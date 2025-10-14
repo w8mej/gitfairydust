@@ -1,2 +1,2 @@
-Day 66 - Hash paVfzK
-mBsuKOEojeKtWNaFvClXNTRXqDosWNlIqNIKUSpSurNEezJSkRiFTDZNNSDVQciGQh
+Day 66 - Hash RKbaCY
+oZnAfIBMQJoUgxwhFVQOc
