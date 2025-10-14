@@ -1,2 +1,2 @@
-Day 66 - Hash zDeDbd
-NmNskMDGWtTJyXLKIYtTIbTXVzdRapVGKuDNxMeoNhKMDwuZsLSeuVjZEkYypbeZBNuXJ
+Day 66 - Hash CDoXGM
+GgPkiyYeJkhwapZIMgiiQeLdARMophnjOQwElGYNyPYkUcCYNMDoyTXdUWFQRcFKIF
