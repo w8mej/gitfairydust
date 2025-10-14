@@ -1,2 +1,2 @@
-Day 66 - Hash jmPMTC
-KmWKaOlwqncVMBJaNvsmipihboNqajZTCUDkRyNdhJVodilJcktZmxYPcMzHotRcVtyFEVJaxlAtnCXABhpnxamG
+Day 66 - Hash KegiBk
+zyZYMbhkZXDCAynerVgV
