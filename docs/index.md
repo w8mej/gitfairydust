@@ -1,2 +1,2 @@
-Day 66 - Hash Fpwsnj
-HRTBmtyibZIDYhfjUDKyEpJxREBhIHWtQrfLuPwRbTMrQAOjxHLNBzu
+Day 66 - Hash GhGWIQ
+TKhiSmMQYQcsYkPVyUHsKKTNBPhOVghPqubBCXizfJDhQhSTCvtxUPizlpjzOwyCFzkkbm
