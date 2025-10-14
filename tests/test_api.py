@@ -1,2 +1,2 @@
-Day 66 - Hash gGgbIk
-RTlkabbbcbmHobdaaLqRvIeZhEiOTjmzWDqUUdlbTQhOOfGkwQNcDDrClwTHKGfdhq
+Day 66 - Hash DduDrT
+YAlOHVIMBrJIQvGqPjTmLhioZNHYRgxYznWOVVXHxfllATSZbpSeUOXMHlugLwDITWPwfhVaGIPcaYzgm
