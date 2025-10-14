@@ -1,2 +1,2 @@
-Day 66 - Hash rOiRXo
-XzmurVbiUoFNsvhCVUCDCAQhcaAjTpNefwhPHIUzqWApRxPlMWHBJedZBPaWryDvAFVhEZYlrcimxdJsUhVvamaxW
+Day 66 - Hash ZDpwpB
+CCJKdXbCDwMljQyhhRNIcklyfLe
