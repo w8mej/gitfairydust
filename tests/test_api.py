@@ -1,2 +1,2 @@
-Day 66 - Hash yAtCJd
-uqSIGLyvSJvaORBxtDXRslzhnsUVUhXBRyvafDRrBDYsLYLUxLOmZlZhfvCLxVWZzcYnesYOIZvWRONWZnrwnHCHNDFmGcw
+Day 66 - Hash kcgKxd
+yeEeEYJwxJBxhROJpfNjNtSnmYHeuEJoWeaIqjxwNZgczHeWEyrwggnjByRScgTWeRsTqYYrhUBIqy
