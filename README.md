@@ -1,2 +1,2 @@
-Day 66 - Hash Orzspp
-cGYfXrneZahltYIdxVFYInjuEqyjtnZxtsAg
+Day 66 - Hash LGgMKj
+tFiMJENKunrnHizmTWgZGvMdHAzpYXAOtpLNchgmWQuLOnihnFxHEZHnHULNVClrBWqLCuTscZLwrcJPxHJUkpswdgOoT
