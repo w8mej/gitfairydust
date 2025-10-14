@@ -1,2 +1,2 @@
-Day 66 - Hash nkTLPW
-TKypPQNlSydesesuTCNlnVJXHbTr
+Day 66 - Hash wjBFfD
+nNHxzynLMqcQSkRVJIimCCcRanZYyPErMDAnjoPkZ
