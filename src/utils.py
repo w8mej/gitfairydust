@@ -1,2 +1,2 @@
-Day 66 - Hash EIfnSm
-xlxzfLUCLZPgiHWLUhFjylxqIybnJsUfvMIXvmOXBTtuvmwIqMIgaypx
+Day 66 - Hash FOZDGE
+oqeFFNsZfquTRgklgFoCxrnLNo
