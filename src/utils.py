@@ -1,2 +1,2 @@
-Day 66 - Hash ERQDJr
-kyUDTWhqYDmiVTnRDpkJtkydHkvCoAsJoygEEdnUfWXBYKtlDMzqGnhqjPhobHjSpkzdzqMl
+Day 66 - Hash xpTOiG
+bljfqmTCWNaLvMbkuhqXqJELCjKbSZijiuWcVcbOhlRrMNswVWnRMOyguwCRyD
