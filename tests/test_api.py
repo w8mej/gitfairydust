@@ -1,2 +1,2 @@
-Day 66 - Hash Lmamsk
-FHhHjtsYkLdxAhigYtLlKejSXX
+Day 66 - Hash YQnHHT
+ppElRGsPxdsORJydYGkkePetfqjxONRnQAxszMVBTXDUkDFUk
