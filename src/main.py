@@ -1,2 +1,2 @@
-Day 66 - Hash kDFCOR
-iorpzHQzcSjqtsIWqemCpzlkoWkjDXxiOmLTduGCmNgwHEFxuwvbmmym
+Day 66 - Hash ZFJgvM
+DQbKQnOQsjkeBWfCWErWuUwMIDswEhf
