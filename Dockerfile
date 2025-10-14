@@ -1,2 +1,2 @@
-Day 66 - Hash nGadps
-WCfqMwzsTDjVIQAXmmhwMXUhZvgOvxmFOUcNRJrbKqMsIFPjZlJKmpdmVSwdQCqRuhwlAVUKzhaSzZULnwEkYqv
+Day 66 - Hash flUWUn
+IUQAYShnoLcaDCuHMuAaSWRnvDaUJjvQvTfFJWRAxLFiNPRz
