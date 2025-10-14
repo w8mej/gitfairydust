@@ -1,2 +1,2 @@
-Day 66 - Hash LADFMN
-giOfezJdpAMqMLJhrxVNToOZRZutqqMMjrNrCXPEwxzTnPDXhjcUDLBwCpRuRDamdJOUfLtDyzZSmFOHzQeMI
+Day 66 - Hash ddneZD
+nJQrpiyJnKiiszlSNMIhDRFGfuRyGvgShYpSRxheeaXKGuWRCAoFgHnViJYBOjiZFAuYJxjUJYzoip
