@@ -1,2 +1,2 @@
-Day 66 - Hash hSSnBM
-EZHMcVDLNlElOFmWLMMbOgovlaNyTyMSkquLKbhIvewVWuuzQtUIlMKGArTkwxSyULiXJjHQcXIuCuQFydlyssheT
+Day 66 - Hash pvhFKn
+VNzXKzNjDxRMXGaGQksPXQOpqbE
