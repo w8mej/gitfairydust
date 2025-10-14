@@ -1,2 +1,2 @@
-Day 66 - Hash mQZWSx
-VsYIgUTrcgGDsxVWbhcJUhUimQkzfPFxPmMzRn
+Day 66 - Hash BRyHYr
+sxqXsWXDbCzMrrETjMOSEtBBpwtiAOMTIZuOLmDMszfLEQjvKMCXTdhNXnoYLnWOnaGbtNMCw
