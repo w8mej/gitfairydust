@@ -1,2 +1,2 @@
-Day 66 - Hash iEgMnA
-ZCVoLCSrrXEDgAgJTjLGqjoLNDeUvMccJFMmTG
+Day 66 - Hash SgfCck
+WutjRczHikcpMGpFOPNYxiisC
