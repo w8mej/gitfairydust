@@ -1,2 +1,2 @@
-Day 66 - Hash DUEZQk
-QWZWtYFJcTYoBsfySoaqfklllifzZfrbrqvglAkKdGfbzNpaGcbTroHGpAIRJrerFlKqYQLWKv
+Day 66 - Hash vWVoVR
+NSHDWLSSYTGlfgnyywoifrBOkkMlmFnpXcElOKfwtJuzvlOCLOmtpJhocruRDKdXRunGtCr
