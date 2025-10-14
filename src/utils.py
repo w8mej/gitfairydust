@@ -1,2 +1,2 @@
-Day 66 - Hash KCCZOL
-jqvpUXPIkmywYqzCTePH
+Day 66 - Hash ziRauR
+DrvZBQbcDwpmFdVmfnyiGPvZGmvyteXeyeBHfqXtwmlNGylUX
