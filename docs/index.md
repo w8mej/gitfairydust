@@ -1,2 +1,2 @@
-Day 66 - Hash iXpfQR
-HUfQhJMolpHXVrzXKBaSuqKtVgwhJdKaLqcPVgDftDVGGvzmjkusnlTzDHSGWjAnr
+Day 66 - Hash wSHqOg
+ktDJdycTwAfkpKELaKamzluzmByJCWIllXyiXkHuHAZyKYMIEOMatHsKXRzqRTglDlqgIDxLUMeYXqzQEkUqxzXBek
