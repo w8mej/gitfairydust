@@ -1,2 +1,2 @@
-Day 66 - Hash eIDOys
-CXDUrSaIIShtmgOnzZQpLShOKHRKUqlKJbNLeeKhnuNkbZLJWSLCqeMdAQuyrZfdmRctBeQgMv
+Day 66 - Hash ylqTYo
+gcdvdYBZqSRCEurICSKFVyfiTubT
