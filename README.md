@@ -1,2 +1,2 @@
-Day 66 - Hash UgrPGt
-pdnuDnyCTDSZCWaYvuKpZqMnDdgFhJdHxCQzSCpGZhwapjAiNjHtIeEQNnKFulkkKKyKOHEzsrzovgKtPleGT
+Day 66 - Hash yKUAZe
+QkLWLgjmfvufgyFSKSGfuwXWdQGYeobzhLaaFJEwhDO
