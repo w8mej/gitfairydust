@@ -1,2 +1,2 @@
-Day 66 - Hash gTyNrJ
-RWQFpIOUDuIVAuncKSBEHYIDlKaywEaSwYepVDqEbVVOboYoNMmkzxuhZZnvoGPpnpMmRUjQwJRToiiIbMVGI
+Day 66 - Hash QEMhyP
+YJRSFGJsImJVbaeIaFYXetjlLzlqJozHJKzFjIZnQwOoxJoPyswWWuFXcXpsIzFzJsnwInkXDLItyfnR
