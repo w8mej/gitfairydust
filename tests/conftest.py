@@ -1,2 +1,2 @@
-Day 66 - Hash IdknGU
-jDLhiWzUEaiZoBbTazOZqMMZ
+Day 66 - Hash kerYQC
+XIZIMqxqRLOcJxCyRXhTgaNrCuIlkriWdBKEYpYZBOnwwVwlQloboWNTwyfUyu
