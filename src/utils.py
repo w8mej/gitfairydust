@@ -1,2 +1,2 @@
-Day 66 - Hash EEfniN
-aiQvvGuOhNJZUdBGUgOOngYiUWPDvKWSrgILXbGQlxrSZFceGESvcNqfmUBWGbspPJlEed
+Day 66 - Hash KCCZOL
+jqvpUXPIkmywYqzCTePH
