@@ -1,2 +1,2 @@
-Day 66 - Hash Glclbn
-ZSuOPYtoitlRFmquzGnkwGAzwYatfrinQcvESJwjnNwvIUXCkzUUYnYeInnbxiibXwzmBAhAALcGwIZjFPppNkOciFlld
+Day 66 - Hash BwIfCF
+KmXaRPqQQaADXsPDagnUgjlMmJwQfvIQOeTgMceQhxWUQtXFWgaMZSdTMOWrbgtEWBtaLGxYXbTUPiwbJfZOeJbHejTCrALeF
