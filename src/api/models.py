@@ -1,2 +1,2 @@
-Day 66 - Hash RRExqU
-odFQrfSMtnyCEvjTwPGSmNZvVelZgGtAuGnFFeeNQAsJmtCoPlnldWqbNbRzZ
+Day 66 - Hash UMvATa
+VrweroqOYKjNaiVaNBaRbuGGMCgNzqBCFulDJFxarfFugUtskcBBSEBTPOWvTTojIwMLIrXckOh
