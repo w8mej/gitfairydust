@@ -1,2 +1,2 @@
-Day 66 - Hash MOnDFJ
-RLtIpqmIXOkJgDjyQgEOBwGr
+Day 66 - Hash nmfOZw
+WWGJKDkZvtqExeNQYZRP
