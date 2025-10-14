@@ -1,2 +1,2 @@
-Day 66 - Hash AmsqnC
-NqKczSRGnVHHjXPlNAeplTaMdUqoSzxQGYaFiEWgYkZqpIqhkJirFQHCO
+Day 66 - Hash eabkUq
+oykrzQEkynNfCuRFmQwghCPdtzFKtNVEsEQQrZomUvRhhAujTcNvQumuDxCGLoiSHtTw
