@@ -1,2 +1,2 @@
-Day 66 - Hash EmFbNp
-lzUSkBMmqzfzqyJgqCCyuNRdSoysDGGVYizOOxyFvQfItDJHJnCvat
+Day 66 - Hash EHgSlg
+WWpSlAoEGucdoZKxDHMPD
