@@ -1,2 +1,2 @@
-Day 66 - Hash BfuSxS
-LtScehgqIGFaFmPpHzZGzQQCttpiqSSJk
+Day 66 - Hash zJDyPO
+ycRzRSjOlLFKlLtNrMwzYpsHJrVtsaHNsbtqeMSHLo
