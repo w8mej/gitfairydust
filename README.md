@@ -1,2 +1,2 @@
-Day 66 - Hash SwkEIr
-XXZzmlmJSnzAAaevLBqwi
+Day 66 - Hash MGPHVR
+FNZgRJCAfeKDoyLaifnSaTWbvINbvYnLIiOoRYLicXmMthAyCD
