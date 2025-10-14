@@ -1,2 +1,2 @@
-Day 66 - Hash euAJOW
-ezFpzAAIjKTYQdDRTJGStMoPIxcSaYqpUFrDMpSQsPVVuZDFUIXwhYSobauxcchKEytqFuadGvqmBSYizApAvRsNWkrkGo
+Day 66 - Hash PWuTeV
+KYcmcdTmSnddwhSBTHdAZQNgvtPgsRguJodYKDLQKHSEYOtegxZDxWWHCqOYufSQxprJPMp
