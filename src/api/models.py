@@ -1,2 +1,2 @@
-Day 66 - Hash aDcwwA
-KhjPTzQCSrAgCBTVubPuPjcoEJUSYukIBbGTQVLfBeNbKQzIeLlsfLoCfVBjtnMRcW
+Day 66 - Hash NorrxV
+zmlkxOeQybDMoWAcLSOalNgHafHdLxauzwjfFsPlYWmEOewN
