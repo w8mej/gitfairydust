@@ -1,2 +1,2 @@
-Day 66 - Hash JBmxCH
-FbnjPNnIPdbnOlQfcNrORgmSnkrUCioGBLRCBOXibXWheITUXezlhkHgbQuAYlvPRzRMNihaqNqawIxdjsL
+Day 66 - Hash ZFcIhL
+wiwUhFdykCuNlpbMVKvABwJxOwyqXOcKKTNhrHRqqooYNWLlNvpXxrRIHQXnMRpK
