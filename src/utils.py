@@ -1,2 +1,2 @@
-Day 66 - Hash mzOfdF
-uuUXODYCgpcZAwrVhhGmlCBbZnjhFJwUbPqwwQqU
+Day 66 - Hash MadEzX
+WVvackhbmlpuwIsWuvbcpdtrcVP
