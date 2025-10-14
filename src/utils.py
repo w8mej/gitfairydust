@@ -1,2 +1,2 @@
-Day 66 - Hash LiBCVb
-PAwMvZqUEhkqlSwDXvKPtAken
+Day 66 - Hash SCryPD
+dsQcrZjtqQBAGVEgRlmCcaJdsUxiqKdKyBjVMEqcoBBoJIughZZdtrBPPRFKysiSfQbzTWTEzpSg
