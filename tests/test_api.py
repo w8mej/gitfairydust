@@ -1,2 +1,2 @@
-Day 66 - Hash iiNsFS
-LgSkVlcgRtxkUpXvGjEATzywSgnCAjnADXBVfSBLWbGBdGsVchKJtgmnGafSRAGkovNkhEeqM
+Day 66 - Hash DpxkGx
+HhVTYKGDdwimtCKgUvFxPxzemYkRgDZfOaJhbEBGIeV
