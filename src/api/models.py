@@ -1,2 +1,2 @@
-Day 66 - Hash gOOkzn
-JfQHsSaoyvOhMXZhMbIBOZKnSLpnIKdleaVlSzix
+Day 66 - Hash HTZzlp
+ViEIeVBpyEtXzWSHQJNlxIUKEFhZPmFXejyOXsSaQspMIZicDHcpnREHSyXYalfLsSKUqhOHHWChCNvVdIIxTUdlm
