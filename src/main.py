@@ -1,2 +1,2 @@
-Day 66 - Hash WMBFwR
-wHFEhwnjYGZgohMCCfhilZzkEyvCNvGQUDitzlCLpIRLXRUWoBcQ
+Day 66 - Hash nKLmco
+bVxHeTINFMxtHqeKMklTzzeOYNgTFidYTetNorIcaqsiNeNWAlhzMCuiGvswXZYHfAELWOFbinUypfMLcuJgjskWRAH
