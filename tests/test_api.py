@@ -1,2 +1,2 @@
-Day 66 - Hash CJapIq
-tqAGFeEklpdxoykhLOBeKAMzMoOVFlZAeCXGVZMtokwnufHUXlTFhZHDvKrPcPUYFdbqcaqhGAVoIVjArzTkLGBKvCw
+Day 66 - Hash EmFbNp
+lzUSkBMmqzfzqyJgqCCyuNRdSoysDGGVYizOOxyFvQfItDJHJnCvat
