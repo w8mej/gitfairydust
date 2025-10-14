@@ -1,2 +1,2 @@
-Day 66 - Hash flCSwm
-LyxGwiUayOUUwUFHzSJURKOSuihxIGTQBPpeFRaybkLzfqLKihVYAPLbrL
+Day 66 - Hash yVIkas
+smRYkjGNqEtUQEJZiocMCnvhqEdTFiNHHUAkbypecEyNTRdxaigsbTZfrAJQWNkRueogDKnLiVoTa
