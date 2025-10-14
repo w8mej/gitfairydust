@@ -1,2 +1,2 @@
-Day 66 - Hash XZkFXl
-KYGNDoMAoVapnXXTuNiYtlgLAVNLpdwSvYRTaPxrfAWaZRwENaMOjxW
+Day 66 - Hash pafAlm
+UJOozVlAeLKBXBtRzLszzkknXmWGkjnWEnyhPEuZEcmQJRUNhSedBSTmbLEPqtwwojr
