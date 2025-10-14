@@ -1,2 +1,2 @@
-Day 66 - Hash wBMATb
-lZzRrKUvSHFuauJIbMqAYBytveJTRPxx
+Day 66 - Hash knijwe
+YLhpucVYxTpWXTuTEtLPXKXbvXkdYAYcSSnuSRIXFRNFtyoSTmMNFuTBRBavvXPrHOucAPFLnDtHNvFlwISbsOV
