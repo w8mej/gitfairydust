@@ -1,2 +1,2 @@
-Day 66 - Hash oPTxqZ
-ramlZkxXBwRFBdkGFEJcrXWGwYeXzLShPhflNnhcKJQkvJgTcbOTtIEGWictmErpmIFbLMlaTDGiMrpilMBxxuG
+Day 66 - Hash oYTLkS
+lRINfijlAhGdAGrUFwHdzmanGnadso
