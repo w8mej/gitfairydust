@@ -1,2 +1,2 @@
-Day 66 - Hash GVxmgy
-NGzuAjrqdwstFlBUQcyPPTN
+Day 66 - Hash lxIQDy
+ahpjxjuZaommVKaAcoVCocZSptSepyGsudpevdnAzaMWKVBXknyjjVkqphCRBqShYKR
