@@ -1,2 +1,2 @@
-Day 66 - Hash OeZrOP
-qkgTMcEuRyZvYuILDqSjCTWRZTBGMfPRsaLwcDcLmu
+Day 66 - Hash LbmCTG
+zXSsrXByDwVUdjPSSnAastBuKwRIEfpz
