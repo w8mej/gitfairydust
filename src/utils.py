@@ -1,2 +1,2 @@
-Day 66 - Hash wFdooL
-WFcgQtJhOBbVendOUrQYgdwjsxKqyNyzViwOxDXRQZyHeaHsIZSXRywwkfnpQjSTBQSqtYrkogBQvZTbZvvAx
+Day 66 - Hash ZAVDwc
+yeNTqIyxzzQwqQIxYYeZOCIXCqLKMYBUzwvbD
