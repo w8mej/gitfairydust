@@ -1,2 +1,2 @@
-Day 66 - Hash Ecklxm
-MYmqPZAoNvdRtwfPlJbOoa
+Day 66 - Hash BQzJeW
+gXNLAWRxFBNUGdgVmvlfRJHEduNkwRwshxQwsjwBWzengyrooTEsFoyscwuSVxsClbpbuJPmTUyVCsomXTSGoqANwpoWqbNUbDl
