@@ -1,2 +1,2 @@
-Day 66 - Hash CAsIWQ
-AzIuwTqFRwGWOYZhyiuerFOrYxIBSQaemtrSpQIXZKZEnBmcVXrKrzDcKdHLNwDMMvrsT
+Day 66 - Hash vMUibF
+rWetwKlYChbxOqBizbNcnSwhK
