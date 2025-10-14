@@ -1,2 +1,2 @@
-Day 66 - Hash Mjwyle
-vFuJwKbXbRFbKwbMQomnfIJnSfOnrdPRfURBlSBMkYhmoC
+Day 66 - Hash YXSwBf
+rlHuwZAGmTqswcDGIEDfjSKnXKRSQLZaMUQQmIiYXVvlyCiAFgpQFPJoCMbNtLoC
