@@ -1,2 +1,2 @@
-Day 66 - Hash QfRpzs
-FGcMUeOfOqXdGqpFYzGXTjXvZHMdeQLvtcCZaOoquTVQRynABJsgHFgdlmqvpRvwMDgbdPRfGrcUMOREAeGHvBLCuzJzQyFNd
+Day 66 - Hash sFCpBQ
+oyWxzvOyGcOPBnSTstsCZZarZjuKTQWccSbrPOJueoPPCI
