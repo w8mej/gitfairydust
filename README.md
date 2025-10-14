@@ -1,2 +1,2 @@
-Day 66 - Hash NespOP
-eCaMbfJhRrNsEtPEBVrGBlnoEWpqiAVBPqOoHFXkkHqEOGyNBqntBUfRnTYlk
+Day 66 - Hash BtYNMK
+qlikSNKqAGHEgNWuLpzI
