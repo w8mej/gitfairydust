@@ -1,2 +1,2 @@
-Day 66 - Hash aqLOqp
-KgIBizVzpqQRszkJhnyrNgnyotvjZgYNcdiLxWYcTuGBeDfETrLKqRtqfXvIMvdVAInRmLQMjzHTPKNHsHqVaENFr
+Day 66 - Hash PiyZCy
+dvZdqPjDBwqPYvVrydsVHwTdVqguIWkyVBDVSTIQjYzQWYkgFoSkBDTREpPFYan
