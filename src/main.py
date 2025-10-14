@@ -1,2 +1,2 @@
-Day 66 - Hash VQnuGl
-otiSFllUWahKWXmsGAyJiLUkgeJMKWxTZYYXsFcitbdWAtNgTHeZzWapBhJUHaDz
+Day 66 - Hash lZPimn
+cuotEwKRRlCIEkBkAwHnglsjRTVDmxAn
