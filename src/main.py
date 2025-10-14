@@ -1,2 +1,2 @@
-Day 66 - Hash xzCKOt
-ogLqLaWgCvTkiUSRjKwZNcrlGHrMMaWBWgqkSEHgDmfWAMRFhcXkdxuwpSJkd
+Day 66 - Hash BVLUZH
+jSuwgucceSSXGCxoJJEtNlhNBtqZPCvnczwnouYdWpfLoNeqENOeGp
