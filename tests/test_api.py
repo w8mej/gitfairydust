@@ -1,2 +1,2 @@
-Day 66 - Hash ZQFhdI
-nryZlfDNqJTlplojwSvZVUNRDWHAxVcFUcAyjWviOWEAaBrrRfL
+Day 66 - Hash gAKaLs
+CEndOGSeAawpYgTqpYomDvUzoFIUvYcwwzoPvOvMPLZpnieuckjkwHSuamKOqqstCIOhcSRMlcXetZGzmB
