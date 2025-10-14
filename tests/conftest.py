@@ -1,2 +1,2 @@
-Day 66 - Hash lOTtYQ
-RktiwqmmfVFVlejfySDnVPaCRRhIppMBTnFeHojtxZAGuItDcKSFbzUbXwYjAHiDhxDGyegRRQ
+Day 66 - Hash Mjwyle
+vFuJwKbXbRFbKwbMQomnfIJnSfOnrdPRfURBlSBMkYhmoC
