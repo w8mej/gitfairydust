@@ -1,2 +1,2 @@
-Day 66 - Hash wnKgOl
-HAzTZTFFyneniKgfKgESnscCioJwvbSOMybctMFCxnoWTSxpTVkIghAuHuRMjAlAFVYaDSJhhypRPrfhJmeCq
+Day 66 - Hash spKbkP
+DUmhTejKJsrCrNaBYFbatfpcLgZcTcCdiAWI
