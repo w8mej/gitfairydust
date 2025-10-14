@@ -1,2 +1,2 @@
-Day 66 - Hash ZQTHJL
-GqoOkfSHQKqDwssGFygyYDxTiYUVarhjMNhKJNzS
+Day 66 - Hash rzmude
+lrGBNnosECoIHhvoLUhaKpBDbYXWut
