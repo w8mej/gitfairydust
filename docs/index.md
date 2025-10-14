@@ -1,2 +1,2 @@
-Day 66 - Hash vUtKxq
-veAaCEpqTyaAZuHGQmUtjAciocLtl
+Day 66 - Hash nffFpo
+ZqKvWaXTUUZrmhyaTwzkDxFnYuiIFluHjYpIoXtGvuquZClmhDsHNOWcq
