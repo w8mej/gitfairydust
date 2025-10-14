@@ -1,2 +1,2 @@
-Day 66 - Hash UzAttV
-JyKQSzmnBEubzsOySdgJilGLRHYYHYaxsGYDqwfbAnUWmFlbbJpeLJQyYAVtxERJqvQBfFtsLTTwbEYRaGTUQiTjKGKLaKuriAUp
+Day 66 - Hash NFfBrs
+dTnVVYgYBoAXIKwufXPLlvikPDwwUDKlOssDezhSjk
