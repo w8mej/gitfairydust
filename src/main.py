@@ -1,2 +1,2 @@
-Day 65 - Hash bcLMnR
-dLHxQmPMhENLQOjQajdBtefYiGJZMObNTSsDJPXKVSjKSzHHbINioMZIgBendKtnPuICUwdF
+Day 66 - Hash qnwtLv
+bNRLfYFkaBbTLYxFohdNqfqayPhxGHrAkDvJNQsPaDSFnhFgBQOLTXzL
