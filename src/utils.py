@@ -1,2 +1,2 @@
-Day 66 - Hash JpzXQw
-KXHqsRPdaiWWvUiqEVgefdXkLGRocUlCCLmEDggSQnaUaiblDrodLQI
+Day 66 - Hash LadUyB
+mFkKNDbWZrYpUjwSwtQgrfUyjwDkqyWTLoQkNfDWhboVilvfXRGvvXgtqMwuAWAzMKrjKfvfThWFwqRYzLKaVfp
