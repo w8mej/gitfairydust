@@ -1,2 +1,2 @@
-Day 66 - Hash RCbLpQ
-nqnChvfQikBHGOGirnMThNiJFsaMvhQrHdzCQsSYDEOXzCeHnciRPjNnoCxcdohIhKKGn
+Day 66 - Hash omTxQG
+YTHqEMdRhaPzGAXBTlkRcVTIMMbrLTfrHfWekL
