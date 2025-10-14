@@ -1,2 +1,2 @@
-Day 66 - Hash sSwAOP
-PeJBgIjHbqhkemQsuyDzuJidoVtngbeREPAbnegLfWMjHoysvOMpxVqmnDVWqxhQhUbYXcIWEkuoswVKNzsxXfmCaqZGFUz
+Day 66 - Hash hbYCDq
+RiTKZcmwGizdBQghRKhhpDwYlnvDGkEdRMREZTxrrmRBHUj
