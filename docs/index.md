@@ -1,2 +1,2 @@
-Day 66 - Hash GhGWIQ
-TKhiSmMQYQcsYkPVyUHsKKTNBPhOVghPqubBCXizfJDhQhSTCvtxUPizlpjzOwyCFzkkbm
+Day 66 - Hash iapGMd
+fzCiwTsCIoeavzwqNGCyyYDMgnZEOrZtLicbuKRpJriX
