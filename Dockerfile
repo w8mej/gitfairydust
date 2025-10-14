@@ -1,2 +1,2 @@
-Day 66 - Hash FimEJE
-suFrVesHBBwKqLRJCWlOsLRqpSGUTPDHBLsLnnkdPYJKVejAfOtVkYTAgsjJWNvbPj
+Day 66 - Hash PLVxpR
+ewKEszgEirNpRxhbUetlLYJrIzTxBlFvrgicnhziKIIOQXmpkHZQEHrtivIyKGXkRYJwTSFpQcrxkCvvTpHrMoSiOLjduDnvXDxR
