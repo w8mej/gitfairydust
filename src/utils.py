@@ -1,2 +1,2 @@
-Day 66 - Hash YFlOBB
-fYtCmzYiSiZOidHYyOXQfKRjWpReJgnfiDPELSKoyoQLHaDNsLghLmERkorBUSjOyamiCYGIxJlgZQRU
+Day 66 - Hash knjMvb
+qbssgjkPcwwqYnJnvaLLfxkScFHsrDhwDJPGCBhgxScbmBCiZRm
