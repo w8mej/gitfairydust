@@ -1,2 +1,2 @@
-Day 66 - Hash kdyzZx
-GDolpMEYdEbPNisjxWoWxyCEBQJhOnSdZdXreNnsTBvQXtfsGZhZgxAUymfbFpsDQsOEdmAXeQGtdNTE
+Day 66 - Hash TOWpNh
+DhZXdMEWFPXcpbstajWebnfzcppmaNDMjLNMWkXV
