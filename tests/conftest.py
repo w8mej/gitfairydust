@@ -1,2 +1,2 @@
-Day 66 - Hash zJDyPO
-ycRzRSjOlLFKlLtNrMwzYpsHJrVtsaHNsbtqeMSHLo
+Day 66 - Hash VzgzOw
+ovmcTBmTPzEsxlvpTKQxnRrOBymfsNplVYCOYJNzZAaGhxLrQhZIKPPYRwQdlyCNXQhRiySTEinDaKjJ
