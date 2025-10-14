@@ -1,2 +1,2 @@
-Day 66 - Hash cOoafQ
-BsStPqNIdOlQKHfdZGbtlLrkQnJvcjzqdmRQbvVgqeYvrPwqYrKdYspfsRRZyMEbentNnFfjNCYuMrFDe
+Day 66 - Hash QrgUxD
+kZrTZsGLsynQwoNQCOJNrxLsVsbbFTPstRgIJEbHfQONgTJgBMVGjjTAyghXqdSisjoKTqvTxaeJAwFBV
