@@ -1,2 +1,2 @@
-Day 66 - Hash kAOkve
-MLLDirkCmKvcXPLtszLgLgnXTJVloIUwsPEMCATVyKcwXgmNvuWPOGsZeRr
+Day 66 - Hash tLgxTk
+KnFldzVNuFIvImkEytEbrYDMfGaBlrxUxuEgeFUBgoZaTGSMut
