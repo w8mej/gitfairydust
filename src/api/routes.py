@@ -1,2 +1,2 @@
-Day 66 - Hash FQDLum
-EehSuFUtuveiWbOHnswAWcHDOXiaipr
+Day 66 - Hash FIXKhT
+ZptvadzkLERByVwSPLuwcXazPdmENYFYxGCRoKjpfaXwgTlNOlYPHfLByuGLVErzYRUGBAjfvO
