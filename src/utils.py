@@ -1,2 +1,2 @@
-Day 66 - Hash lPuDBi
-jSrjgvwSCyIAbbJXgyRKZAWzwvHTxItjToXOPChHCDzoCxUaztbnRwWhXGUuGNaeJiNeKXyV
+Day 66 - Hash LiBCVb
+PAwMvZqUEhkqlSwDXvKPtAken
