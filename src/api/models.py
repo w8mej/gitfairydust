@@ -1,2 +1,2 @@
-Day 66 - Hash srNjUG
-pmgVvXYaLScwoqpgWLhyFWvFPxKDsOjbYLHVdzDudYmLKutCxlyRpNkRYmvRUqGxRyMmTOdrRoPMNPpnyafYVuY
+Day 66 - Hash QFPClN
+uFawJDsYnpuQRTeWZnGaMjKMFzXFerwBagWMCOMZnrlFQjcsweiNHWnfWQxjwcfoZzJXQCaZGUReQ
