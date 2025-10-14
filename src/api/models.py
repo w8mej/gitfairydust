@@ -1,2 +1,2 @@
-Day 66 - Hash OOvRjA
-JXvcLjXCKsiPTnsyjZavOjyinxYLSJLfMeSIQkcEglKTRsvuCrfpkrMHMcbfPo
+Day 66 - Hash AmKZYa
+okEyLmHxkGhPhZrdcYWMXWaCqDBSkhlAcXULpqvQSpbbDoWTQwVfoFbsUZbmKdwVtpzAzPaQp
