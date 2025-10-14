@@ -1,2 +1,2 @@
-Day 66 - Hash FvAfsE
-MlHiYbGfUFSbvyfXXsriMQkLKBITyxXvMNPpsKJfEo
+Day 66 - Hash BTKGWR
+wDBXBgHzSBSPkkESVcTnTstAOAoprejhjdcErZaqzRGUspBScNiZAEtZHeYWBFoTDcNTFfUAnxgFqtdSylGLwdlYGHUx
