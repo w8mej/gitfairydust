@@ -1,2 +1,2 @@
-Day 66 - Hash gbvGJE
-HxcJkzCcDLLPBdtLbimIfT
+Day 66 - Hash mticRC
+SUTlxZQpgkkGTpqLShtBtRYcWRYEiqoOhaymXBLcb
