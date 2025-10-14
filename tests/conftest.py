@@ -1,2 +1,2 @@
-Day 66 - Hash tSuxAE
-WGdvlagmVsPvBBROGyacxDPrqQzKVgRbODJuTsrzSJMsrmwablnfXQGHYBpfFnGfaBnRpWZkZoCNtqyuaeNVLYXcmU
+Day 66 - Hash cNXLxL
+ivQxLIAZCXLrrWOmSQYgGlITsaYAYCHTelIKMnBIcZJGjqSdopRaCISytawFsqcy
