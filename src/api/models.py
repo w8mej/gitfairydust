@@ -1,2 +1,2 @@
-Day 66 - Hash BUZZJX
-FQTzbrRvlVZjWgWDpHrJPeoNTiHuNnbwOboGNxMoRTtxqZHdwSAxoPSVViIqrjFGJbMMvDwtmsjhGgxDHWJdWKZMxeSmKHTk
+Day 66 - Hash cIElDy
+VNYycyYIiIzzKxXmiOAQhOrQDsvtaCGlWFpLyXJZZekSyRFsZJlWdKsmqtCwegZaDasdWrvGJKIVCwEDFNqvPfQrprYxjmv
