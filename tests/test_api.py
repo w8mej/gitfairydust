@@ -1,2 +1,2 @@
-Day 66 - Hash EHgSlg
-WWpSlAoEGucdoZKxDHMPD
+Day 66 - Hash NOlDkI
+alkCxImWzwrbYNBHBOLjZiNWOLFJOyI
