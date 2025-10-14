@@ -1,2 +1,2 @@
-Day 66 - Hash ZFcIhL
-wiwUhFdykCuNlpbMVKvABwJxOwyqXOcKKTNhrHRqqooYNWLlNvpXxrRIHQXnMRpK
+Day 66 - Hash FfeDBr
+kCkPdXRKCxdyurMsFCHudJSHHuzJpzIpLNVWsydRRWDbsPLCguxwVkmutbetNAVZIcdeXBxvnFoRRfZuhuir
