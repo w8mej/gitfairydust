@@ -1,2 +1,2 @@
-Day 66 - Hash YmBsxY
-fVncOEhIEeZrSaZSXUxCHLqAzMdtWERKvEBdiJqUatRpZKFvoqiJMiwqjbbxwZqXfvByPsiSULwvpKKAXPCejkbwkuMOhYdN
+Day 66 - Hash YFlOBB
+fYtCmzYiSiZOidHYyOXQfKRjWpReJgnfiDPELSKoyoQLHaDNsLghLmERkorBUSjOyamiCYGIxJlgZQRU
