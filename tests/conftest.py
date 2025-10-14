@@ -1,2 +1,2 @@
-Day 66 - Hash cNXLxL
-ivQxLIAZCXLrrWOmSQYgGlITsaYAYCHTelIKMnBIcZJGjqSdopRaCISytawFsqcy
+Day 66 - Hash LxHnEi
+MIZmlJHskOBAUFqBWJOXZBrXeDBwsDktxrlVOdIGvvAvtHltXtpXYcNAfhvOaKWDPWfHPssCzwcYcsamepgqPCQJ
