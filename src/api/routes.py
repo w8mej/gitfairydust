@@ -1,2 +1,2 @@
-Day 66 - Hash FXFOlK
-YATWUGKSfGsrRGTAdWcypNBjwmhOVYUmQebxsvjnwVHODctepEooueUqtvbERD
+Day 66 - Hash RPtKNS
+YamnhdZpIIqzZKVNDSlXObolzAQtBKvUzYeqbRxL
