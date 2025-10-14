@@ -1,2 +1,2 @@
-Day 66 - Hash BBYgwB
-WfgIXHHisTCltJBypPshvBOzozBWpCXPPcZpnkYmOiADhgPhwXbugpmjTCDrSxuBfqbjewOdWZdOzVWGzEZLBuXKroHGTfQwB
+Day 66 - Hash xTVjUO
+MxAtOPywlsfZIbbzZwwdPHYoUUxCOZdRlKExPOWQSaLwfTBgKFuk
