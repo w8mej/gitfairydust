@@ -1,2 +1,2 @@
-Day 66 - Hash sJhSxK
-zXRzdSgIyVzmKggTIRIhmzbeUGaJGZTCxdNFnkbLQmQkLyubfpTUowyKAziKdRgkSuyCdbqY
+Day 66 - Hash THkGYC
+CSftjzjGOuXBbhOvrcZDZhfnCFtWsEU
