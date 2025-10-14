@@ -1,2 +1,2 @@
-Day 66 - Hash NFfBrs
-dTnVVYgYBoAXIKwufXPLlvikPDwwUDKlOssDezhSjk
+Day 66 - Hash awWUJU
+KxgpefRVrDwuXMEKkgCXEV
