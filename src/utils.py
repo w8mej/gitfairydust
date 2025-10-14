@@ -1,2 +1,2 @@
-Day 66 - Hash ZxSbgi
-pMxTFMnSsQZLavmfaeMybtDMAVkSjIlbstlkvjMzfUvdCubOgpRNXVBbgWNnRcZFIPJjgoO
+Day 66 - Hash oPGSUx
+rhbXKLPQPDNiMGNPMReJUedSOmruQHrSYRqyaCqMGTwqjKMcmfVDzKKsVGNyEhmmxLjoEwXIZyvEKjEwjIEVXcnqPCIBMzqV
