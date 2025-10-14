@@ -1,2 +1,2 @@
-Day 66 - Hash aKYIPe
-fdgeuciRrBEvjiMLKtssRQXaENvESTJWcVMRVxZuVIBcktIzGcZDZjrOhhlEvSxlpTWlUWeXrDIAwqqBjRsLljWl
+Day 66 - Hash ePGwAz
+kHtYPOcbTBcwfChmVaaYrpFGwLAq
