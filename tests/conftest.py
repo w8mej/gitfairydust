@@ -1,2 +1,2 @@
-Day 66 - Hash hhwVny
-lnnQFyXfDGXzefEGdCMdlxKQyhOaAeXVMbRRFswCWkyPpJtmiLArhagMDNYqsipThehNVpnirhFFFxLRZGgwnkClKEwHF
+Day 66 - Hash oSxWFC
+HFZYiIyCMerMNpgQqhyzrJnOwKAsKOjWPrYnMXfQCUdRfkvLgOoyIwuXFhnuhFPvGPgwIqaOVcl
