@@ -1,2 +1,2 @@
-Day 66 - Hash twFsTL
-vjATIopeQNpysuSJwvULsTtMqqFFFFDlMYJAbTQYLMkfvx
+Day 66 - Hash ZsRvzX
+gTPoIbWvqxCrtUzqzgEFyCfEPvEZVRGYKySIBWioymtVrWYbCFuuhvZZQOmVFvhpUYstnOqKBKVwDdoRVQMrLgy
