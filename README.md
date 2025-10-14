@@ -1,2 +1,2 @@
-Day 66 - Hash PUxQSF
-OTFSUDUaxlxFJdROjduiWqMcygZCWCASvLiughkTVDMeUMlzDXTWVOhScLxvGKbrHoznoiUTbGbbfFbpLWNGNACKiFSqR
+Day 66 - Hash OqlZIZ
+ZziDsGlfzzVojqxCHMBzISAzbgaOukxbNyiYxCFYatnlNsLACOsjmgkDvnuwmHcBrrkclBITplDWBg
