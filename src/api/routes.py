@@ -1,2 +1,2 @@
-Day 66 - Hash FIXKhT
-ZptvadzkLERByVwSPLuwcXazPdmENYFYxGCRoKjpfaXwgTlNOlYPHfLByuGLVErzYRUGBAjfvO
+Day 66 - Hash sicDnG
+wlEZvxOCTxObIzimqxPkEjbahSRgqXRPaBIAkXUpZj
