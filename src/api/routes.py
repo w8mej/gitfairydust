@@ -1,2 +1,2 @@
-Day 66 - Hash LCBYdp
-aVCvUovOLVCewJkfSjMMjyZcyukzCIhipkWDxAqLEnJLMVBVeOWplKNyaoqDcXupbquodceBNPNNaPgHCc
+Day 66 - Hash DfPZSv
+jgwmbttqLFZUVhRnbQIoguUheKfNGJBXZPynsduHsHrFeVRVBFTtcXvUduMEkz
