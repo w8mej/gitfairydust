@@ -1,2 +1,2 @@
-Day 66 - Hash VuiPRQ
-NXQJAjGziPMaSCynJlwgRYzTISJahbxxCmnksSQJQcVOscmNeDHv
+Day 66 - Hash uOXxKz
+LaNDFpNOmGobbZaquUacgEizvqzMHcNrlJjhObLDiDwgnvTPtIjVqyvPtQdCxd
