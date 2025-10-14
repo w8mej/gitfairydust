@@ -1,2 +1,2 @@
-Day 66 - Hash CokkQJ
-VQAAVnmwaxZOsyshFkJmusgHPsKqKSMoGIDOrfHdtcTWJqQJjAVZqWDNcQcFCyhMcnKZOqOPsGNArvQYqykzAstAIn
+Day 66 - Hash vewmuC
+IeqnUPqXWthWrIlzBzDGWYnplLamcItRiUVaalgjYCsGMWMmvdgpZLEsnNW
