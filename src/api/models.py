@@ -1,2 +1,2 @@
-Day 66 - Hash atMIMD
-WLrbIMBMJqWQvYveYKqYYFKQhXyqyQyaYruGGKOQegyofNhSbaTCQDsJHezctpniOKYbKRcsgkMmTvbqEVU
+Day 66 - Hash uICkmq
+BeYnhaltJyWOcCXIkorWnxGoslHdLWEfcfwvLNxwhklj
