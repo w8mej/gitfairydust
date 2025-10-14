@@ -1,2 +1,2 @@
-Day 66 - Hash ADUMYQ
-GQOKOGVixYqrOlbtWFVsGGsIewFhEZhoSmTPkgpQawpodfhqlrkXiuUHPpOXJEInTHysgRkDGfUe
+Day 66 - Hash SUYHJZ
+fxzRMbbChAPSpMshwjdwmERLQUsWlJkShzDPCkBnJZvXREXEJmwVZyVotBKsaXuoLMjRJaRvMduZTE
