@@ -1,2 +1,2 @@
-Day 66 - Hash sOicYz
-IPDjHtOtxWMBZeqNDxksYIRBkYTDMeCipXMaqtOEIneKNA
+Day 66 - Hash kaCvdB
+hSCknTwCDuTwwjQCDkiVsL
