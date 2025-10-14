@@ -1,2 +1,2 @@
-Day 66 - Hash UHpRPI
-IuUmKCjoYrdkhEwHGqwDKFJiXZePygPpPreAwhnykKcYPUMUtnDJQvOWZsCKuCqHtVSwRWsOTYXxxp
+Day 66 - Hash lSRxNj
+PQWoIoLtDSTbuFgLsopBCYNbhQjxSwdLAkrZePyKdzQpPQtPIouFHeixJjHjXOIbqpMSxdcAGvTULaOScsKcZPgTXTHUsufaOrA
