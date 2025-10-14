@@ -1,2 +1,2 @@
-Day 66 - Hash mZHKGI
-KIAPYCmRQaOqpcCZhOCaUaGMXZJGaTlXMVfVUHHFCimwOZSfwppmOXqVFkkhGeHYH
+Day 66 - Hash juacMZ
+EJNtLBkNaxdYsUtNuDxtScQmRhiVaUiCDtmQQW
