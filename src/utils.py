@@ -1,2 +1,2 @@
-Day 66 - Hash VLPrmR
-gOaaeeMBSdNCMOAEPNqtTuMvZyBelXZcsnojsASFEwXLvRlHvZTMRfyxIGqdrZHbwzFQuhSkAI
+Day 66 - Hash hdMXfn
+fNHwINWDRDRvPtijDsfaoQPRCiBLeQOTAqOIzbihavimNFVjpAPFmOkfgeGyPXRSoQdmZICtOFTSBwRsRtUnxCewp
