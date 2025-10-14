@@ -1,2 +1,2 @@
-Day 66 - Hash RLkbIc
-RPHhDSzwpciaONsNEGLgGhpnEfNeHrqsCfmySANbNdhYboIVFJjZBWTDX
+Day 66 - Hash AmsqnC
+NqKczSRGnVHHjXPlNAeplTaMdUqoSzxQGYaFiEWgYkZqpIqhkJirFQHCO
