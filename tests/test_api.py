@@ -1,2 +1,2 @@
-Day 66 - Hash kcgKxd
-yeEeEYJwxJBxhROJpfNjNtSnmYHeuEJoWeaIqjxwNZgczHeWEyrwggnjByRScgTWeRsTqYYrhUBIqy
+Day 66 - Hash NZKqAF
+miZLfXGDFigIJnftiMbqkBStaKbsV
