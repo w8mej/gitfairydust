@@ -1,2 +1,2 @@
-Day 66 - Hash CDQSgE
-tMIlkPCFUZnfskhaAcHPBqWIRHlBlAcXvqo
+Day 66 - Hash ppaMQH
+JcARSkuKSJEpKbwKPinPjFQyZhfgXLKztHqIAULpFtEMjiPMqWHNtYoZGvSvaRSJpVNizVOENUiMYqOEpJGbl
