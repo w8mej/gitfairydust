@@ -1,2 +1,2 @@
-Day 66 - Hash nffFpo
-ZqKvWaXTUUZrmhyaTwzkDxFnYuiIFluHjYpIoXtGvuquZClmhDsHNOWcq
+Day 66 - Hash mgEMEd
+YbCgikAzzULVzDsyZWmQLsarfVAieqsZMG
