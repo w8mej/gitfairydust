@@ -1,2 +1,2 @@
-Day 66 - Hash TBnQSq
-AFiRdLMYiXzECBGFDgvqmggskNaFqDv
+Day 66 - Hash rYFWJW
+CIyvmWcKJUkJbLqRzxGvyeXNlmOZwIDdlwSXyrMjbIpTyWVhBvvxZVtBWbTceAiazZkMoQmYhRRnt
