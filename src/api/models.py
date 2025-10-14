@@ -1,2 +1,2 @@
-Day 66 - Hash brBQoN
-rUMeiYjzzuqLZFGnaiAFGmUJGevHPrhQOzMogHUsUMhg
+Day 66 - Hash sqMmBE
+lkaDAnAGbKeRQEHnamjdQZvDTCnsuMjDxYwfgIgtEqLlHXuVIEoYrpiSzYEwedYIQlrrosfqGAXQEDKXFCaXSdXWejVFLbHUJC
