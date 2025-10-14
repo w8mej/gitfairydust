@@ -1,2 +1,2 @@
-Day 66 - Hash kMDQpA
-cpAWExqMAKaHDPcvFDNyPnnAybbbYQfLQqJEUQztbWaiVeDwNryz
+Day 66 - Hash sGmetw
+MRIgyZGTpoGCfFHrFCLesteu
