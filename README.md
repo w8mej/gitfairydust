@@ -1,2 +1,2 @@
-Day 66 - Hash GLbaAz
-JxXJrQQfLVSnXvEbvdPieiioNwpByNDCgeDbQcslyDRquaBgKzLmBLssmxvsjwPNIppARTupvUOQ
+Day 66 - Hash wnlLLU
+BDvnSMFQSpTnxuzwdwdwEjoyLsEKBdHrZlzqwwsvgJUcYUitXhbMnrYUDIwpWelUReFkTXMvURIMzJuMGgodJwMaWARkXJiWe
