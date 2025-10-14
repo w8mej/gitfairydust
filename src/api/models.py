@@ -1,2 +1,2 @@
-Day 66 - Hash CDoXGM
-GgPkiyYeJkhwapZIMgiiQeLdARMophnjOQwElGYNyPYkUcCYNMDoyTXdUWFQRcFKIF
+Day 66 - Hash atMIMD
+WLrbIMBMJqWQvYveYKqYYFKQhXyqyQyaYruGGKOQegyofNhSbaTCQDsJHezctpniOKYbKRcsgkMmTvbqEVU
