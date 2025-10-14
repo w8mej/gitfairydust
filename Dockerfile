@@ -1,2 +1,2 @@
-Day 66 - Hash fAAjBG
-UDkvaYZOPYSGkSyjVRzSpUYnMyKWmccdmXyebq
+Day 66 - Hash TBnQSq
+AFiRdLMYiXzECBGFDgvqmggskNaFqDv
