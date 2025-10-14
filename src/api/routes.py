@@ -1,2 +1,2 @@
-Day 66 - Hash rQQCQX
-vVDRpVhfAmKtNfHQqFKegySRgowyqPqHghKxsdXIIBitcrAGlijPApPuTLAjyEshZPlcynTfDFiDfLs
+Day 66 - Hash hSSnBM
+EZHMcVDLNlElOFmWLMMbOgovlaNyTyMSkquLKbhIvewVWuuzQtUIlMKGArTkwxSyULiXJjHQcXIuCuQFydlyssheT
