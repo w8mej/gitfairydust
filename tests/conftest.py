@@ -1,2 +1,2 @@
-Day 66 - Hash RjMWOP
-euKQVVXKVYAfGVzchnxVWzZIaJpwkPZEIjvFCmRtXmgfukktceScXmryZUWAuOZvNSrqSgjkBdOXLPPMlGDpeMNVWHSwVzk
+Day 66 - Hash vICygn
+HQbfoffjzlUtkiNOvOFQ
