@@ -1,2 +1,2 @@
-Day 66 - Hash cISatf
-VfdtqKdbyTkJHOLRFQVJUHlETjVyurXsLnOFFORZR
+Day 66 - Hash wRYcRi
+PGFAUXnFVZAnnRQTYWGgqFfXdUZiTHBFNoLLjcVpraQMYGfWQzfMYtudQFrhN
