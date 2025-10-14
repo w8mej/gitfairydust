@@ -1,2 +1,2 @@
-Day 66 - Hash mRCjzq
-AbRYKEVJVoVlIXfYAuDaPSyITUYOTRnriJqk
+Day 66 - Hash sCoiTR
+GZrimIfNuDrAeoaajMoDMCrQBxcvMVH
