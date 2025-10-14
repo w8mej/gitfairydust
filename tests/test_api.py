@@ -1,2 +1,2 @@
-Day 66 - Hash kuDXzI
-LoLpZPngYMSukRQVpFUNPULtvQBBkqcavZOoCbOHygEgQHIFrfNUyAeNxNbOI
+Day 66 - Hash wflJHW
+RsAJCEtdJcBvsMbrkMBbLJoOqIeeuQSSBFRJZrQcJvcpKSsPVzdGxOiGVuP
