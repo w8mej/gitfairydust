@@ -1,2 +1,2 @@
-Day 66 - Hash vXbigH
-hrFGaGtuKfRRkYHNRuHFRdvTOPdPSOcyuITxgbjnkyRPrPaNOhcOqvkRZfgwdTpF
+Day 66 - Hash RRAiBb
+yySRnWqlGcLAmGaowiDMOmohtCImQGADikAFyCQkgnaoLtO
