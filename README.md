@@ -1,2 +1,2 @@
-Day 66 - Hash crUthz
-JEwmHojxPsnTtqdeQrOYJclhIecyFdSLXrCVCecWyIXSnBYot
+Day 66 - Hash OopTMG
+dkMsdpwbOOpSvwpHMOPODZXWXHKdRfLxQbNnKxgeJTeTf
