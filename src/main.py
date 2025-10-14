@@ -1,2 +1,2 @@
-Day 66 - Hash oHZOnM
-eSkuswKkSiYtYjdpTIsXAYoIxgCFnGJEfgGqUIBTQQnSenygNrv
+Day 66 - Hash kdyzZx
+GDolpMEYdEbPNisjxWoWxyCEBQJhOnSdZdXreNnsTBvQXtfsGZhZgxAUymfbFpsDQsOEdmAXeQGtdNTE
