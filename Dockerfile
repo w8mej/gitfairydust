@@ -1,2 +1,2 @@
-Day 66 - Hash ZfKKiQ
-TxwJmESXOWwHTUxvCJIsdfTvsZhMKwgrcKFIfh
+Day 66 - Hash GXBmZs
+EVLCJTxgMkSUbUvQkIrCnLvzvShVCJBRXOrMauMmoALwYSXIpzZfdoJJuIwAawSLdSJMdIoxZMATDzxuvdt
