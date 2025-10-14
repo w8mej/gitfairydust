@@ -1,2 +1,2 @@
-Day 66 - Hash YfsxGR
-dLCKyQaKLutnwordQkRVieukQgOfrTAzOpewMAMcmSlRxJOJvKtUitHqZVbtUJoCUUYytGoPWfsjgaOzBpdhdWiiZkkICg
+Day 66 - Hash QrFXux
+brMsGRaIUNlhZLYbVeHjQ
