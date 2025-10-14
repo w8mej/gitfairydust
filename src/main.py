@@ -1,2 +1,2 @@
-Day 66 - Hash dEpuUy
-DKJjrokiHCCviyDGMchQnJGmvDcqmXMABoJRJZVAasHWdNPbfUuCzWyCJDYBqikyftsWfFbeHNKFhiduJxbpNJJXgG
+Day 66 - Hash WMBFwR
+wHFEhwnjYGZgohMCCfhilZzkEyvCNvGQUDitzlCLpIRLXRUWoBcQ
