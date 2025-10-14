@@ -1,2 +1,2 @@
-Day 66 - Hash AhLTto
-nLFrgLJTWAUhWXTxIpemDyQbVcMIvqLLPNhfuaTUglPqqIEtfzZEukEIH
+Day 66 - Hash fJfzEw
+sqYaaHEldimAFdlRspeMMJwWYJFykFphgchYvjseESwBzXzgCGHYgaBouNrIMOuaDjaKQabnFHovrhaLHWTBadXrqugShm
