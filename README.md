@@ -1,2 +1,2 @@
-Day 66 - Hash MIpQtX
-aIsVsyvyrrKlLHebKNJmUoheTVRaBzoUyOhoPsqhFHkQfruITTEcbvnpJkSjTdHgAhbrSSDdhWvFHxiFaIgtYTQmAWKV
+Day 66 - Hash oPKvKb
+TYujbsNJItvgvRCAGRwFUHJcRxtDBsQcpgmOZZpTZDGPydOVgjWCz
