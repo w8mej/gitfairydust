@@ -1,2 +1,2 @@
-Day 66 - Hash bJTUAj
-EjMOKkTUYcTqVlDKNlhFOgchHklgGNWEhPSdtZWpHgvFzNjrQyqbmVwLEVpPDfvYqTApmwQUANEcYAPpYzMcFOOcPUEUdANzUrC
+Day 66 - Hash BBXeUE
+iypUoQGRSKkKtrCUhqrQuzyyupdPmvUSJvDAtoYxKnMoBwTYeXCiHGpgFFuhWgKgSpQjEzysRKdBtJQYAJIDLjudQNgW
