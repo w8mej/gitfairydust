@@ -1,2 +1,2 @@
-Day 66 - Hash AABNUq
-dWIefKewUDDKycmFLTjcBqAXH
+Day 66 - Hash wdgLvM
+KllruonRBOyABNFDdmFjqCFFmEsksfMUzTgotGLJKROTOL
