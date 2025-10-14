@@ -1,2 +1,2 @@
-Day 66 - Hash MbtIOH
-iKYcoTqVJWEhLXozVZDTsnBV
+Day 66 - Hash MHwNxX
+pEclFgKizqHrNkzKIGofqWYYtDKRqbtSnbrGVTVLYbolnWsSGpClbXuadZJyAhrSlGebqyZBRJGJarrggViwlGrCTCPh
