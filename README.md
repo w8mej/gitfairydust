@@ -1,2 +1,2 @@
-Day 66 - Hash HjLXZS
-AWyqSEUeYFAMTczEepUzUEAGkeFw
+Day 66 - Hash XmGBVh
+YpFSCBgWyhJvbAapjsEFlRReaQZkmRwsULbHZnroFAcMMgYUtxAKLoYKWWuEYJfyEkgLxaJoHIBALfFdxyCPPlNgNi
