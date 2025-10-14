@@ -1,2 +1,2 @@
-Day 66 - Hash OkAxRs
-BOfJQRRQBIzhnHzTfefrbYZllrkYTqal
+Day 66 - Hash Lmamsk
+FHhHjtsYkLdxAhigYtLlKejSXX
