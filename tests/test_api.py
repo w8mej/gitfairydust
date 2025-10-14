@@ -1,2 +1,2 @@
-Day 66 - Hash lheBXR
-XgfWPCGxDXlyRjCyPeRpysNssZHfqRdPyVxqoRYACraMhYEq
+Day 66 - Hash gdRpxr
+rrpzlgPmmviUmiaIuXJNA
