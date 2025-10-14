@@ -1,2 +1,2 @@
-Day 66 - Hash KhHNTi
-POvkfZIXXVebnNqCCsfZUZBZIvbUzSh
+Day 66 - Hash eEAzQd
+SWMzCWcSyjUQdXPcQYadINEzLYAyFJQWyjzZYZVsGUNzyngybEGhmRTahtBWqZHGruROjQhR
