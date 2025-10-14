@@ -1,2 +1,2 @@
-Day 66 - Hash YySGNr
-EOejpngAOaNJGrxDYxFXIeopwyNlNNdUcVIohrHZSmsMVRODUhrUNDAZZPoKivhfQjGBk
+Day 66 - Hash yrRvnb
+apeqGfbjiXriMrCrfcpoKaVgjoFBVVrcGozibHkRGSqpYHCLH
