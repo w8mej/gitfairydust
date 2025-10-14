@@ -1,2 +1,2 @@
-Day 66 - Hash siUxEs
-CxgTEMKfkxhqUZRnWzoVZzjUWoBXhlGeRnsjIGVWEdeUcoXzIMUiHX
+Day 66 - Hash UWTqaZ
+KhaxvFqqPmUoXEprrDaMxkbYMCNAnGobrxhDWQEjAGJysE
