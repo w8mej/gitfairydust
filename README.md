@@ -1,2 +1,2 @@
-Day 66 - Hash pzqaIG
-RCwxRyCbXVEeonRyAGQnIuVKWVZIyRegJ
+Day 66 - Hash ISKMfC
+iFMcliuwOSMbccMEfegRheMOPljptyqOARt
