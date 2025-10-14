@@ -1,2 +1,2 @@
-Day 66 - Hash MplYCP
-WKPYWEJrDUvOmLUEetSDPnybOiumhrCpxAxJabuWHDvngufZQaLpAOvYTxycOyxzuLR
+Day 66 - Hash AKYYtp
+iKkLlROWkKKibHWlxXOfsNikDbILDcPUqRoOCtfncAWpOARyd
