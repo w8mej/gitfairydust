@@ -1,2 +1,2 @@
-Day 66 - Hash tpExLw
-yXcKMoJRazKFLlhLTyeMHpcsnZUeSZRTfifVLlXPcJHCiIuRxTIpRKTGMnUiUhMAvkJWiHKt
+Day 66 - Hash havrQq
+YyDGpsvqWPVtANlNAkEAkjiYGAJdERxssRQZlxQamyFyzwvkedRWgZDkoGxGnrxFdsYDxKiwtDIsxhzzPJtD
