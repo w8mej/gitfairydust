@@ -1,2 +1,2 @@
-Day 66 - Hash CRLSLm
-xZyFchSWcTrcbzHzGibVkfzizzpazAcwVcvKXODVMGQJlDHWHDzWAMAfNTvzGumkmMtYigoJBGjJeVHlUvnjljThSjvpJ
+Day 66 - Hash LJHLyF
+lnfCSioaOkUlaMYOmiNwJFHhbVWZpLTlWrmCJDhIVAxHadntwEGVSLstrj
