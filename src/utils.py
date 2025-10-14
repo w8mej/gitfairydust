@@ -1,2 +1,2 @@
-Day 66 - Hash ZEluOY
-NRBcQuZWiRicXiadohJkIsZwtgKrUjwSMnxtmRoYUqscToFPjcCbWuIHJZGyxXbqxFzQiOVKPYDQ
+Day 66 - Hash zxdTuU
+VkVEXHTiPnVvTMWtrpMuyAOhMmLxsuEIMrbgPDKDcSHaviKstAkjjkJEdvxDnJefKrZwUYxHubzCkEi
