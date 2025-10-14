@@ -1,2 +1,2 @@
-Day 66 - Hash kvyhFd
-AtxRaziPhPZJKxVgiEAIWYksOwkUzfZcdZaxvrEcwwKcTWpqAnvMYhIAHpKDLtKuugwjyrjAiadFxHMBxeaVApPeVbYXMpUR
+Day 66 - Hash ahOiaF
+rqYLGISuRetlttQxiBMBCicHjhapUZmU
