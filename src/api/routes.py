@@ -1,2 +1,2 @@
-Day 66 - Hash jWoeyx
-gzRXUWFHxWshfvhQUPnhvyWAPCkoxvVXmNVIWVIdEQtUSvIUoqHKSaPTRHOJbogvQwkdTQwQYgQPIyZIXfzDSfmsgvNVfKpE
+Day 66 - Hash rzxZRJ
+FGrmWXzKdGhpeezJuIWDGbkDUlXFgzkbpHCQcJOQMUH
