@@ -1,2 +1,2 @@
-Day 66 - Hash eEAzQd
-SWMzCWcSyjUQdXPcQYadINEzLYAyFJQWyjzZYZVsGUNzyngybEGhmRTahtBWqZHGruROjQhR
+Day 66 - Hash aPhQEI
+cYIyQuCpFNYJNrHFSMRNqliakiMkquiFwrP
