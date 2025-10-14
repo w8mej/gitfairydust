@@ -1,2 +1,2 @@
-Day 66 - Hash sFCpBQ
-oyWxzvOyGcOPBnSTstsCZZarZjuKTQWccSbrPOJueoPPCI
+Day 66 - Hash OWrhvt
+JZsCLKZYAnGzMvXPHmcdTLmtWEkFNbxVZNSfowBzEASpozIabrGYhzJN
