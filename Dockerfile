@@ -1,2 +1,2 @@
-Day 66 - Hash hCigdw
-rtbIqQuEevcleUiahKwaTYMFHwlThGVGFbpqPRMbkpxvnGZuJCyEgCraCMYYsZvClsdywEnyGbFmNvjCPgDYgJhegmtUStqwo
+Day 66 - Hash fAAjBG
+UDkvaYZOPYSGkSyjVRzSpUYnMyKWmccdmXyebq
