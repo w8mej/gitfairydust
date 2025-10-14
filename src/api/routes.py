@@ -1,2 +1,2 @@
-Day 66 - Hash rcNTXM
-pJbXxFAwHLMkqzTKWDJqbiseezsrikrjFqNxPiALBOmbDmtchZgMAluDzuNSjLoqIqllBIGGQMWPLIirDfZM
+Day 66 - Hash GTAifJ
+YxMQPbutOhRLALzXOkHQjDdfPdduARrRgNyboKegVQinZbropXTCAQtFMoVLMBkFYtttpT
