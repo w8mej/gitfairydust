@@ -1,2 +1,2 @@
-Day 66 - Hash qnwtLv
-bNRLfYFkaBbTLYxFohdNqfqayPhxGHrAkDvJNQsPaDSFnhFgBQOLTXzL
+Day 66 - Hash dNsFql
+rzmnucmIiRiaPfHrwhrjYBYpfQasMKyQIPakrlypfDVbWFIbbDXXcYKLIGgAXcSvwaeiRZUmhZcGQXfqKZxErLCKwWE
