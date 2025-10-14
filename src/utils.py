@@ -1,2 +1,2 @@
-Day 66 - Hash MadEzX
-WVvackhbmlpuwIsWuvbcpdtrcVP
+Day 66 - Hash AABNUq
+dWIefKewUDDKycmFLTjcBqAXH
