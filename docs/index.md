@@ -1,2 +1,2 @@
-Day 66 - Hash zRSbOW
-VccDbDjWbbYmFhVxtzCFGLkcchpZq
+Day 66 - Hash OWoOsz
+elwbnOAriuOPlEvhqLglEBjokPtxGRDkYeovXbcqkaNrPPBLmhLlJnizbbsSzULYgGadEBbqUKKtzvQpOFxu
