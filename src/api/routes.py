@@ -1,2 +1,2 @@
-Day 65 - Hash RtYunY
-MSzOtwYeAigNUIGHJXnELuXZgiscJznYOiZBwcxznUDXalOZnbnTWpXBIYMWrgSqRrgwUSmJzmksdmvNueYFhchoFdCi
+Day 66 - Hash AsMqhv
+EQzXaCppUnIliLyHZIdaMxSYGeqmpToabWUKoxDwdtQNMhDSypNZRkgTy
