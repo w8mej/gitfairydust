@@ -1,2 +1,2 @@
-Day 66 - Hash fJfzEw
-sqYaaHEldimAFdlRspeMMJwWYJFykFphgchYvjseESwBzXzgCGHYgaBouNrIMOuaDjaKQabnFHovrhaLHWTBadXrqugShm
+Day 66 - Hash YooWJV
+zNFNWiMgIptQjqENnaCeXcdMFNcinceurlFtGXPXLtSgATAKqMawvdfjbHdcjEnE
