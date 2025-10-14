@@ -1,2 +1,2 @@
-Day 66 - Hash ZYJxwR
-WvwOSCVGTipZAYZsHdrBgGhATlDvXUD
+Day 66 - Hash uWzyfz
+tuFiivlYuOdajiCQMMzPEjXFtRvJbgtkLcRTxZiNzMYwhRzHgKXrZPSOpleMkGIEBLVAIGAkQY
