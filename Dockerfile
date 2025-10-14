@@ -1,2 +1,2 @@
-Day 66 - Hash pDvGpS
-NlOjTYqNOtuDLyIxdctsMchsVjJWTlxbemhvbYifQitRGSSJGnvbjOxqCtuflaqaSFpgmyXyHgYAK
+Day 66 - Hash CQmBUS
+OBjzNMbgQDsWIpqEnGbBYwGnENllIxHiyt
