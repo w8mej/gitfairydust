@@ -1,2 +1,2 @@
-Day 66 - Hash pIguZb
-JmNhcqZXRUzJUgWAuPoFvZtoPqvihcwpmNARVLVCYbOQSxitrlSSbdWtrWSnGQDCutbq
+Day 66 - Hash seMfPY
+libbwzlYWgCQidDRePyMCaJRAiu
