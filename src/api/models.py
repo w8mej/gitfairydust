@@ -1,2 +1,2 @@
-Day 66 - Hash WzqgXj
-oPQhhfipjztAGIBTpmwSkFhXBmEeKLmXIADVIPQfBZaPDjyemHHUHITozyorpXn
+Day 66 - Hash RegJHn
+KDkBZaVwbRJfewBMbZrQmIaqduotMJaTJShbeCHKygSrAdO
