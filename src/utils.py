@@ -1,2 +1,2 @@
-Day 66 - Hash ziRauR
-DrvZBQbcDwpmFdVmfnyiGPvZGmvyteXeyeBHfqXtwmlNGylUX
+Day 66 - Hash EbDiAp
+CswJuiNgfxaIAXZAZsOpFDTUSbEbLyajFbIwVpAfcQcBYbRIeK
