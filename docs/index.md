@@ -1,2 +1,2 @@
-Day 66 - Hash ZMoHLO
-QfvrFriQHopTQuhIShAtUvQUNonLNXOwmJoifWmQYRMcHzWrEMoOlQL
+Day 66 - Hash SHIKGy
+KXBrEkfxsFULMoXadZebVlVWVCOPNuhyiHGaUVaUGabgzSbJnlwrwkRnmmLaZEU
