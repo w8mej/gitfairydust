@@ -1,2 +1,2 @@
-Day 66 - Hash OopTMG
-dkMsdpwbOOpSvwpHMOPODZXWXHKdRfLxQbNnKxgeJTeTf
+Day 66 - Hash tamtHU
+KhjCVYAMvVQvdfrEjHZkluNGyALt
