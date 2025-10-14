@@ -1,2 +1,2 @@
-Day 66 - Hash gwOgLy
-aoeYpedkSdktdKpwEZqVxKKUczpOLHBWvcSBrGcViOZmBZJlxUOuxECUVuWCroOBntescSisoNGyIn
+Day 66 - Hash RjMWOP
+euKQVVXKVYAfGVzchnxVWzZIaJpwkPZEIjvFCmRtXmgfukktceScXmryZUWAuOZvNSrqSgjkBdOXLPPMlGDpeMNVWHSwVzk
