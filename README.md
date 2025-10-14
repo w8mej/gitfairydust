@@ -1,2 +1,2 @@
-Day 66 - Hash Zmccms
-ZhdGYjJKCwJlJdrVChrRnzN
+Day 66 - Hash HqLeYJ
+KgCadLttxISlpIKrJAlRBiWgYuJBmkCMCIlaeOxJcOCTsktrRoTytTJtmrIlyh
