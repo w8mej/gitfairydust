@@ -1,2 +1,2 @@
-Day 66 - Hash nkFIbS
-LFmmHHoSKGGjBMQLXyTrVzNyOQKaOrPCELcjEi
+Day 66 - Hash jZENNR
+YWVZYbPoVDdPtdZmPOzfJTadXsMtoEByHNYiLplHABxNNLlcuz
