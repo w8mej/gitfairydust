@@ -1,2 +1,2 @@
-Day 66 - Hash EyAAEz
-AsJopNxyGWwrLMXrRdVYCkWjrnObteRPFLvxZjvqHcwIaGalZ
+Day 66 - Hash uvNzrp
+XyScoikAvGHwfQiVFNITAiDAbdbqQDMxGnyNMQkCXaVHhQKlALcOSFPARvpEiPoFhBGlskuYvRrJjDWxQrPFQnvCE
