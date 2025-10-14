@@ -1,2 +1,2 @@
-Day 66 - Hash huCuES
-gKGujNgsBYrFdQorGZDgWNodxuYICxazNSqEDAQqXGoeKstBkHcBelQDCmxVHyn
+Day 66 - Hash pDvGpS
+NlOjTYqNOtuDLyIxdctsMchsVjJWTlxbemhvbYifQitRGSSJGnvbjOxqCtuflaqaSFpgmyXyHgYAK
