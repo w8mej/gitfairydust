@@ -1,2 +1,2 @@
-Day 66 - Hash LEKMJN
-gsusztRMAqKAFFVQTMuYNPDLnqBFoPMBpCDSayqAnFDjBDptcOBHUhzJvwHFbwqwMkaRIJrbdBCffjB
+Day 66 - Hash RCbLpQ
+nqnChvfQikBHGOGirnMThNiJFsaMvhQrHdzCQsSYDEOXzCeHnciRPjNnoCxcdohIhKKGn
