@@ -1,2 +1,2 @@
-Day 66 - Hash wdtKKa
-KovzbvvMsjQsettMffHUImRAFBswBkMQnsRO
+Day 66 - Hash nCsoGF
+BRxLwbBbcUUsNtspYIEFVLjc
