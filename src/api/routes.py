@@ -1,2 +1,2 @@
-Day 66 - Hash ZBxWTt
-jzAIJgsiIztHPsikxZEdxVlWAcQxQZQAdaVnsiKiQdLRIRIMMkyH
+Day 66 - Hash aDrAWy
+laJPtHjiKWWkXpPVmhBLbERnAyszxrueAFXLrTttgA
