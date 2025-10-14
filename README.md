@@ -1,2 +1,2 @@
-Day 66 - Hash wGdtWV
-PAnNptEZQrvdHIhcgSNYjuhtHEMxfJxgdjPrcaJZTlzaQcgnDewXatdPfwma
+Day 66 - Hash dVulqA
+XufKZOtfQqftxfIuzZmmdTLMCskRNsdVoRxZrWUpnTJDmafMGSchPVjIntjlnwDUih
