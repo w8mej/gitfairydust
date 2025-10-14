@@ -1,2 +1,2 @@
-Day 66 - Hash ojTGHX
-eTTnATBuZgctZujfxGKPbgZtWCauONcdTkIkojobFlCibLUgrnULbdaroPComDj
+Day 66 - Hash vUtKxq
+veAaCEpqTyaAZuHGQmUtjAciocLtl
