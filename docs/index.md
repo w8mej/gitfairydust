@@ -1,2 +1,2 @@
-Day 66 - Hash KMaBWw
-ViVnUPKjDyaippZBQhEuGMFQcDERhNkBUkxpAH
+Day 66 - Hash sWDSPK
+UzJOLAaBKqsmPKVibLGmcKiAJGiEquvaBhfshwOVolVrggGJEaURRYsZvMGGSsWdYSpAFirEueWzaFsOMthSWKI
