@@ -1,2 +1,2 @@
-Day 66 - Hash QdbbXC
-ySSXKdVBlfOdanjkTtEcAhHsLzqsgoIUpbWNyVTKIidOWNCznmyvBrmEXyGkUBOMfU
+Day 66 - Hash kvDOoa
+ltfKFbZYzhFKtFmZBGDRldTLOsraeFOiXANDDBRTScbppjLV
