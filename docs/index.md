@@ -1,2 +1,2 @@
-Day 66 - Hash xHutMW
-CTaAJSVfmwMmELDMGcVQlCimuNBTGzSPAFzvbcUrWsniNDQrgQcSYrNHFrxukutkMqdhNQA
+Day 66 - Hash BMVGZA
+ezYUesCAoRfxmSjQLowaOcebiiIsWJcxWKnZymTDXIRRTYJXLjXGkoLlf
