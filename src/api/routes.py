@@ -1,2 +1,2 @@
-Day 66 - Hash gfAcBj
-qisCCriOYkxMSXWsOEJEjBaGPhCaRQSKDnUzFQQcTtmgHhpiwUJgRtrDOiYHVtvgZGshBoHkXkAyzQUhHhXhycTZbXsbwP
+Day 66 - Hash wcQcLf
+LQZUZVRcHIUfZsZRgoLSWGkTcxBmddIwjsrxcFqPoKDBlwmnYmmucIaoJOrKSVBnoxcCBvjPubdgBIzYwtQuUP
