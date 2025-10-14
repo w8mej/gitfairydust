@@ -1,2 +1,2 @@
-Day 66 - Hash vewmuC
-IeqnUPqXWthWrIlzBzDGWYnplLamcItRiUVaalgjYCsGMWMmvdgpZLEsnNW
+Day 66 - Hash tBJoCj
+AzPQBugfRgOHhIcoBrriQrjmLUQYHVGaAJabQgcXIgHbnG
