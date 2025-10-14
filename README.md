@@ -1,2 +1,2 @@
-Day 66 - Hash mhpXpW
-OLdFPVvFJdYfPaSmkldQvkxwnnweu
+Day 66 - Hash ffWsyI
+ZxyaNvYlMMLAJSnUWqvpbCxUBOFFrADYpjaNWvtcFmCDAANdrAiOIoHKxtOpeutyNsrjllpXjejMlZWVhKniRzwEk
