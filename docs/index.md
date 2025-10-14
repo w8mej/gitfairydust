@@ -1,2 +1,2 @@
-Day 66 - Hash RVXTyU
-IRwVVCApukPtNgUDvhZnVgFcYtIUrBt
+Day 66 - Hash KgDiww
+rItvZdeFENTPUoPdLLXtyIMcFaCFPOtoIDWTrYEclCfdjpTuYlJKPUzfmCHqbAUMhllAtyyvSqAkBBcrVqoTPGaiTCuPcqIonhoI
