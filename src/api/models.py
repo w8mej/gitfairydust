@@ -1,2 +1,2 @@
-Day 66 - Hash FvgkaM
-tTSPFxehLEoryQwHUQcFfPrwMlTqxYnDx
+Day 66 - Hash gTyNrJ
+RWQFpIOUDuIVAuncKSBEHYIDlKaywEaSwYepVDqEbVVOboYoNMmkzxuhZZnvoGPpnpMmRUjQwJRToiiIbMVGI
