@@ -1,2 +1,2 @@
-Day 66 - Hash CPYvMw
-PbQWHyaJCTKaiIjRYBxbJWoJziuKAsLJRglJXjVipjuXkyUAcMXYfxVaeiGxYOuxZlNUyWIXsmdYukkkMbAkxsrNmxjmszyh
+Day 66 - Hash mAxQDH
+rZZIBGNFXGraThBIajalGIryr
