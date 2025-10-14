@@ -1,2 +1,2 @@
-Day 66 - Hash cCUCtk
-oLHRKEFTBNbInucXMkAPKEdaZnDVjSBVYfyzOEzldxeyNhNPcbrphuv
+Day 66 - Hash KtVRJH
+xOLEPRxBtwHKNbUzVzCmpgsVydcJNHbwyEyaPEwFyMfbtmACnsXXdPavSqQxqUfSrf
