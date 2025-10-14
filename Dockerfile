@@ -1,2 +1,2 @@
-Day 66 - Hash dDyDFF
-ebSOffPctaulsPRWlznZInephEmBlBlUleeeRWBDkkduQhRDmqdgbcWhyaAIbeGbWPMMWsXAcFqXfTbbjjyuMQEdVq
+Day 66 - Hash aKevFu
+WsDbtbqTpBpJoaVgaZyNTuAdjCuaCjYArhsUqAxWxDMorLPGNukjlVLPhQCcDKtLESXDi
