@@ -1,2 +1,2 @@
-Day 66 - Hash rrlIOR
-lVTlIafRxLtwLhmUoqfAXtDwtphHzoElaz
+Day 66 - Hash ZpujMl
+BZRKvqITWbvtYJswAvwRDMqVwHttPvYwOQPggMcfeiEmqmypRlmSUcxGeVmJrPWiAyuMCoaRbRcuUDjEFEYsSjHAYCZzsoL
