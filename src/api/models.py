@@ -1,2 +1,2 @@
-Day 66 - Hash QIvomQ
-xFDuEdgdZHlnCoaiwtpzLuoejsQ
+Day 66 - Hash CRLSLm
+xZyFchSWcTrcbzHzGibVkfzizzpazAcwVcvKXODVMGQJlDHWHDzWAMAfNTvzGumkmMtYigoJBGjJeVHlUvnjljThSjvpJ
