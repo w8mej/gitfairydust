@@ -1,2 +1,2 @@
-Day 66 - Hash FoQMzk
-YnFdpVtbQQdZDMTXdEVknueUPRzLDuwZTg
+Day 66 - Hash tuPSrA
+lXQasAjxcSLTwCoACpDsFWiszNUlajOAaQhYDolBtdLjYGJqQxjALXKZmFoCPAnCJczaiNzbDwhFwfBcAarwjATPUHJM
