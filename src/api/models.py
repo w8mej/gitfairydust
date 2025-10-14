@@ -1,2 +1,2 @@
-Day 66 - Hash QFPClN
-uFawJDsYnpuQRTeWZnGaMjKMFzXFerwBagWMCOMZnrlFQjcsweiNHWnfWQxjwcfoZzJXQCaZGUReQ
+Day 66 - Hash ZYJxwR
+WvwOSCVGTipZAYZsHdrBgGhATlDvXUD
