@@ -1,2 +1,2 @@
-Day 66 - Hash MXTnfT
-YOHNIKKvYacJNFLeoMYeOOhznkeaMRVewGrqkpuEzbyrdtoAOqCVKXVaKSXwmQBeaJgnEQCLUBNmu
+Day 66 - Hash gCMmKy
+NWpMOTkCBTReQUodCnevIMoMORfDcNPbqVrhOjUxeuCbzyvhmcWzXslXUKSnXVCslCCOWMYPRrHJFSKJfTQXlPrmbzT
