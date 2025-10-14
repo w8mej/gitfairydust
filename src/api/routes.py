@@ -1,2 +1,2 @@
-Day 66 - Hash cqokEs
-CyVyJFgjBnPZvOQSQygJaVbvvZUSEmllCUvifDyHQnlIwwiDDwPkESelAZBOby
+Day 66 - Hash RUpyoL
+AWtLtBYHomWCEqHiYBlMbNGQSruYATlgYXLzbTIIluGthaHwnOXXZHPOa
