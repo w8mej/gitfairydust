@@ -1,2 +1,2 @@
-Day 66 - Hash iJJQJb
-LRUUhzQHMCHeMYcAfyjLgfBLFajZlYyUuxalLzAxogDFrjNgaSHADNwzcMRwPuuobuPhxcnsUxPmmxGGdYTRgry
+Day 66 - Hash sdmGaV
+wCdGtsrwyBGzMBiemaCxvCBItLzueNmIGhtpaizxTZksaAHoMjmzQpuIeFjntUJuumelJUIwXFOUZSWOUgqHwfgHaSJQ
