@@ -1,2 +1,2 @@
-Day 66 - Hash AKYYtp
-iKkLlROWkKKibHWlxXOfsNikDbILDcPUqRoOCtfncAWpOARyd
+Day 66 - Hash ojuoLy
+bNrhCRGwUZfGijISjRSjeRqZkvbdimbFEtZfhBHpSLLsKvaITrvXLzeUSoYomvNcXBJaNnArsFR
