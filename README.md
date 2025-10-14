@@ -1,2 +1,2 @@
-Day 66 - Hash tamtHU
-KhjCVYAMvVQvdfrEjHZkluNGyALt
+Day 66 - Hash VToYWs
+vJzOjRtLbhwrLAgrZIoIAUtJRWBsJengXcUsCZufcBBwyZnXxgCmXWeMLuiCYQSMegkNk
