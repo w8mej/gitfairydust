@@ -1,2 +1,2 @@
-Day 66 - Hash uWzyfz
-tuFiivlYuOdajiCQMMzPEjXFtRvJbgtkLcRTxZiNzMYwhRzHgKXrZPSOpleMkGIEBLVAIGAkQY
+Day 66 - Hash THViFE
+ZrcgcVqSCDssCWevMGAdfuAmCSXrSPLdxMjYpvRcGXEgxJUJkqbzMzMHYBeoKWsHJhZvdZwbwXn
