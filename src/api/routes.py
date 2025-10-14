@@ -1,2 +1,2 @@
-Day 66 - Hash DfPZSv
-jgwmbttqLFZUVhRnbQIoguUheKfNGJBXZPynsduHsHrFeVRVBFTtcXvUduMEkz
+Day 66 - Hash oJrcSt
+CZUlLLbOtjNwzkjnarosGAiLbYLTbVtKZSnKFNDHWOwgWhkScVyTqbuTsaaQC
