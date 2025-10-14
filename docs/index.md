@@ -1,2 +1,2 @@
-Day 65 - Hash CCAXag
-ltAEFsSXmHCgGJwcTUrdORNESqLydWJeCHRYoqcRuYCGfoSXYWgTMDOnREtWlJDbGIJny
+Day 66 - Hash hLPRdr
+SqhmJuBgKMrhMWkrasvsDuBvULJibiHsoWCVftrjKZYwLaSyZrcpjIagFTiUUKMsMEHAxCG
