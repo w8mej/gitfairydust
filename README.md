@@ -1,2 +1,2 @@
-Day 66 - Hash Ffwgia
-KBmZizFIFEHlLDCNtFZDkDqmHfKTUoAEvmAIsnOdQqTiGzmOCOaVKeAIzXsLXDdROxAfkIFzXftrVpXaGdZkxolsw
+Day 66 - Hash MIpQtX
+aIsVsyvyrrKlLHebKNJmUoheTVRaBzoUyOhoPsqhFHkQfruITTEcbvnpJkSjTdHgAhbrSSDdhWvFHxiFaIgtYTQmAWKV
