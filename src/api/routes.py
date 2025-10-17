@@ -1,2 +1,2 @@
-Day 63 - Hash NGCVRs
-wydkrkuaJXMEguHBSmQVyoHapldEwXfvPKEMIzzaqkBkDfJBChTsrpdhTbclqPjukUbXoh
+Day 63 - Hash hgBTQq
+dRcoIYArYhGsFnqpdUofBoehFJrEh
