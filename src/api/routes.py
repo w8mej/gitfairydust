@@ -1,2 +1,2 @@
-Day 62 - Hash LTCinC
-vgaHXOHrNHixlyhoOgyrkVcQIlHq
+Day 62 - Hash oDSNQn
+MquoJGSfAqRZcfGWoCqCpbquODLz
