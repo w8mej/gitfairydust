@@ -1,2 +1,2 @@
-Day 61 - Hash sGqMEU
-zVkEDbNjjWUJLeYNPUANSTbPDkPjYIQwcnrnDrhAdenMwKdieeq
+Day 62 - Hash mNeoNP
+sLgAKPSpGpKTCwvqyEUqrwFCDwmLZbjvEMitylzwafZvYNfCWruicfkUvaidvANbVivwsZMgMzBAIKDthDmlCVkosKSkgdc
