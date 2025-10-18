@@ -1,2 +1,2 @@
-Day 62 - Hash ekKdVZ
-BVJTYUpbAoCJFRctQdNZbQxlfQLgLmYivrnsGXLCPXSyl
+Day 62 - Hash LTCinC
+vgaHXOHrNHixlyhoOgyrkVcQIlHq
