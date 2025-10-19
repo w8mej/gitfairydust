@@ -1,2 +1,2 @@
-Day 61 - Hash cSUSYR
-BTtLObTYEXMDmKXgIfFxQEtdRxTYDtAqOJxHBFVMjpaofyxxXHBJWuKtiznIBjjtEFftPbl
+Day 61 - Hash rfLtEv
+HTLYtNlHKUeTFsVkGzpIKjnKbVpKnHOAARwHfnOEwhChYULTjiImChXQcDqqsKXlwdazRLRmEmiC
