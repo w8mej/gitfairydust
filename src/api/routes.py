@@ -1,2 +1,2 @@
-Day 60 - Hash TXWreX
-DNgCwqdBzUsMUKPUMOzGtxhjmjbGyPdXAiDOTmrjDbRtTFDGuyJoEVCjyLbqsjWJfdkrNeMHGvNsBjzpOModMBkiRRf
+Day 60 - Hash EqifYa
+GUYUszCzwtnSWXxDehxMgxVfAVugneTucpuTVYrMpw
