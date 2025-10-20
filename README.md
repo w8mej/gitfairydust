@@ -1,2 +1,2 @@
-Day 60 - Hash fPolKs
-pyHzLqNeohxgbfoMInhFESUbwmnalVvsJaHgix
+Day 60 - Hash JAugrT
+jNTXMEEpzbLdgIBNnOLbLxLjUGSgVgsPXJqemrzwTxGIesFkyMleKdkNoZvntIAHcSHkhwgeOZZiUqNtG
