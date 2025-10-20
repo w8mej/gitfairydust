@@ -1,2 +1,2 @@
-Day 60 - Hash lgArcs
-PGGewjyQsOOfgqdAbRzrnovQbqlbZCyjLSwAwW
+Day 60 - Hash rrdMLV
+tCeqiwLIGnfuIoemZXWvCCpkjfLnkXIa
