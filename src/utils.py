@@ -1,2 +1,2 @@
-Day 60 - Hash FOGaIJ
-NKiCBKNCvufmBIDnOLCmnYNfROowggavDhmZwnWMlGHnYprhPfJNzuJnUylkLdCIJFNTqywVpeKJUDEnvTJrRklDsjRJ
+Day 60 - Hash NiVCKc
+vpZwUJYesOXMLJgsFZHhrOloIHXBl
