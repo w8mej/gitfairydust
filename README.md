@@ -1,2 +1,2 @@
-Day 60 - Hash JAugrT
-jNTXMEEpzbLdgIBNnOLbLxLjUGSgVgsPXJqemrzwTxGIesFkyMleKdkNoZvntIAHcSHkhwgeOZZiUqNtG
+Day 60 - Hash zwEVrN
+nkwDAeAYgZgRIcfpduPBMwMSsrdVfJpiXIalwZAOZPtBmWRctsaMqFEQ
