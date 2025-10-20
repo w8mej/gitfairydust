@@ -1,2 +1,2 @@
-Day 59 - Hash iRBNuy
-soGmIFVMctzrtVqUowvCHfczRcjzCnUOylaqpBBpwbMSERnzjtfoIqplPsUSxEvzSJrNATWiangfzutxxkee
+Day 60 - Hash FPXfbP
+VqpCLGQwwuyOLVIrhTaRwoCOUmTnt
