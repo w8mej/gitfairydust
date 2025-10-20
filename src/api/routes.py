@@ -1,2 +1,2 @@
-Day 60 - Hash VOoTNM
-sLyOTNbVKsXIJiZKzLlwQnrinYSfVyxZagAStzTNzATxXKhEucxwgteKgQyWdhDoswSWUgtedzY
+Day 60 - Hash zEfuhr
+CUERNnNrkSpZXlkSArIKRJHbWITBFybnGRoA
