@@ -1,2 +1,2 @@
-Day 60 - Hash AVxUdG
-TVaAbXyvMtuBRAPkPhdHmvdJSfJGIDjbYPuOldvVBnGyxDBXbsILCmLmmKBADqbbLVTDBfaldKzzKFgvGTezzk
+Day 60 - Hash lrnNVd
+iCaDsyhzMTxuzQPdgOEmaJoDEqGlL
