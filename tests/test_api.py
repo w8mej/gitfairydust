@@ -1,2 +1,2 @@
-Day 60 - Hash BedSSE
-ZucHXLfatAlslbMEbnKkAa
+Day 60 - Hash sxZDdb
+pCWlAvhxqxhINUKQvAsmZqbKnOiuZR
