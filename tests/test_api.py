@@ -1,2 +1,2 @@
-Day 60 - Hash qIPLsT
-HiyAMYIYuddITwJGNsSYJUypWEqXKvhLrCHYgwUeBFwCEZzUwyJQzCHqvPGcfRFBbDuz
+Day 60 - Hash KGSNAv
+wmcNMKnOmveycsCcZsUhlLNLHZaewKlOIofiwFKEBglG
