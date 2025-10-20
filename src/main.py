@@ -1,2 +1,2 @@
-Day 60 - Hash ZAUPJP
-kVnhcWAaKrXDQuyjDHPCzLMUsJeBdFaVtAxEGQLSVxUHlRlZWBissYmlvBmDzSUamZLXasp
+Day 60 - Hash ZtMwdG
+kIdnnwjHGOgDbEdXpwtytXxwGNGvnNOGTo
