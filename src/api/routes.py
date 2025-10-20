@@ -1,2 +1,2 @@
-Day 60 - Hash AHuzDI
-nWlFAWGDNdERDdKQbIjvTKVHlymfFFIpzzJhghPkZdUpFGibpsWgQnDzZjPHEBqeduSfJLNcwyqNaWpFxafy
+Day 60 - Hash ntgWAf
+ixNpItqTbhzViOCIBkdUWQzlXtdviKvvhEaJ
