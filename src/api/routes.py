@@ -1,2 +1,2 @@
-Day 60 - Hash WItZRS
-bokNXIdwHWfpuaGMaoEFJBcXCmEVGdkzxmWMhqvQxLDhTwNTSNneLHIqdWYVEnULvZ
+Day 60 - Hash OMGoZz
+brEJnoYKLbaIUHGaKRtaU
