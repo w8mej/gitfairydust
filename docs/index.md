@@ -1,2 +1,2 @@
-Day 60 - Hash PViMvM
-GiOgZckxccoOIFmYCLiEAYtDcVoeVMLqoDFiexqnFYKvcZKNdbRLNtQUruUSLTjEjNstcUuzPPdMJTOcaNJzqgvkJXIHkxoRq
+Day 60 - Hash zLCxcf
+XDpLgwntBKijwaOoHwFYHIrMNyZdqgvrDfCet
