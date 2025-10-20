@@ -1,2 +1,2 @@
-Day 60 - Hash NMKtMM
-UKUpKdDILfmILnhhMIyyhfHlxsVaBvLKweTKCCuytKzAPCklsBuAjzatwChnkGrTrtzPIxOtVbjdaVEABcXkOwdWukNmcaeHzei
+Day 60 - Hash aObEag
+zjxlyJXcxudSfgqYwkAs
