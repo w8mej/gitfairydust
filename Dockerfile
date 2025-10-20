@@ -1,2 +1,2 @@
-Day 60 - Hash GlGngY
-NCWNeMgnZyQFVzTsAYALOIQ
+Day 60 - Hash effOca
+BjHEpXwppQCVQcvMoRgihpJJZNGAFZhPKhpNtlKcOcAdWQqVdGLsQOMVlyKpPFXOKcdSQi
