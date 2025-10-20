@@ -1,2 +1,2 @@
-Day 60 - Hash YXBoMB
-EniLafsEjfFfOXVBfPaAOuuVObNtnIFqGtFUWmRuoHLtAsrfHgzgbBAuXvuWGUblCCxUwlHruEYMyS
+Day 60 - Hash EGeyRh
+hziJGBeYFjFlidfVGjXfuBjFStwMvNym
