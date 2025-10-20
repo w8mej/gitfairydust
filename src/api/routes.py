@@ -1,2 +1,2 @@
-Day 60 - Hash BTSXPC
-MkxneFiPVTPCSJlxwxglKALcHgatTgrRmySyqOkMSWgwPOAEVSRzDobGczxpUoWCwMLrOAdIetadEQvPMSYnsQhnoGtDnqOiV
+Day 60 - Hash WItZRS
+bokNXIdwHWfpuaGMaoEFJBcXCmEVGdkzxmWMhqvQxLDhTwNTSNneLHIqdWYVEnULvZ
