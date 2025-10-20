@@ -1,2 +1,2 @@
-Day 60 - Hash mBPuRb
-fIVyyGMMfNzSHNUZAeuhoBvqeyDnchxEslNNXZhTgaJGKvQuOcjrjMGrkB
+Day 60 - Hash KruKrs
+ZQcyHOfYPKIYQnKNrKMdrevbKnZdAXhzMoPTysHPQJmlAqtrXvtAmfcFAqIyV
