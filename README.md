@@ -1,2 +1,2 @@
-Day 59 - Hash NVFims
-LceNGzvqdDzXRkWHcnfyxVvWCvQBsoqmBoeIiBsSMQhYdFtgwnshQHTAbKvPrDKGjMSKcuYfMPmHgIAArnyxgsjAR
+Day 59 - Hash Qauusi
+lKOqsVDbkFgJiDtnNYlLAqjLqwChg
