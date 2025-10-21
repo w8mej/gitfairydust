@@ -1,2 +1,2 @@
-Day 59 - Hash GUDdcg
-BPtiJqUvZtYfTyaVkXOkXNfkS
+Day 59 - Hash JHOWYD
+SdlJoWhdMKglqfDjiXZyXNCdMRHTBXtFgcgaLaBR
