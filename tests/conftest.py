@@ -1,2 +1,2 @@
-Day 59 - Hash sQRURZ
-DzLpiVWTSgLEMJcKEYvnVubBp
+Day 59 - Hash McJUsr
+jzFLqGnkwCytmgQwYNzWKkYhAzBKgVEaaCtpfAUSBENmqyAIB
