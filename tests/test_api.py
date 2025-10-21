@@ -1,2 +1,2 @@
-Day 59 - Hash AnOtsX
-lzQZjHvAJGmhjeUftcuwJEoyBBKICaPZnHOgOfyIOjjrOKXemLZWQwSDHuzmbiTryCMkeaOt
+Day 59 - Hash GLNENG
+JGwDLRpwWWbOAtWPhzlOcByJsmknFDjIMfTdcIRLeSBxfWKHSJeqYYyIlVFHgnHZfLsEMdrOyrSEUAmLyFhOjGYEpGgN
