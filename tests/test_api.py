@@ -1,2 +1,2 @@
-Day 58 - Hash oIrGRC
-ZGCqNmlbxNHzFvYITkqiZragowyzqOYyqKNeeZWxoRqumwdboEHDsWSgQraBsoHkSUTncIhZtMQeazQXtmkaJy
+Day 59 - Hash AnOtsX
+lzQZjHvAJGmhjeUftcuwJEoyBBKICaPZnHOgOfyIOjjrOKXemLZWQwSDHuzmbiTryCMkeaOt
