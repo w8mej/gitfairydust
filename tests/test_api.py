@@ -1,2 +1,2 @@
-Day 58 - Hash ANmrQt
-lWFNAmHlSCatdJaKgvuPBoFNmjqzsfSHsWBeXnMWgShgdmeqbsuayHOPrNRwRfPRhAmudabkmFTYcQBoVEbf
+Day 58 - Hash OmwMNC
+kIQHgeRHGloRFVYcSFwRlKRIPHUzDJ
