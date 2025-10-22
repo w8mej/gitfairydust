@@ -1,2 +1,2 @@
-Day 58 - Hash mgmgqk
-QMJFqmqRjgPFcWgvyFvHkPxtaTlxvmAsqjZZsERHUSzPlUXdocPYlCGCAJmygGktLlhGnJex
+Day 58 - Hash NizRsJ
+eqqaZQYyuaemlCgWWsGpxoB
