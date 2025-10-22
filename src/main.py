@@ -1,2 +1,2 @@
-Day 58 - Hash ANGbPL
-bpydUiBCRYWrfYOkIEJhWQJpclNPwxEsJHanQiocwRUfQqEFwtLAlFl
+Day 58 - Hash ccgxLY
+cgRokaXhXukKSRtHDpLTHHGvwlZipnFkoqJuWeSpHODPgMQGozHxNOqvhgLDyhvSvkJ
