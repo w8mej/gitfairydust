@@ -1,2 +1,2 @@
-Day 58 - Hash shsrtA
-gDNNWqBREtEkHaNLpdMUQRXpDATlFQWtixltKTmkiriXorZnRSUixGRMStbZJjzloYRmxleglDVLczcYIovFJzrlnAE
+Day 58 - Hash BsGetM
+GTjZYACChVOOCnbeNUQOocXLGthHwXIJDSQKbosJgDOZM
