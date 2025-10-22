@@ -1,2 +1,2 @@
-Day 57 - Hash MlOfSm
-UakBSlFDUvKkcoEufAlGuRzBciUtBMLLAeV
+Day 58 - Hash nhMZWb
+OzHLSLDkYouBDMAhfHoucdYAMRmBBAXfPWMUEQYGjqKfRdSz
