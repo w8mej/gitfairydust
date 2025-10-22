@@ -1,2 +1,2 @@
-Day 58 - Hash vZAQLZ
-hNiuWMtAGGXVNtqpNQDMxuSzarWKIqOSbNPUfydnButFCVlkIhJvyaJCZFihupK
+Day 58 - Hash mBHdZy
+aXVBfwHiKSnOWBakmWPtB
