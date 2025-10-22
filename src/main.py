@@ -1,2 +1,2 @@
-Day 58 - Hash NBfuzZ
-txZRAqUrzMniIvMjGNcTrSlh
+Day 58 - Hash YetEth
+wfYIAAwIcPYLGOAhyEIHfoQBfkApBMXLidyD
