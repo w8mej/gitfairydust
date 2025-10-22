@@ -1,2 +1,2 @@
-Day 58 - Hash PHocAY
-masvcweSsTYGtbfLukVPxYzSBoYVJ
+Day 58 - Hash LGBjXR
+kwiiqQVandBneYMHCdyvR
