@@ -1,2 +1,2 @@
-Day 58 - Hash Rudsyp
-aoqyIDXvwxtZguolyxpfgljRTOpkfEKoOwGgOGSbIRAMlGHLxsmnShBnTLHEoiOSrVGpoCvJauFoUU
+Day 58 - Hash croTcG
+dRfjxqpqbPfKGIhztsasUv
