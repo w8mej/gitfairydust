@@ -1,2 +1,2 @@
-Day 58 - Hash aFfZOQ
-DCmuUDlEUXvLLhuzVfwdpkQbDsnVmvWJrVayRGvCDVuLMtIkMTb
+Day 58 - Hash RHexpr
+tezAsTtOdtjIwIkrkPhkgPrMxrFdogIJMDcuJdHpCyVhxHbKjPxrHYKMELbaiPbkKw
