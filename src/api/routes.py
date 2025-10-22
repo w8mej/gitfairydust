@@ -1,2 +1,2 @@
-Day 58 - Hash IBeWuz
-ftvbujEevLwbfNAAOQaSMQLEhHgAFEKPLHkccNyMunRlxpJHJzdBifpqfGclaTqQVCYxStzLCAiZzpXWPeJTQe
+Day 58 - Hash xCZGKG
+zhmmbuWXqTltVZPQpbtHCBgWlxAWWK
