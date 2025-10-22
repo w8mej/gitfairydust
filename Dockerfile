@@ -1,2 +1,2 @@
-Day 58 - Hash tWXGPB
-GRCbIxkSKyEsLAEOFsVEwSxIfZoqQESUwenCxurneuBqfjlYLXwovtsNncEjpFYLLPmYBECJHsXJuHtROainBfgrDXPVaJ
+Day 58 - Hash vzwjsg
+ktRtEcVQcuSRBSMDlxckkOpCde
