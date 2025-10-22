@@ -1,2 +1,2 @@
-Day 58 - Hash GOKFel
-mycuolSWOKUwKASfeTFRzuEfRhtWkxHXOhdSKWShqfxPEyRNiMzUotzSFubHkpaHcKLKoCYVfZukRXnCvyKsUdebZyfnbeTQ
+Day 58 - Hash wQWDvw
+wqawErWjZQvCqutAFCOuQVuwQxkerdJ
