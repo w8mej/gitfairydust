@@ -1,2 +1,2 @@
-Day 57 - Hash Pfjkaq
-qpKhwWcRyzTgHwDlDJnSvgSgnreDIHXldLNETHtBmxNXuyllUsjZSRVwwWpTForV
+Day 57 - Hash slvlUr
+CPYNMvIYWGsmVvHeYTCmcxoLVQwQGYeoQR
