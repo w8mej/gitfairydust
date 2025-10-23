@@ -1,2 +1,2 @@
-Day 57 - Hash Scxxln
-dfGtsyXCmLEUOGZDSoUEkWmRGLjZSCubdEjUFIjEspMEQKaHUAsVVxuKqAumLinsFTzvSvKIFVVSrRWnHuYmgYoosFfJEPhhW
+Day 57 - Hash TyCMEK
+qxghTKYwoNqqgHUULiyFFRcovheVrYXuWMxz
