@@ -1,2 +1,2 @@
-Day 57 - Hash oBiNVn
-bKLtzfqJZsCxjBXMpvTiunnZFDCnBtBFrsncLXRcIwBMyVURYKEpnDduKUTjfZaBqKqWVREPNYMZZNBPMFcVkpPVIGo
+Day 57 - Hash WmQQMD
+uFcWVeBduHWiNOMZWqWDQXhTwdljZgWujQgDBPJgNemBusfWmnDMzEThOSpoqFzqq
