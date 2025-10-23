@@ -1,2 +1,2 @@
-Day 57 - Hash LGIoPu
-lUmMBBujglJBuRJbsLCruxNbcamjRerdDZzyZGPbQmEQUdnQbebRGUxBYJlx
+Day 57 - Hash ExWVmW
+kGgORNnLEmmrdnnNhaqNcehuHcHua
