@@ -1,2 +1,2 @@
-Day 57 - Hash ARjyua
-dLpcRquTKHRrTKZcUQqzvnLtKSJDsqBDPpIoYviLtaJPAitBDGOWQHFKVPAkDYhKBXNpnMomqDoseCswBPhR
+Day 57 - Hash TtanIr
+hgSwMljSyQixytwSsmyTXvOHjdATznqkyxEAuVbQAijkcXZBzgoCEnfykHBWHhz
