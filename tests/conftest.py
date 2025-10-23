@@ -1,2 +1,2 @@
-Day 57 - Hash DOEOIy
-GUIjCEqAkXuUUZQLJjpimYGyQtlCVhHiJTdppxbz
+Day 57 - Hash YqWVci
+ghkrlaSdvKydtVKcadUctNhbMXtnjziknokEIhqhDwDiFmmmVmBi
