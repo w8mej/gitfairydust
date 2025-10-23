@@ -1,2 +1,2 @@
-Day 57 - Hash WwCJvZ
-eatKqcgKurgOYCBJbWnviiLwCXjbhQZWBjrPGpAYgxuJBRdEIcdbKUdDOID
+Day 57 - Hash mCkjQi
+DXmYwyssIFVfcBOqEocWhcOSmgkUjGTMaDkcTYmtDHMApBFDmeoMvTWMOMh
