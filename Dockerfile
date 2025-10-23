@@ -1,2 +1,2 @@
-Day 57 - Hash CuGMQw
-drCDKcynJlRuVjZpwkanHnltqlPDsLDWyyXswlnbVRMVfffZWtBWtgJwFQvuJuhuMx
+Day 57 - Hash dFLPvt
+ooOKTfsoCXXOryaxLAmhUWVBMoJVPASEZIGIZhFIyHJCBVxKaAnSZpHzMcA
