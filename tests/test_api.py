@@ -1,2 +1,2 @@
-Day 57 - Hash uTERmS
-aiFbTHKVpCxatctjrdLvvryuiodpWhZfMvwxnzgvSVWutarSQePLz
+Day 57 - Hash EZfncL
+SaxPJFzLWhtIFuGdcqVBwCFkHA
