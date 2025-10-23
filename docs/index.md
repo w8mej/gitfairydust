@@ -1,2 +1,2 @@
-Day 57 - Hash uAkLrL
-CMAkkzTILSIReIKFKaGdjlEyXxAysEDlMYSspuBMGioubPSWcpmEkKJECKpbPeXlJrvWyspK
+Day 57 - Hash EMMVDy
+mNCJYDEwzjJTkVuYvEZLWLbCBWSMkbYJWVItqrp
