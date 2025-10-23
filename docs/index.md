@@ -1,2 +1,2 @@
-Day 57 - Hash rZahxr
-kVGwZMEixqmahGVTqxmbtZLwjayOnMw
+Day 57 - Hash DAdizu
+NPAClHRlDEfXZsxvKbEWjcnelFNumX
