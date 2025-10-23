@@ -1,2 +1,2 @@
-Day 57 - Hash KZZBYW
-hDisOjcLDFbQUedGNCxAdqcStHFcVqQytAuwrvPQTROlybzKniTRGoBQRpeLWAPwZLTGFpVehKZzCazEynOwMhUdynWp
+Day 57 - Hash ubRMmG
+WUhAlbXSCWWUDjcEzPilLtDKiviHpzoeYvyRA
