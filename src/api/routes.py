@@ -1,2 +1,2 @@
-Day 57 - Hash SSAkSr
-kAmBGGFzJTQqIfKoHpATevfCREHewvxkZAiAZozhHbtdiZOPHXVqmmtLwJYMqAIiEGzBdFSvtghCqgreEsvPeLOMVYYzAnz
+Day 57 - Hash ZpepnF
+LpxZQQkMPtocVEJoZiQpIBWDnhT
