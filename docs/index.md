@@ -1,2 +1,2 @@
-Day 57 - Hash KypyWc
-ycRAekYAtNlmUrIvwmalEldlTQperTtSUidyPjtXhefEWeoLSBRSyVGnPnIgfHlPOiJuRg
+Day 57 - Hash aTIFgV
+DXTniNCQYuvBdqaDUqMvgpIRetN
