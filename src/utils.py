@@ -1,2 +1,2 @@
-Day 57 - Hash MxzWAg
-MAZCBsAjLFSoEpsMxwZLpUoxUOAhMSUDcThaDntnuxOOZOdtrQFCwIJvyPqHcXkiFySqrKBtyRIJ
+Day 57 - Hash vnldTr
+IeOlhrnVpUmwqDpZbYZToesrVfiZWrJVCttsDtfpUmKowNoeudZd
