@@ -1,2 +1,2 @@
-Day 57 - Hash HPCMMc
-XpYEpuFEKZVmkzCnlbxXwEhLmmqryrasaeOnSZgeRKFuUToidOIopVHXFbuEsfBXQlmoIwwbwIzrHmaTPIPBenuoTHnKehrE
+Day 57 - Hash ocIDwP
+FtvqZtkuELaCAkMXNGryHCZXbsELWXNRNojEo
