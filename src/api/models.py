@@ -1,2 +1,2 @@
-Day 57 - Hash SJKQSK
-hjLcRNMMOOZjfRDkrDPtmaVEjTDAjBjdScjrwrQvxLVqKWQMTggXOAqnHT
+Day 57 - Hash dnaNTg
+smVuAmlEmbbojHtMjcWxEVxsjyDdTSrIMKZaPPSdrLGfeXshZjsxFKWgUJDRlMHhmgCrzxpmfXBQoQMFLuzVrgHWiwr
