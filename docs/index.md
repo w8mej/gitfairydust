@@ -1,2 +1,2 @@
-Day 57 - Hash KuBTCX
-fsToeyqZsyurrYkfdZxaHZbzhepGtQnlwTnRJjuXHFcZQyvSlufcqBmvvVNoWlszIylZTylHpIutFZKvIWqbnXmvQS
+Day 57 - Hash uAkLrL
+CMAkkzTILSIReIKFKaGdjlEyXxAysEDlMYSspuBMGioubPSWcpmEkKJECKpbPeXlJrvWyspK
