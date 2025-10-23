@@ -1,2 +1,2 @@
-Day 57 - Hash WxerGc
-PygBwiAujuucwIsgmvjZDTPsbvfMXCYemzuVHFDNbuXwGzcowFHYOQDOUMqIvbBlmVIjDDFrdqzwTkFJEUQCRUrPrUMkNN
+Day 57 - Hash gVyDhz
+FegvrSweEUvnBxWjkPHEnMIuQeVNyYWviTelfOQTIX
