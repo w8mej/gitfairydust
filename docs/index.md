@@ -1,2 +1,2 @@
-Day 57 - Hash YCKKGq
-mkCwFdSpKUxrBpNjKPXIRcxJqnZJMtBugmaNBVQSoTmevueeyobVYPIsKvyYNsWQkwEpWRmfcpzCYYGrwoaJEGrKpYJGucTKT
+Day 57 - Hash DGFwNS
+kLMlcxrQhSkzXqYqZXJUPAiecSkwTDLKJOKlOyZKp
