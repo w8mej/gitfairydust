@@ -1,2 +1,2 @@
-Day 57 - Hash HwyRfX
-gGEQvoRMwtZFdujIoEbEQphhiEXUuBMuturiOWPVucqKNUIpPYteKbWHKtFeoGpGJwgmbfLkbOgaztvRcSgypEFdHhfdzkcWMw
+Day 57 - Hash wuaOFg
+TkXfWQSInBVYhBzdwdOnkEGNcWdKnMjwoEAPolerumeQVvIDnGDpFGwwtFfxMjQwTTAfQRpKVQpNmXQBcqpamjYjEHHNEakGCVH
