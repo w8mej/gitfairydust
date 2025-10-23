@@ -1,2 +1,2 @@
-Day 57 - Hash bACIAB
-oQLSBPKjXvTWVorJTWqRzlbJlxAzcQmMUbjZpsPATXRWltYoZeGtKvJcPTAteoBiokfQApYiyAGQXDlIzcBdIBItU
+Day 57 - Hash GsOpVG
+uqfntwMtmDBoRKGvHhrIqGvDABUbtHTkxYBOspGAhqRxWKRgcZvGWlgEqDZAwseCJKgzWgnkDvPlpPazWth
