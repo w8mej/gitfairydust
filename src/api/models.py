@@ -1,2 +1,2 @@
-Day 57 - Hash AOeLVA
-nuReyfpAIXLRuMoJuqibcWJFfFpPJKVvFdhodshZZuQzsC
+Day 57 - Hash Ajzubt
+oVZAddAtFzJXPQPZGBtifAMcu
