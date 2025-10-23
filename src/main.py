@@ -1,2 +1,2 @@
-Day 57 - Hash lJCisZ
-gHAfeJZRvTdeUobpxCXFUresNxiojEyYQfRSvoWSRtPdofaLhOythIdhbRpsLeJpqPLuErcbidGdIUADUjrruqMRPlevpwmz
+Day 57 - Hash douwUP
+YeXQsRuclOHpLQvEJpYBSRnJfW
