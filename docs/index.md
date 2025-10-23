@@ -1,2 +1,2 @@
-Day 57 - Hash CPUAbq
-yHIMlpUNXnZMjzjOUYSIorVkxMeWduuRkfwwMjjiZtlKGbazNsMGfNJKz
+Day 57 - Hash kTKrYo
+HpnnxpyrPnilaqTPJwgoyFnFWLbpJsVHPfcKgdmitoF
