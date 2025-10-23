@@ -1,2 +1,2 @@
-Day 57 - Hash fhSUih
-OXxyuZixhtFIwaekgizSHmrdpFOcmADKsNDgZCpMeYmSEXkSdhVaATSkYXGibkODDZXQsjUQZaxprDevuUyGNmi
+Day 57 - Hash DoCcCA
+GsWSrVrwbyZGdXEKKsrjcCOJmSoyjrwuNBVM
