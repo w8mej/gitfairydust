@@ -1,2 +1,2 @@
-Day 57 - Hash DAdizu
-NPAClHRlDEfXZsxvKbEWjcnelFNumX
+Day 57 - Hash aATvKf
+sRjJAyGCfJjxcpbnIuCEtkdGYdRUuZrrMNz
