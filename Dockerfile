@@ -1,2 +1,2 @@
-Day 57 - Hash WCyRTy
-bqTVQYCUEBfNWyHUGcanyDZgiaHSMpLOEMdwtlXyaGaNjipmIDtMNAHxVmIkcILnbCX
+Day 57 - Hash bzjcAv
+WdmpsjSCyqCsbVjRUzWUDXpjcBbBeKwrwpBUUpiPQzWiCKAzrWtnLSSfbcLYpeBusZBPMunIghNHUyAb
