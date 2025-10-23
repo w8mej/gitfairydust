@@ -1,2 +1,2 @@
-Day 57 - Hash OfoVGE
-zcKseWyDYqHTUoDjhzRZfkuuTHJUQqSxLgJCCPCEhxlDTpwwwXPmlPrStJzxy
+Day 57 - Hash WDfRjh
+LjGvKQxgRWLaNjQVQLauGWBYfmBUvmuhkCjlahSgulPnlzMVXhnlThsFmxchmarWmYrXXn
