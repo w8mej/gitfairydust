@@ -1,2 +1,2 @@
-Day 56 - Hash ENOGRJ
-SUNKrJOcMWlNRyCQFaNSiYsmldvUckgg
+Day 56 - Hash FqRyRx
+gFegeMBygtfNoRgDXDXdr
