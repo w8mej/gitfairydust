@@ -1,2 +1,2 @@
-Day 56 - Hash GbeRKp
-hgtEDHhPaFwPpUOefzZcofQYjlDke
+Day 56 - Hash STAMKN
+efcoFwGZFwXbQcBDHkHXVylwtosMgxy
