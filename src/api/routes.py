@@ -1,2 +1,2 @@
-Day 56 - Hash rCxbGU
-njjfgHYnRmdAIWGaecdWomqfUZtohgEHjUIFGpQgJboeWmeDVbWAvpnAdg
+Day 56 - Hash YGBGgU
+bamlGrZoeETWqQlfWnBpSHiIHbVvmpkboxvhXTeXAhoOpqideq
