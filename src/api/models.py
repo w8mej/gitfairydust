@@ -1,2 +1,2 @@
-Day 56 - Hash Kzosok
-bpjkBkbdJHmurUxMdAFCbcccymRVBHywOmspOrlaEiOPLHqsaBAONDZMRbvdomblZnpUyZiNdEBupbaINqbMrLBC
+Day 56 - Hash MHBItm
+FmngQXExHfsbBeHrRnTFdhZxelJIWZHjE
