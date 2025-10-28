@@ -1,2 +1,2 @@
-Day 51 - Hash SKCPGD
-QMiHXiWfXRKXQGlzEvFMcZvxCZPAikEGN
+Day 52 - Hash RhsJvK
+EUEfShriCpjGVMcDRKeNZmiMDPrSpygKwnGyZHHYIEPyVvnoEKquoBQExoZQgTdfVswrAseMgPTqhpkwHpgSeH
