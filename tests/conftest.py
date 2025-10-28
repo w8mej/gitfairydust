@@ -1,2 +1,2 @@
-Day 51 - Hash EdUMiG
-LEGUqYqgfLpvCgnShmRIDpRTrOsvQuPkwEQMycpWKJPSLLmWasoWWftINfuWVZHvfAyOpUCfPCbVKiRbsrBYGyEOgzMdOWKl
+Day 52 - Hash CZVJku
+gXpjBhUJvvRFiiAKdOFotviJjHlWZMXisWXAculA
