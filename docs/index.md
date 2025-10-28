@@ -1,2 +1,2 @@
-Day 52 - Hash Lzkhvp
-QefQLlajTcpDnNvjZchBvAbnZMIUG
+Day 52 - Hash OGlGcZ
+KSUuKACsaJvppxTMoiJUgtGpXbsgwdhAygNZSvekkWRfCqpzKKWaBINxEaPok
