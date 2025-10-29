@@ -1,2 +1,2 @@
-Day 51 - Hash LGCzMA
-WraPwRWRtniJbAtDGOvBlhfJtNBlbQQJezkSiMNXozjoBUcidjJbGXeWDWsmAZki
+Day 51 - Hash usxwtj
+avKTRRNCpRyfGqMJmMlfhWdJvSKrIeWwv
