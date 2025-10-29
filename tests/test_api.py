@@ -1,2 +1,2 @@
-Day 51 - Hash LSpZsh
-bZczgYxDcOOYDrqiaoNYroTBOXhMZ
+Day 51 - Hash BqWiET
+DTDQXvlOjcPVtpvPfwxtt
