@@ -1,2 +1,2 @@
-Day 51 - Hash LibRuM
-PzQfzKCSlMXBzpLZTIzcTKfitkfzHFWaNjwsraiCXSFSPXuKgLeEMgluMeTIVTILtFE
+Day 51 - Hash KXlTNS
+MmkWkxlpDEPTksbMorqHDhxrgrdaUUXhlwSgC
