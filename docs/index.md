@@ -1,2 +1,2 @@
-Day 51 - Hash PuFMOp
-LVdTWLkbZHYzUeHgYQiqFEXtiVynadyfyMeOjTgsSaHxzunnhdfzNSxlhei
+Day 51 - Hash oGetCP
+XnKfLMqxnFGUSKWjCAexhdWbkilrsqnMClgXvtDpDftaQ
