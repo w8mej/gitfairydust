@@ -1,2 +1,2 @@
-Day 51 - Hash JAFTei
-BTHmkxyyJssBhpUNdFIpXeviwlnL
+Day 51 - Hash CHATow
+xLNjczTWhwOQbtApdlgduSuCTmDlptSJz
