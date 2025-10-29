@@ -1,2 +1,2 @@
-Day 51 - Hash WazeEX
-GBQuPiZYKlEwSqAXetslIKciRVRPrsSYlSsDKfKynPcehEvXxHZLfwLgMUQYhlhnUwMogObtsSQuWmc
+Day 51 - Hash KZMmSF
+edCEuscpBarXKmdKMtyCoFdHNYPLQRJvJTUaYgyPLgIvxHFZsiIccl
