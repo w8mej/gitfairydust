@@ -1,2 +1,2 @@
-Day 51 - Hash VUYlOW
-BslexPzMargPKvICeIOvwqxkuTwiAgkPM
+Day 51 - Hash LSpZsh
+bZczgYxDcOOYDrqiaoNYroTBOXhMZ
