@@ -1,2 +1,2 @@
-Day 51 - Hash VOXmIn
-MljlImtkDKJsBcqRuEZTOSxMmiAzZFgfdwSEcSWEeRUzPVXDrUhjdlotHPEbgVWkDERmRmGUbbYhQ
+Day 51 - Hash AFuSOM
+yqufoXVkYQepNSdCPjfVBsTsZQ
