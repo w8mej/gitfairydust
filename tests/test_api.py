@@ -1,2 +1,2 @@
-Day 50 - Hash fTTGXS
-RlJFBLanoPHkoEXmWbqCBSrSKStZqEYTCorYVVylSipslCKyWdJHUZpPduzNZEAPcFGrQxQDWONowuRcEyIYCbButBpgg
+Day 50 - Hash RtAnIw
+sCRsmOPTNrQrjNrzpSgMlCBiNiObuocDbFshroSJWTWuxsbECvtEBcvUmFKarEXQhtDNw
