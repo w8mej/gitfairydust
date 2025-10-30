@@ -1,2 +1,2 @@
-Day 50 - Hash RtAnIw
-sCRsmOPTNrQrjNrzpSgMlCBiNiObuocDbFshroSJWTWuxsbECvtEBcvUmFKarEXQhtDNw
+Day 50 - Hash qTrkDx
+xNlhwpUvrVUetCJKqthDk
