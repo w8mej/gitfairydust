@@ -1,2 +1,2 @@
-Day 50 - Hash XMIhWy
-GxeFFMGLsuWUtEUoUijpjTwTwJssMeyJOIcsqKTEDdNdinKwmUyqUzmuLYqFldRhefZBaPCNFXxxyqAShD
+Day 50 - Hash VSMchv
+WkNNLNgVLcexitTstUBAjZrRSFSPjXrXQNQhkq
