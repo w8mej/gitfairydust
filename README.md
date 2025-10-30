@@ -1,2 +1,2 @@
-Day 50 - Hash CKGJIu
-ECWkBOiLKyqbGBqQrNVXVcKrSvAGGgHbvLAmuHDMQlhqCkccOBWmdhYxYFCLcXqjnzoLvcHvFrKszedWBRHQJsOcYbaPg
+Day 50 - Hash AVSTCu
+rJqFieNiFyzjByCbmEHeqTyLUmMLnNdUvPHYiAGyGIhXtNaxOZQcebDncnqaYIC
