@@ -1,2 +1,2 @@
-Day 50 - Hash CvNEDA
-KBZeLyaTJEhjAcDjUJUyrLearLTsoQThStooJBQZUh
+Day 50 - Hash gENKHE
+SfvRbFeRbUMRoCgAbQldbAPdfcbXyNijnQgNfTZqRLEavSAwbWPvWVEFhpJBnQEfYFMSkslSFslMGnhexkHZsVWjRViSagDlZh
