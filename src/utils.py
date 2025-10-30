@@ -1,2 +1,2 @@
-Day 49 - Hash qrqTEA
-TyEvbDVWHneFRypFZodGLrWyKHQShfpxpUdluMxiEOkmAvefyAhfODwaQECJirVxlcIdhUB
+Day 50 - Hash mAgJUF
+OUVgcZVlMhjCVLclqfiKMcpIfBhmocselZqJcaKgEwVFe
