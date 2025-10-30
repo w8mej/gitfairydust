@@ -1,2 +1,2 @@
-Day 50 - Hash Wurrzs
-jeOnsxyOFUkQzGsjPwSNlnIkAIdJkAdPZlpidDtmBpKqYNipwTHLVWagCcLrzJCrInogkeLrtONnVPJTujFgga
+Day 50 - Hash zOQqOf
+alrKzLRIFqcoSdvtEILYQnaLVatOGbSDgfubyrcMRbo
