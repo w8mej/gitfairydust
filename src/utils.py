@@ -1,2 +1,2 @@
-Day 50 - Hash Jewbgc
-vxUzkxAQrDycebVfVzQNsmCynaqHpKzIyIFggDNFJduaItnBdGFlCLhXPcKHOZEyJNeSBLqoUCjHk
+Day 50 - Hash lGvHZA
+lsZAGaGYLkQhtifGTEHrYWnIfIOTYmByECCvpDvBdqrNqKeEIfHvZITZ
