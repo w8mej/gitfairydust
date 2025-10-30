@@ -1,2 +1,2 @@
-Day 50 - Hash dxHjdt
-ClNMmNDgRPhvcZiZlWZbWPtGddIjfzuwWeqsiYMkYU
+Day 50 - Hash azUwNZ
+FcUkevkkQuoxIRBLYUIZeBsjGbWXXpqxDUYKSkIY
