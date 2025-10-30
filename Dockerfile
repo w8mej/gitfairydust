@@ -1,2 +1,2 @@
-Day 50 - Hash kjBjwH
-KzEFKHkRTSorlEEIisFFDoqHmvyuBisotfXAejvfxSaTHAlYorNPuXlkKrDzAKTZtEsvxyigNQXN
+Day 50 - Hash eCBnNX
+CMWhPRPIzpDGjzQKihgsJFvELyvXpTmuLEuJ
