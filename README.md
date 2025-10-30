@@ -1,2 +1,2 @@
-Day 49 - Hash OssMZO
-iYcozUSUWhRrUYUoHrmznkVhEaTdMGvmVbRYBmjAwJGUMYYkzGgFwPepbluYZQT
+Day 50 - Hash CKGJIu
+ECWkBOiLKyqbGBqQrNVXVcKrSvAGGgHbvLAmuHDMQlhqCkccOBWmdhYxYFCLcXqjnzoLvcHvFrKszedWBRHQJsOcYbaPg
