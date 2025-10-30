@@ -1,2 +1,2 @@
-Day 49 - Hash MYuFct
-AoUntTBpeOAEjUPTnsePvCeXnjxJ
+Day 50 - Hash SHZOCQ
+AqHpVhtZRGjIDXrVCZbehtbsDSjiStvRJBCMBcqdFe
