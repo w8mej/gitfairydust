@@ -1,2 +1,2 @@
-Day 50 - Hash NXFdxQ
-MALnEKRcWhJmGReVESbphBZQZgRqRfkTBXdrqPhYNULizPpeSIBFmmoPslcmtOLvetHVADIpEvQxZqbqix
+Day 50 - Hash SyOWuZ
+IwOlUwwFptdIgvtzkcxPahfcOexspwlVorGBgtj
