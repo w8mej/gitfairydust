@@ -1,2 +1,2 @@
-Day 50 - Hash TKPANu
-IFUDaUqNArnwwSaWqnREjxNliInXWmFwPTuqFhUKxNKhWUAnBmNyDfaXMtzxmuosIBnDzinION
+Day 50 - Hash sJwnVs
+SryMRTYxyZqHUjMGhRPimYcJKqtSCDkXsNOZkyGya
