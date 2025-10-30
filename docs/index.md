@@ -1,2 +1,2 @@
-Day 50 - Hash uWLGdN
-lCfGrCklBEazgKEKKSPRlgHZgbtcAzUYoFEqynVYvyzYfyhpMURqOKHKEJjLoIPldMmIYGFnAMxYarIYTaaZnhKSAw
+Day 50 - Hash dwSpAc
+BVFggztvBEmIVGPBXLesvWviAKRgRIcVTkTmfSIid
