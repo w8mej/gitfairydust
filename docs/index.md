@@ -1,2 +1,2 @@
-Day 50 - Hash sJwnVs
-SryMRTYxyZqHUjMGhRPimYcJKqtSCDkXsNOZkyGya
+Day 50 - Hash uWLGdN
+lCfGrCklBEazgKEKKSPRlgHZgbtcAzUYoFEqynVYvyzYfyhpMURqOKHKEJjLoIPldMmIYGFnAMxYarIYTaaZnhKSAw
