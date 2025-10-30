@@ -1,2 +1,2 @@
-Day 50 - Hash AgiwEq
-GkDOfLilAQjQnVFxgIsaVDymVpa
+Day 50 - Hash HBznRB
+fzMpvqNeZDTCexPRrdFABMVIDRu
