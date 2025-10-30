@@ -1,2 +1,2 @@
-Day 49 - Hash euDSfR
-wUrFLitTNZLDUtITJxyYmhKupZZPHEjCFGhbgQnXYxYVoltiHmxEPWFmsGDJnVpBSYwrgDetvFQE
+Day 50 - Hash PMnScY
+WOMSVgkOskQprersxBMwelmsMecqPzcDAwUrixogStdxjyqPtoRIFltKnLalFLBWshBeTntUzyVCJkSZJmaVimOVUvxDuKG
