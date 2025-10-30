@@ -1,2 +1,2 @@
-Day 50 - Hash mCVPMT
-IyrjqDLpALpQwZHXvNscsrvRiKXYrDaFnLMYtrfZWM
+Day 50 - Hash SzSyiB
+kEKFHokfVuqfyzbqwqDKYBWsPmrbMMBKVHUTXSfyuxhPARZcyYCWxUKZlmQtaKxZsfYWJdwiYqmKoXmJ
