@@ -1,2 +1,2 @@
-Day 50 - Hash vkSoOV
-mOWlWwtJtappwJGapahNbIjUfsEgNpSxZNZRrmhfMlcsuGlUutCnIPjajFQSDDHORKXOlGjqkUT
+Day 50 - Hash rWFZWn
+XiAdYXwWwUEZYqZMCpFvQnEnVxBLBEAeRbQRjAoloSdziGEN
