@@ -1,2 +1,2 @@
-Day 50 - Hash YIxYyk
-jXGXLyWdvRqEEstpKpcMUulZXhQOYDbFPpkWSqhBzNQMjYugUPXyaOc
+Day 50 - Hash xBtSgx
+SCJKORSashKPYzoEtoVJnglZ
