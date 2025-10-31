@@ -1,2 +1,2 @@
-Day 49 - Hash LVSTJQ
-wtAfvUfvsgtWEMKVEjmfjoceuewHeClLINRLkZoFepO
+Day 49 - Hash isStYC
+vSqATlhSmYOSgwzItgYdNPnRelDfwEXTyFGqEUaXoKdOHcWSGnNYrytDRYfJEGqSWULmyrweC
