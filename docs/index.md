@@ -1,2 +1,2 @@
-Day 48 - Hash NSigPg
-jCFscyedgoODHjMPKfGKGBRdyWUqwLKERUfrycaoGfTyTFrnKAgJxPyVPRFzWFIFuSTuMqSLjtZUI
+Day 48 - Hash hNMCmo
+AazvduXXEilRxyqJxENMqbgrgY
