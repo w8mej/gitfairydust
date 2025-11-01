@@ -1,2 +1,2 @@
-Day 48 - Hash SmQDgp
-hkbtZvQjEAdkjsaTZRDRGNBovmQDOwHMaxKqTSn
+Day 48 - Hash SzsWTY
+cLoJDFdYViCkKTDRnArVQvskrhfsfiqcPcYydulgkKYqFcqxhGfVKObRch
