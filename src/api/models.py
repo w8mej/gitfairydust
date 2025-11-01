@@ -1,2 +1,2 @@
-Day 48 - Hash CSCuUN
-oKLOYYsqnfWbijwxEheDxnGDV
+Day 48 - Hash faJDvR
+npMzotlqtqerzUZrFOVOXrFOkhLilPziQtbBtJNoxrMXhXgxZxUIWbhpPIkfOVSbryEKMsyJpNHsQmgsQqhfSxrQwZFDDlrtLe
