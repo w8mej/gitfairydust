@@ -1,2 +1,2 @@
-Day 48 - Hash EswtgI
-ltjLyvlrrCSENaXaYFRtXSbIaJHwHvKn
+Day 48 - Hash AMswRa
+XLOnmNqXxlJHjvdDQCfkUcLIrhRjhukNHBqLQ
