@@ -1,2 +1,2 @@
-Day 48 - Hash scHSSo
-kkrfzXTuwrHxBNjElMLWwTDiAcjuZ
+Day 48 - Hash RhtlWC
+FgjUOpJwSVweQcgGpOxyqwZqESwQsZbqbTiARpktwjBGrPyAo
