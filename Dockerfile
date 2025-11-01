@@ -1,2 +1,2 @@
-Day 48 - Hash OMNksC
-pJTggMEehzGKkCagHUYwWKKeMtyNvjtwgcJxOffuzVmr
+Day 48 - Hash gUjmnn
+FhLOqsrtQEqKJLyrfvynftkzgumGCxgVZW
