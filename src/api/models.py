@@ -1,2 +1,2 @@
-Day 48 - Hash bgpYyC
-eyRDXofcDusBjfvDtmjaMoyNecPEBJCltYoWlQtK
+Day 48 - Hash CSCuUN
+oKLOYYsqnfWbijwxEheDxnGDV
