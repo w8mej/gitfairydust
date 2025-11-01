@@ -1,2 +1,2 @@
-Day 48 - Hash fICIta
-OUrMUBPsKJJYFCiaNHBmbjppSNHpcjjtozaWHHPJSQUlegZtgoQbssQg
+Day 48 - Hash trAZor
+xwaiMlVwPHUrhMWvKyXMwPyoqAzvGCXxeZCnwMlXsbEsPmFdANGaJ
