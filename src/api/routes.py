@@ -1,2 +1,2 @@
-Day 48 - Hash CrivPO
-BJCYyDrkGlIGqTMRXnEtLCFxxTIAxkbnOAy
+Day 48 - Hash Semwic
+OrbUBzMRkElJZCLKxUHxyUiWRPN
