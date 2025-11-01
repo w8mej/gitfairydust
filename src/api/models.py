@@ -1,2 +1,2 @@
-Day 48 - Hash IIZGAQ
-JXSYeGzXzWZAVeuqbXyzomsagETlxFYTyp
+Day 48 - Hash slIUAG
+GoCoutMBNJjErmqihFxkAvAqvwusVUkCJMdFdHHlcjcaOvZcdEbhwPkcIrjjUMUcYj
