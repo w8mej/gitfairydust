@@ -1,2 +1,2 @@
-Day 48 - Hash HWMoVv
-hmxbKTfEPfCCTDmEScKUtAAviwMu
+Day 48 - Hash GjGpZs
+twokbKavLxkjXMMZSJSwpXQEEqWwcpaIQyhOHWWVWBxmTNRHFV
