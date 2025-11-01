@@ -1,2 +1,2 @@
-Day 47 - Hash cNcAqu
-tXYxnkwSWdzbMKNuUTjjGQpPdYaTOygwKXYWq
+Day 48 - Hash nzLzAA
+tcCzLciNnEmBbjpUJuVeGxhjAsERheTwGJGXpelDjIKrTCThZsrDVfAlLIDSdVPTFJLT
