@@ -1,2 +1,2 @@
-Day 48 - Hash IRZuSh
-UDPvFALApTSwuLRiKHwVmEKpwDWrZfdNmsSUoaukubdCAosqsArAfuxsKGQrl
+Day 48 - Hash EWAPTw
+NzBcUtYzSKJaROTCVJUcHBYnHYGazoKqFjshBSuSslVtXSYcBfxlDFmyhxqpso
