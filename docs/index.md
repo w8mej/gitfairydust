@@ -1,2 +1,2 @@
-Day 48 - Hash SMshXc
-OmIIXwRJgstjrXfsNfllTfFkmKMrQLuLxFNrrLnvnt
+Day 48 - Hash VArrDC
+ABWaeqqBPnURJowEQXocosrsqeElJskAVioTkYw
