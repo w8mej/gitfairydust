@@ -1,2 +1,2 @@
-Day 48 - Hash cKNARd
-MZotwKjxXYKKiJFCNgRvmeITDpheVgatLMqsRVAWtTPdQEFppkdbJlHKRRFyxHuqittpwMZBkawjTeHKqwvpVLUafEFpjvGE
+Day 48 - Hash AvWiGj
+utyJrGWiAxRQsxTDlntagsVEtLTQOKtcwSjLamUChHBdyXCDhhdZOoPEIbGQOy
