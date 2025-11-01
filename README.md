@@ -1,2 +1,2 @@
-Day 48 - Hash jKcBuZ
-fxaVzqQVPLOythqaMqFLSrlUCdfcJEjLWvCnvdMIoRTEDsVLPd
+Day 48 - Hash KedNIG
+NYAViKVFgByYlCvaaqYDIesPDlvMtqfkicxamqNjzx
