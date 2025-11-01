@@ -1,2 +1,2 @@
-Day 48 - Hash OHKGYW
-AEHWqGeCYBoWeaMCWoWvYtOaAPDPMOSYpvxYoaxdfDEVGoAHFeHCjwhJZAwygqdvMhcZjQuVBiRcedwBSWLVSalgzAhjSqHdVLsS
+Day 48 - Hash DTzECr
+NBJCcgVpFFeiJRZSEkAegV
