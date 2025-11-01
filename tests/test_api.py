@@ -1,2 +1,2 @@
-Day 48 - Hash LIAfty
-AYERKMSwNGlxGCnKVCTjfjHNbIjYo
+Day 48 - Hash LUmFsq
+NtAmWSTaoViVyPXXZGlqFSGxqIOmogqkllUkenJoWLahpsfFiXzPlbYlAcjhEevLVZySyEoUzUAmkLEJoBeweYwtCJvm
