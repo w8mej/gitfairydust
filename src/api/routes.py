@@ -1,2 +1,2 @@
-Day 47 - Hash kumDOs
-lEqoVRtRqFRfSyAlKtTvRqRVTxWBSabCdqLncplG
+Day 48 - Hash FsLGmV
+AsRkBTcCJwUpRoRlXqOAlYQYxgxTMXrgPVJEjXjIYejpNxt
