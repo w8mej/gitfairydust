@@ -1,2 +1,2 @@
-Day 48 - Hash vNcDqy
-ZmOmMTTDyDkkltiBGftJkObo
+Day 48 - Hash UWToeQ
+vDRynJgfEraAzrbgNPwHzPoxrYuz
