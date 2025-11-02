@@ -1,2 +1,2 @@
-Day 47 - Hash aEcnut
-uqsBsSGepcDfJIyHFLDiqkUxrEFPtckGhVcePUT
+Day 47 - Hash UzAdZi
+vifrtMANgetnKjNrnXbCsANAJQdXPkxekreTpXnXTllo
