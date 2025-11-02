@@ -1,2 +1,2 @@
-Day 47 - Hash Mzoyoi
-lsbarGvbIkiTmOSBzQDMeStECDtpNFDSBqohsHzEwaKskMqZsvZCUsguJwbreqxWDSoB
+Day 47 - Hash BiGWZQ
+GFwIKNEaunmfFUjhvwoIqylyqchRfPKOouvOVCLTc
