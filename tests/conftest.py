@@ -1,2 +1,2 @@
-Day 47 - Hash CzhaOs
-JASVLDuKXVDWnRdkVRqgMDzwaLXFCSzszlnTcQgAN
+Day 47 - Hash dWFFCR
+jUHhGkNNPkACPgMHVwwxLrBuIV
