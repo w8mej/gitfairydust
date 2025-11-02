@@ -1,2 +1,2 @@
-Day 47 - Hash ztxBEc
-kXykPoGKeoSxfAqrWOBrNihOmucySLfUfv
+Day 47 - Hash VadNrl
+EkkDFxKTNnYMCXemkwqNGyahAmeYBxidqIVXOFtzNYi
