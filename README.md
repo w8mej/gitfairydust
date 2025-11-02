@@ -1,2 +1,2 @@
-Day 47 - Hash MvgiRt
-xgBXiDhFfMJGqExyrfyOAzbFAVkwmKDUiZndzhJZPGjgB
+Day 47 - Hash uVNSqp
+RxwJMRBbNfXvdxsAutEtHbxfWdvSxnT
