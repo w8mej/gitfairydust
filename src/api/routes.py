@@ -1,2 +1,2 @@
-Day 47 - Hash PvyHHv
-jcNgdmUsoYhkQmNgyECgbbLmmsJ
+Day 47 - Hash SVYCIP
+AuLkJuYIZxPznydSWXPfXEWMClzyMnIsHnHXbLYVKXCMTkLZevQtIDrFeZbHPwwdmdVvIzRLAsqnWuJfGdHXo
