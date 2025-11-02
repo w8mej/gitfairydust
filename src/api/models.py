@@ -1,2 +1,2 @@
-Day 47 - Hash sfrGNx
-fdSFqCyQLiorsYYTQZlZTRspaEiBxlaNhqjfWZBPlPThtbduqyrkDtjvVxLEjDBxgMBCIJZZwvNYobJsQvHIPhwHzWYpmptsl
+Day 47 - Hash OtYIRu
+GTSKBOtaVECZIJYwPMEkUlWRjv
