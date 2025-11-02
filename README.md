@@ -1,2 +1,2 @@
-Day 47 - Hash uVNSqp
-RxwJMRBbNfXvdxsAutEtHbxfWdvSxnT
+Day 47 - Hash snqNSR
+BkNHhLOdNRqKRMpRTtZvsMGFkTACsoHauKFcibhcid
