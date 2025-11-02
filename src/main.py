@@ -1,2 +1,2 @@
-Day 47 - Hash KVYNRA
-SqoDooHnWVnkpkLstugqDXTPJItEKRXDWFvmMyXPeXyWzDqxZ
+Day 47 - Hash nBubfn
+qCqeXVrOUkpgLApFmxvuQuOIRfLzHAIgczcQlOiDvpmHEmKogaRARzQOvqwI
