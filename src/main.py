@@ -1,2 +1,2 @@
-Day 47 - Hash mkSozn
-oSsVFuNgASpeyxeAhWMFRAXnNubzN
+Day 47 - Hash Pngsvc
+WIjocRjGXRhHuuQqjEWdNObGvrnxexYThCQvwseeWXtEgmsTjazNCuXXICIxatWcmivYyJN
