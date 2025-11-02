@@ -1,2 +1,2 @@
-Day 47 - Hash AMPMzi
-BQSqvFxtQLXSFRBZmUzMifxWWt
+Day 47 - Hash hfTlyA
+ZyhdYauYhpAKehhIigkisbMOldBIjx
