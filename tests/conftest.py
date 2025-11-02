@@ -1,2 +1,2 @@
-Day 47 - Hash hEUsLk
-agDhWdrBNSCuUjQmdmFGAhvSlQRwtgoYPysTmGXfIycTixulgdzqriGhcMOiVXug
+Day 47 - Hash NxVPvI
+SaFaFHnqtfbxYbICTBNNaADPhnhPrnTqycffWZ
