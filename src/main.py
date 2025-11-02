@@ -1,2 +1,2 @@
-Day 47 - Hash SCDDew
-UiTzHcUBldJqvTxIXntiNykbRdyQbDXraZUitrqRPpdCdyQQDjQcIRQsiuMVJmezguRHdjoYDBNTgcKrQHyDqOoHt
+Day 47 - Hash GlEtEc
+lSdoSUOBKmLNFSHGKDPAADpePVfvNOAyAIkYXLZe
