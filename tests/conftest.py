@@ -1,2 +1,2 @@
-Day 47 - Hash XkjTYD
-CgLCBlBUzBXWYyQqcCwqYfMwFCHxILsnTDWrooYpPQTvfNwNEmADUHfQMCQOrKFQgzqEExcYtzjyp
+Day 47 - Hash EKSCuX
+AFwapGdCpAcAQxSaxfKZy
