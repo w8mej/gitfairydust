@@ -1,2 +1,2 @@
-Day 47 - Hash PNLySQ
-vekjFwjslzWLgXPchyIbsoUQaJeCjCMkoNqJCbLZTqUWynPZmPCgJ
+Day 47 - Hash SCDDew
+UiTzHcUBldJqvTxIXntiNykbRdyQbDXraZUitrqRPpdCdyQQDjQcIRQsiuMVJmezguRHdjoYDBNTgcKrQHyDqOoHt
