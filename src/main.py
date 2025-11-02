@@ -1,2 +1,2 @@
-Day 47 - Hash Pngsvc
-WIjocRjGXRhHuuQqjEWdNObGvrnxexYThCQvwseeWXtEgmsTjazNCuXXICIxatWcmivYyJN
+Day 47 - Hash AKDeDm
+knQEgJaGdstKJwtWcgFFVxZQXYzYpJcLPfEtQTE
