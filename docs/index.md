@@ -1,2 +1,2 @@
-Day 47 - Hash OAnZhG
-jnFNsneHqmqiQmcxyLQX
+Day 47 - Hash AlGxcC
+RBGMMPwdYwbPFrdIMAFSYqrjHDOLoGdgTnSbDsjFAcFKOZBGhEOjfPIOOSDKhvTFjjfiO
