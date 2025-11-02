@@ -1,2 +1,2 @@
-Day 47 - Hash HoSqWp
-AGAKAsOPWwgfzSWsNvMIrfXPNzcKTaycTcIKEFlIOsCRpxNrhTrHJQRQJPJWdNNKfwXqmMRXwdRZiOHUNSvYBBdr
+Day 47 - Hash KLivAR
+pQcOmvhnhzEqvJwfZUSoWxfiSKuhRaMBjCyjwKKvTErsYexuOlmzwMAR
