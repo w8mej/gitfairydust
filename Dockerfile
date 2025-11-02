@@ -1,2 +1,2 @@
-Day 47 - Hash OSIsUm
-HSieKVxrUeFNcCtUxKaFFGncsJiKOtwlGGYfAiETbkoCXiNdARxCDpNTVrTFSHX
+Day 47 - Hash XnWaBK
+sdbgfCaBvAOiLOCgeecDLEC
