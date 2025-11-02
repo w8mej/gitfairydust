@@ -1,2 +1,2 @@
-Day 47 - Hash Shcdug
-JfodbTaNxjMnAatyNUOQZBhyGpIsZPzzpkJdGUcEgGJi
+Day 47 - Hash NYBxGD
+ajtuNjIVtglGAnxWRAbQUbHOAojqjLjvJFGLHwk
