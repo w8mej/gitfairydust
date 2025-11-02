@@ -1,2 +1,2 @@
-Day 47 - Hash DOzKGs
-cksmOegleNKILKCCugVVfPXJYoulmgGUhNoyQAhqbBZbOTpNxWCKfmugStVWWTjIGiUpoTcPqwzInKaxnpwWPsOpFprdQaRX
+Day 47 - Hash tHvcqz
+mLEjWBcuVnWHltHkETLSEWHNfxfynjbxAgUXh
