@@ -1,2 +1,2 @@
-Day 47 - Hash wAKsax
-FqkQGqGOWmMrzXEEwrCdl
+Day 47 - Hash cHbfNf
+rfcJEyqiMslOprwFBQgglsFtELuh
