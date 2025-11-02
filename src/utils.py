@@ -1,2 +1,2 @@
-Day 47 - Hash sCRCIM
-hiBKvIwWWIqRCPhgXukzEzPPIHwhYqoJRKaGh
+Day 47 - Hash GDERLY
+JhRtvLECqhFivOhBJFhiezgXzMjDIySIdPPtqCmiFqqEX
