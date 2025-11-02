@@ -1,2 +1,2 @@
-Day 47 - Hash HeKQWT
-USTjviZyzxTtSnKSzvDEkAhrlJUwDTURVYMVALfokaTxJndmQztWelFpQWbkkhdHUifCrLSTacXKEJ
+Day 47 - Hash pMgNda
+CLtOYCKKFKRoHUXwaYdeGQfjIahruSTJmHnDwvBahheFvvouASBlqbrRKFZNkJNwoG
