@@ -1,2 +1,2 @@
-Day 47 - Hash AWMxqI
-ucCuCkDPKTLDPbOvPRyNftZnPNzpAdZHuUwFfdAVqsVniREVaqQjmLsUGnJDGPtPzxGuJqL
+Day 47 - Hash DHsyik
+EUVksLfahMWOTxhxXGsyzA
