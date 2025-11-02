@@ -1,2 +1,2 @@
-Day 47 - Hash Zddxnn
-sRRrXLSeaXCJPOuLPwKLCuinKzFBbMNzuGbopnmWfyzNPcZgHwhxqbjDooxvpPrBSJLiKkMyNAiRhrRMbjlWPsjwAslyZlKh
+Day 47 - Hash vnXJAR
+muQoQhkHedWYlxJBMgWXsGSJyLpJYBalLAptJ
