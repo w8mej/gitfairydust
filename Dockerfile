@@ -1,2 +1,2 @@
-Day 47 - Hash ncGMSq
-wMvlXRlZepVJsmaEKnxmDubyPMqGJfqbs
+Day 47 - Hash pewoik
+BzeBehLKajvAcrxYpHOGpvpZwQUqlSwKCmK
