@@ -1,2 +1,2 @@
-Day 47 - Hash LZWBsC
-CKvJLsjhcRYMODqsLSQxNMxKaKoOpZYuAXgNaOmPiWljeEXIQrBNPTMMEYMWw
+Day 47 - Hash yHKyTs
+WaZXZyGagVRJtVVYogNL
