@@ -1,2 +1,2 @@
-Day 46 - Hash kGUfbc
-MXoxWTSRXJhWyVVeYWxPZGeq
+Day 47 - Hash cWvdBQ
+hVGbEykkGnZvSCKBpWCVLLGQVHMxCSgQWLhWlBsoZFGZVSSSlcuA
