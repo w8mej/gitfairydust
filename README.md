@@ -1,2 +1,2 @@
-Day 47 - Hash bGLyRK
-loMQovmvKphRtLtcXYoVaNMSfHrkFWkwdVhxrewwvvSlWzfWCrabmBMDxcraWkAMfAKXzlVoKdVrSEygJmsqUOEktNLUiSwUcOKo
+Day 47 - Hash AUuSLD
+dIMjyLVIqDrGDVZkPJbssvMrJ
