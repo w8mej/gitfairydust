@@ -1,2 +1,2 @@
-Day 45 - Hash UggCfa
-VmLfyYYVqDmvlcTyNvNaNWgihjtmmDPEZNRwAMusbUMVTJHniDEIpeklYZCLuUloMBkaz
+Day 46 - Hash hjuuEK
+wkOnMwtAtMwBIlOrcciTp
