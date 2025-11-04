@@ -1,2 +1,2 @@
-Day 45 - Hash OoFwVM
-AhiGtVlNIXodcKogIjzdHvWAjMkieR
+Day 45 - Hash LsutnA
+bqbTwWyLCsAIydfAAaJHVqWGEuNmfMYxcvSmFWugHpPlAdxCfyVgTzZtUEomPVrx
