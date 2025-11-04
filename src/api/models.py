@@ -1,2 +1,2 @@
-Day 44 - Hash uqEegU
-FtlZudjlWEjIMFTHnAHJtkXjxBcFkEPhfGalgVydAdIKMbiLnkXrkVleNTgZEredtbhxdzIbgMZRCyZRvIBJcwrfgODQkE
+Day 45 - Hash gwkydC
+ABMEhYFsFdxtYsYKnkQEbRyBiObyUOSGwIILqFapQaLNnQcCZFcKbkkrDulbeQfXeeEUgJyuqCOCUtNDstVjbpWMvX
