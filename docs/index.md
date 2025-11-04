@@ -1,2 +1,2 @@
-Day 45 - Hash JLfiIK
-QOudWbXtnSWXqUvBOxvzEGUjAjetKMgebddaAhEaZvFxuGeYrqvjBtFzofFdxzcWQJprYscNUSreMCB
+Day 45 - Hash NuRSCQ
+mmmsKmjvtPRtBJPmChioYquEJITITDWPkPrmXOhWmMjzKQjbRZBweYMgAFAthiVHXsfkiaVFLZz
