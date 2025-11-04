@@ -1,2 +1,2 @@
-Day 45 - Hash RYWYDX
-uWhKUGurLMzILyJcUrzToYVz
+Day 45 - Hash ayYexF
+vCgwaOSMjJqxeLfFnLxwGNvVRwJNpnQGBhEPjpMxzUrhkwZDVrirCoCxAHTJxFsfOoPjCNURsMwkGWOCA
