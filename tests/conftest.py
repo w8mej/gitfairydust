@@ -1,2 +1,2 @@
-Day 45 - Hash ugdRGs
-qJEOVDsTdujMNEgvrJwWGZJRxAlT
+Day 45 - Hash vCVNYd
+jzxBYomZVmTwqUIqyZxOZBMcbtZvUKHWAkWdcIPByNBVVSJ
