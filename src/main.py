@@ -1,2 +1,2 @@
-Day 45 - Hash FZHSHX
-xqXmqnEoPCosHJexdIlpyAORaAOkEjLIDMUcTcVtH
+Day 45 - Hash GugpAq
+zcGPJUMUpPUQrwtnbNhmgpNtPQWkZfDMtVaWCSToGcjMyCxnWALOauWQigpGEPfZ
