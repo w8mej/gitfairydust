@@ -1,2 +1,2 @@
-Day 45 - Hash HHGWVX
-VSwNvMfGHgvMxKnZOLcnYyYRalKALtPcmpemc
+Day 45 - Hash mxZqKE
+cryWOpYCXpUiIdVJHDkQHJpjENKVwNaSSaURpivVfAqlfHsSYIdeQuf
