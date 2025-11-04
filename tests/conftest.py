@@ -1,2 +1,2 @@
-Day 45 - Hash kCYStr
-lJCGexFrWjAmIWYExVIRkREXoyrPHfqXGjvxfkdWncISvuosQYOlhisBOQQSxdtJGstROyphGKcUrYCrPuRDM
+Day 45 - Hash smKKFi
+PkYFgFwOOrdcVufUQnCXZjMnmxDCLHMEeMxCUyBmcWwykzQq
