@@ -1,2 +1,2 @@
-Day 45 - Hash rtDnPx
-FfvjfLDDYCBdBdbWVeDahZWNlkuoqjAetvHxYKiiFBEODTXHFXaFcvRTsLZdYdzEXLPpGwNOogSZVGlFZ
+Day 45 - Hash LTLNAD
+TaIhtkolLhTrNNhCiytjqPWHuItiVLhbWpEYq
