@@ -1,2 +1,2 @@
-Day 45 - Hash ZKdvIL
-archxSjdyVvqpnBWxPknJMgeTigyuzoQVHdUNyQxLqqnDOcSmFEyxOQfAFPoIWxiVxZxAhY
+Day 45 - Hash QkyUNL
+HKxSohhvivgBPiaARRNujXToOwjusCCGaGGVSaxasAaGGj
