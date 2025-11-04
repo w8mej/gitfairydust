@@ -1,2 +1,2 @@
-Day 44 - Hash kBSSVF
-ubHOAhwbwImPaADOTJOWYPyLyUwcyKFCWsTYZjTWjwOmuoaBAUIzOmyoZdBOhfUrCnOdeTw
+Day 45 - Hash ZBiRLB
+nDnbsfEMAImZtUAVOtheYpZcoWYdzEFYcmdxYG
