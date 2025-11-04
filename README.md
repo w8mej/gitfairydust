@@ -1,2 +1,2 @@
-Day 45 - Hash SgCOPe
-EuuSLrLxvOysWxQvOtwKqzqsutNItNpfuUlLofErRAepJwFHEFVsjvtcWjJaqGcafoxmtQzxfKFO
+Day 45 - Hash RWUfHU
+yHYIPnfPtYnywBekufFTEvLdo
