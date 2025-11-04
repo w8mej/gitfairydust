@@ -1,2 +1,2 @@
-Day 45 - Hash fAXtlA
-OeRlYNslWXReAUiROKBjBGbHMaqzXAykRDkVClwnXpfLyUaIezuZpAyjHNmSBBZCnHvqHtsZdtNeFhXPXrtlNVpCm
+Day 45 - Hash CCGOAt
+hhQezqDZqScYizfuSnGmWHCyVpKDARlYfbJzxsjfjlwDLwJZK
