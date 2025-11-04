@@ -1,2 +1,2 @@
-Day 44 - Hash yLGGRf
-ofwSBOPwEZwYdrVCTAJEvDDMoDToUQxtcEWhqYmgodWqvRxypbzcKAjDQq
+Day 45 - Hash hImjVM
+jGuBzXVpPuvigMaDjWrxhSRvbPmaoIpsThbLveORgMZxKULukWzOCjaVRVMSmCWQGRimOhUTsoBwNfDGnMDBylmha
