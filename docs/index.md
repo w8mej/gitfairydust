@@ -1,2 +1,2 @@
-Day 44 - Hash VmmoTf
-lWlvFvfsfnvFTcdeMWyDyItzRODncsmJPBIHbfqHvDuktge
+Day 44 - Hash avXorG
+BoCdHycNaqFyjxWJEsoGMojSUHKliORr
