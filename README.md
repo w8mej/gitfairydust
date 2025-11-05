@@ -1,2 +1,2 @@
-Day 43 - Hash mddnZf
-GAcAizUdaqjDHkczmMrbjPYSeMWjsaFUtNbDQRPVHRmAfppmLxptlIejiMIclEUQNqEfWbaYDMmJXM
+Day 44 - Hash Ygslzj
+bPaFwMJjffPPtIWbbdWneESMufZXTZdPpjtKOwZ
