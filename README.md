@@ -1,2 +1,2 @@
-Day 44 - Hash DygdYi
-ccAYBCBYmZUlPIksDvjIAvXWbuuosazQxiQubiMjswVJodywBpESNEJjGBvfTGW
+Day 44 - Hash mpXVTs
+edETJqRsKdIbZpNusJLbi
