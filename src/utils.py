@@ -1,2 +1,2 @@
-Day 44 - Hash XQXtZS
-rvrxriAKOXqHeFxUyYHSYCrpzMfYoqURXgqQAdOEyOeyiFdfMLzOxRRFhZcYEPNuUadUYJoNKbADrNqxUwvrxFa
+Day 44 - Hash lpYsEy
+MRCJIjqfnUZfFdFozQGvjtwcVXFfgXOqUyaGDMTISHOtwXLDODsh
