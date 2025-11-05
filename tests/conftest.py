@@ -1,2 +1,2 @@
-Day 44 - Hash uLurIA
-FCMRqZGncEWaDwGGiOmsYeYNCsVaoXuKtCdQciUNwnlMyjXZxNFrUSDrMYFaKkYDgGgCoLQrbKQVdhkhDnXhmMbMThTvaT
+Day 44 - Hash CgKefE
+weIrHqoZjlITNkVQOUihYQTK
