@@ -1,2 +1,2 @@
-Day 44 - Hash Pjqxau
-LczsfIYavXzvrKQMxbJncLCenyaXauARURwEBixCegUfnryIYuryMiKuRDEOF
+Day 44 - Hash UvhCJL
+huHJrhdFMBHjxMagEZoJxAMBhIUXpgICBqRggyjgbFRrtIgPXLhQLajhOX
