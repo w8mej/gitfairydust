@@ -1,2 +1,2 @@
-Day 44 - Hash JAaegx
-IeLtvXRHrbLGZUbZrfOJTEpr
+Day 44 - Hash STFjlJ
+iXCczCrbqzXigbSKVHYUfuciNHzTjJsaTignCKZDMNrea
