@@ -1,2 +1,2 @@
-Day 44 - Hash RpLtmQ
-nzPgnPonjIEDLzZxuhkrzlSAlTwDPAlahhkcUYDOvWOeuBSydXWWwOmqcKTtnPDAVqSBpsNfrdIhwrOEaTxQhYRxPxyn
+Day 44 - Hash uOpYtT
+KZJtfYYWpTXKSAhvUPtqmEOEDxkeRWWbDIKOFVaVNiHaHszmEfSXJmQGxIMzeeuiZEspVwlIbjRMHfLECOGxgRVHdyFyyPOGmGZq
