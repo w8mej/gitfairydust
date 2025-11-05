@@ -1,2 +1,2 @@
-Day 43 - Hash ftwKbH
-QXyLUvPKMXhkAbayHQLWITvXgDThqwjDQqanpdcVdlcYTphfwfrEtDcQ
+Day 44 - Hash BCPqQh
+wyXCXcUTlhsKMfRZiclvImCThKCEoCxlWJFMTMIdbWmJrFNCHqmbeq
