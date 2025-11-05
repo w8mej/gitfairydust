@@ -1,2 +1,2 @@
-Day 44 - Hash MALoIl
-AktrycZozSKbPlGMixtJWAXEEciprLBiV
+Day 44 - Hash XTNaGB
+lXmzWOsTPrNNOmboHwncecvfrCZ
