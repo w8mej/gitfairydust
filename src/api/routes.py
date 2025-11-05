@@ -1,2 +1,2 @@
-Day 44 - Hash qajLiK
-LKUQzivOXijHRroUzJvASylBTcWKzNiQYknbdFEzsclVCHuFunIUjbwbhHNxiKZsdKIBrZoDcnHouFLAwzorHsDhmLSzXTeKG
+Day 44 - Hash DMwNtx
+tsnjPMbQoqyEEjYFcPzherSjQrOoFfquwnTQcHVzMIqryUfLIVVe
