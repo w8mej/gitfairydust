@@ -1,2 +1,2 @@
-Day 44 - Hash hKMXcJ
-KOuWrlggbXOeNYnteiimwXEgtPksiJowsdAMhGZXAYvjWypPcemQTehNgZoafMOAItDEXOBqVexFNLnRypdTLGSKBjsQ
+Day 44 - Hash QfjaKV
+raQfnJTjuOcLRhtQVnPMltrvTuGvTTgSmafRHkIviyEZxAgJytRnvvwIrwB
