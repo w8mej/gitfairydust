@@ -1,2 +1,2 @@
-Day 44 - Hash OUSUMS
-xKefkCtnoCUViGnTJDIgBtXgUWggIOMZoRrTxDFaBngjsIgxKXUKkvYYKZnmOGmaDgRiObNipniJMDoEtrR
+Day 44 - Hash nvpcEy
+NWxgkAodmnBrLdJBojiCQXKxoVQSXYct
