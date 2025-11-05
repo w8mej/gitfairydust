@@ -1,2 +1,2 @@
-Day 44 - Hash wWHPBX
-kswcBRDoztqifDCdaTYuYsaQQmbOgVuxnrfbiisooQUWHLzrQdWZCNCuOkvSMRbqUzQpbvMmscskZwrzNJjBWWGFAEtxuzlBNc
+Day 44 - Hash YMkwCh
+aALhFBuzzGvkCCYjDsINhBuYSjaMJdEHPWaudcoGk
