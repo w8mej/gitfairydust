@@ -1,2 +1,2 @@
-Day 44 - Hash CJGTlc
-gGaLGreVdixfeONePYHBJeVaUEUMddLARfP
+Day 44 - Hash gKBzYv
+lubMxgrIUsMEibmUMuBuMNQFVhI
