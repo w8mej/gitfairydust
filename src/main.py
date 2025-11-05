@@ -1,2 +1,2 @@
-Day 44 - Hash nxwECb
-nXEgDplHoGGgTobdKOkPrhJGcUkXscXugpqyEIfVPlfNbjUyNjAARWecmvWSjXiOrkqflGWXbvtnrdyHHparWLLpdsNxplKZoI
+Day 44 - Hash VikNCs
+yASWHsVlKzCgOGnEciYfuNwFKyJOb
