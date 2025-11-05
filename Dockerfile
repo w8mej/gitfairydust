@@ -1,2 +1,2 @@
-Day 44 - Hash LzJFeK
-CcfvatSCENdQJABXeNOvyK
+Day 44 - Hash frNByz
+teDQeuEgLtVzyWAMWuSBOiyGvmFdYQWttJxnaaTuQJESFdJtTwBkWPqmmRPWBMKvAHXRGVFrvmDYWgTyhmAfTWVnksuNGfk
