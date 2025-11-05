@@ -1,2 +1,2 @@
-Day 44 - Hash Ruslua
-yTwbgYPOriIIJRhPgADfTZxsCSTDUwLfMfBDOgdvUuiVLkQv
+Day 44 - Hash HgvmVa
+xTePuoLKeMPmBaHNWLZctkDyOhkXFrlQTwjpWJpmJSGxHXrvXgBWHxOAYKiUuskCYCLoGBczYoa
