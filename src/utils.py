@@ -1,2 +1,2 @@
-Day 44 - Hash pIpqoD
-cncXHiJlhulxXoOxdsFLzPfqvxGRcPTbbDDccbymZictdNSGSMDDOrppUmIPPxmFEoPvtWhlYOKmaFECtmGTPbyGtXF
+Day 44 - Hash WwGcwA
+AgYmEqrscwvimvxxXhUbMlMZxRXSHOnVCFMbLXkMEJJYlYHWtagTpStBFuFtACtvFxjHhe
