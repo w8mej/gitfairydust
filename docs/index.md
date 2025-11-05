@@ -1,2 +1,2 @@
-Day 44 - Hash gJneTI
-ClYJtLmMMRLsuiGergHIoSqDzVRMwPgXaBDlctEMvtpsfmUh
+Day 44 - Hash LPtEWF
+AqViJGbsxslFmxOJCanSOnNdhdTuPzETsOFNPO
