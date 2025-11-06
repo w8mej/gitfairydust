@@ -1,2 +1,2 @@
-Day 43 - Hash zkIhtt
-ESnTuHSwcAbsWjSIToLFKbVBSsvNOIlOWRKUmjXMIZPPuPRTDpwgHVtBYMhzhvQzNiIlbtIjZEYyeIcOLhShhZdMUwjZLp
+Day 43 - Hash wexfbs
+KVRYTinUvdHqNafupsISKOwJrqfiPuEDcQkQJ
