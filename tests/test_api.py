@@ -1,2 +1,2 @@
-Day 42 - Hash EQVJjq
-qepuTdjhROomEatUTuXYtnSHSYPOM
+Day 43 - Hash GWHwAD
+hmawsbrScbAzZsqchFtfcBnRTwAhtUax
