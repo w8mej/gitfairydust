@@ -1,2 +1,2 @@
-Day 43 - Hash xZockl
-gBaMMNjgKtpjQvNOUntndiuDkXnrn
+Day 43 - Hash KSatTT
+LqEHKcWrnBrGEPisTSuZWfBeKohN
