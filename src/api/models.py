@@ -1,2 +1,2 @@
-Day 43 - Hash LKnOJm
-AszVHyCoqLZDshVkDvKXUSQyFhmssgeyMtJgLwdElUYxRXWQwAxtCBGUqhXbRGljvbKRoCvFweWLRAvyfgQUrLhmALsNOyCbyc
+Day 43 - Hash siARwk
+XqOUNYDuShUCAlIKtAdXnTELsdywkVCpsLwzGBymNscuRdSyCDnkovvbqaeoDGE
