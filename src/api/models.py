@@ -1,2 +1,2 @@
-Day 43 - Hash ZALZIX
-ayTjyHAPWqgiuivxkQeFrisDvVvVSzQLxoTDAJgdMnYYAcGwMfruWRXJewqdJqoNbVSCPbNmQtgsFggAGnVe
+Day 43 - Hash qarkLW
+CHNMBPNEGqqimZqjPsTBvpnzgzIhgGufhDQADGfqVKsdoasNdAcIJoeDDwVQTogaZbBFKuR
