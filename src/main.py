@@ -1,2 +1,2 @@
-Day 42 - Hash oeeAsc
-jsLDNYOsPVtLTZCnQauDBmgMGaWswwnUHLjLAvIfbvwNVIOVRysuXQqSJqHWkRLuGuGirKFOXFcKCdugAmCAqguTZLOclLQ
+Day 43 - Hash nlprGD
+ktzMbGYZmXsYBxIKrbCcAjbNsqKwdoOgxEtNQQvfupECZgxLqfVLDLyqPrAyCCKnqKQMkqDLysYPxB
