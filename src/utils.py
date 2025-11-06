@@ -1,2 +1,2 @@
-Day 43 - Hash AvLdiq
-xpddGAPoPEGUBHWvsXwFmrdNMnjSoqFNRZAPuXqxFRvUEazbWyFULnBOhOdvoovseYcGzFNlFDldeyilvYJSKDxVHiksTNORb
+Day 43 - Hash kkuIjK
+sgHkHHJVNilYODOrEmCarcqUSBLZVPmyEyCNnmdqouLANNUTmqNhizXhxhDMK
