@@ -1,2 +1,2 @@
-Day 42 - Hash CtHGKG
-BvJbvDbmmPZVrpgYLhPlkHnWRROFnfIjbGXHndPMizvopoDPHFpAzsMrqIeKcOzxxRnqjEiGMhkMKYuCkWn
+Day 42 - Hash UTZdeQ
+KvNAzafWNjuGUafcGBCPNfPWCVbYNHUSBHGReGtXX
