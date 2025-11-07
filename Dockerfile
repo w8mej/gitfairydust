@@ -1,2 +1,2 @@
-Day 42 - Hash MbyhCJ
-HzjsDyRHVQKOgqJxKAfEtcAlHiUAvxBwmZuxyOONYwuPJHLFLcneLRUTREXH
+Day 42 - Hash mXfljX
+yvXctQOjIOxagArbXsxIAsarDQjEYMGLGWbNzwZBZhogavEochFIBxjwZoCzYeYLtB
