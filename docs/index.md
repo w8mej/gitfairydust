@@ -1,2 +1,2 @@
-Day 42 - Hash lbGfAC
-hcqepfYdVZrxbtqPBHriyFKxWYnbbUVQKuIZcaDjssuSOerOgXKXefcdRsibczVBUZfdbxujS
+Day 42 - Hash syStNB
+VVRUJTKZYRXvcJAQYXBhAPsuIaNXzjgihAPvHTtcwfvxHxMEtZkcp
