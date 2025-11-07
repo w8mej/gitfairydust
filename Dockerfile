@@ -1,2 +1,2 @@
-Day 42 - Hash nrAbqg
-dFMDBlwmWuQuGLKekkrvIMOcBwpBFfzKyFpGGgxQuVIQcrAFeJMHFBYBcRmbgSvwBfOCXwsadH
+Day 42 - Hash wqQVrK
+NklAmVRBLrxbLqSYOybDcNRRGsUrmCBmVMGCeTmwZegNotgNZMUKRlpnOICDVCCy
