@@ -1,2 +1,2 @@
-Day 42 - Hash ntkwxD
-LCEkUAUjESxOREFlPhJgSfquvtQFFJzoHuVtdJfzospvhDYVLGeUOyQ
+Day 42 - Hash skBykE
+wgFYtNaTSAljAhAecGFRubDmkVIRwShUwvgSSAryhddlvTPAxanlAlfSTwCmMJzShrvrwGsCRB
