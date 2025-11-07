@@ -1,2 +1,2 @@
-Day 42 - Hash MpcvPz
-NcTbIirpjjkibSpvrHLtZjfjZOnm
+Day 42 - Hash ErMRos
+vlWcVpCdtTGLkqChkmzNhfSkIaXUrddSlWPSZqwpMlHkQCsmLWevAGtZaHmXrEux
