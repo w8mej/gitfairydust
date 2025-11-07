@@ -1,2 +1,2 @@
-Day 42 - Hash DddgWi
-zegBiVDveRqPapolBnGCIksFkAVKvqseNZIpBXmlaewXKmAgbpzfEWonlgdaBiFDJMNjusHJgTjQAQEJFG
+Day 42 - Hash gIlaWa
+BNhYPBMtUEVoBtvgqvFWumjS
