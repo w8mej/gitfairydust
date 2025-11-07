@@ -1,2 +1,2 @@
-Day 42 - Hash yScQoq
-JkmcAKOokEutVuRSabxKTPkXkaCDfcCuoKqkoZDIFTfhAkZ
+Day 42 - Hash mDKiZc
+DdOgrJKXtZNfCnfZEuxGFNXPQUpVeMQbKsuwmGRuf
