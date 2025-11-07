@@ -1,2 +1,2 @@
-Day 42 - Hash nPNqsq
-OItfMUXNeuZWrfYYjqoNqDnByPIJPNPEiPdvsxsuqoZmQRPpGkHbfl
+Day 42 - Hash srKiWo
+cVvOaGSrsnnbHERkzQxpBUixeJEEKjOQeysvOcgCMOJTUSvvf
