@@ -1,2 +1,2 @@
-Day 41 - Hash UHSMZL
-oBgCCuvPjaPaOziyHfKurWFGgaSniwQosvXQjmgDfMvtxscXf
+Day 42 - Hash zjJrpS
+YRmFvUyyBNQWwfYhxVTohlEheUDafMtfydkOPoOtwFYGHaOKJJNyNUmANgSu
