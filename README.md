@@ -1,2 +1,2 @@
-Day 42 - Hash bIXTHR
-GlTJUHpcHHWEtOiwbatEzhJwynzyjFGBHzXtWYldwBdXDburyVZUnPCCRSPAQEXVcl
+Day 42 - Hash ZyDyUx
+lgPVXOvszKeKGQVMVuuhDqMLbWotkckEPDSznrWJNFgsDkJMwhSlIgCETQhDjZJxHnuQXabDKDQihBRk
