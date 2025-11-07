@@ -1,2 +1,2 @@
-Day 42 - Hash sjNIfo
-DRkdqTowKxKZMEBogzpcArzadRWunNUlbvFBEpYDGnhFW
+Day 42 - Hash gSciJO
+ZeroNtXMajlLGJfOhXPpBrekNoPcAGaUhbkPzTPimklyYRJSGdoZCBSqQktvlAFDintERgOiDEhErsauIMfYoPELYjppxAz
