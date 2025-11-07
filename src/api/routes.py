@@ -1,2 +1,2 @@
-Day 42 - Hash nJJUFF
-LrSkdrDnyQKOjpmGfXpRzHFGHCVZqkFvyBJfKMckMmmzxqRGxCCAMpzrHWdphaCZUXgEssvNiDdntyoiHLSQd
+Day 42 - Hash yrHrUs
+PqcbDheUYNoMvxdGztYzwnpmAOPEqSlKXZHvNpLqqrXWzBzUCnaCAjxwuMNPUrYpWfuTgBRCis
