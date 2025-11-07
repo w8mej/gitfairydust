@@ -1,2 +1,2 @@
-Day 42 - Hash NKUXXs
-wTbmdQVIQtgEDPBaPPCZQeAQBzaBEuJwBfdz
+Day 42 - Hash MjLAGm
+fajYVHdlfPRJNJbTdGMUNiSQylgXRERnDWlXbYNqjWpFOgcZtNtnSWBphddoxWyKf
