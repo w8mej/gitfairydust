@@ -1,2 +1,2 @@
-Day 42 - Hash HlLtzx
-zwbGnaZVdXKCqxNJnrKaRnUmDriWyNMnxllRmWTCzpZzLb
+Day 42 - Hash NKmerK
+kteUxZsEExSRlekbIcOjAkQwzosgfgYCIYpHkFIrwyXJLjwOqvvRZckmamlutOjSnspzQKHNgIPMVY
