@@ -1,2 +1,2 @@
-Day 42 - Hash lEXXDT
-CYurFFEQEkBQtrIJmhTqdtIrcmonWdEyThwKibkZzTvVlTbjOIAzIPFmmzssyavbzGiqxZdCKpFffOruziyKKJLweuiWsXFqYc
+Day 42 - Hash eTKpKV
+XxOkCaYpczaLazeMpNhZwFDCSbUSkPPJvxVFD
