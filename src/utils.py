@@ -1,2 +1,2 @@
-Day 41 - Hash aQDimp
-eiQGezPFYphtpLzzXYQLebsbIDFtljCQXjYKCWudVTMCP
+Day 42 - Hash VmOMzW
+xgWLQcfitIwSKREyOViCItByZ
