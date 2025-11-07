@@ -1,2 +1,2 @@
-Day 42 - Hash YKEhnj
-ZEefcVINUcdBQDxdpziEfQVZIWOMROReBQeBqVyUUfANERTQGVxpeEvBBpdPLRIgBRePdfDfGFrdAAZaxMibPwnczDOrZzzPdYfI
+Day 42 - Hash EHcqlj
+xBMnmiYonQaWRTKJijzirdYYnNzzucOVhKOcPjfXYBjVtVqXRIVMlkTTRILbGFBBZahkDqZMPtUDBWgofBuz
