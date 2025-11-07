@@ -1,2 +1,2 @@
-Day 42 - Hash DJputa
-HZaWgSjgypYiwVGtuZUrmSpmyujtudrXrwrgFGNUWcUpzcMhLQLgaFaKGxtjJfERKvlmQUpGhQWK
+Day 42 - Hash cmwAMi
+OhwZNXRDZDlsFPeQOsJzCsZzNquCAicrKRlKhcyoLQghOrhbqOupCttKUpPQmkDQYphjqolBNRltvRiXi
