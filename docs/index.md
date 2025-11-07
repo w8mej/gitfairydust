@@ -1,2 +1,2 @@
-Day 42 - Hash fFEInA
-MEQRlTEMMIatDPJkcPUzcz
+Day 42 - Hash DHEFHY
+IwSNMxVlHhvRedvvercGZtjKhKAgCyfnyODtxTYTeYPyCSi
