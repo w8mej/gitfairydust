@@ -1,2 +1,2 @@
-Day 42 - Hash girAVL
-AYFoPxoGqTLQlOTnNTubefjPvTlVqsyZSljpn
+Day 42 - Hash irBzUg
+eyrfmNwumpugxfBZJcoKdJsddMwmamreSTKmICHexDbEuLzVARobNMhrtBJNAezHVminQRsCfewChIjMwiqBukPFjUPwNgpBVMre
