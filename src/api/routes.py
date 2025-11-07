@@ -1,2 +1,2 @@
-Day 41 - Hash WZFWAp
-DounZPdAxjQrbWRZNMlkiqnrtODwYjaoRdIkEwxrGJWIwWORpTLgTGZcZO
+Day 42 - Hash girAVL
+AYFoPxoGqTLQlOTnNTubefjPvTlVqsyZSljpn
