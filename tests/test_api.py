@@ -1,2 +1,2 @@
-Day 42 - Hash ErMRos
-vlWcVpCdtTGLkqChkmzNhfSkIaXUrddSlWPSZqwpMlHkQCsmLWevAGtZaHmXrEux
+Day 42 - Hash EQVJjq
+qepuTdjhROomEatUTuXYtnSHSYPOM
