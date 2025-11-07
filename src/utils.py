@@ -1,2 +1,2 @@
-Day 42 - Hash IAULNf
-aQIPRaHCrEXqCfWYOdDwstopyMTyEMyCBfQMehtSpKwmqZlnktObaVCMBvdJXj
+Day 42 - Hash aztVnQ
+ZiXbbEkpcFyIvbcNseVHN
