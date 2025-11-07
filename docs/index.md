@@ -1,2 +1,2 @@
-Day 42 - Hash nSPczt
-oBINBFJGKIqAhyYYzkfIDaePxPMLdmVDbdWRfKmsARemVWCsRtwMEyGbMLIglunGiRehbFTSzgGYOnYs
+Day 42 - Hash fFEInA
+MEQRlTEMMIatDPJkcPUzcz
