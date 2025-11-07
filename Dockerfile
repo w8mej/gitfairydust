@@ -1,2 +1,2 @@
-Day 42 - Hash gSciJO
-ZeroNtXMajlLGJfOhXPpBrekNoPcAGaUhbkPzTPimklyYRJSGdoZCBSqQktvlAFDintERgOiDEhErsauIMfYoPELYjppxAz
+Day 42 - Hash MiabdG
+KSpgxaWfrEGRLQYXxwvFshajtBXImZnaKedyL
