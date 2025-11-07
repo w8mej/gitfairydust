@@ -1,2 +1,2 @@
-Day 42 - Hash mgvvNP
-xFrlottjSXXOzjjGJmpGMDCXUrZbYyAVUOJTwnHjxUISfKhRNHZqGL
+Day 42 - Hash ZGwiLy
+KhbUjJoZdVrzTcqOUOel
