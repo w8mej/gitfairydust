@@ -1,2 +1,2 @@
-Day 42 - Hash ioqClW
-adOxgscNILlFLEgxbDaCCyByTCsZdKvyiTgZUFwFZxfwSEOZDhejEx
+Day 42 - Hash ntkwxD
+LCEkUAUjESxOREFlPhJgSfquvtQFFJzoHuVtdJfzospvhDYVLGeUOyQ
