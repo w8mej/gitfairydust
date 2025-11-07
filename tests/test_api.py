@@ -1,2 +1,2 @@
-Day 41 - Hash BBpTxC
-tqFAnzkGOSVKUfLwWRaQvgSrVLPffCNpApgHwqPvuNxcuwFtUNkvXKJcFmmybJmAwDzwWZzszv
+Day 42 - Hash hseMmG
+qlhBtMHHKAlXCADQFOsrbAhKbXy
