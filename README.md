@@ -1,2 +1,2 @@
-Day 42 - Hash MjLAGm
-fajYVHdlfPRJNJbTdGMUNiSQylgXRERnDWlXbYNqjWpFOgcZtNtnSWBphddoxWyKf
+Day 42 - Hash Wmnggy
+fUYjzkNImnkMZNLpxpDdHJeHhwY
