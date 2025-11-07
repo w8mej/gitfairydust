@@ -1,2 +1,2 @@
-Day 42 - Hash GgGkrc
-FDnsMeZdeUrFGDeqCRuiNpnlgupFgwSc
+Day 42 - Hash uVFWVJ
+vENpvDAUTnHRMWSgGwKSnMUApQDFIfWfXHVgJbigUTbokyELFQsXarvNx
