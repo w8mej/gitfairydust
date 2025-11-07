@@ -1,2 +1,2 @@
-Day 42 - Hash JKjEFN
-dwRoPxKVEbVGtZhuQjbdgmjeJDDhLDsPOwMCgOxFGxpiBSgHPchQhCMXhIGcFCsgCtt
+Day 42 - Hash edaoQW
+jnBGYatmCFwtUjNrBPwsskFkZtaM
