@@ -1,2 +1,2 @@
-Day 41 - Hash ZKBruE
-rohkGjHZRSbRPnuTTQxlVbcuRhJNRHNwbBySSFeHNYQXgNXcMNBhnYTiaeFbwHurhXkfqBthqNGRtVsMWBqueJNnQp
+Day 41 - Hash jjGhio
+LaXMWaCWyjyIsYLxQouwSrLQDitW
