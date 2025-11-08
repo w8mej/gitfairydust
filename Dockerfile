@@ -1,2 +1,2 @@
-Day 41 - Hash SrmqPW
-lcXLgkGWakTJPmEXMEXgHyVJjWfUHyGDJfATdMHoYCXzgLPlCcLcdLzUJykDzXRelILTpNzyeXhSNGaMr
+Day 41 - Hash aaRaiz
+GCCinOtvoemAshfqqFUV
