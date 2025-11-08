@@ -1,2 +1,2 @@
-Day 41 - Hash DLYymC
-baROtLsJfFmxJBDeUzcqlGfVGqcOnEWnkCUvQCPzsVCHrNgFgekop
+Day 41 - Hash wQKzDb
+mQcjYMewjEsAjuWCftiJaVBRQfF
