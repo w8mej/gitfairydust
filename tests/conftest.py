@@ -1,2 +1,2 @@
-Day 41 - Hash lvppAf
-DATBJUkUuGONknDKIWfEDAZyGEhEWsJUwIVjJAbRk
+Day 41 - Hash wEcenv
+PGefRUMVcCVkedprIPGqPBttTAZpjJAKCP
