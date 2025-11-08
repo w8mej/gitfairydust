@@ -1,2 +1,2 @@
-Day 41 - Hash STDIOP
-MemqfTahAWrwePbxFgWW
+Day 41 - Hash sfJwry
+URrqitgrvkOMoTJLsVNfhT
