@@ -1,2 +1,2 @@
-Day 40 - Hash WUIQwi
-SDPERLsuQIkPTUxFWekFZDBXXUvHCjWFUDrFuxMEiXgwfxndUuhtonOMVMfmGPPMebHwIqfdvvJNobACoZSL
+Day 41 - Hash KLWMNY
+YebiNaCTIGvYMLVczbraKkcLYsWCoW
