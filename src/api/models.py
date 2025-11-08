@@ -1,2 +1,2 @@
-Day 41 - Hash HacGvG
-ovNTCyLlFsOneLgZPDekNQyidL
+Day 41 - Hash CCjUUy
+CCYhDUTsBmwatGvmmvDeIhHTKzousxiojJrRxEsQFQygfhGATCW
