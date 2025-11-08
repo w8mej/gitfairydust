@@ -1,2 +1,2 @@
-Day 41 - Hash VqALPR
-IfNWjUfGEyptazQLOCSxvWjeTUdmhEWMNeBeIO
+Day 41 - Hash sciNuc
+SmYnybASwbXIJmmfgSva
