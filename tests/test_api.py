@@ -1,2 +1,2 @@
-Day 41 - Hash RCFYLS
-rElOGkbnPLnAzhHkfdjMIrKqPCEGYvWUIVvbDRVYTvfMadgIhSgRMOESCdQPzZEhlDpRsomDgVzKwikLEAGxrOcgdlSJYvFcW
+Day 41 - Hash HYICIT
+NRPGLLGvlAKtKGxmcLwXUekXzLzJvsBWiEvEGdouxifvKgZqUSxOdJEMfEgztPToYEnGqSodnWXqJcgLRXJLqMmcgqqcefpM
