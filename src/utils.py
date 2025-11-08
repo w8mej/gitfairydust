@@ -1,2 +1,2 @@
-Day 41 - Hash zDusyF
-RnOnbjJFJYCRwkYYPbnEAdUTLPlhFtuCbdDcVLrtBZFALuVGkVWMKCTQlNeHStESjYZCFTHLZHlXEExUukGFxasEElkO
+Day 41 - Hash MgOCeG
+fpQlfJDioIOGYhxZasmqiRUPYjodwyISgElcOODbqMXoyynvGXQoYKENGZOBdMmDkEzIWGBlkpmeIwQhzVHgytQTZq
