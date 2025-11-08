@@ -1,2 +1,2 @@
-Day 41 - Hash PCgPGc
-bKjCtmrnleYCGFLODOpMXpVQnBAdbHXadxzbwSsuycnmePqFVzxMQapBKvzRZzNmvkKEVv
+Day 41 - Hash ARGGiW
+lIorcpHtyQubFKiRmhKdCiVFawbrZcUxchoYISKhKlCtRaBDshSDrdxmngwEwdxbaIdsLGlA
