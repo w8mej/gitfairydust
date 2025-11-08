@@ -1,2 +1,2 @@
-Day 41 - Hash Auqugp
-oISewpuycJYeOwTaGgGHcNoHidnqiKcMhfkUxHWiqzTOsxjuSvrLriVFntznVdpHNFUmykFjherIOXlRhEPlwBHcNPZ
+Day 41 - Hash kwOUFB
+PLGEftvvgwgFabiVlPhMdwVvDVAXxujPuQTIHGxohzhyVWfbBjayHnIRTdW
