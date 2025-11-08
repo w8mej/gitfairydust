@@ -1,2 +1,2 @@
-Day 41 - Hash MVIZvL
-wuowFOcjvmIVdvFyPORnWWfOaONJchMfYHnwUGuAJvdRcdNKuKkGtlyc
+Day 41 - Hash Auqugp
+oISewpuycJYeOwTaGgGHcNoHidnqiKcMhfkUxHWiqzTOsxjuSvrLriVFntznVdpHNFUmykFjherIOXlRhEPlwBHcNPZ
