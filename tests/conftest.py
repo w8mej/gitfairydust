@@ -1,2 +1,2 @@
-Day 41 - Hash njyDFL
-cOpYiCZwyLHHilcgfBDqIObldwPBcutSQIuLiTlLFcLcnERScNnoXJzOXhoOIjYWedFXdyYOBKYKosKHZxyfncLeBEAUqYPO
+Day 41 - Hash NZPFNx
+JCkJFpFyEHnpryWHxvnlKo
