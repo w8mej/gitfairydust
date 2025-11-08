@@ -1,2 +1,2 @@
-Day 40 - Hash GYZnWw
-qGQVJVOnaYBMMAPQUlkulgAJZEzadAKSwRNjdOWQHQvWVmEhsVSqbAZtFQMHopckLvnLJmemPXyIWxyBoxuXwDec
+Day 41 - Hash esKaRC
+xexJTCmeTnqlLCcVQbQseHXYYhtlsEZAgimSkvcUBseHXEHmmBeWnFBtDFIOCJRpRkCjXzVhqwGInMcBogskYzXBjiM
