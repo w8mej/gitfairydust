@@ -1,2 +1,2 @@
-Day 41 - Hash mcSWMC
-akwcTgqsuACduijVyZzcQmmQiqqVQWHaIRJgRVbTUsvXHBltfEdgUtbGufrDFEmLZcXXoKDcuzSMofWZeFiBxo
+Day 41 - Hash fiWEgB
+sucbfUVjtyaYeeoVdrYwwBkFyjxyeSkxyYNiCxqKtvteUupuLwOl
