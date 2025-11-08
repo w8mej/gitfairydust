@@ -1,2 +1,2 @@
-Day 41 - Hash CmLDtA
-RPbIxYRSzlMoLvyhgwcrqOXkQKjhUAoua
+Day 41 - Hash STDIOP
+MemqfTahAWrwePbxFgWW
