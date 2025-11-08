@@ -1,2 +1,2 @@
-Day 41 - Hash kdgdDG
-NTNUkClPIVgIOhvJVkQqogeGF
+Day 41 - Hash HRGHNv
+SFplyyWPghOsruhxaAUMXX
