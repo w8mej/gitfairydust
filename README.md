@@ -1,2 +1,2 @@
-Day 40 - Hash YvvLKy
-nntLWQXWLsLPbRADeBtDpNbVKEQLXrjxoZfgSqKhcbCHzrBOqQKyoWGBavMMUoj
+Day 40 - Hash kkuFRd
+MPdzNOzlxFmJKhlXIQjKuINBWTMqZhXMyAfeeMVIj
