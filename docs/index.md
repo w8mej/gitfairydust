@@ -1,2 +1,2 @@
-Day 40 - Hash otwety
-YifqFteCpNCzuwCsNAQJneiPBXwdbnmFWAqqrdtqZrYycPuUWYfrrtCgjbupMMUjEyPIFKWBldKptPNfQ
+Day 40 - Hash cCwGAB
+vWIBquZsxRClbSgtRxcMAisJyoQahXbjIHyWbRKqkTityZCAAfEBZMztQevAEgH
