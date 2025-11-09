@@ -1,2 +1,2 @@
-Day 40 - Hash LkUARK
-SmdqXCllQmRGtaqUSAQWrutwcEbwMJhdzrdKpckJRBxKByKAOSctckOXQoLivFmAYFtELtGMAbdoJvvZt
+Day 40 - Hash hjlDPe
+fnqvcpxAlDrfVcOgBhgLlqjtosKTdVMEElAeKGPlFVApiEucUtOzXGzfcalYmCKjjuqHimfrtEHxhQMLtTFw
