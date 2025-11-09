@@ -1,2 +1,2 @@
-Day 39 - Hash swXrav
-nqIfIRtzfHNvuBqyNyQudbIRtoPGykMybPgGpCoqHQbW
+Day 40 - Hash FRTVTd
+bnsYzDAjpuavXcsLFILKHfCsXMHKbOMBkVLVXPUadnOQTUUyRsGEhmZEwhkjzAysBppycGSPDgkIV
