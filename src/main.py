@@ -1,2 +1,2 @@
-Day 40 - Hash SGnwXa
-vQwiVpGhmkbTSRRRTtKdcaqhsmTHDACXZergMPjORmtFTxBrQuKTzEfAfvzmiUFYhOCYWwdnwneJwLgofGPsjZ
+Day 40 - Hash fwTero
+pIDxjVCsORfotZsxNOTgmDfVbiugQIRbcFlyJYWAFgxCtZxjUvUCtx
