@@ -1,2 +1,2 @@
-Day 40 - Hash sWenTB
-MGOIuZiTKTcCNcxyeNKD
+Day 40 - Hash AmvALz
+dnojCrKPIwttWBFxuEXfLyHHNvhhVbquAnTvvfBygAAZfCkeHYOOsQtYgIZqeQJjzosGkPGNyY
