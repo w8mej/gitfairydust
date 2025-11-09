@@ -1,2 +1,2 @@
-Day 40 - Hash fNsaqF
-JsUhPMdGBmqntDmezlTbhdNibcOluZPUaQPMgRGAxkAcnOt
+Day 40 - Hash GLntML
+zdYHCjYMXBvhotlmtHtJmOl
