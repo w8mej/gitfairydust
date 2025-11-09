@@ -1,2 +1,2 @@
-Day 40 - Hash BiWowJ
-lhLKHdqcBPETSgyjkhmJOZfOhUdCQOXPvgdWIjKlltsFYYJrKKmFjYfAlqEiQImKnuzfyqTZCMWCbPgoprXVQzBBIuHPnWR
+Day 40 - Hash wOEPrj
+jRLqmOicGMJjlYODxkfVsVyBvqXQXloEIykkcMUkRf
