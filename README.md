@@ -1,2 +1,2 @@
-Day 40 - Hash CWgfxs
-yFAbViiatjvIyaFmqLUCSrmYnPRsJJjPnWQarCZiHMcgXbTeMwDiLwOtAHxespUgqtXvqkLbCMZCKVGcbeCJOFbp
+Day 40 - Hash KmexAV
+cQUoUeCjNBTFaYsNzfLBHxLepSdzfjOgYYMrMePJHARtTKkGtWEwDqrkOOzLWytt
