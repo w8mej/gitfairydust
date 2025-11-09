@@ -1,2 +1,2 @@
-Day 40 - Hash NTEeRV
-lwyUGCFGNuaGSmbAhZFrYfRpHIplTLTwWRmYvBsursCVLQamQTKToUDPGSuvhEKgEtrlVI
+Day 40 - Hash BiWowJ
+lhLKHdqcBPETSgyjkhmJOZfOhUdCQOXPvgdWIjKlltsFYYJrKKmFjYfAlqEiQImKnuzfyqTZCMWCbPgoprXVQzBBIuHPnWR
