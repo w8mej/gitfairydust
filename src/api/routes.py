@@ -1,2 +1,2 @@
-Day 40 - Hash KdFgmn
-ABsZtKtMgrIlbkgjJzvfvgVlWzaKJXtXihspvt
+Day 40 - Hash nVBGPA
+iQNAQotmtSEWcxjZOZMRChJZUGpKmahuYzQSSbWhiHAhQdbywYbDhnJEXNZOJTyAPDweTnylBdLGgVxVghfeqtfnFThcR
