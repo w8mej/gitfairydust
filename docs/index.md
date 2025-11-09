@@ -1,2 +1,2 @@
-Day 40 - Hash aTIAKa
-LpEFjIuHLZrBQAqdwdVqTOQWvjxPSppeSoBslhejyiuQceXhbyuYDTYsn
+Day 40 - Hash csKFPY
+JKWufoAIKKBhuAJjUkfwcwxebBmDuy
