@@ -1,2 +1,2 @@
-Day 40 - Hash zmGHDL
-QvcETDlOHnEBehdLkCVcHwkTcicaQRRViascfINluWo
+Day 40 - Hash vqCYbj
+okTNPsZtxhyYhmsyeBmpeZHSoWMBuRD
