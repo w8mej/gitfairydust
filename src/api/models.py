@@ -1,2 +1,2 @@
-Day 40 - Hash NyWUwK
-GlCUwBVQHxPAFnhBMvBLUlqSdOFjGfIgysCbSYOvDDGDEQTMqEGxEQKGAvTobpYwpMPwKaHAVErMdZdpr
+Day 40 - Hash qQpqNw
+zToLJsHaCnCRusdVTKMfsUvCdIopDLGBxfcfQQBrUqixHiEbOlfQCTGoeppYUVCByAQzraQJBfzghsrnAFUjbYq
