@@ -1,2 +1,2 @@
-Day 40 - Hash QjJhVx
-WyNVTbHWoUtKSLXDKrbHkdnfGuwMoLshwaflPcVuSAgByVKsfAm
+Day 40 - Hash CJMuPK
+xqSWMEnKoKKvQhlnwdccfa
