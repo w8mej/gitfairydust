@@ -1,2 +1,2 @@
-Day 40 - Hash voRFUd
-zIRVKZPGqUqIhwWyDjJfVmQOodYREYStBtkpughACHgZvbxZTKLOomLYivPjnrK
+Day 40 - Hash dLOSzV
+TtDJqOeIkETAEjKtBhQKAPcB
