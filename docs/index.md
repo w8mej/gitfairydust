@@ -1,2 +1,2 @@
-Day 40 - Hash LnDGwg
-XEZbEJjMgYPPaGbRKkAMzHpoIwGizCBEdoBUzdejZTIQCrGVBxocLVSFGHGeaJqVeVwAgBoVlDcGsAjfkoBiJmfIqGgKDNOg
+Day 40 - Hash fCfcLc
+bMtjHdacoHdTZYiLyxFNsochwJWityYNIrhUAMcWUIXOHGxGKbGgpzi
