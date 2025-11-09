@@ -1,2 +1,2 @@
-Day 40 - Hash cjmOKw
-ovgIAxyriPcPrwrNlhvSyufffDUiQfsO
+Day 40 - Hash LWZkUk
+kOwdqnQfWxJWTXYLpgWlamTXuDVYTIaluVQPquWnLW
