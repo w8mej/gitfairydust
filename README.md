@@ -1,2 +1,2 @@
-Day 40 - Hash AfggYk
-cJtaKbtlFcbuNpjqnPAVXPXcFBntzsJpNpCHHJPJNiuWyxHYDNnSfVLJDjnsUySgijZcRiSfgtUSWZmLTyFXBkhbfeI
+Day 40 - Hash CWgfxs
+yFAbViiatjvIyaFmqLUCSrmYnPRsJJjPnWQarCZiHMcgXbTeMwDiLwOtAHxespUgqtXvqkLbCMZCKVGcbeCJOFbp
