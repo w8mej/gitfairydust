@@ -1,2 +1,2 @@
-Day 40 - Hash rkncsp
-WMlwJicuAbwtsAQyxijldeuiRQXgxcknHKzW
+Day 40 - Hash LkUARK
+SmdqXCllQmRGtaqUSAQWrutwcEbwMJhdzrdKpckJRBxKByKAOSctckOXQoLivFmAYFtELtGMAbdoJvvZt
