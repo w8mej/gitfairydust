@@ -1,2 +1,2 @@
-Day 40 - Hash dfNABk
-GcoODOiXZZhUUbzdRMiVMldcDtjHslITTfZeNKSNVekyKikhpJarHspIdzfiHKFfLVYfHgFTjSQKswQdfuhKkJmGzOSADGBFmZP
+Day 40 - Hash OQLnOp
+jmdOsqKYSMrzZGpBGILTvYqMyVNrPxSUFSYtyMybDapmiIdBJFJCLukCYtXqpRmXPXOZ
