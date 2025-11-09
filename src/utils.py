@@ -1,2 +1,2 @@
-Day 40 - Hash OpMXYB
-JlWTewMcGbPCUmEHRarmWwdtgaCGHQRnHuwkCIWqfWpDJPuLXjSkrqvku
+Day 40 - Hash JjNvDE
+tfSjwCOjrVPhANXuGUHZmn
