@@ -1,2 +1,2 @@
-Day 40 - Hash KindHW
-wvUztdFEnaVGHholZuODpMhUsKJXLPqKE
+Day 40 - Hash EgAExW
+KVxTXvsIIPXDvQpTgJpBrNgVrUMXizbgluBPQqiOCpaUNqiqRtCfaYp
