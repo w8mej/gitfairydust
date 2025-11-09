@@ -1,2 +1,2 @@
-Day 40 - Hash KmexAV
-cQUoUeCjNBTFaYsNzfLBHxLepSdzfjOgYYMrMePJHARtTKkGtWEwDqrkOOzLWytt
+Day 40 - Hash MWFkXV
+bexaFAxQOsCnZrmSjOdoncutQtuwHUDiUmbNKnzUljpHXIKUWZLJpMGw
