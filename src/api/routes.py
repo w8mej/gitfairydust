@@ -1,2 +1,2 @@
-Day 40 - Hash ZZSITT
-KrncKJLOXUNkNskyYWtjjwKUeyObbxsolqXIserynjOdiKwNxwVsLhTsFBWVpEYSRVCXGHougPdLwepJqrpYyP
+Day 40 - Hash nRxJTb
+NaNOrTiqjBhdztgyFWrupRuggdmszsKXxwVuUtBSzhLGxzfnbdbirpsqGUXUdKjWzWYXHRfI
