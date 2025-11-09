@@ -1,2 +1,2 @@
-Day 40 - Hash UHRmHL
-qPgWrOTtqTdjnezanXXrs
+Day 40 - Hash jgmOZQ
+sVuQGPwaBHCarQdYPPWwwwvSYylTHWHMNz
