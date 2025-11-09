@@ -1,2 +1,2 @@
-Day 40 - Hash wHZerd
-PUsoRtsToSnGoOwXWdijMrwOssFnjqxgozNOQjOlpJbsoSykIyPphjikMiIvNdZYXTAWWnMOTgOSKfWLGPYgnKZQhZcBtM
+Day 40 - Hash NOKcwb
+dGlUgtXTpyuodDYIIHbX
