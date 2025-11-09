@@ -1,2 +1,2 @@
-Day 40 - Hash SmgYWM
-nVBBPvCNpRXlJFeeXFULREdFlHYqfnjdwajrxZjLSPfdTRVEQQINlYkzszyZtyQoAvKDWTRNtsdDYroqaBFMvlaFhnWBqyEUNkE
+Day 40 - Hash YktFpt
+QfvCIWbZsdrPHQwdpVQkcvRAMHqaSpJjQglVXxzwWlbwPKkNJuzrd
