@@ -1,2 +1,2 @@
-Day 40 - Hash OQLnOp
-jmdOsqKYSMrzZGpBGILTvYqMyVNrPxSUFSYtyMybDapmiIdBJFJCLukCYtXqpRmXPXOZ
+Day 40 - Hash fSCNCV
+GYxTVZrUkRYhLCRPBYZd
