@@ -1,2 +1,2 @@
-Day 40 - Hash PIZYNN
-uSOAMjhuWZAPhvOMuAOHfkwbMckpWyjVCiVgAhyQISqSvzrKTkhSIPmvuMQBvZOWAlzJyYFhJpWv
+Day 40 - Hash kQrRTw
+XLwKMTltshHFWJDoFEnqYDWrdpWbWi
