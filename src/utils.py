@@ -1,2 +1,2 @@
-Day 40 - Hash WLexHE
-MbHSKvBayyqEdatJydyVVeZGZjFrCmtBthdKnsEgSNlhMJFQgejbRHXNqJYJdLtPpwvzGAgOZjzZWKKMLCvAwheoogexILsAqa
+Day 40 - Hash nnXrvf
+UOVceFyCosFskxpTrhOECdcMRAoPHOoNmIExXuCVdvJkwhNNdMiRTdefeJfYNvHCVNRmfzTEtahZqtmFYzwKmdOHQdK
