@@ -1,2 +1,2 @@
-Day 40 - Hash hAlDTj
-VWRikMgYakDWTWnMijXzKBxQEyuiQufnQbSkkhJWLTZGTBDAEOqqUBnRpUdcjqbrjBTIDjEEvpkdfl
+Day 40 - Hash nStQaS
+BNkSEozSpftDdWKVtncu
