@@ -1,2 +1,2 @@
-Day 40 - Hash YvumpK
-rVEBNFrYGllhfqaNmkwAkuLZRJOZoCOwqsVlCMgGUUhGHmsTChbXBHUDAjEep
+Day 40 - Hash kRQtDw
+YIeznsoiuWMbfJBTdlYqsA
