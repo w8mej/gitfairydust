@@ -1,2 +1,2 @@
-Day 40 - Hash CMPzrc
-AzXFtpihfCDxxyyVGsQJpCWjrNixbzPcifglMzcVPYufWCZZbNWobzGJggpuTtdzwjhjeKujgSemBNyOKo
+Day 40 - Hash sqxNFX
+uJWQtpuWltfigTNBaWUhNEDLu
