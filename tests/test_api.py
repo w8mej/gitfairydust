@@ -1,2 +1,2 @@
-Day 40 - Hash ztYahN
-hxbfMqZQrtzmpfsCqmByokCAiqjOqjTqOodrlNFPrbyCuhxtlThVMQRgFXIe
+Day 40 - Hash kPXjCt
+RfvthhKTWWjSwpJrAutN
