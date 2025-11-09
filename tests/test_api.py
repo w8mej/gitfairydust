@@ -1,2 +1,2 @@
-Day 40 - Hash QawAJT
-NBLGUakyOpTcRfpJNDRxqvSyMfHqAzxGCyrsgUboKFSsABviSAThGyCUoNMDANAKdzYexbXkDlXhUsVVtYjTvUWpZxjiWeEdvXeM
+Day 40 - Hash OVZlXg
+gGhdJhBgeoGOQMRESiaJkXrUzDSQKwASUzIROLqWqjvhwuGfmAzTfswdOesaKgqMfIzKaCFzeikNzSZOkEsmWjnQUTM
