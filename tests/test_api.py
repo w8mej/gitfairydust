@@ -1,2 +1,2 @@
-Day 40 - Hash IEniKs
-CwWhPLFxLNlYfVXHJERSACubBKzYUnsDezvypMoAFKFMmEHypHoNvBUXLHNxRDIBZuWqqbbopUToEXZESnNq
+Day 40 - Hash mtNoDB
+pESeKyHNXVLpUKzBxgTngUwxhuFTBtFNXVGnBykWssqXtXoPLncgKDJAUvxCnUddVsRBeZmUjstCuqGMlVdbUxBzl
