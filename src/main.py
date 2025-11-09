@@ -1,2 +1,2 @@
-Day 40 - Hash QgQlFG
-CAUamKbxiOYxVmuhqKHwwCRNBbgmfjbIoWfGRwAaDCJywuKMRYfSdxzieX
+Day 40 - Hash wJLyRs
+LmxmvNMCrzBpNOyIkflWhVIkiUrAcRrleiABQljuMUgfQ
