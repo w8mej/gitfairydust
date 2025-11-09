@@ -1,2 +1,2 @@
-Day 40 - Hash VqTQql
-fCvIKpsdQJfZsLdbPWKXROsHWpzTHqHtpZjwQNaMxLScdjzwpSlcAVSLRoy
+Day 40 - Hash KkqgXX
+srEGKKVjtXBGboxrwcGKJ
