@@ -1,2 +1,2 @@
-Day 40 - Hash AuFpRT
-qoythrcCaogmkJqIvhDOwASRIpAzVkZDEheuPgkWNrxWgIWvCQhFQltilqJtlMCkBZZHxewCMPK
+Day 40 - Hash GRiDCJ
+ihuDOzWhejNtOlLMpxsOzcjGsxEexrBWhnshKQZLdkjApjbwzfZeWPCrhmeoUdXhJghSk
