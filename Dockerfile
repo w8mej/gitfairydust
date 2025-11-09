@@ -1,2 +1,2 @@
-Day 40 - Hash jtccJE
-eCjQewcRJZmWxfKfFRcjBOtKfwWpLWfNxlIybxtQYydZjiRLcbOdmNvMmOXvCoTuhI
+Day 40 - Hash KindHW
+wvUztdFEnaVGHholZuODpMhUsKJXLPqKE
