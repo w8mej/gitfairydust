@@ -1,2 +1,2 @@
-Day 40 - Hash nStQaS
-BNkSEozSpftDdWKVtncu
+Day 40 - Hash gkObvl
+EIlmugRpkzXhtVMlRkDpSvxsxre
