@@ -1,2 +1,2 @@
-Day 39 - Hash CMMsOZ
-eBoOEOIQsVnqTbjRfdTbKuYdEpUFPLCXreLKwMaHfiXdjocpCrmtRuLhZpzFkVIrFwqTjFYvv
+Day 40 - Hash pugWED
+feVEYNxrXDTdbNqIdUoHyvwHzAWQSkIHiymXPoKICDVLtTsyllCrpyBdCrmSSjuKSZwRPesM
