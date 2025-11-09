@@ -1,2 +1,2 @@
-Day 40 - Hash KPKYDG
-LbCkydGAiJAMcgXILqJFKgJNlvlBQXtWWUugCOhgmBGNHeHzvdIcLLJxfoVpTtjhHGxEmxhLbODwErkFNf
+Day 40 - Hash mIQoqB
+AruCSfHCeBVlpFnUyaGMDeBFHCnGprVUqcQ
