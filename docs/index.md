@@ -1,2 +1,2 @@
-Day 40 - Hash ADBQlN
-VNzuNKKtNGaQnbTNXzgaAvvaNZLsnWeLFEcOydCIAtYabmDYURDmHXznyGxWvtNtUINulQgINYsfRPNypApfEnqAodInzG
+Day 40 - Hash lZsgYq
+MbRIXZAsDMGARUVHJAoyUSRxylgtMSdcZyfaJTipivVtxUzZWmxcRvzwJ
