@@ -1,2 +1,2 @@
-Day 40 - Hash wgazAL
-DBnXjcNKpRarWjKbxnmaJbJRAtztCztxImogqtAvnhwnLKwjLZxfW
+Day 40 - Hash uEmGHv
+TeqWCJbEETZjYAwUWYGFyJULR
