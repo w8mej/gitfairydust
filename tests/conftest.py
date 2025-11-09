@@ -1,2 +1,2 @@
-Day 40 - Hash JjRekR
-pAVcMtThWDXbfxYMRERYqwvmIHhBcBGB
+Day 40 - Hash HTKsms
+SPAWOdqmmtaqrwSRtHzMnQIOeDKfTCoLgFaMnwaOhqvMxcurQsHsyPJPXtmAegpWiAecnFZ
