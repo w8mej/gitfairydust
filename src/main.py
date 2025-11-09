@@ -1,2 +1,2 @@
-Day 39 - Hash WQyVEe
-kQSeElvvQgyoQdCEymZUtnuaE
+Day 40 - Hash kQSSCj
+upCfhvffGWqYJdubSRrwdzLvKArIO
