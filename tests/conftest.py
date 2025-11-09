@@ -1,2 +1,2 @@
-Day 40 - Hash OatTMO
-ZHoSwvJpLlIOXOKenHiuqNalbYdGurzvzmutEBPFzUrAkltFngxBrJTiWyzgDqtXNkPRWLfmzvAmOHfDTKErjCa
+Day 40 - Hash zrKcqQ
+bhxOxSdWHGHEKgzTkCWPPpqaRUIHAprbqjFzV
