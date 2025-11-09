@@ -1,2 +1,2 @@
-Day 40 - Hash mtNoDB
-pESeKyHNXVLpUKzBxgTngUwxhuFTBtFNXVGnBykWssqXtXoPLncgKDJAUvxCnUddVsRBeZmUjstCuqGMlVdbUxBzl
+Day 40 - Hash rHTcVn
+LroQzQETioCmnuUXzRaloedYQDMKxZlrMxhNTjzZDyLDqjzAikVCFrxddnMyCMBzyFGuwrFTKeCByFqR
