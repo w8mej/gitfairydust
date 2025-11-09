@@ -1,2 +1,2 @@
-Day 40 - Hash VCLrGX
-OaccNInZdwkqGHypglWKnZewrqpmgNfWLPVeoVydyjKvgkKvaHnLbbBoinsSGybzcBVvuSSZiPaTfqnPUlrPzczMVqabhMKBGEh
+Day 40 - Hash lFhzqA
+LhgbApzAzIABXtDnRhcmmfjdFbTBlvtyYJfSmUyrDRLUXcmJPiIDOYXPyEzPMRTMUAelSSYcZILrWsvr
