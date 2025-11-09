@@ -1,2 +1,2 @@
-Day 40 - Hash SKchGC
-PHiWclDzyQQOffmzAAzRjRvkYSndwmdwFtKDEUDNzpRNueWdUdGiTwbyAblkGfpFVuIQUtiPWVzHtYJoGZubEqQJvejWv
+Day 40 - Hash NpAOQC
+tzBLfCbeVKYsvGcGLQpEARIrelqwiHdUxsrHyhCAwpqMzkVJdEDaGYjMZNUHqpvRoFZOsfsTFAscxXVK
