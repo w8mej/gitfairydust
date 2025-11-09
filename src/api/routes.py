@@ -1,2 +1,2 @@
-Day 40 - Hash aOctpc
-jVkMCUOmIAFNtEaTzUOoNfHeaKrJWfWXOOhcwuLyRNtPJIMVTIQgOESIhhtdKKkECCdyepvQbwWVSfGWnHkfUJzBBZCvcaTCtn
+Day 40 - Hash nSxXBF
+oIKzyqeWUclcbVcKxvzZhpDhdugjzboHYLhIJBMsFvQqHj
