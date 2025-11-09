@@ -1,2 +1,2 @@
-Day 40 - Hash GLntML
-zdYHCjYMXBvhotlmtHtJmOl
+Day 40 - Hash XhnSfw
+KPPOXcwPMwXLOYyTlLJyqfzbGX
