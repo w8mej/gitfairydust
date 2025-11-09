@@ -1,2 +1,2 @@
-Day 40 - Hash NADClt
-zefpXjtwvgPtxXrngKPnORajwapfvnvJWDNPbtPkXRchPlZs
+Day 40 - Hash AMnFlC
+opMfOfomLuZQmDDEYnKTZXsEWAvKAYFrNzfV
