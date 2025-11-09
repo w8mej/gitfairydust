@@ -1,2 +1,2 @@
-Day 40 - Hash atvMhn
-WcqJwRjWcsxoHBjlcBzHcZnyAnEipWPODcl
+Day 40 - Hash sWenTB
+MGOIuZiTKTcCNcxyeNKD
