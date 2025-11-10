@@ -1,2 +1,2 @@
-Day 39 - Hash cKlzVO
-NOTirIKLsFeEZmEqXdwyjgixtLKEVvoGvksAtpUXOKcQqixVWotltkkgTKZXYUIycogMKgqQPgPRONc
+Day 39 - Hash sCBfsr
+YtEdZMMOqExLKtpEJFbyrPTeiNLUBxehPaRcI
