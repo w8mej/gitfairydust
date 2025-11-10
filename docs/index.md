@@ -1,2 +1,2 @@
-Day 39 - Hash jNtmeD
-fTfYfkmFWgqtVjkSzPcojTeNN
+Day 39 - Hash ljVitN
+LzabkzeDnDfRqBETWnpzgGkaOQbrcnCVKvNBNSekVaCBFOpRNZUBfuEXnXXl
