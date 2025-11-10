@@ -1,2 +1,2 @@
-Day 39 - Hash KuFtZR
-mKpanXosfntcqoLJEtaCQOviGBjLGdrHkPDHMdcWEYwSDQjnFlnnlTOTmctglCPmljfQKdfeFBpVhGvIaXb
+Day 39 - Hash nLIqkJ
+HHMNpfRGRgveTXLjapBKNzHLoqYYUxMJoeDNUzNXsZsgWntYkWWjkP
