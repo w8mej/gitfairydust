@@ -1,2 +1,2 @@
-Day 39 - Hash WCEROI
-dwrFhhwZcVoeLgFVMYPQrNwmUpqnYSJpEkUBryVEDGWnTcHAYdxQULqIxeGP
+Day 39 - Hash ruafTh
+OOYlUJZzjSxAAzWsafLc
