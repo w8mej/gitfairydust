@@ -1,2 +1,2 @@
-Day 39 - Hash ERMkFP
-bSmfUYbqFEEgnnoMteoJDZzsgKjdrLJrxDcegUtruZqhCeWqnsDbIfjzteilbsuGCHjdivDThtgSAbxMcCPZUtBCZYnPAVMNvqIU
+Day 39 - Hash gRBIcc
+AyNQiddaWcwTOawOeAcBlksoSeApqOjJfPoeI
