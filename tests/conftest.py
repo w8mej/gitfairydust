@@ -1,2 +1,2 @@
-Day 39 - Hash Snagnn
-dUHsVUIeSeodDMbABRjzdIzsqjvhzNYSobqbGzOhRSWkFbKireeOKjHDeqgCvySzFtUVyuDRsDKzOyNWveWLisrXoZfxoyS
+Day 39 - Hash IFJSUT
+riOHxsQegfKZaESuQvFSXmtWnABGcSvyQVHnPRkvTDfqoTLLHcgZwOylEOjGhncw
