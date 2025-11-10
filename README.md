@@ -1,2 +1,2 @@
-Day 38 - Hash bZvggR
-hrRAdCqDFgJeIkNIQKtpKKmuaqTwUTPLYrjRsKCAxXtLLvMuyhFbVmUJEawOhWqSlxVNpsbPuWWjieR
+Day 39 - Hash OrCUVR
+gVJqicKdjfyfDqMcTxXacGVnhaFYmkb
