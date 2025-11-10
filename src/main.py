@@ -1,2 +1,2 @@
-Day 39 - Hash UGCuSL
-aSguXTRNOvIyuplrdsRJMFkxRB
+Day 39 - Hash amdCJO
+neKhBfTpbOOejfWTKJGgijsnAvEgTfpacim
