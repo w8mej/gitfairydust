@@ -1,2 +1,2 @@
-Day 38 - Hash BicfDw
-AZPUFfcEjVDIezdFOKJFurSrbMyTrwZkqIKiEhfojwbEAymCuxJpWJQOcIcXZleiJCrNHXIGEfFCWgyMncpJjucoIMpZZTe
+Day 38 - Hash magDQb
+VDURLqmVVkTAYKXfoxuigUDhQepUkmaJewZJeadcmeqPabxAuOrHFCSUsflaGyamZbuMtbo
