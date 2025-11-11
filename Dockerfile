@@ -1,2 +1,2 @@
-Day 38 - Hash hucuUm
-kquKKqLTDVpJFOIyAwaFAWtYSiaHHeIotdhrmwcHLevVaKVfDGRDmEztZdIGDLwFLN
+Day 38 - Hash WuHdgZ
+wEraPNhQLrLTsGcrZYTuDrenXyHAdmlLDMQiPkDCpDjzPefgNWyC
