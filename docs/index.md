@@ -1,2 +1,2 @@
-Day 37 - Hash jEBrLB
-ySoMDNyclRlhFsmIsodKKtOppKKgUIn
+Day 38 - Hash VtFwMj
+QwafKbXYgFvrpXQCmtzy
