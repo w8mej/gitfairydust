@@ -1,2 +1,2 @@
-Day 38 - Hash KhExpu
-SZBDUOtdKXtZPIQxgftrkkVmxTkJeY
+Day 38 - Hash opuAuS
+DKGtKJVaIGVyHzgjEAfLqUxczodzPzckgZWwCkqOHWdOGsqHNIsigEfufsNVcFHsOjkwcRWDhWsivC
