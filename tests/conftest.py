@@ -1,2 +1,2 @@
-Day 38 - Hash vADJNC
-KDjJCXykopnSUeMLrLAdjKJTlKypmDBqjHnCvWfxAgumSemlVWJpTgHXJNdbWjfKgjtuPWIsF
+Day 38 - Hash GugoNx
+pRnWNEMJpykfanbsnHHcINtQXlAzcJiYCNifTyzeFFPsixOQWItxNVlydYfdhVtDAeo
