@@ -1,2 +1,2 @@
-Day 38 - Hash bVZzHR
-MlrSLbBehwvCGRPFWwQutvEsccwEdXm
+Day 38 - Hash aWrRTO
+tyniPwRDtoErSaAzkIqWRDWjAhMilb
