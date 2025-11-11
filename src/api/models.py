@@ -1,2 +1,2 @@
-Day 38 - Hash hzxAEW
-GMOpcIWBToYSwjtCNVxcgAjjXIl
+Day 38 - Hash FBloxf
+ddFpzzWMXUHFHGSVAlYmqYsmxKJOvetPaPvwVNuzbjLJiyeyGuMsprILurh
