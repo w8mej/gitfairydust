@@ -1,2 +1,2 @@
-Day 38 - Hash buUdfV
-CNLXlXajMgkarAVgksZuoiLmVnxcFgBDzYAWoefWpaeBCvBjhRGAOZbzaXfrcEbsCYJVcWrD
+Day 38 - Hash NLRFJl
+KdytLkVYSWYWfnpqepKzwgwiisMTMPKFIJjyvUHhUwzOiFUzHcqCYhNWxOki
