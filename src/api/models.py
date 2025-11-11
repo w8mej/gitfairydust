@@ -1,2 +1,2 @@
-Day 38 - Hash ScorsJ
-UOxTieulqCvZIdmGJsqRwOIVOgQFpVZSliAARNwYgFKVLEtabmqbAWXMhJXqDlkxPmOnVcFTCImUOPXDgH
+Day 38 - Hash Iviafs
+yLpnmdvkJzBuDuIoZrrmdHEihmpWCFaVzlDbVpVtZNbtksjgnPoMOIYy
