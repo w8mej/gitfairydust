@@ -1,2 +1,2 @@
-Day 38 - Hash hMflrK
-sWgVedIUxNtcjCSAwuuikUwcOLD
+Day 38 - Hash LygDFR
+hTqyZfPgEHcwjAiGJnmxMEWyhADlRAReIpqyeirIpjZzODprqoHugbntLGGbQDoBbNsTyXltu
