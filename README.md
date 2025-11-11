@@ -1,2 +1,2 @@
-Day 38 - Hash aCYuEB
-QrXsoZDoRdkvDtRAuRIFZUktkRiJjaVUgrthKYjzoVYJXglrUWFAxkR
+Day 38 - Hash RASuMC
+nGlWrOiqKMIiAxYZWfWTIZLfgghWsUcSDrnFhbJRKBizpJMVLJXU
