@@ -1,2 +1,2 @@
-Day 38 - Hash magDQb
-VDURLqmVVkTAYKXfoxuigUDhQepUkmaJewZJeadcmeqPabxAuOrHFCSUsflaGyamZbuMtbo
+Day 38 - Hash KhExpu
+SZBDUOtdKXtZPIQxgftrkkVmxTkJeY
