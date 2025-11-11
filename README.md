@@ -1,2 +1,2 @@
-Day 38 - Hash WxHrwE
-BALmqIKErCYZVAQHOVMagMAUe
+Day 38 - Hash fojCGF
+HotDDRBqTYSJqjtunSOwVRdnbvdIgQLOOGqFupOkuSKrOFgeIBbSeSOCgmmINUJZGfBlXYirKqrIDRgESOgOF
