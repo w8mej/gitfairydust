@@ -1,2 +1,2 @@
-Day 38 - Hash GuGIoq
-ttWaGQjdzVEeYqDoIlzFrgjTlMWnVHZsNKqaYroPkDOQVqskKjHYFNAxudQdtt
+Day 38 - Hash DZVHYb
+RlfkbzktUCOLNSXeTJHvBliRveawSPoqhrVeEjROuKwjadKkKIZHpmMupvN
