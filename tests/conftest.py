@@ -1,2 +1,2 @@
-Day 38 - Hash JqHqQs
-PjSAruJbmHzsPsfsXDkvrJWYdMQKDtdf
+Day 38 - Hash KnrODT
+vfjOLvLedTxPKhbRCIhyFrzsMFsAXRTRhotrCQcEoWJAijH
