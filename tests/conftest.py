@@ -1,2 +1,2 @@
-Day 38 - Hash MAGMUS
-FJvnaKvhXuNBxBGGqBsSBq
+Day 38 - Hash JGnTYC
+nCAcBaRKxtyIFJdnftPrdHEQjIpysjcMOHO
