@@ -1,2 +1,2 @@
-Day 38 - Hash NLFEgZ
-ToDWGkEtiHqjQfsxKgTPagMhaKfpygGOATIVIRL
+Day 38 - Hash WsrQEb
+oxrivuPBbaKjmAuvBQEnguSqakW
