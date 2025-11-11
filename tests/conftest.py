@@ -1,2 +1,2 @@
-Day 38 - Hash FwjSEJ
-LggsaCaFjNpuBWQaSZdCozsiNwFIZreMhUYRJPfftPinvEtDzSjqPbnHWXuXdQvUbQcjmsxwKbVZ
+Day 38 - Hash vADJNC
+KDjJCXykopnSUeMLrLAdjKJTlKypmDBqjHnCvWfxAgumSemlVWJpTgHXJNdbWjfKgjtuPWIsF
