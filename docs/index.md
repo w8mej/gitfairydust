@@ -1,2 +1,2 @@
-Day 38 - Hash hyZmwc
-gmjHRfcFKdexJPhisokaJUQDYApyoiPWrcmTtvvoiiFPBsAdGPjjy
+Day 38 - Hash dDTjSA
+LumyKBvmoDnqIAMtXcidPlYwimbWlngQRazuwXoELbzxDmGNrFNOmypTkAyyOP
