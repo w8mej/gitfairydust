@@ -1,2 +1,2 @@
-Day 38 - Hash fTfPGC
-cupZhuGevSfLBygFqUuyPzIVgZKLKWEAiuAfepMHIQtDKYkLoYIzlQBOWBGyykDYJkgsmwVEugQEsNVeOWbhSOWdexujCyVPsXz
+Day 38 - Hash GicKwn
+dJuNIqKzJoijkdJLHTubdjeoXkxGoAcCgnQJQMfnK
