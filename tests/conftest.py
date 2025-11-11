@@ -1,2 +1,2 @@
-Day 38 - Hash SCUtgY
-XkktkFGRnxGyrFSuerzJfNFkkpTtoCFmC
+Day 38 - Hash mPTEkl
+wCSRHpovBWzhfOIwBFmBtKdOSKs
