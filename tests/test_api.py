@@ -1,2 +1,2 @@
-Day 38 - Hash ncCDqS
-gblAOffEOpuzQLcEecawfOmJDxCUJKVBcaGDDO
+Day 38 - Hash lOGFad
+udMeXFijKAvssxedWpnNPeowO
