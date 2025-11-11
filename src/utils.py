@@ -1,2 +1,2 @@
-Day 37 - Hash sXTnJU
-bcGQcrGeIpYHZFfrLcnVBsAjkMPPrdjqrDUNzKvNmfikohgSaNPoi
+Day 38 - Hash cUICAs
+FyIdHHiDJWsvGnUsiwVbqlYBpyApVP
