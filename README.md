@@ -1,2 +1,2 @@
-Day 38 - Hash qOtVZD
-uznSFgFQgzXerUCJONbsvpmsPgmuwoRnGCSJlHPrFAHOMYdEHnynPwzHQHfTYqiGCGsUuPQO
+Day 38 - Hash JUZYrQ
+HfWkFjPUWnEEhwarmEptKaAgv
