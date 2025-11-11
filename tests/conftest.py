@@ -1,2 +1,2 @@
-Day 38 - Hash XAZFwm
-DWruxaKysNnLmcpqYTuAITWepCtCmpjTuRqWasSJrgfcWLKZUzkxnYChZvMbJgXnFixTPzANpsPdlPmGKJRK
+Day 38 - Hash SCUtgY
+XkktkFGRnxGyrFSuerzJfNFkkpTtoCFmC
