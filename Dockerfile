@@ -1,2 +1,2 @@
-Day 38 - Hash fpmRAq
-yJzgCESNVPMdNXXjHJaJIjzeVprzeFgoyKdQIYtTDvMMCRJquirUtvXZePzt
+Day 38 - Hash vgRole
+eyBzwkOUMRhUjjkwNNPtdZRAQDjPqHzsGCinXEswDmYzSZrCHAmHFcuyRDEXKKAq
