@@ -1,2 +1,2 @@
-Day 38 - Hash VtFwMj
-QwafKbXYgFvrpXQCmtzy
+Day 38 - Hash TwxTSz
+BWyaJAGvtdJwhoKuNnemWck
