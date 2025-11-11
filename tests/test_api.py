@@ -1,2 +1,2 @@
-Day 38 - Hash UvjvKr
-GSqSNcfPSJugpROuBBLuqndOrNejsasxfyxQRCUpJAGUNAGDLsYJUQtqqC
+Day 38 - Hash EDgDDD
+uGyzcUFIKIpXgrEQqKbqgqpxpTmPvKxiHBZQEdWgieySCUzhNZXYW
