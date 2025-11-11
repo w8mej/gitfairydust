@@ -1,2 +1,2 @@
-Day 38 - Hash GCsTqJ
-gRutdPeOxmbdrbKUvIbSncHYNKQeIOpefPQhbZNXjonwMRQEYgNnCuXNWwrypRBdOTUGUhVuW
+Day 38 - Hash AvXZfx
+iblyMGpmKTABarYsxzFcfy
