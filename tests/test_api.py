@@ -1,2 +1,2 @@
-Day 38 - Hash davNJK
-YmXgjSSYaOerpuTtWziOcJzzXtZaKZigV
+Day 38 - Hash GCWnxT
+SACCxOnocXsPfYCddTTjgVDPlphjyTtPDNHnltxzsGxPoDxiQwdYwPpPPhHmJFvuzHWNKtfnvuRhoWwuBAQjBmUBEyDDEkOQ
