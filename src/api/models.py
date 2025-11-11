@@ -1,2 +1,2 @@
-Day 38 - Hash smlRoT
-NLgHLExXBhGrjWzTyXBrKWjzABqiZusBsAHFXKIYPxMfqepvFZkvoZmJEoYDFPaKRCKDwjcs
+Day 38 - Hash KzubzV
+WMbASlloAXDrjhruIunrjkFIPxbbSzovgDbBYxQaDSfbxjDATZiPPTHalVfMhJpqyIbhDWFORJeuAd
