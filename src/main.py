@@ -1,2 +1,2 @@
-Day 38 - Hash lypwAy
-pNNMkiFqbdgmqSqmjSAjRUmqDXPtqbawHoqzIUYdjsdBRAe
+Day 38 - Hash rWeGUN
+BtZKdlnrKMWllasjxICCXJlSq
