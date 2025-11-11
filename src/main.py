@@ -1,2 +1,2 @@
-Day 38 - Hash SNOMxL
-WXImHhcsmFbfLfdelKJJWVtoW
+Day 38 - Hash VHbgIM
+WqDCbMAzAnSGbAXkEiwfsqwqCuVYTwLRHUTAiTpDKXnzOEpWzUBMFnsUqquVIFwsAGjPzwBxirhqGUSwyJpvHgKluXMkOu
