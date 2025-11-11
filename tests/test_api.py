@@ -1,2 +1,2 @@
-Day 38 - Hash HeXVIc
-xwlTyZEMJEIoeEeqVPsJoLKbCXsGTQaTivleDoCrogtpCgBnxRxptDNkaVZPYSyMGuzjbZxooSoKRvzcQsPfaghGuhJqKqQfsTgM
+Day 38 - Hash VAATAv
+NxlzpvJBIHpNOJCdEihPnVh
