@@ -1,2 +1,2 @@
-Day 38 - Hash opuAuS
-DKGtKJVaIGVyHzgjEAfLqUxczodzPzckgZWwCkqOHWdOGsqHNIsigEfufsNVcFHsOjkwcRWDhWsivC
+Day 38 - Hash lhNzAu
+uIdcGWuPVLKeJuvqDCLgvQSuuP
