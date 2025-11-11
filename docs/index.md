@@ -1,2 +1,2 @@
-Day 38 - Hash ZPEQwQ
-jWEjdgQkBRxvmXFlenStEYWujsPzCXkhBouVuVMmQwdbKsP
+Day 38 - Hash BTRyya
+mjJeJWKEIUgNjYSgqWmpogMTHmbqsoQeUwxVPVMNzAOewkZGriyaMffwyyDNEieQAfHQHrOyJbDFalLTCDECrMEOc
