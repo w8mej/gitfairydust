@@ -1,2 +1,2 @@
-Day 38 - Hash ImUAwk
-knIMhaSWZdScCdRhjPoclYtGasVjsooYqAVaXDrJKdctKIAAafS
+Day 38 - Hash slyFgC
+ICpLiogYvsgFKALWPMXjNTsTIHgoFPTYbrQWLlgWWLvWKZmBlKylVVmUyHCWbAbczlJcbvdRO
