@@ -1,2 +1,2 @@
-Day 38 - Hash dXHlxR
-KogrMgRUWFZDPSKxduEUbKFCcmbHwytaoPzdWIG
+Day 38 - Hash wsILLO
+RVoOVdMSogVLEsxboOImwhZlPtXwdzHMASFoYdrfZvpdxfJCXBZAEwNbyWonedEfqYtwzgGpabuPsOpXJuUvOmFmOOeRxExxJ
