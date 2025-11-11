@@ -1,2 +1,2 @@
-Day 38 - Hash vpGpKp
-SMmswChEKFxXHBDmTFYQafXaTpmeE
+Day 38 - Hash NLFEgZ
+ToDWGkEtiHqjQfsxKgTPagMhaKfpygGOATIVIRL
