@@ -1,2 +1,2 @@
-Day 38 - Hash aFBWBB
-HxoDMbvqgOczbxIimnoXRCltURoMFBNFVWqIdennXXZIsKSPdQLnOzrmQFnMyHiVjXpioGYsBdTkjJXJOtBoHKiWgHtUKBVhlMl
+Day 38 - Hash cPzNNi
+FbaACHSobrsBOxocvpToPPeWKjcaVYhnCzmPPnZpmzIHaZnUTvveaBGyagRBNOFDkvkPLeMmwnjZoItoPoK
