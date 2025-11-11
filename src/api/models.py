@@ -1,2 +1,2 @@
-Day 38 - Hash UvrGeC
-CvVwbzcHHuEIFzwcYGSddiTiziEQbRniUUHboCEfchGjwpQZKFhSMcIzdahgofXWvHWPXFrAv
+Day 38 - Hash vpGpKp
+SMmswChEKFxXHBDmTFYQafXaTpmeE
