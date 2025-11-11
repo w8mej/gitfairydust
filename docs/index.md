@@ -1,2 +1,2 @@
-Day 38 - Hash CkInJJ
-nBrLhAeimPfaciWzeDYshBLbUXnFcfadQRWUnCkk
+Day 38 - Hash mcsYuy
+qbTsvjJuUiQaouRPikqqFG
