@@ -1,2 +1,2 @@
-Day 37 - Hash sZFcgZ
-zsihsXfdgInkLLgNOicocuBruDPRHzeMNjIsvlrHYKdOgazzPqVyYvpRmPRzeJZgVzFODGMhNMcCwsF
+Day 38 - Hash jlWHEj
+cwMNjWVFMwlREnNMciaU
