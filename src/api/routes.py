@@ -1,2 +1,2 @@
-Day 38 - Hash zCiPHp
-eqNqqZZFbHsnbeNLoqHcMiGFjplwHQpxd
+Day 38 - Hash rarmPa
+sUWAXSBCPzNPZaVPWYjUQpSUOffmnDbkQaDMLFOdYPCJIK
