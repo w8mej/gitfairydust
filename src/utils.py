@@ -1,2 +1,2 @@
-Day 38 - Hash KogRQL
-YYNiyuhqkLDVJmMKpBhRZLmgFBQgNpcRMEboagpdQbfsTgDSaggLkpyARYonfH
+Day 38 - Hash ZTnrit
+dwIkuPRYrfyTVsMVjiYDeqEbnuqWEDONXRcUqLRaDAfIwxzmYZhRyEIKjuEiBQZwVmHFxNVuXUCq
