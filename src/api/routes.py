@@ -1,2 +1,2 @@
-Day 38 - Hash lhNzAu
-uIdcGWuPVLKeJuvqDCLgvQSuuP
+Day 38 - Hash TRtPdY
+IkfoOOkyKgOEegamhitxBvIBPfYqNsQoSmoaWUKGfAplpyMmeCYcdCwuaJTDgHAIHrKklLgLDxwdd
