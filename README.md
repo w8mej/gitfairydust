@@ -1,2 +1,2 @@
-Day 38 - Hash zyELdU
-swstyLLFPpxxEtpmXULUH
+Day 38 - Hash cLCNpB
+sJlGTJmXkmlxMXpolhcY
