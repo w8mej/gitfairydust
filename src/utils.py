@@ -1,2 +1,2 @@
-Day 38 - Hash vWaMaN
-hOJInkIKIfTvCNAiQeIxwwkCRWKeDDBztXDlkUtnCnjHD
+Day 38 - Hash nCfgUp
+fhGQhZSUnBwFVikeRXVufyaxRaxfpqswYFGCTWBtLRRklLfokAtfLmEfOKcUjvJPWqjRKgnD
