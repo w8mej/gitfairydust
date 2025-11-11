@@ -1,2 +1,2 @@
-Day 38 - Hash MILPVB
-tSOwevtwyNIIkHluqJrrltJrozOUqfvCymgn
+Day 38 - Hash myukAd
+oxIKFXeDLXLrPiAaGlReRwKIHPgusonGRiyfIisVjljwZBITrxOpkHYWqWsVtuaFSQnlRMrlTJ
