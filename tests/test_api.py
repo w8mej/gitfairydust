@@ -1,2 +1,2 @@
-Day 38 - Hash rrxNRE
-kzXMQollCgzXDZShGzQcmJgIpEMHMDBGCaWryIsRnCRwSdCjgbrYDFLksYtkZNHtRFOlkcaIFMpePlCVGtEHYsewV
+Day 38 - Hash WBOYJJ
+aSUeLpKcaFLLaPsmXKJFoH
