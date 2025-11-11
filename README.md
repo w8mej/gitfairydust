@@ -1,2 +1,2 @@
-Day 38 - Hash RASuMC
-nGlWrOiqKMIiAxYZWfWTIZLfgghWsUcSDrnFhbJRKBizpJMVLJXU
+Day 38 - Hash EaQXdf
+QjPLlJkwblOhGitipBagsaDEdx
