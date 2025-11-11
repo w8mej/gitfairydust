@@ -1,2 +1,2 @@
-Day 38 - Hash sgpBKv
-GyKrMrBSnMIpjuZqeWvjVCgZxCt
+Day 38 - Hash MAGMUS
+FJvnaKvhXuNBxBGGqBsSBq
