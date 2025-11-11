@@ -1,2 +1,2 @@
-Day 38 - Hash jJHtDu
-SFUtGafPGgBjyNnTjcRiE
+Day 38 - Hash WxHrwE
+BALmqIKErCYZVAQHOVMagMAUe
