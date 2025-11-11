@@ -1,2 +1,2 @@
-Day 38 - Hash ikazst
-xIRvQsamCkfgSmCgtcOqhweLBPlHskIyrobnIRMcqMhjGlKKrQyjeTkwmZyrvJtyUhsxIxbobHQjMc
+Day 38 - Hash GCsTqJ
+gRutdPeOxmbdrbKUvIbSncHYNKQeIOpefPQhbZNXjonwMRQEYgNnCuXNWwrypRBdOTUGUhVuW
