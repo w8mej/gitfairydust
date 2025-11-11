@@ -1,2 +1,2 @@
-Day 38 - Hash ZPygms
-eVJBnXQeqbTxmxezvDrGHYglWUsbmHIqHENYJNEvkGBuUyfzmeSDelexGCdKAFYXpQyopLJWCurTnKxPXbPDdSjnctDkvPX
+Day 38 - Hash sWXGHC
+lKbvHLzfpxzOdUZtmLfNYjxJRYnAsRlGXfOqmsQLDyRydsbhaYAUlLcMfYapqGRjuVXkRhwpxGevyUFEAfd
