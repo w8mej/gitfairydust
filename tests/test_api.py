@@ -1,2 +1,2 @@
-Day 37 - Hash IVblqY
-CVkgPrLzympDDJFxZzkDYRWiVNLPaIfmzZIOXqBimzMABPNSuvTwW
+Day 38 - Hash GnAJUR
+fIgSjzbrsgTFcOcSlfjxQLHdjrTVdecYiKPUPsHofaKtKOwsiFgYLxIIyocHyNLMrPnvR
