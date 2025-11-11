@@ -1,2 +1,2 @@
-Day 38 - Hash LXLZJS
-ajrtmEzNmaeDmNAbPXzWpMccFTAdcDxEgZHmPGjFhzHPBfIWQBIfFyAKmbgBuWsEajdR
+Day 38 - Hash jUpMAx
+eQmSkihcnpYHodSifuaWZDiBJbOiGFnJSGCaHWNpLTEZzjmfqrjwXgVhBclCXretg
