@@ -1,2 +1,2 @@
-Day 38 - Hash fcXEoM
-HZUnCrFxIWRzpeZIHWoFeUkQS
+Day 38 - Hash sTnmyY
+qGPooIVrdsPtffyqLfDdrc
