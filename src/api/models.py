@@ -1,2 +1,2 @@
-Day 38 - Hash netAmD
-qFkpnPvcAvmWAZwnPFOeHPOoCWjWmecsKTRJvLbUVO
+Day 38 - Hash nzAOQg
+bZlGinDSXKdehPnwYZSFXtkBElPuZRfYPxpWbaCerXfxJrUJWJnXDEElzFCRDeomTEVCtBSUAdituUlEFIcjQeenkfWooJp
