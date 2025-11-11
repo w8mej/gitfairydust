@@ -1,2 +1,2 @@
-Day 38 - Hash LBGWTB
-figAOXlEqnuCYEFsPmUIrHMyFdXsyKBRMzistdxVLvOAzuXFkoVLDgfPXstuCJSpFSbw
+Day 38 - Hash wcghJC
+sBgFXHVygrRGtAjcoNsfRnrvhLEFcrrApvtQwmsOttDXLliOSdxVRojw
