@@ -1,2 +1,2 @@
-Day 38 - Hash DnrKxS
-gLSpalljGFCHpsAoSkLeDvkiEthmlnYLTMhwknQAiLcsFdOjfVkWwcfBzZtuyWsQzxOzveybrXOBRPgpEzHHQvbBFZqQoKesStm
+Day 38 - Hash ScorsJ
+UOxTieulqCvZIdmGJsqRwOIVOgQFpVZSliAARNwYgFKVLEtabmqbAWXMhJXqDlkxPmOnVcFTCImUOPXDgH
