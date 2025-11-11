@@ -1,2 +1,2 @@
-Day 38 - Hash yzzxAu
-aDccXtHFPAwLVBsSyZEMmyiCwEfvYGsqFdSuCDUbtRI
+Day 38 - Hash ZKiVBN
+dgLdndeuDepaSilmEuAgovtxCndRxqYzHgYFbDuySVFisorYsXWiabZHfdAmYXzVNTI
