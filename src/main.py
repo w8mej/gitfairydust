@@ -1,2 +1,2 @@
-Day 38 - Hash onBUkq
-NDlLtOCjXsweuXRPhKLeRgJrHeRhgNNlDKCQmANMbPXQSeuKvMcTyMXsdg
+Day 38 - Hash CyGyHR
+XzIpyMyMRLHpBfjGvcldplABThwAo
