@@ -1,2 +1,2 @@
-Day 38 - Hash yuKMzj
-VRWcaMPruyJSyuKcVtINHIPjkRwSzXiSWzLJDanGlgzSOdvrgwCSdRUChRldLiKl
+Day 38 - Hash cZUUdf
+WVfPbGWhiUuYDkoOyKzFFnkKfzHgKTZmBeXHiiCUXHiCNZXoSgohXaomLhecJmuzw
