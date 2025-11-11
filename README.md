@@ -1,2 +1,2 @@
-Day 38 - Hash JUZYrQ
-HfWkFjPUWnEEhwarmEptKaAgv
+Day 38 - Hash VMkhSK
+eDjOmDmDkIsXDjaYCnXqKCioPKMZucvVlMGEoBkZxiQkYLwQAnIwlcyTzKonDdqTLcUo
