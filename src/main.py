@@ -1,2 +1,2 @@
-Day 38 - Hash ukfYtK
-kBdkpwKwzMreZPAufKcVChsSFFMLwakCcbstQzmpYiLGBVMJYFdCwFw
+Day 38 - Hash SNOMxL
+WXImHhcsmFbfLfdelKJJWVtoW
