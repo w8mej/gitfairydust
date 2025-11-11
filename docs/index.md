@@ -1,2 +1,2 @@
-Day 38 - Hash dDTjSA
-LumyKBvmoDnqIAMtXcidPlYwimbWlngQRazuwXoELbzxDmGNrFNOmypTkAyyOP
+Day 38 - Hash ELWrOj
+fMgeHZQiiQjbQrXqrefcGXKfptOrOyeqc
