@@ -1,2 +1,2 @@
-Day 38 - Hash RCRsTW
-zScdQGDnIJqBiapdtONdt
+Day 38 - Hash nbzXzT
+uVHrBvbdJTKaMxyxqTfnVuRtDdDIXqEUcPyRPSlwHJiWYhJATFMOENTJgZXFTxThlPLylea
