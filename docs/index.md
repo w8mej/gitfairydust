@@ -1,2 +1,2 @@
-Day 38 - Hash juXofU
-ncjlLtmfPbOqdnMCCqSBzwEjkrQTmxImhAxRWRZcOFAIXSlyfhNcYeErojuAaoaeKEGmlntmdg
+Day 38 - Hash kjIoEw
+NuKgFjmqkqeZhdUVJHpdWIIYXMzsciostfCIIWJIJOrpTWlvvlRyJrdKpQQIwxNuVJuKOYrNiLWVFELDmiLYAZaOWoW
