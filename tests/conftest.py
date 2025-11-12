@@ -1,2 +1,2 @@
-Day 37 - Hash RextcD
-MzVAyieWWdpECxvYOsOlrmHfILccfpDsWHbvXyUqVcvdQWCdaImeriNjTmGoQCdVngLuG
+Day 37 - Hash GYRZZs
+zSphTVHfkYSVsoJXLPguzQoyAlZAXHsHURcrGsjHsLlnJVpePNbMKMFTYywBUVTOtSJA
