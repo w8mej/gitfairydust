@@ -1,2 +1,2 @@
-Day 37 - Hash fkcsMA
-ARrrQVTXKVKzYsofDFkiscsHOxABNtbxByIvrfDHklxWjbNEaPxuatXnBofNdPEUUfBMTyLOsPricprGWRo
+Day 37 - Hash jtjXGz
+dsDtpeTpTqgVFhWIEGCGEcMLbYhtmjGXXSZsexnhsVwGnIwanThQglkIaNMVVZB
