@@ -1,2 +1,2 @@
-Day 37 - Hash JJfoFM
-MwhsYuRWJpmDURpfKsVtzQim
+Day 37 - Hash fJDdVA
+LCiHuTnOwDZxMyTlnHbjjacKXwcOQbtcNtxXKHxHjobmVuJLcLsnefEu
