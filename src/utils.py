@@ -1,2 +1,2 @@
-Day 37 - Hash aMLZYA
-FSwXtTBEXinywXbajhHSZPgvPHlnwcKpGdTPqicfKPxilZVTKiZrpRyXNJ
+Day 37 - Hash JGRxhT
+BqUmIUQwEISaEPhTFIDXBMolRS
