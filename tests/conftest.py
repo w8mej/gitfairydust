@@ -1,2 +1,2 @@
-Day 37 - Hash aMsrwE
-fwjuugeakekRRwgJCUFuGhNtwwTUOKxmxDEkxOnjgEIfdqHfhoiItuPVKVFggecAgyPREGgmUUjiaX
+Day 37 - Hash sWQLbj
+cacnaimouzqiKIELVDTVQZMFqoFxTxYnuoQLGNsiNmqmcrxrLLNDRxlKBFQmIRjHaJcvvvJqHlviUxiYgrRYNOZGMhrui
