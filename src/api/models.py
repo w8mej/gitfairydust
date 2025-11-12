@@ -1,2 +1,2 @@
-Day 37 - Hash HGGoCX
-EGqymUGppTjdqnxhTTWgbPLpgDzkBhRQsFZSrjcxYQczwoAAMosSMcZmzVlnUVOZpOYLt
+Day 37 - Hash bHThJK
+rPgHNeIqfAfcNaLsniNyzqjcTFWazyHfc
