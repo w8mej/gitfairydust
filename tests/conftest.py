@@ -1,2 +1,2 @@
-Day 37 - Hash spMSnQ
-lTauGVDjtDhbBjsyUcKZNJCLELSPsBcOIvxnesbtsLeKHUinduuuYMbrYihvLjIFXfJCJN
+Day 37 - Hash HvfquY
+nRYWsFGAMTbosdiEBFPrDzYLiP
