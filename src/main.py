@@ -1,2 +1,2 @@
-Day 37 - Hash AlZnng
-mUrleLcnWSHdhhYcCSWpktBLcbRolQHGbkISNAilE
+Day 37 - Hash awUXmX
+XvCrevtJCzkknUIzKwHKwSZGyB
