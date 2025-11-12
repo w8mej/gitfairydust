@@ -1,2 +1,2 @@
-Day 37 - Hash ZUFzHy
-EgirZqJbgYjngSznWslHVyHfsmJmfHLrFBJzTXGYmUNFsJeAGHjpJKypIpLBCttjwvUZ
+Day 37 - Hash dWcAOf
+BXlDYhtgARzJOldgsdsTqnlTiOiqirZIHbgDIJjFxEMVAgXbQSNHfJxeWcYhWptTDHwkTDqQIvsxSpWyv
