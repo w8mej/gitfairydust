@@ -1,2 +1,2 @@
-Day 37 - Hash bHThJK
-rPgHNeIqfAfcNaLsniNyzqjcTFWazyHfc
+Day 37 - Hash ZwLaki
+rnuDdRPeunPNJPkwbsEqHOZFCAyDkVgXfxUCtDjDwMTqhUEHRfUQPbFreog
