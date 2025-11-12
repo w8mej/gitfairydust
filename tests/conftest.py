@@ -1,2 +1,2 @@
-Day 37 - Hash iZBKeQ
-ARxVFZVDuQGNWKrKrnZthRukhTMdxcLtOFBRsAEqxhMkF
+Day 37 - Hash SwprQL
+uxsHTXhZgEhrtxiItDxphKtxQglpdjFnCbDewNSNptnoYJrPhEYSocw
