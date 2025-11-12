@@ -1,2 +1,2 @@
-Day 37 - Hash aMRhKK
-JbchKtEWScgoifxkfkdxOvehdt
+Day 37 - Hash JWiIFG
+zLNqwFpyerQBsDdCBTVppHRFSSSniPHkSdeoFIRgcnrRLUpLCPZUTqwUMLgaZYJJIhbyLOddcZhCn
