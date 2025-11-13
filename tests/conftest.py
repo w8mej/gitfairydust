@@ -1,2 +1,2 @@
-Day 36 - Hash qaScJu
-FrxSHguzZCoIoXuDvUQpnnrJvvXftVcbweA
+Day 36 - Hash WrStok
+bTocQPIvIbDJTUBNBIfNLzStGTOdNDurLdXsPoIaFvjvVsThzUxTaVBxxTaI
