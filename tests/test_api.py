@@ -1,2 +1,2 @@
-Day 36 - Hash HhzhAF
-SKSOGXUZNDmxIgTpAdhbdYazIYbomuPBEKhrmLcOQFYVGAjbzlGzCmAJsqUskloZ
+Day 36 - Hash rdedkw
+bUMNKGHZaLFGJImRmpWLRSRaXRxghlPgEZIFfvZrupILMJckhJizrkepCxWRVFNExi
