@@ -1,2 +1,2 @@
-Day 36 - Hash qbJcNe
-mSCLHDApWlFbjjFSPttqOmztIcdZzDRCAwDxZrMAlMuXJevybSzgnsJsDDfcZpMZndzyvu
+Day 36 - Hash DyREEd
+FVnBnbWejWtPUCSzoMUmfMXFZBcY
