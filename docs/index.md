@@ -1,2 +1,2 @@
-Day 36 - Hash JUueTI
-GRjXAsItzTpfMTqMCFuWNkte
+Day 36 - Hash PhEAEh
+ZncClVgMlToBWugimBjIs
