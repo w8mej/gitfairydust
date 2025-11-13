@@ -1,2 +1,2 @@
-Day 36 - Hash CoGPGV
-tbmtYwADhyLKZvmXIFDmFPIBddLrmKqgTMaIZoPYDNudgzGsvpjvYPMNWShklhBPMdPQVdIioAWMEbsNfaPAArYTOkcEoLdk
+Day 36 - Hash MAcULa
+GBJHiCZdkppQXBCpMYeVLcekQLATedKCOgSCbybosE
