@@ -1,2 +1,2 @@
-Day 36 - Hash VBdLcb
-LmMVFhjeELIluVudZSbiObKSbOpvMsjzkczZIoTjQgZlXaiOPlXmnQAlfPXPazcDfRiAODBkkuxwThHIB
+Day 36 - Hash KRuMXv
+tGtYHUgpxCzKIXWKUUGQFFRYMovGuDJLrbXnWLgTGlIEKhEooptpU
