@@ -1,2 +1,2 @@
-Day 36 - Hash XZMser
-woAbYppGroIHIABtGzfpGGEDxLxcFvtAEhlSzxuNkjwqQbOkPfpOuuFPbLcVdSGamBEaLbhosrYJciPPJFk
+Day 36 - Hash vCiNvb
+UqnDYjjWBkZALLslWZzxSQUxx
