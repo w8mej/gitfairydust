@@ -1,2 +1,2 @@
-Day 36 - Hash RIVUsU
-dRSWkDDBdAShTgjoglyjFVXxBknagFKqxLwmnfuuImDTyfIYDsWMaXQkRlvHfxWTcPc
+Day 36 - Hash BMnckN
+jXsITmoDKTAAZPDHerilcETURDKNMjTYYtRpcVkLPyuEIsiXaHWEHQ
