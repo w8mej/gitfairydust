@@ -1,2 +1,2 @@
-Day 36 - Hash NRMtWy
-tRHZytkxSEnSwGPNuybhINDqlHLfPaffKp
+Day 36 - Hash TLofFp
+gXyicOScACPNrjAzxGutdOtVIHBFTHmyXgJPvAqiF
