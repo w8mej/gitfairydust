@@ -1,2 +1,2 @@
-Day 36 - Hash kdigBu
-kGzgKmcchPrEGLdZOniHzPiGWSqLDRJAilwXvMIhGuYEPyniFkiidoJ
+Day 36 - Hash OpKBgZ
+DDRFgJLUfZvFMSxEKZtH
