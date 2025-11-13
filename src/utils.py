@@ -1,2 +1,2 @@
-Day 36 - Hash Tezguy
-wgpbizWhIhVqGfVaEZdYZWpGAhCxUuImIibsIRsejpGTqttJEdcLvGXCGsgrxPbr
+Day 36 - Hash OGrLyo
+RsTLjgYSyTXHbZTyxtnHuOeaXmWNuAnEjgOVnLpKmfIqgfjuEELVjHEtWQVUfPxUdwLXJDwTvNyDZslO
