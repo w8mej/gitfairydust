@@ -1,2 +1,2 @@
-Day 36 - Hash KokozQ
-MhCcNCwOFXWmaMCGyfBVhRtPm
+Day 36 - Hash WMZijG
+NsxjCDrzgUuoQfRzrKCcOBMgIQJabUSWhaqnYvQeQCFbcTaGMzIzXnlxSrYlCVSlrJHEycyVxjOVMWSsibDQczvwoYo
