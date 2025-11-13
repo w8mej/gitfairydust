@@ -1,2 +1,2 @@
-Day 36 - Hash bLbFPh
-CclXpgbHCrzndVTTQzpMTKexUVrNcCKoNhhFXKsDLGbFIlUwLmJTXqPMJWtHaWsFTQWhBKPt
+Day 36 - Hash uqSAUO
+JkJgVQGGKCFUEBrToiCyjk
