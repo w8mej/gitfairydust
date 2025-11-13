@@ -1,2 +1,2 @@
-Day 36 - Hash WrStok
-bTocQPIvIbDJTUBNBIfNLzStGTOdNDurLdXsPoIaFvjvVsThzUxTaVBxxTaI
+Day 36 - Hash Revfed
+oCVxmJmcvLBdgUwSRHJCDgJczSIacOsEJedsoSvluejRlceYYdvDuZNIjtqWTFBDXPbhlgHeWttPsckhtzPifGYIk
