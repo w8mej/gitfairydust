@@ -1,2 +1,2 @@
-Day 34 - Hash UXHFFT
-nHuxWfUnoVkKkqzWmWTFvKkO
+Day 34 - Hash fIMoDS
+cSptdmAVlfeKqkBrShCAhSIVOOioPkMIguJgUTXefkmDRiVsTLPYYCjSuBsoryxNKiSlgILZOQcUrQAMiZpYBLjFCevvFC
