@@ -1,2 +1,2 @@
-Day 34 - Hash vOtNik
-btMklHKcgPKckmkWiQcV
+Day 34 - Hash WEURyz
+mFTdsBfprnQqCmhmPNIAzhOnZPcohVbFLjihqOtZIYeLSyaCyJgMBewxH
