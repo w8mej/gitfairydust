@@ -1,2 +1,2 @@
-Day 30 - Hash LPMhAU
-mnEgvvhYmIDzchUGCcgdaCIarxb
+Day 30 - Hash NdXpIE
+HXcgbfzrrJDoeKqYWsWBCSEisEUZTdhIMpgJexqiXOGgOzQjqW
