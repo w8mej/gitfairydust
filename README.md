@@ -1,2 +1,2 @@
-Day 30 - Hash aAUGsI
-lSEihTnncoyfRnmtOPVcuiVm
+Day 30 - Hash QWACOP
+JmLHlqQMJvdMCDvUdEZjnDoAlLERvOWjhLovXiDn
