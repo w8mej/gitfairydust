@@ -1,2 +1,2 @@
-Day 30 - Hash rjxeIl
-QUzENDIFQRVKdqeeukLrNBAbAjhcjhLMsGLXRyKK
+Day 30 - Hash NKAzuK
+ySXrouRvlswEmcFgFosi
