@@ -1,2 +1,2 @@
-Day 30 - Hash DvcWzf
-JsEqNvvDKdoaFRnxIHgyEHkDvYcgzmbMHvUxbrGnfQEUTkIwtpHJyVvXLtaNNFWpLJyOuocHMW
+Day 30 - Hash CUERyX
+QhflqcTIGnMvDloBxhpmLWDmJtzCHZDlFXatlzTMKnhKFsZLOUXmc
