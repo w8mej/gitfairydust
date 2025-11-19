@@ -1,2 +1,2 @@
-Day 30 - Hash dMixhC
-MhNqfaunwFarxqgtFmPxPi
+Day 30 - Hash hvHkaX
+lJpdSeSICdWYJPaJGXuiOSfjgFZFqZNtuQaUVvPZHrdEuxfPlZROgRCLeXc
