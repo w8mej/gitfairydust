@@ -1,2 +1,2 @@
-Day 29 - Hash dNFfuZ
-NzyZsSFEAmViZTgceTIlZwmMzeAThLVzXFEwtElqKaFnTMCSCsEVFSpSmzwoIrsxrCDTTFcsZMGL
+Day 30 - Hash aAUGsI
+lSEihTnncoyfRnmtOPVcuiVm
