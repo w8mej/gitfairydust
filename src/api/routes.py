@@ -1,2 +1,2 @@
-Day 30 - Hash RtauEn
-bljixbBTpHuYFInNyKAbelcnkC
+Day 30 - Hash KENnBI
+NCUeWMcqZExyZxcUhmPSPiVPYsVQOYygLBgRUfaGogjknvfSAgowrSxUpNOVPDIAqJUIrduZeWXiGUTTkgzcmZVosxwFd
