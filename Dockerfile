@@ -1,2 +1,2 @@
-Day 30 - Hash pRatuE
-lqzTfGpJZvaJYvfHaELLuYfMys
+Day 30 - Hash QJrguk
+ShAdjeABuYmAsYNcgKNqpsVbpJYEzmsLA
