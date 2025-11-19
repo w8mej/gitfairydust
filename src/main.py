@@ -1,2 +1,2 @@
-Day 30 - Hash cyFoNy
-EgyFMHSPwohmqAmESpetqPlhMFqo
+Day 30 - Hash LFZEOa
+EHwQOjIUjhRtFUPmNgDS
