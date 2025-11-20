@@ -1,2 +1,2 @@
-Day 29 - Hash WUniFI
-qDXZwTNrSvdjqIWsWhcTvbgJPa
+Day 29 - Hash AuQoDF
+nKxaeTOMfLFWTRffEQEKWVratEcvPFfAfbyTlqgBaShWptPPofqnSHQHevQLJsxXBTBWlRUlBsIqRntgNfZIJmJFLEzCRR
