@@ -1,2 +1,2 @@
-Day 27 - Hash eilbot
-QBtjJSqCBQPgfNHksaYwNDwTiYscOFvEt
+Day 28 - Hash GjDSnx
+BqnSZNlYALFwgEPgVfBWIBgkZQNXUpZBEECScrujtPG
