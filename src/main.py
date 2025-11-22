@@ -1,2 +1,2 @@
-Day 27 - Hash bMZFIr
-KIVQVoxgSLYHFucFHZAjeWpArafhXkGqkwvufCISjRpXfjbJanwCcQJMpw
+Day 27 - Hash gTEWTE
+RjTIhKicccolFNIRFwCGjgnndPHTdNugFVfVfxvO
