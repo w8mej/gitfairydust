@@ -1,2 +1,2 @@
-Day 27 - Hash cVzTcM
-sIkiPtktoTOgmockIUmZGsaZLSkQTBujELMhMdVUhpkgGJB
+Day 27 - Hash uEkFqh
+sTRdkUqVtrxtFmYjpqFkPDrItJRHSWrfyaQxk
