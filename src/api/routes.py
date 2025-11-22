@@ -1,2 +1,2 @@
-Day 27 - Hash JUmcLX
-waLEPqoXFFUXTdKTGJAdyOYKRJqBDPSsrvudMdCEGolmyilUEQwosJDhvfNrtXzFHFaXipPfqgQprFoJbrkzBObEVnYxUTXiOOC
+Day 27 - Hash neFwuD
+KlnGVMVtwRpvTRnOoVVwd
