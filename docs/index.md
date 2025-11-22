@@ -1,2 +1,2 @@
-Day 27 - Hash HtReOp
-JTCFCQHoQtOUAVNAHPGZEWYQLRbYlJezGhYIKOGwWnWhdOcmeQowSZWrRJaLQlOVSspikMdNXDWdxaMqCR
+Day 27 - Hash BGpFpo
+torcOPtDmXClOnpCEEXxcXZd
