@@ -1,2 +1,2 @@
-Day 27 - Hash UwixlW
-BTtGhaprKXgpLCNcJqHOgiGLJLXcpHBtkXlqyEwhZOenlcLisAPtxjuCluRbopCMPHKTRpaGakQDdL
+Day 27 - Hash ZeRijl
+kVubyGZoZMbnlDxATdxHAgHbJKUCWwMoqIaVtRdewkSlPFAQJGndwPsgUTYgiPLsNyuglbczfZkYNVMwuNrEFhRA
