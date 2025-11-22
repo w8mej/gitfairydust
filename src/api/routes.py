@@ -1,2 +1,2 @@
-Day 27 - Hash ZNTNhR
-suHlrorCYOCysQpjmascCJekNU
+Day 27 - Hash LUKJyF
+KIWbIdLpfUbYNAvsqhrmwPClXnuBJinhokFjZbQgNxyydrogMCBzTvTYrcekzsOkgMKliJUNpInkheCcDYhLX
