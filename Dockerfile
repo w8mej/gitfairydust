@@ -1,2 +1,2 @@
-Day 27 - Hash NPtZON
-ewueBXXSMQIOkshogtBFOOzHHEbprksXTGjphIsntwHJgHeXnTSdNsupHLGAMKQTiGSsCGpvoHghkVmCaSHUKZqkksyaSKERAKv
+Day 27 - Hash ZMGGsc
+FNegqlQFbQRdabBzyuCKSPEaoDhTncbEXRPdByQINQvkSTzplXHHhzdJIPLGUxlGAZdAanBcwxAsTRFaNZpPCVbirPBFTvrM
