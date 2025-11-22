@@ -1,2 +1,2 @@
-Day 27 - Hash NqueBX
-JKSqgVTBOjMkyywsiMrHguBAxgDrmBNQEHSXQMjqWTbBpZrvLWixgV
+Day 27 - Hash LtYWnY
+mRnOXcGDbQMtACXgXVFhLUnHT
