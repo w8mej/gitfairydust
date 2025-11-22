@@ -1,2 +1,2 @@
-Day 27 - Hash zkeDZq
-eONBhVXtykGhRXNfLyxaVLrBNcRkcsAFTkdDvuPICjvfsazovefsBhVEvQspNcdYwU
+Day 27 - Hash AMKlEN
+QwKFKfjozEoPIRIahNWpjHxvOosbsYFJCOAXGQkpQSZzgEWgbRqigiFmkVuEhogMAEbgDhAOkrjgvCkXpHDwlxRsSxGxJ
