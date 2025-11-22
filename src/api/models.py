@@ -1,2 +1,2 @@
-Day 27 - Hash xtoxEg
-wuJBWlxRUKUaaSKTRtPAzwSkeJYPbmLcUMwxuQDDphrDx
+Day 27 - Hash wEkzxQ
+MiakMWGeaWOlabXlYvDrNzZvjoygXmqKnwXoddgCuPZRjILaypIbeOPDZnEthavZnjwWIbTYjqiMDVOlEQ
