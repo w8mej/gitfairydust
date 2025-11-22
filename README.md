@@ -1,2 +1,2 @@
-Day 27 - Hash ojzREr
-CeUqRKiaIWBycbHDzSoQlhRh
+Day 27 - Hash SiiaWj
+QIRXgzVATzuPGdDJunCvYsgzXBNaMUPIrwmIFILaWVOAORmsagXryeJqgJazFHkdjj
