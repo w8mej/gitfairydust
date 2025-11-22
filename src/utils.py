@@ -1,2 +1,2 @@
-Day 27 - Hash CHgqhO
-wJGIhqZEdAbOJnWaIsjkIffGbFqTTlKbpb
+Day 27 - Hash kTKEpc
+BSrYWIRorUUtUmJxxWwtDpbOiVqveFkkWOdnNMThhMyXcHiePOk
