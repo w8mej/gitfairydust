@@ -1,2 +1,2 @@
-Day 27 - Hash NeWAfa
-ZGpDnFwGQKaxqDBvRuyfSCM
+Day 27 - Hash xDHpis
+TCSLmlGyrmVZidwnZFxGSKk
