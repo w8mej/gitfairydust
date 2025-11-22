@@ -1,2 +1,2 @@
-Day 27 - Hash rLNqtz
-qOKvVzmkCVxxrghTYvSkXfJzKDloRRAwezkSUKlaEbxFiUEJes
+Day 27 - Hash KoZVoD
+hEAzwkjTLzDfYmvRdICVZzKHFyRExUxwwoXyaUXZadvkikzrfYTvueJgFLMgoh
