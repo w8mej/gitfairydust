@@ -1,2 +1,2 @@
-Day 27 - Hash kZLQaM
-btZeJXMPeBxlCXtvwoROwGrvpVhwMAWIuOEntZRTCFiw
+Day 27 - Hash KFRRNZ
+YUELZpOsckuGsSRtbbYSoZ
