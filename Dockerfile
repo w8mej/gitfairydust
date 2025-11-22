@@ -1,2 +1,2 @@
-Day 27 - Hash ZopvoT
-idqKBCCrBfbcVyuADQgQUMFLaIdhVUYJsHPZzrIqIlN
+Day 27 - Hash lhKvJg
+oStmIsLngNAuhSwKLiROgkQPSOQdONJErTWXGcaLvTJjhpxyFymGutqErYHrfCUNpGzWINVYPGMpNUFqQmwqsbdK
