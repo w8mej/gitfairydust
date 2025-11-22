@@ -1,2 +1,2 @@
-Day 27 - Hash VRDImX
-IJkOlMTZzeQsgKfggFYUxRByXBoNLdCJuVLFkUdCEjoyvThRdJmUoRwtPxDhSkPcWWYfzgULXNdVathRsrxvoJnTNSMomPVA
+Day 27 - Hash OIZaTj
+XFYohzIuzuSdmaltEGyRxqyLVRwQxCSxpiKQPpzECWBRWFImQoLwulTAmYUWHgsZmWstURtXTRiHVhd
