@@ -1,2 +1,2 @@
-Day 27 - Hash aYNiAZ
-KCKtcneOqwsFsKDQWABjETtAvbMNBfuAWVxzgRvTQegVBvjHDCBykLknygbldKFpxcCVjTdKtlnyjBOLkrvRNOYeIBbLnTQmycXU
+Day 27 - Hash nMjrUo
+dmwCWDxAflYsADSdkQRhOZUtYOMiiPnLAafGoMXXzcXBakvyUQoEkOWihCZQaBCTBPgFMIbLKwFcutLFXoJt
