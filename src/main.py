@@ -1,2 +1,2 @@
-Day 27 - Hash lNIfCV
-zXPIzmbRGyxSvHrwoEZRwiHFwZjUMbGndZVADYmphMeiWkZacelWLBGG
+Day 27 - Hash QwCAxR
+NmRkDgOvqcuIfTPfNkdWRTMPLYvvCNbZsXOVxBuicNeQ
