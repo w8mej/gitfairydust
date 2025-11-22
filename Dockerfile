@@ -1,2 +1,2 @@
-Day 26 - Hash ktRLLq
-nOYNTMjrhIbByNZdJzYAjqUEivBnwMnXjTKekRFMQzdzlbihOJBaoiSPmohhHkhoD
+Day 27 - Hash tHIVDI
+CzQonSmDixZULVlkrvPHcKgdZZ
