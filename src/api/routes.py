@@ -1,2 +1,2 @@
-Day 27 - Hash AMKlEN
-QwKFKfjozEoPIRIahNWpjHxvOosbsYFJCOAXGQkpQSZzgEWgbRqigiFmkVuEhogMAEbgDhAOkrjgvCkXpHDwlxRsSxGxJ
+Day 27 - Hash cfOhIv
+CrgjcMQUrsZkQNqyoHOJCnTwZHxfVAwkqaCxdpQlnt
