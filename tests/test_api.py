@@ -1,2 +1,2 @@
-Day 27 - Hash SYCTen
-klfIiKEXdhOBrTrjrPGKLFiislvWvkHimQPIveZMBpAxMPMP
+Day 27 - Hash aYNiAZ
+KCKtcneOqwsFsKDQWABjETtAvbMNBfuAWVxzgRvTQegVBvjHDCBykLknygbldKFpxcCVjTdKtlnyjBOLkrvRNOYeIBbLnTQmycXU
