@@ -1,2 +1,2 @@
-Day 27 - Hash RxKznU
-MZnCffYNtjmBTcmerzDPqDUhzsjCDPSbRTC
+Day 27 - Hash EcWUPr
+xBbDHqhoaTauMUwPaZsEwsRTKjBPFPNiZreZPR
