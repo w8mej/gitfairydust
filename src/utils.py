@@ -1,2 +1,2 @@
-Day 27 - Hash QiBKiE
-OCyArDDnWQCTeWWBeCcALJyNOtcUEBlGzBcFWdgVhLJWyuyOqxeAiyBkMTldPmNNrIDUAjEriDRoOLCtNkCmKaT
+Day 27 - Hash dtuRCv
+WoIyZgsNYuYjjtANcPGddEdjBYQwLhydAgZITiSxUkTVnWpNEKfWksxYeSyOsROLMpjmEfZsex
