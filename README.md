@@ -1,2 +1,2 @@
-Day 27 - Hash ScgMtG
-pvhlMrAYbBfkhGGvPvzvFtYwFPSdxpMyPzWspXGXiHJoVbUDdkuGNcWYUfWboNBaaCdkXPUQYXQOeoymNmBkmHtiTPDxJR
+Day 27 - Hash grRnDb
+maaqiBVKjVNZzETImAWXxuvgIzBoEMTNYmeUhftkdRRWlrfHtzzYlGEJQEF
