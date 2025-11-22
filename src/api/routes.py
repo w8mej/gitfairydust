@@ -1,2 +1,2 @@
-Day 27 - Hash MWrquM
-HKrPfkvWgqNtpENqBsthOLqNRfcIgmsBfeslUEnQxqoIXDcYHaHbymVduQDrxcSSeGVUHXEpboBazvsOBmHEdVhprMB
+Day 27 - Hash cfaOgV
+jkWONGNcebQEjcgxEwttoeLpxRJUIbIiIfdzkrjMjeJFcTQUVVSGQYvu
