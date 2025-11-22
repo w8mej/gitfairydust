@@ -1,2 +1,2 @@
-Day 27 - Hash mrZdIt
-EVyDMEJitRMbSYhdgjgDxcktrUbffmVdZlKglONRbCrfLZGWrvYqdcJQSFPxUxFlaGJTjmuRjOCFnMpHjSUPk
+Day 27 - Hash uvviqx
+kWpslIxXSBlWwmMLEOFcPIZZHsaYUVOAZSNXx
