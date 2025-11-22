@@ -1,2 +1,2 @@
-Day 27 - Hash MHhUmE
-hPIdkcNKzvjDVtEYRTDFWLROLpxnAUjkBorHZaPZFCqiRQJcgasKgSsNbCEKCuBHToZNFEdTL
+Day 27 - Hash hLnSko
+LDajTBVTMoirQBEQnawUvDpfHBpjTtppwaRjLZzFOboDK
