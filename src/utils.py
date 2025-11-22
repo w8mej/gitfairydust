@@ -1,2 +1,2 @@
-Day 27 - Hash kTKEpc
-BSrYWIRorUUtUmJxxWwtDpbOiVqveFkkWOdnNMThhMyXcHiePOk
+Day 27 - Hash glMubM
+uCzyRYSOJALCtsFSoWEDWGRqmOERtIbeOAjAowZg
