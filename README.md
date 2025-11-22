@@ -1,2 +1,2 @@
-Day 27 - Hash ODwQok
-fLUiUndDjGVkVVEGizEDahjyitBEziFxjDLAdTyvFlKhAzOwBTHqzWfhJPDVYQqmBixwCtTMwnJnziNfgXMXCdljnKsXDRfMdYTb
+Day 27 - Hash ziASWA
+yazJgkFGcbvGltmGVvooKOvYRx
