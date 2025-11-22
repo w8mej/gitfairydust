@@ -1,2 +1,2 @@
-Day 26 - Hash oMAgFm
-iktbaGSjFnEbrgRKVoXzraikueRbHSdwMOvBRHEPssvbbdBzgbnwDuRtkFuEX
+Day 27 - Hash kPnWwP
+EhRSHdafybItroXQJvaVWAfXMvBBOAdbRERBgXuHNSjgUSiAVWTSsYoqX
