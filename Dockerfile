@@ -1,2 +1,2 @@
-Day 27 - Hash rqGgMS
-dNUMxzdsQyKdatsIfXydVduQaRgYQrwmnaLJimxwGhhcipgnLl
+Day 27 - Hash GpzEol
+GdbehJiGeelGJOLvzztVmToqBzuFuWrxWF
