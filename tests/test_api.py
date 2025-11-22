@@ -1,2 +1,2 @@
-Day 27 - Hash OUViJN
-twNQkllTDapOCYXpJMHgWQNzOob
+Day 27 - Hash gxxAQw
+eCHPbTLgHVRhmAOEDbQGVkuVMFrJwk
