@@ -1,2 +1,2 @@
-Day 27 - Hash ObSqGP
-ESZnqWUtPTUQNdstvAOdjkGcUnHKtqwDazfboJNqxYjIECyHwRHGoKD
+Day 27 - Hash pLEEXz
+MNUplYPonZcIhMIiRZbBrktuMPSYuqErVbdNcNZKifhzTeGmZIPrPJtVZWbFyAdKkdSGmHKikjqaWSccVvqrSLHvFBNbuZD
