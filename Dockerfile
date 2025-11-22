@@ -1,2 +1,2 @@
-Day 27 - Hash QuDPHs
-bfEiBkZxgaCDKDxIzjMqHQDROtJpRXSnFPGxEZgxMUbfEtCfwCdDhmQMmuzHwgJFLxTwKplsQbfxNpUPoYNIxIEuDGNnPpNuXTP
+Day 27 - Hash wAqATy
+IfzCZFDpVrBLjuynfVeWTeZZWnQc
