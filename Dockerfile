@@ -1,2 +1,2 @@
-Day 27 - Hash XznCVX
-sdTjEHXrSpTuOCwkljsCyaPcGwto
+Day 27 - Hash vCuRXv
+EACdqsZpAPZLocyknklyozkakqlIQZGJ
