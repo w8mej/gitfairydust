@@ -1,2 +1,2 @@
-Day 27 - Hash DiECZB
-UbwnvMjUKLwknONpUfEq
+Day 27 - Hash BEOxaY
+usqPnOFhBsOojDtTcLvcIWBjZailuEOxgpagUJjScapNDAiEsojRHBwQcThWBlbWMHrdcQaZFXjizbG
