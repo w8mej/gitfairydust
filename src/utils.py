@@ -1,2 +1,2 @@
-Day 27 - Hash RsMRvK
-ZnNumTpuuvJqDQjHszixYonumGGZzODDioktKwWIVzNFazMacjAsWHj
+Day 27 - Hash CaOIGR
+iYAYFBHKRuhiInGBCedgwAvdDG
