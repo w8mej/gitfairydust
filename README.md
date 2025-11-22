@@ -1,2 +1,2 @@
-Day 27 - Hash OtkiuF
-wdMrHKiuBoZSCAQUnJQvKYMsREPKjkr
+Day 27 - Hash WRTFsN
+JTKWlpgOJqTUIUrFoPpfXsATGyfHMuOxKQyrVSzsdloJmBUIWohgIjyEltF
