@@ -1,2 +1,2 @@
-Day 27 - Hash SHvkKZ
-EPVNwGFtjNiWhrtqWmZUDXvguDtgKRrpmgakrEumDdqOlgmNhaKyihRCmqYDxoB
+Day 27 - Hash zqKsUh
+myXhisqVnmNxagAWBZyneItLjAnPzuA
