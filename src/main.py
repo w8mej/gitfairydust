@@ -1,2 +1,2 @@
-Day 27 - Hash OhrCLO
-vMSdGcYwMphLGCQbPOlrTYJHeFGpmpAqwlTHoiODJXWGoDquhmnXLfhwDfRRSVfbfYTKxIWthIsZviVKcaWDZmTvRCySCyAqki
+Day 27 - Hash pKpaJX
+sfPFdJEETwEhDPKIXqiXTZHivgyEcdgiQGXWmIrbCxwPCeEn
