@@ -1,2 +1,2 @@
-Day 27 - Hash bUqPxg
-wWzeLrQxRPzGcWstSEXtcPFQyuUfnDjvrYDFEoLOPkXGICWWLRuVoYYGADb
+Day 27 - Hash ZNTNhR
+suHlrorCYOCysQpjmascCJekNU
