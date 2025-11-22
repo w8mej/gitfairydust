@@ -1,2 +1,2 @@
-Day 27 - Hash AtkUTn
-VrPyDmfOqjPZvMJSSKJpZdPmSYcjKLImYvUIdMiYhXclIkdvWMAzbZRbccxIJLFQsdnLICVQhBabEbKheGLFSDEDxSjcqvA
+Day 27 - Hash rqGgMS
+dNUMxzdsQyKdatsIfXydVduQaRgYQrwmnaLJimxwGhhcipgnLl
