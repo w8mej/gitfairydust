@@ -1,2 +1,2 @@
-Day 27 - Hash cwFGys
-ONcdhBHHcPDMdBgLeiaVCcUsplbLWmCJqPMQTZQnwamyRlzjlwbZOmfmZcVEOWrmQcehMejRrfhQunNdoxuwBKBhrKhKjKVu
+Day 27 - Hash WGmLRh
+naBXzhqvPzaozlgqgPnfekbjmsmvnIGvzLlKLCLvnxlUVAI
