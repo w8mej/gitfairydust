@@ -1,2 +1,2 @@
-Day 27 - Hash zpXAJK
-JUURdJDcOSYMJwNazFxvyLfwvkgvrvvlcbcrTFbxTFwAbMdwSQsFbnUDiVLFwOnSPueYDpFEorVOklHJZqKfL
+Day 27 - Hash aCkvwy
+cznnTISkRMpntjyyjgJSYhuRUUCiiP
