@@ -1,2 +1,2 @@
-Day 27 - Hash ZHMESX
-fPlzsiBSdopIezgyOhKwIFyPxKAxJkzvdvMhBPYJUpbQBXmrLHWVSarkRvkkaSobQHniUhKkWUltCY
+Day 27 - Hash bkwDfS
+tnlHoozNiHdaGOHdFVzV
