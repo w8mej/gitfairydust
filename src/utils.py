@@ -1,2 +1,2 @@
-Day 27 - Hash KNWQDL
-vatetMRUeKJzdOhuGaJBPGRpJnFKcAGwqDwepFOQfrdCZnaslZqgloPDVSogncErEjDdcqYRVcOHoKmOsUUbktPqbFwubFh
+Day 27 - Hash RUtcCC
+XjxIJCeDHCXcDgWtrTzaKAtsJckVPuIzmKPOrNDLgYApgwmo
