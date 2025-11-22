@@ -1,2 +1,2 @@
-Day 27 - Hash ZMGGsc
-FNegqlQFbQRdabBzyuCKSPEaoDhTncbEXRPdByQINQvkSTzplXHHhzdJIPLGUxlGAZdAanBcwxAsTRFaNZpPCVbirPBFTvrM
+Day 27 - Hash qxMjyK
+nKMwFvYZLQGlsKLpKCEiFxrDanRHKAHZpUKSyrNtplujElcTADoLUWjeJumqyo
