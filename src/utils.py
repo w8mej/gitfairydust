@@ -1,2 +1,2 @@
-Day 27 - Hash ZeRijl
-kVubyGZoZMbnlDxATdxHAgHbJKUCWwMoqIaVtRdewkSlPFAQJGndwPsgUTYgiPLsNyuglbczfZkYNVMwuNrEFhRA
+Day 27 - Hash HxVIOB
+LMPOwvnMmjZAhumXpjmodRdmjZhghNpkwwXSBOfJALOPbEqGvJMDAWoAEnSQlOxzduWxMDuMecgnuZAgyaQsjEQBeBmdC
