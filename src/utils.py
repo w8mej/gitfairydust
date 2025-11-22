@@ -1,2 +1,2 @@
-Day 27 - Hash DblMLg
-DDRRTdCvRpbmzbhSSogtPSZGjctrNfDOhs
+Day 27 - Hash rRvjoH
+qqnjzbujvBkDNzrAkkHKlQPqXjbpxHNInYRKGsJJHRFulUIdmPaCEKN
