@@ -1,2 +1,2 @@
-Day 27 - Hash NlzaQJ
-LxJyMeUuWJCtEGvNFoBluupFEYrBlUTIPDMxSkgNtTxKxDMRlduXMqebjWaGBqStUpgMAaTspcWDEFspeuveGCNXy
+Day 27 - Hash UmkTcL
+AZOgSHjyjuUlJOzVjPzVfCWKxuEtjlpCaoJbXpUiRSHOEsMzZSjUonUdNKrOXnNGk
