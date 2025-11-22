@@ -1,2 +1,2 @@
-Day 27 - Hash APytSE
-dpRUkrUuuPpdxMIpuZhssePESbqfAHiaNxHVhXgYkbqcna
+Day 27 - Hash wgKBLC
+djGVTiJbTldFRzjKNkBvDNHZtEOvejb
