@@ -1,2 +1,2 @@
-Day 27 - Hash RUSuPl
-RNmPjmbGIxENVdmeTtTmFEsKhtOPcJlzHWkNcXrhnFJdfRBjiPWCWDpuALunEgGHHFbgOad
+Day 27 - Hash JUslrh
+dsBUaQOAmLgEsPdoOMSFCfNwIiqHxdeDzADuowjCjlVwLaIRxQgSKQkRiaMegacClQItLLBH
