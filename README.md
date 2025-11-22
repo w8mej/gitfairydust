@@ -1,2 +1,2 @@
-Day 27 - Hash qDKnDC
-wvKhVWEuvvWETaGBohxJiWKHZiP
+Day 27 - Hash BQzPLt
+fmqbNtBuBqfWFrVDmMAVsqtJEAqAsYOcFGDjScuCYdGpmJbmKgVeEwLbREQwDrhwTElHczYNTDeqayV
