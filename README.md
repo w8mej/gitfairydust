@@ -1,2 +1,2 @@
-Day 27 - Hash dGAcaP
-uZUVDSWyqxwSlUHYnXgrPqNPaYkXQpEwopEugCnPXDuoNikCHDRdTrcRdWOSwDrWdijDZmQyN
+Day 27 - Hash ZneQiw
+NPTNzVWWrHZoJRNxBQuduBGURiNtwwzkBgL
