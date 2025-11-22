@@ -1,2 +1,2 @@
-Day 27 - Hash OXclcN
-EquOUYGWoxOfeIKrKvwtKUJqLpVNMMSJTDMqNicEhkJCOsceAuIktPijOEOETBmoLIoquTKLrREuJiEoBPctVDeaozjdT
+Day 27 - Hash RUSuPl
+RNmPjmbGIxENVdmeTtTmFEsKhtOPcJlzHWkNcXrhnFJdfRBjiPWCWDpuALunEgGHHFbgOad
