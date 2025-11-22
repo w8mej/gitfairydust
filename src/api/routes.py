@@ -1,2 +1,2 @@
-Day 27 - Hash qlefBS
-GRYeGxoXGbikEWJgjrVYytksZkAgQMe
+Day 27 - Hash ZnNgRB
+trPiEpAHQoNhbBvDVQoXGDTGDJYwFOJe
