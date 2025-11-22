@@ -1,2 +1,2 @@
-Day 27 - Hash jsTehv
-AoPTCBuApCbiRdxccJamUyowbXChEZdSTptNnwMDhALZGJbwUxYdRlJ
+Day 27 - Hash tscQvx
+sUopSfnQoGBROIBbMnehoKwjgQB
