@@ -1,2 +1,2 @@
-Day 23 - Hash gFRpZL
-uRTeDUSckZqCiFTxixtehsWYHKVtZUlRgvLGRbrjnKcqgNoXhknEvRjbmvETbziAiInIYGTfRwTMIeEyrbEhXf
+Day 23 - Hash UChjQD
+TkeVdxyashCOJzFQoawskTLLPBgNtwaWSsEegnIGDJqARL
