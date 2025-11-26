@@ -1,2 +1,2 @@
-Day 22 - Hash xRVJNC
-efkMIFRCSikCUTxgnITYuaWBSFOPcQgzukOTscRXBmKgjyNedFVkKtIVOPTHgbthDRTGaWBRoTLECPoYCMTfFejWpysgN
+Day 23 - Hash SDnuRK
+GTSUNGGrGUwgfBukuclWpZxJmddfIJogFgohPGZXrApvmJ
