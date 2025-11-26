@@ -1,2 +1,2 @@
-Day 23 - Hash SNuvxF
-bgIeRctwcrxuLwmRyWXXJNsiiVnJCGJPaOMLCqgstAcectHeHgolwXUjCYSYrpqPvvSxhQHXbsudZGPIxscwGsnuKUOLUaH
+Day 23 - Hash vstcub
+faSllYZbbIGfCCicrmPYtqwVAqljusCcqjFJEvKkCXmDTriTYfVLx
