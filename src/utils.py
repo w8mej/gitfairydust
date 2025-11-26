@@ -1,2 +1,2 @@
-Day 23 - Hash LCMrVK
-aCfRAjGSibFQtzhXkhRFEJoEgPFDwiKpmRuJoVuPjaNqovWrCZj
+Day 23 - Hash afUPTk
+OKQFnrUStxnOqjoGhhnixArOCNZNjywgwuTKCmkZpItcEMsodwVNhjvVNyUqAiMEcMaErUFwhvTMaN
