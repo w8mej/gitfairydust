@@ -1,2 +1,2 @@
-Day 23 - Hash VeKZxJ
-RKZMNpVPOoPfRYCENfayGvLxltKxDydRZNRERSTbRqxYZlAhWBesdsFvVTCjAyroFrl
+Day 23 - Hash KExWwY
+PmGOndPMAVRxJDIeZAyMwZToVinsmu
