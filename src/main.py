@@ -1,2 +1,2 @@
-Day 23 - Hash LPgJak
-TrGtNTdtBEHXVKueLFsXFlMDmmbJkgExkWPznHEJwSiOXjxvkLMfNKwUjVvHjQbsjBkYfiYyJQSYOEgxjDSIKzFTvftjobw
+Day 23 - Hash OOuTVU
+lwTizuAMWrTMgkUqqnFqVsVeuTwtRvCebXlKAMYBfMFxoBidSfhNw
