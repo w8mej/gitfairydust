@@ -1,2 +1,2 @@
-Day 23 - Hash zoYFEG
-JDFmCgRYkAejwyYTAclEtLcILwOhXKjYEyMvywURMERLahtalvPFsojrWdoWBqUkAJAfbMYlCReErVSkekZaRAOJRnEGLDNcEEcW
+Day 23 - Hash EarWaC
+EPldYuinSErrfimYEaPiWBKGNzEYpJCYXzlPOTytSPYxN
