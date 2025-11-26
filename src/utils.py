@@ -1,2 +1,2 @@
-Day 23 - Hash afUPTk
-OKQFnrUStxnOqjoGhhnixArOCNZNjywgwuTKCmkZpItcEMsodwVNhjvVNyUqAiMEcMaErUFwhvTMaN
+Day 23 - Hash LoexSQ
+iOWMfagXNBvWXvRQcJjAHEozdvvNIQByzhwJislIwEtZA
