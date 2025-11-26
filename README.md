@@ -1,2 +1,2 @@
-Day 23 - Hash GNqtpm
-hDDVukfuKRKbSYyBdzubZtbvfGPkKgbSLHIhcxLcnpmhnjtprKOrXpsPsTfrTjZslKZctlWWKFxE
+Day 23 - Hash BnHyTo
+SLNNbutYsuFbyqffKQoDEYsivAMrrzNxYelsRdQK
