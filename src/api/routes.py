@@ -1,2 +1,2 @@
-Day 23 - Hash sidQnC
-uwtFbOWfuMgxtWBHKbtmclRQoiDRtZtIiuUfCuxABvxnPZiaiYsLHLhdEUoTytuKKvROtODkmiN
+Day 23 - Hash AWGeGF
+nykWnWUXtDKKDeVQGKjAPewKCPsaoqozvWbNGgIo
