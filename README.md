@@ -1,2 +1,2 @@
-Day 22 - Hash wXSZyP
-CuwxQRhXjZpIvBSPbREsEDVzKHRAkqZtaXczserVU
+Day 23 - Hash AodKvl
+AvaqkwrLjDijMDCiiwtFSkXmsRPtYaTFdAMgGtozoCmGHtQIkAXnygRaWZPB
