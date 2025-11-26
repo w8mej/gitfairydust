@@ -1,2 +1,2 @@
-Day 23 - Hash GWJatD
-OoSHKMppvyhSRYehIFEGePpTYtrGZQdPNcsAxacPEnpMdrPMuDOdTphIgUkNZvbQivjgIkytfNfbfBGWiYkmRcHoJRVl
+Day 23 - Hash efbyqX
+MgMINUCBPcqJcuHUPbLfZNmrtpTLkyhrzZlprGwRTkvEcugSHaJFjJYXoHQkvQkA
