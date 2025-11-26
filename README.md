@@ -1,2 +1,2 @@
-Day 23 - Hash KYcZoG
-IwkrhIxTRGjkMDutSyqkYGxxCTdpsZOQoZqfrNMytRcndRFcvVRRmKRMSkhzfLFhLlwrigwxLyVdHyHjD
+Day 23 - Hash ozYxoK
+jHnXdheGCgbwaXPhDgsel
