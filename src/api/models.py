@@ -1,2 +1,2 @@
-Day 23 - Hash wmzaow
-pBmvWjnGunBHfhcecRgpRIMpabWsnydVGCvvCfBAJIayVVMfQFDC
+Day 23 - Hash NKzSmM
+EJpSBbUfNNqXRCKwIxdONRiNrvCYebwDiXxYDdaIkVcbsEG
