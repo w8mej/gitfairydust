@@ -1,2 +1,2 @@
-Day 22 - Hash AWIYcZ
-UhTaNAQhTPbFcwLDeybfYlVrFpxUNuvxYPZbhKQtfKZHEZUvUYhGVcWvdgSvavogCKUXSZoSEHsFEgzNsq
+Day 23 - Hash nmjQrQ
+YtuaIbbvvyPslmmauINhTOkgbuqdvYypfHNOEahdKXjeEwS
