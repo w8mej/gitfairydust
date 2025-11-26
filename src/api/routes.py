@@ -1,2 +1,2 @@
-Day 23 - Hash KrCxcP
-EHAVrjJoPVXVWqkzhzQXPcVCvjIFToMCXWZoPWGhtWIlMXNisDhtZAzVOwvoIChKuRGoUydGKIwwWniNKVWN
+Day 23 - Hash IdnHZt
+UlDtKZghbmzqkncOphvdOoxR
