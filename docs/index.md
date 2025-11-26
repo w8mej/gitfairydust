@@ -1,2 +1,2 @@
-Day 23 - Hash JTJzzt
-VRhPDhxaFkEODfQnYraEWvPveOnufQNRHPGCQJPUypFfvXlPvmEPoXhqFfDWRyJjCWiwdANylSFpntpYteT
+Day 23 - Hash NgQxcG
+NthOkgQbFnAUxAvRnmpzyNwPFAgiFoRIrtQpmVGwUJ
