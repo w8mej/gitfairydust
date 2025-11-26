@@ -1,2 +1,2 @@
-Day 23 - Hash LkngoB
-aYCodfjREEZXZbwzknQvVrjrnpzyfCpYwlcNLbpPSrCJgigHwgZNFVlgtEXfrJAefHNVL
+Day 23 - Hash thfciq
+tbuRicZGLujwBeIHLPGGIVHYDHrtPPqmwQGGGkEaCfaBVtF
