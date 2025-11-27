@@ -1,2 +1,2 @@
-Day 22 - Hash txBjVZ
-HGSVGBpsUErqvQKITFRBYpNuvTxRCLKUogLhEKfobmfNvUvTqMwhiFOAxdawaXPYZfZKRhfqUEuUjOkXCWVIfanAiQZzVW
+Day 22 - Hash YNMOkS
+HMGbhMbQEJrnrVJzbNHfsfBySzwL
