@@ -1,2 +1,2 @@
-Day 22 - Hash MUfixx
-GXrqclrKUbDsRJTtQgkBuHZNCHLXVrbODnojyRHjFfudxqNhDBCexVKdjUHqGXbfRvGz
+Day 22 - Hash NzZScj
+aEbZpegQKvpuWJIWqKUhsbdtUVtnPFtmpnFMStvSCwoHftQrkTUrmgnuVlHuoZgiDWyXxHosNXaegWSt
