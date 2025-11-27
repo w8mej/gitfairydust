@@ -1,2 +1,2 @@
-Day 22 - Hash vWizzN
-wtacMmrFLCxcrqFSSfMtZqChcjwzfuroHpSjEONVvUEMnqcMBMYftWsCfSwASyoMdBFuDFqeXDBEIjfiUrekilOEWxHu
+Day 22 - Hash jWcceN
+kcbxlBeLRMlqCLnVdaUwLUNxcfkyrtxLSlbVTGbnlAltDSVVexrfLVkNunwaWkVOhJfRqhzsA
