@@ -1,2 +1,2 @@
-Day 22 - Hash NmYLUH
-bjboDbeNIhmECFmFjelmoqaTFSooobZGrKaHspLOrewOUQuWPBAPVdidhODzKXBIpfzewftpExvxxjGNlrPLNPkJIGIoeEyPS
+Day 22 - Hash ybLzqs
+UgbZsLjvrOvpsikAGnXzNwcEvAlfJRLuLnXoFdwNcAfFSi
