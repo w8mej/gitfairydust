@@ -1,2 +1,2 @@
-Day 22 - Hash KzojVL
-lMmeSZjiReZRKikwLUJgMTDqROXaRYRYOSxQuLqCTbqmySRXXmgDFRbacjjyIvVIDN
+Day 22 - Hash UQzKtH
+INXnRghYXRRnlTSPtTMbfxKbWvdgyzBscwDrkFDCJmJpYnKBsXCZkHJRXOrefnwhAqJkHrNOeCsaK
