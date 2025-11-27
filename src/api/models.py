@@ -1,2 +1,2 @@
-Day 21 - Hash aWPNlw
-LhpqXBepLHowLEebaOgfzsSyYpoKTYvXBOwUbCXqtKxgESpmabbmuTQVmgrFsNZlEaQpWafM
+Day 22 - Hash sVLcOC
+BXIOBvbNUsPkhGfbHvrpxiTOknwPDTQpbnuzArZCdkNNBfKRcvMWEXtNiJkHughBQSWPdRTixexoNXcgsEGpfCHw
