@@ -1,2 +1,2 @@
-Day 22 - Hash lOKuSS
-MKnUcCMpXqKnjwImrLdKrSisVf
+Day 22 - Hash IMKarq
+vWslqDQbcISDIcsjIWhuSd
