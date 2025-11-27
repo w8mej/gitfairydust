@@ -1,2 +1,2 @@
-Day 22 - Hash XPihgQ
-JVFKdEkYpZbQZchJaGLPQyrWFjUeTFYVuDkabUwxteeDEcFQRMUWgfUXORSKRMAkeVys
+Day 22 - Hash syquXa
+XPxbyDmDbNLKTwQAbBgtEewpBHmnUjFGHKBEgNOHTnXrZimednBbcZxAOVcusvTyskyUnliCEesBoQRVCplXKkhLzUpyocoHSo
