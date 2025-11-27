@@ -1,2 +1,2 @@
-Day 22 - Hash PSHaLk
-ZXKmrXAWgLRaQCCWoBPrVdUAYbIzzroFwPRxwQTDBmsxwUWlVpnvsbVJXiXJTRFfUnZOHkhXNAetxoqoacrMavixsn
+Day 22 - Hash mYSbLW
+MabKbLEUyKRRzINFkqQuJbInQlUDJoyJvXpIKMGutrjEAqZVGYmgkCAWIjmcyCWJVLsZqYkJHDpMBmUXNEJHjeQDzqyilNcM
