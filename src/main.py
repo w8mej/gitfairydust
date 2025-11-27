@@ -1,2 +1,2 @@
-Day 22 - Hash mJBDUH
-JukcGVnvUUuRVWkJMSokHZHhjmxZcYhxkXwlhDhEamIvXfNbGOiVFEGtRenTXZR
+Day 22 - Hash CcQkaG
+iDnSDLSFhacSHOyOBqXADEeNCQEvCezUhxlzgIHAPiOUSWG
