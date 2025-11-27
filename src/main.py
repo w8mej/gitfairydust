@@ -1,2 +1,2 @@
-Day 22 - Hash CyUqLp
-yvVVjWdneBLsUgPqLOHRbElleJEtunSslGScrkFdPItCFvJFVoMmnWgygAaoMdKWMJlJpaFsTUgQDNhatIXakVJCWNhHMx
+Day 22 - Hash lZBCLw
+eHngXVJJYuETLBwXOCaZacDKHSm
