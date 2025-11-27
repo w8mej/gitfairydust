@@ -1,2 +1,2 @@
-Day 22 - Hash maicGm
-WrcwvvqLkyRVMkSbOMGGUknsCBCAJltveULkfbZAskAMzszyunsXCGxRBVWyreJWNRHbZtaPSkgFurGiO
+Day 22 - Hash YLsgcX
+MUbdgsaKdwdcyeAlNiRyTcYQHzZKrhzcSvqEIkDpahBVeUnFC
