@@ -1,2 +1,2 @@
-Day 22 - Hash JzCCCd
-dojgNcgepTeBlUyAFWfQXIeHCReKPVIJJBRPqxfVelWFAfwiObVJjAKcqjXzgVEcybBpoXualOn
+Day 22 - Hash lOKuSS
+MKnUcCMpXqKnjwImrLdKrSisVf
