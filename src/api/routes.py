@@ -1,2 +1,2 @@
-Day 22 - Hash Ctbwwy
-SrjxyJckUVgLTMskZpWxhbWixnfyHjkSHVRHqTMlOITNlxBhOuypZfnIxcJFrgtg
+Day 22 - Hash xSFUOJ
+qToxALPYrHQwUOEgxTuGsNyACAbzehTQSZyrK
