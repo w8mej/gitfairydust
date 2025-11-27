@@ -1,2 +1,2 @@
-Day 22 - Hash RQGruS
-HBkVbFojSsBCpTFXgstxGEDzQpJTcWXKvebnjRIfMKDsbKvvPMnSgjAYjPjfkmzDgstjdtwGWfhQtyhGYctgzWBFukKHeFqwLFF
+Day 22 - Hash ZKHJgu
+iNZuTNnKvTeViIZcOtZZuRoDFqgbe
