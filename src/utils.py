@@ -1,2 +1,2 @@
-Day 22 - Hash NzZScj
-aEbZpegQKvpuWJIWqKUhsbdtUVtnPFtmpnFMStvSCwoHftQrkTUrmgnuVlHuoZgiDWyXxHosNXaegWSt
+Day 22 - Hash gDBINL
+iZjtPiOJhEiawKXbJwJmVgdm
