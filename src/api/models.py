@@ -1,2 +1,2 @@
-Day 22 - Hash hWowGP
-maBkQQxVHkTeCwOzNRIjXihBoRfWoyALXAKaqReiXjEGXjSPjNcRigmXYntYojPrHLFEEJDBtAuuBESIZBqx
+Day 22 - Hash pdHzaQ
+NINtegvZCEMNzHpsJxrwRCKzHKTuwjlOkUPgtgGqDTnxvMMIXLYgWIZasRLkmWBFJ
