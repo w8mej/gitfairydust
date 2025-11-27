@@ -1,2 +1,2 @@
-Day 22 - Hash uIRjwx
-ZUVUIebZZnWGFNYReiWhpYfMMGqBOdNexXRvnpENnmfIYDcHujIrUnMRAfIMDgUpufk
+Day 22 - Hash CosygK
+mOzIBGZSQHlUUINwEMpqgMmUYIJZlofUSNeYNHQuwnETBHfMLLwSQCBZjPkiamZpRqs
