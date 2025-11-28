@@ -1,2 +1,2 @@
-Day 21 - Hash jsTHIl
-uTiwTihALvCHkNzcULdFiTasivQOEHQFIEVLtNIoelnJtzdfzxsxqssrdScsxzmUfZZKxOwAGccSHMuDkXXVHurmm
+Day 21 - Hash JinBcd
+SusAtBvqJKeBZGleepDrKqwYOOPqCjxCK
