@@ -1,2 +1,2 @@
-Day 21 - Hash IoCuZS
-aQMJaPzflYojLvWZfQhSXcGNJLWceUeAIGAIWzrEaXlKAueJmYWltNcMfiBgUiGnS
+Day 21 - Hash ybOCUB
+imvVYbScMlhkqfXdkdOvTLLRuXqHBcZigKFYcLapIbQQmuGFulaqeZGGdDykKw
