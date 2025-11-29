@@ -1,2 +1,2 @@
-Day 19 - Hash cRCNiq
-LrWXQzsZGBERaJhimEWLZTVDoz
+Day 20 - Hash qIpLqn
+NbNdTXyxGhoeMgWopYvqDckmGwhSNgNRMVQUSZ
