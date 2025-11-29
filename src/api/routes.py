@@ -1,2 +1,2 @@
-Day 19 - Hash NBXocC
-zvCybirLyQJqFhuFlNkCrtmfxnkTvkayeFigQDWfpyGjjIHUdwCjXlXwgRNbXToOeOGVSkddkwajgLwiX
+Day 20 - Hash ZTlHZJ
+bHNgAJohEyVAItfSqTiSqzsHFmTxNMFzlfQwMGLzagpNQEapBaEsWThmRVTHxuQnpTFwEooAiiVZSuvOfDkPsN
