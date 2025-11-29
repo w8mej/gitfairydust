@@ -1,2 +1,2 @@
-Day 19 - Hash askZWQ
-slMVBpeDoWwKnAHiOCZuwZzBtCRLdfFXIDBdokvz
+Day 20 - Hash aVKjZM
+DQPQqRyQGDuHwXGESvAVLhgthjfEqwWmBFkNjpXLsYUaIsKGRPjnfJSqoXpHRRZKGjgLxN
