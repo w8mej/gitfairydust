@@ -1,2 +1,2 @@
-Day 20 - Hash CMWwkj
-RpLvwagKLiAscQqbTgnsQSpGhAxInVmaisksoEMvDbPeFZOfWjtAOFxkRgnKychRPKQLWxQHhdHXlN
+Day 20 - Hash dxXGzA
+QDmNPFgDBfufPIgEtmWlLrCQHGfIn
