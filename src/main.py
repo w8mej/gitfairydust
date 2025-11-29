@@ -1,2 +1,2 @@
-Day 20 - Hash NOAaIO
-yxsIJcxCimcBJTJFuWGjxBYhVZuNmKCRmGhw
+Day 20 - Hash CtLTSK
+NDhSMEFdbGgIQSVoHvfuKNQtivcsBloScTHPcpxxsbHlXdiPlBlaOSxHeVhJhTuFItwwamOYKEFQrjByCUyGedFgjvJiRG
