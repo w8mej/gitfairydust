@@ -1,2 +1,2 @@
-Day 20 - Hash dhhmOz
-dZHXCfEjqiFVYeVvKQmFwQpbafbiLPluBRCvCTtEbPxYyuQPbgJgYoIOgUiIWXdDGTk
+Day 20 - Hash RTTmVf
+clKpXbnVYeHVErHjtpEqTeTsrzqPcyPdDLZKCQqMaHFFI
