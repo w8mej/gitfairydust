@@ -1,2 +1,2 @@
-Day 20 - Hash Anixgo
-VISnpowlROeiyPnMGSmocIJKbZbdQxSlNmUaooRQvAZGElItk
+Day 20 - Hash sYMEBh
+wtIQbXGADrNZgNlEuYDUzekiApUNPSMFrerMobW
