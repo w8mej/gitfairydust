@@ -1,2 +1,2 @@
-Day 19 - Hash BuwzJb
-pcCbZKajXvwZnFcdtMUWStdDGyKVvsbEhwsWzTVejdzhQPzcpHNQiUEzHGAqoetrBRBlwSzLJeoJZYQMqm
+Day 20 - Hash yPvaDv
+cNmhpLqAQUARqbBOroZflZxCu
