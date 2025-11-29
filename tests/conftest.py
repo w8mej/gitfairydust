@@ -1,2 +1,2 @@
-Day 20 - Hash pdyRoT
-aPaXCPZvGNBUQiayyifkpNIKovYgaBUCGWPxQoAlCKAaZJWcsWSxkkvpQgLBoovgWuRMExqiJqhpI
+Day 20 - Hash dCrpCu
+MSxObcMgBHdFQyvsBEPehcfBaRHqpZcHXDTeviNOesoMxh
