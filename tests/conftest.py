@@ -1,2 +1,2 @@
-Day 20 - Hash dCrpCu
-MSxObcMgBHdFQyvsBEPehcfBaRHqpZcHXDTeviNOesoMxh
+Day 20 - Hash Anixgo
+VISnpowlROeiyPnMGSmocIJKbZbdQxSlNmUaooRQvAZGElItk
