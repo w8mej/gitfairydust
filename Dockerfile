@@ -1,2 +1,2 @@
-Day 19 - Hash sRpmFW
-BIOYdSSYxjyVfglwGgJTCZnRBBZfhwwJDZkEqPHONDDmMuLEC
+Day 20 - Hash dhhmOz
+dZHXCfEjqiFVYeVvKQmFwQpbafbiLPluBRCvCTtEbPxYyuQPbgJgYoIOgUiIWXdDGTk
