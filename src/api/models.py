@@ -1,2 +1,2 @@
-Day 19 - Hash ZPhOsM
-NapcHwVthaFIAptnPQOZbwmXer
+Day 20 - Hash KOyvld
+jJmGmSUUFBOhufcgBIIJ
