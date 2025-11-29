@@ -1,2 +1,2 @@
-Day 20 - Hash EtMGwe
-koyjTiEkKcWVjikbGxtytegNTtFEwXSMLejFDNMQVvGBRjccDljyhYuGJhmyqPrFBTEdPtdspkBlTQAIFvtgYutyzeIH
+Day 20 - Hash rGMsZQ
+CQRZqZuVWuAbDcKEhcxBGXNTEqai
