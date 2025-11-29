@@ -1,2 +1,2 @@
-Day 19 - Hash kypOZq
-iPohfntGgOKxpHbbJPmIftaJppIxjIJMlbEauIgLomwbT
+Day 20 - Hash ixpVgv
+UWaDsnefpsfcDVXURaNbmrHvJNcogVLLlTelHhsJhcALwsbmtTE
