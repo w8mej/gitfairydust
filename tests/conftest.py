@@ -1,2 +1,2 @@
-Day 20 - Hash aVKjZM
-DQPQqRyQGDuHwXGESvAVLhgthjfEqwWmBFkNjpXLsYUaIsKGRPjnfJSqoXpHRRZKGjgLxN
+Day 20 - Hash pdyRoT
+aPaXCPZvGNBUQiayyifkpNIKovYgaBUCGWPxQoAlCKAaZJWcsWSxkkvpQgLBoovgWuRMExqiJqhpI
