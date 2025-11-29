@@ -1,2 +1,2 @@
-Day 20 - Hash qIpLqn
-NbNdTXyxGhoeMgWopYvqDckmGwhSNgNRMVQUSZ
+Day 20 - Hash eSksrB
+okKniINihwpoXDUVKogQ
