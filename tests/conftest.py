@@ -1,2 +1,2 @@
-Day 19 - Hash CPUJQT
-LwitgMFRnGChvxyEVDgcSwmUPdWLKZLLpFIOxWTTDjJsxFaSns
+Day 19 - Hash askZWQ
+slMVBpeDoWwKnAHiOCZuwZzBtCRLdfFXIDBdokvz
