@@ -1,2 +1,2 @@
-Day 19 - Hash AMEKoT
-BvdLSMwOToOGgtCWaIizzqIeDzocUzYxyknwrQtUVUBcjpSOjBBFvTfTRlCBJVVGACZBvoDauLUwSFzLUnaqkfEPuwCrjM
+Day 19 - Hash KhGNXK
+BSCbLqsusOwjdRcrlYBEHBhwcBAYqxCoWiTpEFEKJj
