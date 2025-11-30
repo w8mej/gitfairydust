@@ -1,2 +1,2 @@
-Day 19 - Hash OwnOcC
-GBqbYldYNFHjfMdZJYAbzdStglPzhPyKqTIlKKYahCjZwUKpzufNrCBidliIDchdIsEWYtEMYLCkyGtsgzNJUjO
+Day 19 - Hash NPGKou
+IyiRSMZaRNwfOlqCDVobXomdKgOaibTIAiH
