@@ -1,2 +1,2 @@
-Day 19 - Hash fGWtNu
-ZmiwMRKlRyNcfwmhcFoQbjxazFbIDZQoMsMgKpICSLmSjSwVgEZyyXWLo
+Day 19 - Hash NMDTkg
+sdFBbyFaSonAfYjWyPlNgHDGDJXpGTjcJAMRqVHZrWvubzVtzaRLqvxqPGGSAOkchatFzkzRzMMnHBXeHXZvatYk
