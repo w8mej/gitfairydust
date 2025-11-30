@@ -1,2 +1,2 @@
-Day 18 - Hash cUleMz
-OkXSurRvtWLKSievalOXJNQWGAdhaHSXpAKXEDYaiwesZDJKIjMBshmWTIHpczSRcnRMqjYkrLTLDKIgU
+Day 19 - Hash CtfMYf
+riWfgfystEcnMHZNGYoHnReUlItseahb
