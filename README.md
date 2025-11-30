@@ -1,2 +1,2 @@
-Day 19 - Hash ELkXoY
-aWIZXoPYBokTrXVePpKWjkJpWbvgWaBdREFVsDQRBvZtOTgPvslnjxLsWSSrqMCMvXUGFSfzoltElWiOMpRSLGeuRQEMI
+Day 19 - Hash lTKVhS
+wcNLEghzRDjIFGNgwXwfcmbRjWetGDtFxMG
