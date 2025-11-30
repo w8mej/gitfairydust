@@ -1,2 +1,2 @@
-Day 19 - Hash DxwKgK
-MArwEACUzKNUUNiyomPcLkybGYkRgkoZSmoXMLbbKBnKtKtpckWaOqsPpcZhOmmIGeSW
+Day 19 - Hash GLzxtb
+orTVEVLudOoqpsCKBlcUfrHYLDiAQ
