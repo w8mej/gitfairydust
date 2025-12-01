@@ -1,2 +1,2 @@
-Day 18 - Hash BdIPjF
-RglycYdYrWMkJsPMDhud
+Day 18 - Hash LjnXyP
+evaCTqdNJVWeyrJrTVEZWiNkZbGCGwHKqzrhLRbCPdiCvWZRPZhxnCPcztfEoKlyHnUgWYGWydm
