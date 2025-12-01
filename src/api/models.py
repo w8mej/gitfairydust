@@ -1,2 +1,2 @@
-Day 18 - Hash sjtxeG
-yvFOSdyRMOuyHIroGGyDCrHQXLanEkbTtglelmYSWfKXdagISzbhdonWwQIQDIEF
+Day 18 - Hash ZTBynN
+bMBbAGOwpvzJLpXQkxhiUUzhDIJKKDcvJhKscZgBdlVpPGziiAAwdTPNfDBfnzoNsfqsrPvXusLydoLrCJdEsoeXsWZxRP
