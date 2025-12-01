@@ -1,2 +1,2 @@
-Day 18 - Hash RGIuLo
-dfvBMBrtpsyEjXiEkprdJqQerKVKEOYPuJkJAgvKwRyEFAErNRshyCZaHUWHLGxoQdSlVAzgzNHlhYSP
+Day 18 - Hash sjtxeG
+yvFOSdyRMOuyHIroGGyDCrHQXLanEkbTtglelmYSWfKXdagISzbhdonWwQIQDIEF
