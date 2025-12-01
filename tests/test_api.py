@@ -1,2 +1,2 @@
-Day 18 - Hash DYyGws
-oaXadagmjDYpKTKcuZdijZmFG
+Day 18 - Hash ZXdMBh
+rZnbKzOCwulBFusXiUmWisMlDbVonzTMdSoIIyTkXtfJFKBpQypPQrclvLiLWMIVDJephaLQOPhIXdLPlrDOfreXkddnZQeoCcY
