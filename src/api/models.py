@@ -1,2 +1,2 @@
-Day 17 - Hash lHPvjR
-ynOAxVfJAyMDyfIrzJxTkkqlpmnVhdjNBflRdNifnLgMYFhwqvNTBGzLkjnxkMbvvAuNOgWcOnboLmbR
+Day 18 - Hash KuWbJV
+iJwmpjBtvWPAvFdOWpFmTNNLZnFDCGtdqu
