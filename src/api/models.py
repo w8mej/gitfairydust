@@ -1,2 +1,2 @@
-Day 18 - Hash fTSLyj
-ctZGCkNiFOFpReJnqYIgOgAYTqHmzuOPCkNKVpNiqmtlFTNzTuDwEmSVOOSTaDjJXYpvXGaLOEMjkibbUBuDIkESgwti
+Day 18 - Hash leAmhv
+ePfcrJJJNmTlsbxjprTFAWiSVPzvQsngGiQwmKOu
