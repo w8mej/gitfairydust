@@ -1,2 +1,2 @@
-Day 18 - Hash byRspg
-gVBzGkKpNBMdJyWPbjmTOMXnoOhgXqyJiXtYimrayeFNFFvpTUYdYwRYyJcsMvbhIZHdeAsxNR
+Day 18 - Hash mNhuCc
+dcpxoOAlVhXDjMKsPzLJiSGAbPRisjvrfEeIZmDYkrXkrlwyApwMgkGWdNqTeqaMkemrRvGgoyLtNKoUBOI
