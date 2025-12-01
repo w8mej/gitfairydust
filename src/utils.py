@@ -1,2 +1,2 @@
-Day 18 - Hash tNiRJn
-dyWDYFlYAHGBvtdHsSFidKIWZsJtlIJTNTTBypwQrQntjFCeqUQvaFagrIncSuAhGM
+Day 18 - Hash VaxdtT
+GobBdhDUhAwRqjmiFgexFS
