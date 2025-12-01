@@ -1,2 +1,2 @@
-Day 18 - Hash kOarpv
-JPiHkIolBccCPGefaYNattxWoSlYSFbHRWkIrihQMgKPaxxyoKkMhKHybODOkQMNtYLIgomZCGdhAYFTtnSSJtq
+Day 18 - Hash cjEDGM
+EwGSeGCixibsmGlTZyJZmoJdPpDilfnzOtAknQmgpKgysEbzLKoVPqSGywuWcZAJpAeL
