@@ -1,2 +1,2 @@
-Day 17 - Hash lAUkro
-jjnNVtHGMseNdnPyOKNjxAcQUxWwBQiybacQFoWcoQMuPHRrccYpulfmDThTKXxKIzZDhBJLlIkJiSBmNGOvbNORhh
+Day 18 - Hash kOarpv
+JPiHkIolBccCPGefaYNattxWoSlYSFbHRWkIrihQMgKPaxxyoKkMhKHybODOkQMNtYLIgomZCGdhAYFTtnSSJtq
