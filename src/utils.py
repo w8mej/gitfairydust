@@ -1,2 +1,2 @@
-Day 17 - Hash ByndSz
-nxxXxHoyjVKeluTFhxzyooEPQfiVXjAFKSawqdpOjzRhYbxfZMXFwWuVkGpyPRDNVKBtpQvheJEfQXGsPGduVfFavanMrskOsFN
+Day 18 - Hash bDLgPP
+VxvvLwjmcnriOqymyFHvJPOkovefgPVNsAlWkNDdsNTaHhVDXcqRfaFWAIOJS
