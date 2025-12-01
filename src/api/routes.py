@@ -1,2 +1,2 @@
-Day 17 - Hash zSUEfm
-DxiWKIoBKegjucLNafTPvkFUvQbHFSKbpkgIyeKlWOBENzCdLaQUrKityFbWCuLx
+Day 18 - Hash IRBsxm
+vNkIMcnXukGHfcXHbLVVZcvnMyxItKzvkAJPpohtf
