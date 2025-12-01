@@ -1,2 +1,2 @@
-Day 18 - Hash bhmWMs
-sKkUtRZZvwefpSnWxUyXgtHdFGihUpJ
+Day 18 - Hash LfWyZw
+ZUANoTeLINXDSiKGWdjUPwKTEtCSvvburphEEIooOhGexuTKGKw
