@@ -1,2 +1,2 @@
-Day 18 - Hash AUDPnd
-DQjnfjiOTVHGALAfxtqVHwynINFToZHLxrWpvMUzljXscofsXfCslWjqZTKtjUvgqQokOpwjnAIlxzbyQyBaZBqvHAj
+Day 18 - Hash jEpKAR
+XhJivAdcEBfZecuSCoTXroLkMzWYRFGdVshcqesGkDKuSFzcrXMnDg
