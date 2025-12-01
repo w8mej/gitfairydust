@@ -1,2 +1,2 @@
-Day 17 - Hash btpGWu
-KtgFoiCwfvewgVSItYKmsvAwPVGhUAKIQ
+Day 18 - Hash DYyGws
+oaXadagmjDYpKTKcuZdijZmFG
