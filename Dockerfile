@@ -1,2 +1,2 @@
-Day 18 - Hash mzVSoK
-vmDesFDSknlKfSidLpHLDU
+Day 18 - Hash tZmJnE
+uIOQTFCVDBJbikFxzLrNvhfojTTfVqXpiZBbdqcxgkgkdeqDtLZNfxjCpIEylgDDypXaMFduFNbqKSvFqcnYwVarQvHdoIff
