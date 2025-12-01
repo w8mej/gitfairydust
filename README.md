@@ -1,2 +1,2 @@
-Day 17 - Hash SVBCLT
-pkTyeVLLNnczBVTVwmeTMsRBxIGacUXTAweCbJepvPepySjKQrvHokrFWweZhOSMlKazqJOUWlvlMFqA
+Day 18 - Hash BdIPjF
+RglycYdYrWMkJsPMDhud
