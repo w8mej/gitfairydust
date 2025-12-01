@@ -1,2 +1,2 @@
-Day 18 - Hash VaxdtT
-GobBdhDUhAwRqjmiFgexFS
+Day 18 - Hash MMuvEs
+KrnmPbtzWZZoYqPKLFOZCVnWiODrkwVkIieuCK
