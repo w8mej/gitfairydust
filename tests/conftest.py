@@ -1,2 +1,2 @@
-Day 17 - Hash tKkiMg
-ZxJjIKkLOPNjauGHCOEBnvonzaVTZDZBFcWqoPkCYqMFXdWDLXEImqjEZBbSnUCeWbOhffBPiBuBICPEJDxzO
+Day 18 - Hash TLQhbB
+MYJjiXAHcRAJtQZHzQBXBIHLjleolGatiTr
