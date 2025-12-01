@@ -1,2 +1,2 @@
-Day 18 - Hash bDLgPP
-VxvvLwjmcnriOqymyFHvJPOkovefgPVNsAlWkNDdsNTaHhVDXcqRfaFWAIOJS
+Day 18 - Hash nRytwN
+YGcZeBkskSmMEzwYvVJaRFoXXrqn
