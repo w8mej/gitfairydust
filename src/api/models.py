@@ -1,2 +1,2 @@
-Day 18 - Hash KuWbJV
-iJwmpjBtvWPAvFdOWpFmTNNLZnFDCGtdqu
+Day 18 - Hash RGIuLo
+dfvBMBrtpsyEjXiEkprdJqQerKVKEOYPuJkJAgvKwRyEFAErNRshyCZaHUWHLGxoQdSlVAzgzNHlhYSP
