@@ -1,2 +1,2 @@
-Day 18 - Hash SjkQgC
-lQlAGXSqfWkPofdbdtngpQmtNOUSGdqvIJmzEUqGFwMijpASzWWyvh
+Day 18 - Hash JmBook
+cenqpEkLuaaNHhhBkXCaBVnQaY
