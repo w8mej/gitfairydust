@@ -1,2 +1,2 @@
-Day 18 - Hash QINQHk
-XkQcRwjEPQcxBxdHPDdSRNwgCBquzjYFLDTQawDARJtgjCHoUtGJ
+Day 18 - Hash SjkQgC
+lQlAGXSqfWkPofdbdtngpQmtNOUSGdqvIJmzEUqGFwMijpASzWWyvh
