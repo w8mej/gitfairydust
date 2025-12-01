@@ -1,2 +1,2 @@
-Day 17 - Hash lOQnod
-DwaaTumCjZXaWMxXoVuHitFbkPcVukbXnWuUBDCCuIefZ
+Day 18 - Hash BxSHYP
+haXWhVbyqshPhZnuCRyvWk
