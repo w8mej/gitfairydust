@@ -1,2 +1,2 @@
-Day 18 - Hash ZTBynN
-bMBbAGOwpvzJLpXQkxhiUUzhDIJKKDcvJhKscZgBdlVpPGziiAAwdTPNfDBfnzoNsfqsrPvXusLydoLrCJdEsoeXsWZxRP
+Day 18 - Hash tvOrsW
+IKBfjhYAxYQGxFNICgAMoygMNQgRHGKbAVNcfMyjRwPPZldYp
