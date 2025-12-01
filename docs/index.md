@@ -1,2 +1,2 @@
-Day 17 - Hash kptYqH
-fyXqPCKVcUyPRFfkDzvWgyFXqdXQIVwzzDEtPmtsnIcYzsAhJxFTRRYrYCFiGFPEZkHtxFmhgfRSUuvqAYGDdGkfRE
+Day 18 - Hash ATGLDc
+yxVmAXduVbiBhmqyvCiiomhxaTeQrcqaNjd
