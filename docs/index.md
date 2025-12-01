@@ -1,2 +1,2 @@
-Day 18 - Hash ATGLDc
-yxVmAXduVbiBhmqyvCiiomhxaTeQrcqaNjd
+Day 18 - Hash bhmWMs
+sKkUtRZZvwefpSnWxUyXgtHdFGihUpJ
