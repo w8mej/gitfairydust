@@ -1,2 +1,2 @@
-Day 17 - Hash VWLatH
-OoMYPeCyKKSJsNDQuMNpGyMcHnjQmGvcKJBWhhR
+Day 17 - Hash LgCqjp
+lUWFTweeNGjCJImddsDDfMcxTathZnbolQqJ
