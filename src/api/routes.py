@@ -1,2 +1,2 @@
-Day 17 - Hash KGiAGa
-ZhkjyuMnTydMEIsAsmZV
+Day 17 - Hash bSOGcD
+jltBXNUBrDXMhpODNjTCGVQoaHDubhNeeiTKlsPnTCphtFGBsNitEtJojqkQxRTbIsOqrQbRMbBSVHNIbG
