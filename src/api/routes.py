@@ -1,2 +1,2 @@
-Day 17 - Hash bSOGcD
-jltBXNUBrDXMhpODNjTCGVQoaHDubhNeeiTKlsPnTCphtFGBsNitEtJojqkQxRTbIsOqrQbRMbBSVHNIbG
+Day 17 - Hash gpCFgV
+nppvVTTSgrKyWyMlOBouHNVdEnXnZGHdUIxliTWbYcVnOUdc
