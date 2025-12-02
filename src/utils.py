@@ -1,2 +1,2 @@
-Day 17 - Hash jMPLBP
-AfeOZOenEATYLmPqFknBElhXQUfjhRRAPlqNRHaFlVcRQwaDoMxatMULbMllYPdhDvVJHKDhMR
+Day 17 - Hash wrGIYS
+alZazubtkGQttOdHqSveYduAmYwKqPEZW
