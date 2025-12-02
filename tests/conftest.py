@@ -1,2 +1,2 @@
-Day 17 - Hash TTAKRY
-KDCvwmcTICDcTSwGMgPIcsdXeoPjXLvkJLWpzRuousvfOxgEvKaz
+Day 17 - Hash EMVfGd
+LVGQxDnjlBiIHaqwwmMMAqJAzAMZjffFsrbgceCfnEYOuEQgXjisFsseNNnpgjFRfOHDswQqrdLUWfIOmutcBlSLdaBcfEZ
