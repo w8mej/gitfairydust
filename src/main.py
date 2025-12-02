@@ -1,2 +1,2 @@
-Day 17 - Hash LgCqjp
-lUWFTweeNGjCJImddsDDfMcxTathZnbolQqJ
+Day 17 - Hash OLvMUS
+cryPRyPrBeyZPxwWUnMzUTaGKB
