@@ -1,2 +1,2 @@
-Day 17 - Hash JaGFok
-WWUCfpTgDBDzTvYhMWJFhERAInWhssdpVFTClZhwUCjmsFfnsJizRpcizQUjRhFHWkDDErmnGjiST
+Day 17 - Hash vxBQGj
+vvxsfUNZiGHaJQPUjWGkHSMGrfIdLGOZHPAtjuPjSVMoMdTUryZSooGZcsAPOWCbQlBFsIczUvLmzmPxnVFlyTAzmYvBVGBJVSam
