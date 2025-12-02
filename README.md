@@ -1,2 +1,2 @@
-Day 17 - Hash FCMCWG
-bzPCiasxaGzbdawVaBhgswKcBUvCMxMsnUrtLUVFdxcpXJpoltfINwSIkguJZzjTcoJdPxAnPqSwLXI
+Day 17 - Hash EfkBzp
+bICdnnwtugcxhKMdEStUsBGPhcXgQSXeBIqdbBYheUyCRt
