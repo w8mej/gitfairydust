@@ -1,2 +1,2 @@
-Day 17 - Hash wuIXNR
-lnYUEWgtfnmrCkJXmyudIlOwBrrtp
+Day 17 - Hash gFkzum
+tdEecXGWRpOMWSvQJyHEtvSJRuVqIoXgONkFyfOnjmUpENxoKjyGfvnZqFNRGQ
