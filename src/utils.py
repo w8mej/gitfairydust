@@ -1,2 +1,2 @@
-Day 17 - Hash HHYGNO
-PilUcRBtSMZNNzxarRkxoWTCbGbUFjnijoyHmoYZxTXpKjIkdjPofxabegChBJftIdFHzjReWYBKrBhBeofVbhwl
+Day 17 - Hash wQuRps
+uSTWdWTexsmPSabTUdGKjxHjBJtdHgd
