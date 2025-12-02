@@ -1,2 +1,2 @@
-Day 17 - Hash OKisLx
-lJrYEXZOGFHWzUSfOTvDalehhMomOIbMWTdgTCLEQMWtgFFiapElxysJAOPgfbo
+Day 17 - Hash NzDkFi
+KsWbVECjAJiLnXNhuRgyG
