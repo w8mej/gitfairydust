@@ -1,2 +1,2 @@
-Day 17 - Hash RDIkUP
-HHXRRFUUYrKEmbzbTnPlLVCxkXaQiBZlJNZOTFqcxqYxHLXnREahyvGgUmVxZgZPgmNOcULVtUSkQdFLLWr
+Day 17 - Hash ELSkIL
+GcRSgkWcqsrRETkLaTHvceFGktVxkOZH
