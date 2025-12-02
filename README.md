@@ -1,2 +1,2 @@
-Day 17 - Hash yGmgdB
-wAMEfsBeWuoiMsnmtfJpOkzqiABOnjrvxKqYILcPDpyYSpPgKcBidTzvAGaIknnaQoqHnjJSTZFyHaVIkPSytBxT
+Day 17 - Hash SVBCLT
+pkTyeVLLNnczBVTVwmeTMsRBxIGacUXTAweCbJepvPepySjKQrvHokrFWweZhOSMlKazqJOUWlvlMFqA
