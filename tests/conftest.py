@@ -1,2 +1,2 @@
-Day 17 - Hash LCJCOO
-SgbxBJCaeOCRPyGjBIqQLdkArkIAPpXrGGEcmULrieUJSsCtohHXXjEMrlhbqVRFuNzOoyXzduratLoxVZTlmVxTbYaLLqzZ
+Day 17 - Hash ETRNjd
+jXvuQZgRjVEqyjBxXaVBhHMxfgzSSSYudhmLfCnUwSmCRvGzJv
