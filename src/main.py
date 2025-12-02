@@ -1,2 +1,2 @@
-Day 17 - Hash Doytos
-ctFPajvOmQvESJvjokyXxarXBvZxarc
+Day 17 - Hash ydFfjD
+RtXkiupUqZXSStLrNuwXGPAztriTJGEabEVYzRxuzpArIlCCxVwASchkOcnNpuYwqPoXGEMVcbIaCVqSMNbkOMwFbhrszu
