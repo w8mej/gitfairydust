@@ -1,2 +1,2 @@
-Day 17 - Hash KznsIx
-fIxQhiZTqfeqyfMFfxuYcWVXvlyuBmjpeLLWFRzCCpMQFySJIlhJWYObu
+Day 17 - Hash LCJCOO
+SgbxBJCaeOCRPyGjBIqQLdkArkIAPpXrGGEcmULrieUJSsCtohHXXjEMrlhbqVRFuNzOoyXzduratLoxVZTlmVxTbYaLLqzZ
