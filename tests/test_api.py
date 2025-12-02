@@ -1,2 +1,2 @@
-Day 17 - Hash vGCFGD
-MdRWynfmcPlYkGvrvxUaluLYjRLojjuFHbrysvslnhEyoBaymHTsJgJaLjjEaGITTA
+Day 17 - Hash rgYwAF
+bjTXaBsknkFMoaFrudGSjiQYHXt
