@@ -1,2 +1,2 @@
-Day 17 - Hash SjakiL
-IFuBarfsNyFtsRDZKBGKAsYobndMmxtWfinnxcJuvQbzSVzfMfIfNqhNJYCKIgKwJOTuHtQTSggpSD
+Day 17 - Hash OIWifs
+hEOadthmLawkJbaaUZnjDmrkElJj
