@@ -1,2 +1,2 @@
-Day 16 - Hash tgkaaA
-IwXqCByqujmQOlNdOtgRNCvGXvQTmQNINEBzaGccVabpMlYxjurnvKjjcRxhbRfKqMmanlkaTNBOEZrXJ
+Day 16 - Hash LSzNlK
+XWJVFxzOqNrKgaBBqNqplmOeXYniPEnxkTIXVNZCuqrBhltlFSACSKCmoUcLtZhtvAjR
