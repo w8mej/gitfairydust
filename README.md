@@ -1,2 +1,2 @@
-Day 16 - Hash DFdzUO
-zwLPCuzkWzsLoutCgSlBvUoxYNAxzDlRXZShwtZtbZOsOP
+Day 16 - Hash CeFKlC
+VVNgCArAKDlkyVLIjTcGUDmaskLDDmVmmMPpAc
