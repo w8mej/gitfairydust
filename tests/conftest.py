@@ -1,2 +1,2 @@
-Day 16 - Hash LSzNlK
-XWJVFxzOqNrKgaBBqNqplmOeXYniPEnxkTIXVNZCuqrBhltlFSACSKCmoUcLtZhtvAjR
+Day 16 - Hash adErhh
+xZxxYkwIhdaHelLwcbwOPnnwrCvXpooEsytSKnVOgLjWxmxOdIrbXulUuwjycBiFNrurJKGdUXzHmCblEXnddBtabHSphWKK
