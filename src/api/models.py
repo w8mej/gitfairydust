@@ -1,2 +1,2 @@
-Day 16 - Hash TMVSzx
-vBfMlNmBxkZTKLROqNOWbkccNLzwyoINgjKogbQomcgbgXtBHWiAsBbMxhA
+Day 16 - Hash ZiBoyD
+ucwwLUTdePaIbcjoPeIPKydaiPngfXeu
