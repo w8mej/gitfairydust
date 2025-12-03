@@ -1,2 +1,2 @@
-Day 16 - Hash ECoLrN
-zxCkcQtKPXhDGdmxXWuOfxWaDJjKmmQTdwDsfCneVVfRtcKPJkKMCmJfQhvBbhfokYuTwRx
+Day 16 - Hash jHForf
+FpwJwGNvqGlgnoOroGepUTrkhKxShhWwhICxaWIcbjygZKNRNERwcwmobHlakcjyKOnndAdGGAGk
