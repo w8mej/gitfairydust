@@ -1,2 +1,2 @@
-Day 16 - Hash fsBkTN
-GlZCbDGZRcNVdsKStwGShLAqIPeNnXbRuIAlOLTQBQQWaGHYQcYEjsZwBlcArsKKqIbTXPpBwlzypMsQFzEoHBnpvyJGWPAufnC
+Day 16 - Hash MwMOsC
+raWyKhGszGKkhoOrkTdiyQsnhNpvqtItLdNeiTLvwTBRAlDYpLfrkBGsTNqqaJdBDkU
