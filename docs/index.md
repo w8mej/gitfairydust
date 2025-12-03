@@ -1,2 +1,2 @@
-Day 16 - Hash voAWiM
-LgkdDYLPgLXzLScWRsXutpThcTk
+Day 16 - Hash KPLGkH
+oRRXQxPqFsWKFrGFUGCDDVUjzKvDUtufbAXwnIdtTLQKbYXBksgBCkVSZBsFcAwuLHRniOPnTabqfoND
