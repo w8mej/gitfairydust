@@ -1,2 +1,2 @@
-Day 16 - Hash eqmjVg
-gnUrzZuwbGMEPiQzddyGxbamlNohstHNPGdEHCJDSZCSSNzIiWCr
+Day 16 - Hash jZwwWK
+VViYHDemzIIzgrVojnsFbXBYzyBkWIlmwztQEoZedFJTNAQLONafGjpFJhXzOmimEDAwXXcAxaNyRmGukFyjVC
