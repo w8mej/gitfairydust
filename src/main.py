@@ -1,2 +1,2 @@
-Day 15 - Hash QwqGVL
-pvKaHUKIAdxYIafHFIzEIvRlELyvMsEBxPkytRUpIHMDCOzscIlerPoBPgGzOBotCjCxCiKxKfImOtGfLOvjOFCwwSztZAc
+Day 16 - Hash ToLwbu
+XVBpOYIjFfMKpVripBZuGJrJEhBfuDWfxGJI
