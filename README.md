@@ -1,2 +1,2 @@
-Day 16 - Hash VRIcwM
-udYLpyZLEGTeXXeGCUyNjsHsbRYwpIamimIgbHgbEJfPbWQaEhyY
+Day 16 - Hash gLroYs
+oxwwmqamRGXwJygngZmNMiRywbpWSvApAAglPujMtdeYncRDmalhu
