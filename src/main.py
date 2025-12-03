@@ -1,2 +1,2 @@
-Day 16 - Hash FytSRf
-OAraeYvihmkJMfJVKVnWSmnDBAxmrVtCMIMxvTxxDXHVWzhDJSKaQftLkFkOOoQWmNMXFfakyxStPCsOvRspK
+Day 16 - Hash arZWUF
+UOznfAsoaAtxXsWTDfHyRylmHDnOxFaPEdn
