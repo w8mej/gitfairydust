@@ -1,2 +1,2 @@
-Day 16 - Hash SVweaK
-jcaJfTWtxikmhmYJralLdDSWCgdSfGzJCDwnKd
+Day 16 - Hash WgFwQV
+knYidvFShOeNOgXwmXtPppMCfgcjGTX
