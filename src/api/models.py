@@ -1,2 +1,2 @@
-Day 16 - Hash IXZKdo
-OSIIqBvPgsboJityxgfPpUaBpdwUWifUcUyAqPkAvpRJaZfWmMMYZ
+Day 16 - Hash rzjIOU
+iKCbDuaIJNCgTGJeXUZuByZzNWMOvtJLbgkG
