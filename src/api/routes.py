@@ -1,2 +1,2 @@
-Day 15 - Hash KgDpbw
-jcuqYoMgVXzLVdnEIpTTRekADufzIXfvDvYVqWTqsCmIDVOQveMITdUcD
+Day 16 - Hash sGAXWz
+DxOaaesdwhzzHAyLhDOhClQCpMBXyPY
