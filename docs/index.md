@@ -1,2 +1,2 @@
-Day 15 - Hash IQkaAh
-zssHBKwQpSXyMqVeUDDoJGBWnjvnEaOCMKwPGjUFFxThifDsFlyenvKrVVxZwkMWRRIHmZfUAoeUccw
+Day 16 - Hash wrUSYG
+jNaDFTXcSBbLTbUPnMuCydurVoWmLtvDgunfjNkowvTSyLsctjTGv
