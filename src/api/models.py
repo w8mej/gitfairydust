@@ -1,2 +1,2 @@
-Day 16 - Hash SqnuyN
-VpaddqQokcGuTmysUHNtSJBmVKTJpTdOrIJSdxoJ
+Day 16 - Hash xUWMEt
+bogzwIwGvCoczrYqVQzvjgqdihr
