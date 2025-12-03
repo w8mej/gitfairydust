@@ -1,2 +1,2 @@
-Day 16 - Hash OKzXSO
-hOAttIhkDFQpcmEJJHhiWnONMtpulPyinnZstfvSTnbpMDSrhlUnkYOdFJxksSjcpbqdJufYLYHHGnQrEQrYnVCjuIm
+Day 16 - Hash BkolAp
+vgbaqdTVqaLOweygAGNTQeDzpTdDKdhKLsfEvLBZnhzzQwbvRubfAKLGV
