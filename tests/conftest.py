@@ -1,2 +1,2 @@
-Day 16 - Hash BkolAp
-vgbaqdTVqaLOweygAGNTQeDzpTdDKdhKLsfEvLBZnhzzQwbvRubfAKLGV
+Day 16 - Hash nmyCcU
+KNbPpCiLIFAnRmxruGcM
