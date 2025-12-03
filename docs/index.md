@@ -1,2 +1,2 @@
-Day 16 - Hash DOosoh
-rEVzeeHLKOrQefZtIexbxbGJYsUjVWuanSadWDyEQIvaoGTwDboMvkOosDUnnVTJajOHJHCvVTY
+Day 16 - Hash voAWiM
+LgkdDYLPgLXzLScWRsXutpThcTk
