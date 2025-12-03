@@ -1,2 +1,2 @@
-Day 16 - Hash zOkbtL
-FaUkjMiZTdfmFvQXCOyiwOWeRvmhfEjoQMSFoLcZQJfQjyfZAaZGtKEcwPoeXvTVFLthGBFSoxDXydRqvGxPEZNWfYFcVapvgET
+Day 16 - Hash TtsGgF
+vyBfXorqlrMxbthAArHGBMpRFPbkfgxrAiyDzNpQGQgnaDtUYEWEXKBvtHnXycOXaXKDZQik
