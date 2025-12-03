@@ -1,2 +1,2 @@
-Day 15 - Hash nLirXq
-bjHNIaKWlSRIpRedWNSo
+Day 16 - Hash WeUMZA
+KcQLzKBoBUxlrXYWBLolnJjOQkdPbsSeiYLIKEbwwvDKrFSKqAVcCRFgolKIkMMTusMzqBlnEtwsRntdBhAnqvKN
