@@ -1,2 +1,2 @@
-Day 16 - Hash BroHDH
-hOHpivooMoZwZsBpwvQEvWZdzYXyIJWqaqGFfcRwSzySOKGZwOPGVrtCgntezFqxtJXBMtDZoWdDALhLcIoHqxwcHZn
+Day 16 - Hash WcrvWl
+tKHhtdfeVhobIacvHBWdUGUEHDXkFdMAHVcPkWZdvGWXDnwWZySXq
