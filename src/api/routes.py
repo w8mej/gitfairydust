@@ -1,2 +1,2 @@
-Day 16 - Hash oLCfFE
-dZdvliaYOfuovkmgbGGddzBFEXJO
+Day 16 - Hash FtLxRZ
+bEQmfkAKtxrVVppyxvpvVIbEYlSVYaqlMnusvqJOPowhptLKzKTMNyKkScnkWqVfEjWWKardMtEnJaSXzwn
