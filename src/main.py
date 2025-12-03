@@ -1,2 +1,2 @@
-Day 16 - Hash AZGkAx
-IyMKKxZhcGydtGnsYiskVdykLkJLQYDHFiKDZhPs
+Day 16 - Hash gtwfbt
+ZdYWigQVuXAPfffdqQbmxDYeTAVWiXTpLIunqLdGgiTOXMecnpJdjHNGFUKLnHOctmqsAqHUo
