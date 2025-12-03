@@ -1,2 +1,2 @@
-Day 16 - Hash udwglx
-zcGGdiEBJLdwNKRiaEKpsbMDrSSWoYJPCNYXAVwgYmCmIqCbxAUZsiYWeIokAnPpnI
+Day 16 - Hash srCGUm
+ZbDNoJKHlhcEMhXbGvJwDHwwOZmeSQwTrocZRZxuYLiISEwetnXrNmtOlDUiqEcUUXQxiWGAqpqTfow
