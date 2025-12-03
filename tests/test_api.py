@@ -1,2 +1,2 @@
-Day 16 - Hash dlghmI
-VlWnKypsYXiRIofPIoTjcekInNrVYTTPSghugsGvc
+Day 16 - Hash rEAzBR
+rujFHxXLubGUHPVUfVMAVeYzbHfBwjI
