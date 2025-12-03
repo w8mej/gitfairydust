@@ -1,2 +1,2 @@
-Day 16 - Hash dDrRKG
-GXhXonGtUXensgJOeozsecbeoErdvydkQg
+Day 16 - Hash dminnM
+MBAsmlNIJmCopvVoDIVSIwuKkAhRIopKEcpCLZKvtZflAupRZEWZtWjxbtlVJkJkOnnNBadozhcuXQ
