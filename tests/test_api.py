@@ -1,2 +1,2 @@
-Day 16 - Hash GlNYuJ
-fZlhxckwbtPEhtSDrCrWfDyuUftLmBqKrCcgLbwwnlWXCHrIXyRhvGQoxYhJmtrRUnQbSnHysEMuXwwZBrDFEQvPOjt
+Day 16 - Hash CQgnHM
+WDLHScHVKfsyXBFWvQRcL
