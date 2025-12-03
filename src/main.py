@@ -1,2 +1,2 @@
-Day 16 - Hash rspYdW
-UoogNFBmgHjzgqpgDKudNRBtNNUkRzankyMaSnJNktDKtbdnjWTLPKwkUSIgIkHFJPWLFSagRRzVzPePKsP
+Day 16 - Hash yEtzxM
+CoBpkGifFJqHWlOKrDfuZueYMtDbPDXxmlJtjtWmVD
