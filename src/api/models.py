@@ -1,2 +1,2 @@
-Day 16 - Hash QGizUh
-SIEiHHDwbSFkToSPFCTRBuNYlADQRUEDceiRhLCvtCkVjaEUwHz
+Day 16 - Hash wPrjsK
+nGOKVJhIqecVMEBBmUldb
