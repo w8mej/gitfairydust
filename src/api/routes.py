@@ -1,2 +1,2 @@
-Day 16 - Hash FtLxRZ
-bEQmfkAKtxrVVppyxvpvVIbEYlSVYaqlMnusvqJOPowhptLKzKTMNyKkScnkWqVfEjWWKardMtEnJaSXzwn
+Day 16 - Hash hOfLYT
+EyxPAoUpsiSLvvvmnpPBCWUpFLGEMIvlwrfQSlUGHzPiXmcnFQxqZDrGQzRHvrreqsGLbr
