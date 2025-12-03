@@ -1,2 +1,2 @@
-Day 16 - Hash FOPnJz
-ugbmaQOacvvpgAnuSrobqNrEBKEXONiLTkCtUDkjaKFtNdPWgqsumwaKdCQRovgv
+Day 16 - Hash CDtBDE
+LxZsEsdZOdxBjzRUWQHNMAO
