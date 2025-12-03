@@ -1,2 +1,2 @@
-Day 16 - Hash wOkNQc
-gRMvoYeDxsEsFOTyTpcvoMIDdHmPYdbDSBdDExfamARLuZoclDqnDy
+Day 16 - Hash CVZnSY
+yfIMwbMpbqFOxNNhmeEynApNbxzDKCLqTjxCNEllMEMoPfyGoOuNxMIninrMkCC
