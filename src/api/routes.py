@@ -1,2 +1,2 @@
-Day 16 - Hash OrFWAv
-ZHkwlxNsglKJbXmBcXNWDiHYfbKdrlqWaSuRbvW
+Day 16 - Hash wKOZGC
+EGEaGsuEyqlZBNFTRcdeAcLzCCJNVSOeRmKUFnXjvGOYZHItcvlrNXGdEuRmhvwe
