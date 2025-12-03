@@ -1,2 +1,2 @@
-Day 16 - Hash sGAXWz
-DxOaaesdwhzzHAyLhDOhClQCpMBXyPY
+Day 16 - Hash SVweaK
+jcaJfTWtxikmhmYJralLdDSWCgdSfGzJCDwnKd
