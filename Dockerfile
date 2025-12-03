@@ -1,2 +1,2 @@
-Day 16 - Hash phFDhL
-SVyqGRXieyDyxKQwJJpJUkFCsRsBRHnoEYuKmmIogJf
+Day 16 - Hash rZHqnU
+LSnECFKlADRqsdDsymSWElQjePYEdowawXRROpGp
