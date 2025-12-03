@@ -1,2 +1,2 @@
-Day 16 - Hash LXdgKi
-GKCAbKGnUVEMhXuLtKNvFTsmTSKWYpePGivKzMAFz
+Day 16 - Hash liuCOG
+QYlADkQokVluBuBUBJIiZxBAXGuiaiaOGqwOwHshkxGDodAIYoGABmoGPJz
