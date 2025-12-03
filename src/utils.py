@@ -1,2 +1,2 @@
-Day 16 - Hash aOSiBm
-BsERpteNBcklvazqMDXwnyqhsnTPerqzntFihMeVSMGVlPAOmxeNHXUGritMHhbAiTCYKPcZarEYPHTaMegIpHa
+Day 16 - Hash LGVXog
+zDmuAVtTSzITEzbhOfXhwphtqnhNOdSMuGYhc
