@@ -1,2 +1,2 @@
-Day 16 - Hash gtwfbt
-ZdYWigQVuXAPfffdqQbmxDYeTAVWiXTpLIunqLdGgiTOXMecnpJdjHNGFUKLnHOctmqsAqHUo
+Day 16 - Hash uqRVnz
+UvlVURqCNdgQYhDZfxqvmFSiZDcKlyhmVvGFrXjrtdBKrdRUfvRrfaZbOJoYJA
