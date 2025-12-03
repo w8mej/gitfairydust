@@ -1,2 +1,2 @@
-Day 15 - Hash ZJwquE
-UQdbzqGGevmWNzpnziQyuTPOvbBUukwFcUCVAsqPRRlunrzPNlcmkFasRaJdUiOebqWoKbUgoXBInjO
+Day 16 - Hash IFCEfg
+DGzszokKXFBmRxJCVIgiuWuNqgwwskNNwoUoxJOgCOwBYwNlTvFHdvYmyl
