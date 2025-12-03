@@ -1,2 +1,2 @@
-Day 16 - Hash EXxNxx
-sxZIsiXldrplOKQBoElvQgZdvqQjiRNUmG
+Day 16 - Hash alkxKh
+CKcPdfTlqmXKoTAdQdIzyLufMDN
