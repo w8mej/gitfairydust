@@ -1,2 +1,2 @@
-Day 16 - Hash Cjjmim
-wOqNCSOgznmnrjlQkWVx
+Day 16 - Hash CIwNqX
+TcAynylLwsjMXeCJuCUlRztmqyhEKogPJqioowqMEotLLiLJ
