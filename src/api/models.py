@@ -1,2 +1,2 @@
-Day 16 - Hash SUghLS
-PBXuynFgjfwxfKnuzRsaWILrwJtIBMjVvnSwYcEcYVewPNlTnTjiJmcpCohyjrSe
+Day 16 - Hash MkLRsB
+OPbBNKtsoIUVqWFgcJduhISSDLWxqjudCEqAAw
