@@ -1,2 +1,2 @@
-Day 16 - Hash GcVAcR
-cpOpGAUPCKfPjovCETZCjQwPYBtNmeqCajF
+Day 16 - Hash ZGLAeM
+GMKyOcdwhIKQSTxCmqfdiALgenYotgyqTeOErVw
