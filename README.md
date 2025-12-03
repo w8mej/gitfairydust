@@ -1,2 +1,2 @@
-Day 16 - Hash NNfhjK
-FGRsCfulxqpdKNDAGNCBbjbcIsspNFkgABClzyoxJUlQkTndCcshKlRSQmMD
+Day 16 - Hash oFcKbK
+ToJIVvywCQkutFZYyETrJhaAMaZtMrcekMPtndCoeUBUqoTMkoGroleGzkwZhkrrNjLvMPQPKWJkgycPNVBPDUQSbvvqj
