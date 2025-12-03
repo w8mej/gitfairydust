@@ -1,2 +1,2 @@
-Day 16 - Hash CHKKfX
-JVFhZTJLpQzzxCbFMXxFouMeQKvLcnznSlVXFomwGiGNUzisxXjwtmCRfgbVTfX
+Day 16 - Hash nSNNwJ
+uIUVBxhzdhBTPZLUBpckddlPCJTHquEZFKmImhswQweFSQpLIwElFxOUAeUtgQIEjkJbAKEbcrKjHBqSiUFAJNdgZoPxGZEwN
