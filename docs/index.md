@@ -1,2 +1,2 @@
-Day 16 - Hash RRIFeu
-vgcAEBJJSDAIrDXUBuZbolUGVbpwUpfPFaTQzgcEzqwqYfxDTgdmvlumdVLCzBGgoijHlwVLQcPHvgfhpXaHgLqYnlmGqIkFYb
+Day 16 - Hash ynPmCQ
+MZBydvYyjDsttrydraoDHsNHh
