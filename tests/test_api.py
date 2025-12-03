@@ -1,2 +1,2 @@
-Day 15 - Hash etOueq
-wraeLAqccTOStxfljtdxZMDVOrdGeETSJHgZTgDaVLcvgNBsrdM
+Day 16 - Hash VNgHzr
+sZpItWETeEWulTZdLMJDYfwpDprwoDgZklHqevSKPbIHIeMzBVejVjWsneGgLKBBRxDytLHsuFRhifMlyYhyEtVmJUrhyhWUi
