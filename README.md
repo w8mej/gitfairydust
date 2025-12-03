@@ -1,2 +1,2 @@
-Day 16 - Hash CeFKlC
-VVNgCArAKDlkyVLIjTcGUDmaskLDDmVmmMPpAc
+Day 16 - Hash NNfhjK
+FGRsCfulxqpdKNDAGNCBbjbcIsspNFkgABClzyoxJUlQkTndCcshKlRSQmMD
