@@ -1,2 +1,2 @@
-Day 16 - Hash NvvJjt
-SYCZMDxnvhZufWlIJxYnOQmtfQRFhhZHkfyyiEJaSVJQPqkAjksFkRYbLsUXhcBmeFaqTiwGwzvqIeyKmeLkxLRnJAdxpEwySm
+Day 16 - Hash BXKHHl
+kNwEZyOJmKOYXVXYnubwicEJVkAeUJSady
