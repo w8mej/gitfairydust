@@ -1,2 +1,2 @@
-Day 16 - Hash TtsGgF
-vyBfXorqlrMxbthAArHGBMpRFPbkfgxrAiyDzNpQGQgnaDtUYEWEXKBvtHnXycOXaXKDZQik
+Day 16 - Hash vAaupx
+KPwCAUmuLqfXQypxEqOvskHnvprOlPlymRlhIstXIMbFrdSndmvjmESkocldFHCeidLESQQaEefNLpvTmRJ
