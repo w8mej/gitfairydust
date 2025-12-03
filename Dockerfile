@@ -1,2 +1,2 @@
-Day 16 - Hash RvRHKw
-JWfswojRSVUZwAzLoeEIkfWmwdZiRYXesjuIFSqhdShdaIEMDrZvJduVsUgfQzrwSWGxeYbTJHPhrZTrdoDvZJsPiqwOpj
+Day 16 - Hash sjTxyB
+SmREksZtKVaUghTVfVMff
