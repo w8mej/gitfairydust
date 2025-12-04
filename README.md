@@ -1,2 +1,2 @@
-Day 15 - Hash MLuCCJ
-hQAMOLfBFUpJnNdzqgxXpcIvqasosbBBzc
+Day 15 - Hash lgFzGK
+RHBhtfCUdhfSDISvuDFBGaFoobFPk
