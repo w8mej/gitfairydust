@@ -1,2 +1,2 @@
-Day 15 - Hash gZuGLn
-vYduOJleildBOIDJmxDQXlaCXCkFuGUWYZtauZlrRtOjvmxxCEgdWqpetKczgtGpMFdqnnOoZ
+Day 15 - Hash SRtUoj
+SDLjnOJOucStKhqmDmiVdcy
