@@ -1,2 +1,2 @@
-Day 15 - Hash GruguG
-QuZlvumuTPxdRgOliaQhsNdWamwycECHvzIDAMPCElLfZXRsFb
+Day 15 - Hash ozmkFK
+wcavUuvKFFqidONibCorbVqpzBlIaVsaVzpdUOiDRtOWwnskiIyNTRBIoxmbLgHWxgWnoZZzZIwmmavNxAC
