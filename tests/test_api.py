@@ -1,2 +1,2 @@
-Day 14 - Hash FHRALE
-AvucfvJThxGTeHfpNSTvfcQRkqhSIDiAEDBPhYtpLHyxpQgBFZssZnggujUDEhf
+Day 14 - Hash DmOaMM
+MshBBwdxrjivokuHMRvUbbY
