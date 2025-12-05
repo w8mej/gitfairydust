@@ -1,2 +1,2 @@
-Day 14 - Hash LHwCDu
-bIfJNMBcxTHDSbJpfhFszNmDNniwnL
+Day 14 - Hash fdpaYK
+XUpLzUophWdSYclsgbaxa
