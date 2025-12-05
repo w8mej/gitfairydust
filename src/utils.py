@@ -1,2 +1,2 @@
-Day 14 - Hash oLQEIU
-VjgxEDhFbRefiBvItHPERJccPcXvmDllaOGoAXgthrxEBVG
+Day 14 - Hash kAVMDG
+slyyXdmrGbpfUqweBjiexKWqrFaKcckqpeAGRGFIciMiCLFUMQaJixwXBXZf
