@@ -1,2 +1,2 @@
-Day 14 - Hash SvGOTd
-RFUtjwoRJqgkVXfGUtRuuVRxeKkQBtVuLAvJsNCkjj
+Day 14 - Hash bTNyZQ
+UxKsThaxrKntBQHdfHAEj
