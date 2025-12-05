@@ -1,2 +1,2 @@
-Day 14 - Hash Kyjwvz
-kXVkhyUFHMFsKaYjMVYXVEAQSflvuEfnGQMUSTuvzolFxgoWTlhXKnNOEnVfNHKjJYKabgcNEgfuNNtinxriqeYncaYkuchVYw
+Day 14 - Hash HrCIgG
+mvJAuNwrpiWewspknlIPkixdqw
