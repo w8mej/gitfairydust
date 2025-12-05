@@ -1,2 +1,2 @@
-Day 14 - Hash oopiKj
-mERmwIjqFjeBYxSaYSjPrvXSvONJDCjAYXniQthfRNbgVCznaUMJclssdrHZfxSLKj
+Day 14 - Hash DxcCpB
+GcROakNpqNDkUltqZufZImXxWxHvRKEQoWNrxuHJkTCUtoDoNxZMUKUxpICC
