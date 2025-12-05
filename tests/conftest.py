@@ -1,2 +1,2 @@
-Day 14 - Hash OlGWKC
-McpxcFjzEmhKdtEhIKrpwzJBscrwNKKeEBDTy
+Day 14 - Hash BsJXRR
+dENoCxOLSfQGTtgbohuXWlLBpMceoLetEFDoFsXQXAvYvoipRjQxtGScxoINlvgvXDhnNxVMIAhRQWiOFyjpigskKfsqMCylr
