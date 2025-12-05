@@ -1,2 +1,2 @@
-Day 14 - Hash alLYRA
-bGCGMrhpGRXfNgQFOaIBSjdepipvmrkjWoaTteJnUJcHawJzIlzidnMcFbfxbaZbYJFHZyNqrXhTehtnlJosaTQHMDwyxbBCqgTD
+Day 14 - Hash tNMChJ
+eWkfniLDFgKcEXINBucSpxqhSQIsverFOldeBTsCqTLTtpDqMmtbCAYTKSULqBclPHfQUSzyjsZhuMgOdCuftWMkMsYeN
