@@ -1,2 +1,2 @@
-Day 14 - Hash kdZmWZ
-DywzEcGGEKCakHKYuPpwMDcFBwhTyiWnCDxuWZPZQNM
+Day 14 - Hash HWEjLv
+utqCCqCOLfgLMBHDTftiW
