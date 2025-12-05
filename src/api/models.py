@@ -1,2 +1,2 @@
-Day 14 - Hash miCImL
-RaBnKLtVjkvBBARlELzGzuIjNjspOmrrvcVLeWaocmEJHgdPgfDvSMhuoinbjMaFdiWrLlKsMLJCNxPNRqJdxNiiGzaAthJQh
+Day 14 - Hash AXZssl
+HUlbdLlnCdlWydEnVpyCQenPdrVuORlPlpyltouLP
