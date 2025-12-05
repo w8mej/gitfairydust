@@ -1,2 +1,2 @@
-Day 14 - Hash NxtQGN
-egOUysCTxIwKBnICWHgCGfPWSitdMWtSzbBiJRuGjmxfNAcKrIbSllCPcqmjxzfDyYJBzbzFOVVNC
+Day 14 - Hash ZUuCMw
+pKNbNVpqIDSBwvHkDHEYAtCkHPmcIuuNHEnMhANVBJsqxewJTSGkpJaoKgzmpyALj
