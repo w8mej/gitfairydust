@@ -1,2 +1,2 @@
-Day 14 - Hash dSiVRv
-pCEXiNSySQXXREWPtQuWGccJImLylfYCYDejbCKhKRYYpEOZNsCFivlbwdkLzlZEmSkhBbItuNNMWcoOCZLaodwwuqwDnhckTV
+Day 14 - Hash SynErr
+CxHrPrGGTEFShMuXdGITcenRACfBiyclPgYYaMSthuHIBEsqFMQazfikZYIV
