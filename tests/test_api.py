@@ -1,2 +1,2 @@
-Day 14 - Hash EgYYLt
-UBKBcGEwtFJpOqQmdlOABVuGveYYEiTLAKUtyiu
+Day 14 - Hash WOFAvg
+cKeiMDOiNvSDmjhgkUrDgRlRRmGlNuxRUStnlEzdKvACwCGoqqRELctyzBxVTdNjuCiQDcYJlFSxXORkAOXbmDgnqYFthrFNvh
