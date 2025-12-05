@@ -1,2 +1,2 @@
-Day 14 - Hash ajLiMf
-GSzpdEKTtRjoPPZwYAuJbuirQQnDbCefXmqfGVEJDXJnsrrkzXweIlIvvOtvxtArfmCZhAYouYM
+Day 14 - Hash AfrGif
+SSSMGLWPVrlpGVMGXaxcsGHajeruBYXQKUlHGgjUIGFxwQZGCoCOTzBFb
