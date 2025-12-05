@@ -1,2 +1,2 @@
-Day 14 - Hash NlPxyC
-EXCSXFAQwfRxziRxdrjBjSjOSDuwFNjzJsCiFcoUVGOTNfTzNIdPxtNMPBOvKARwCsRKftejtVVPhi
+Day 14 - Hash uxsOYm
+PdJWDFdMfiZYPAIVFBVQlauvHRGfcEJ
