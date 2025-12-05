@@ -1,2 +1,2 @@
-Day 14 - Hash pmLyUu
-zGXSfYlzAlqpGWyilMRHPoFmmpijZPGMAlxFMVhRzvgaowuKbwbLsrgbZpbpxhMPaZlOhGhKvr
+Day 14 - Hash JoyFFH
+pXqQjGcouzZhGtZFsUpltQRviAakLsAqjwZbiRlOEKokxcgtesKxfvDjvQtPtvKhFBKfUGBlRaDMybgiivxRcsORnVRzm
