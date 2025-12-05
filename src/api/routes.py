@@ -1,2 +1,2 @@
-Day 14 - Hash TawzKC
-sswfKvZXWwKhIMcLJwBzBoormnWhRXeTCNjrOKqjchLHnHXKHpsDSHEmzoeRghhCXuMArujEwRVjS
+Day 14 - Hash dzMuFR
+hJbuBzCulhklWLhxwWCGbGoPU
