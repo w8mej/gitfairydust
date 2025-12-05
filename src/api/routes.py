@@ -1,2 +1,2 @@
-Day 14 - Hash MCgCJm
-kuNiAgwpiNylxZqIGDeBDineDIXQv
+Day 14 - Hash sPRMUP
+hBrewVsZBQKjWsAcqmhSTeXzObfxIpsEIMDbtCoWxqEhLHXp
