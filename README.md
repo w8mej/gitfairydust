@@ -1,2 +1,2 @@
-Day 14 - Hash IveDoS
-gTRqjiankrEOJYBzeLvYLJZuJqKIgirnTEJjCac
+Day 14 - Hash KGXqJU
+OCPGUqWhxRClHIyKkrcnZTfMUb
