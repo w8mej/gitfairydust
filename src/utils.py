@@ -1,2 +1,2 @@
-Day 14 - Hash BOAqOR
-QQQFITZbacOpnOlzPBvbYeHXVWDwigOeXzmHTTemTctebQUOujcwOBGyZXbEqMsSotzLVsdrKglBphNbPPZgtiuWVPtP
+Day 14 - Hash sGEcfm
+oXFqJaSPMWhEUYvCPlaCcDGxbfdEleUWryA
