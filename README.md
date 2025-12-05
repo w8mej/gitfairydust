@@ -1,2 +1,2 @@
-Day 14 - Hash nnLvgt
-NBKTtrnHuFNvWJlJkjzhlDpEgiKZFZoMglPdPSaAOjuCOSxPIhTNOwNwfkSSruWhjfEVqRRietOZcUUgtkEKVKlaGRBH
+Day 14 - Hash mmSQqs
+fYGlcRKOwLJzEXNkfGSJGjiwchaGiSAIu
