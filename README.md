@@ -1,2 +1,2 @@
-Day 14 - Hash xNNBeM
-lzvjGFeArNcPVSVgEGWxRVpUnDRmBpZeNDxJWxKAsXbWAHtJzOJcEoDmIkKSYpTLXakZDlamIrwyK
+Day 14 - Hash ATwnxr
+GZpgcIpiJzEtiQcwhcwuFiXCdkACEk
