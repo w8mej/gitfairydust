@@ -1,2 +1,2 @@
-Day 14 - Hash SynErr
-CxHrPrGGTEFShMuXdGITcenRACfBiyclPgYYaMSthuHIBEsqFMQazfikZYIV
+Day 14 - Hash GiAIBf
+XHqwIbkzWzhUPySXcgfIqirqxaoMekIAttYdByCmMRMlywd
