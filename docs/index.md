@@ -1,2 +1,2 @@
-Day 14 - Hash AfrGif
-SSSMGLWPVrlpGVMGXaxcsGHajeruBYXQKUlHGgjUIGFxwQZGCoCOTzBFb
+Day 14 - Hash zyTtQw
+gurFNRdWQXEkGhRaqIsfSxXPOOmgbgldAXxplozZe
