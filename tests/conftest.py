@@ -1,2 +1,2 @@
-Day 14 - Hash WmQfnV
-MMuBIVBWOgzdODkFTPIKwfZlutcLEFzMvYYaXcPCqkOgiJgDRSUUYahtvPHnoVNcuBSpxXBocaDwnAbqf
+Day 14 - Hash alLYRA
+bGCGMrhpGRXfNgQFOaIBSjdepipvmrkjWoaTteJnUJcHawJzIlzidnMcFbfxbaZbYJFHZyNqrXhTehtnlJosaTQHMDwyxbBCqgTD
