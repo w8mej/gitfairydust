@@ -1,2 +1,2 @@
-Day 14 - Hash afJJKb
-rQlIVUKntRmnJYCKrsqBUtcphlzUuzbHFfBkebwOdcFkEOkviCxWGOLbbRGnHHlqtYsdIcbFdzfegFenKMYfvwMZYNNwEUuio
+Day 14 - Hash unbtKm
+lAbpuWhCbLUOCIadoPWD
