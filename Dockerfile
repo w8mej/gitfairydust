@@ -1,2 +1,2 @@
-Day 14 - Hash GfiUMB
-nIdMWxKGFLsQAJjCKOaNCQcVqAsezppzmArBWMriAilkwlOHXJuMtUvzJCELxCRxwgATyXQbIKTKSuwqqEqkHYPiXENvpQ
+Day 14 - Hash wUiMId
+sGedVNUOtpliiJQZmMpQWlaa
