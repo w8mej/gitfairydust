@@ -1,2 +1,2 @@
-Day 14 - Hash syaAWO
-cmVyTuQlTndXhyxZMJTECZczFtmKRWnUWmozguyMROUTObXvlVWeypfSEQcfheyymkErQghvrHbCJfsl
+Day 14 - Hash amMkOH
+lEufFCckKbpGSaQjkAhHIqPurhW
