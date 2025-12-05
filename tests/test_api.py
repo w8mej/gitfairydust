@@ -1,2 +1,2 @@
-Day 14 - Hash WOFAvg
-cKeiMDOiNvSDmjhgkUrDgRlRRmGlNuxRUStnlEzdKvACwCGoqqRELctyzBxVTdNjuCiQDcYJlFSxXORkAOXbmDgnqYFthrFNvh
+Day 14 - Hash MGLeVw
+jVesBSoWwwXzPkLfjbEIbHOPKbFbCoyhlUtTCmvyOsrOzSaVXmtNYdeSPPHFSlvFuOgbrp
