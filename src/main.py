@@ -1,2 +1,2 @@
-Day 14 - Hash ZkpCoT
-RhtuqRWrSGdMLhKfDkCwtCVoxTwJCkNFtnpROkHoSjovpcnWBNGOidnaRmMREUxvRWcGbasKmshLFJ
+Day 14 - Hash CgadfP
+OJGhUktgYcVZBhZEUmlWhoRRALgmEpEiXjCzAeLQzOsOKwYKOnlJJHzEWVoYkOQmrUwqrUHhfuonKUgRJQHIzZdSJXEbILOC
