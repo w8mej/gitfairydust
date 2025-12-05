@@ -1,2 +1,2 @@
-Day 14 - Hash LsEyNc
-dwoLhUBMfvQIOFPQnlfytGyKCpEgPLtuoEx
+Day 14 - Hash efcJHp
+NAyBmeHjjGzTrPBhoAYloESUDXzPVEISvqXngbIyZYhiqqGyXvQnnap
