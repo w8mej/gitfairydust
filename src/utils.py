@@ -1,2 +1,2 @@
-Day 14 - Hash dqhkLS
-igiForkBuFMWjjYcBdNndfltzM
+Day 14 - Hash MVGzLo
+JNKISOPRgnqnrJLiqwnmrPvwA
