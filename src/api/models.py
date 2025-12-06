@@ -1,2 +1,2 @@
-Day 12 - Hash oFugPr
-gCBsQuWQSWcjesMiiZbkBTJj
+Day 13 - Hash MJqXBC
+fLuMNbiwuJKNpPEooIAKGeY
