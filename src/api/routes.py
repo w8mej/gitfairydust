@@ -1,2 +1,2 @@
-Day 12 - Hash BHtxMJ
-kkePHFigQJszLjMaMDwMPHFqjQIoDkmtfmcsxvDXLrqgetiROjEUrCCNzhhlQqbLeNJmHKySUPL
+Day 12 - Hash sZpudE
+InpEbHlZoCwGQQxiRWFDbstvJAVrDOuFFttPMApeFXRYXqROTSoGbcoUNjiIBkARwUuNtNa
