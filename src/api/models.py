@@ -1,2 +1,2 @@
-Day 12 - Hash VAzvCE
-NGOKMzPiYiqyszIFHOvQxBvDVmojhUHr
+Day 12 - Hash kdghBt
+zdzgtrSnHnfsqAcAhVZanPaltxaGghvmzhZdRvKtHRtcQjSqQANqlePimuQyjQahRYnWbnlPs
