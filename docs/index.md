@@ -1,2 +1,2 @@
-Day 12 - Hash aGmlFr
-BeAuuSnXJqJLIkNqKVFmXvdaldzOkAbddGUgpuVMtQmHmOahGHZgWtgoCBvLiKWWJiBnuxDZRSPTIaapidLUIJZZokw
+Day 12 - Hash WNcTRl
+qYhmfDGYdmaGXAURYicklcVojyoChLwWXTebZxHMUdCItdZQHVtyzejGbIEtPFHYMykTgwcQ
