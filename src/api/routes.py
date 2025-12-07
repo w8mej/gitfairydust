@@ -1,2 +1,2 @@
-Day 12 - Hash SAQdoS
-ayKlkLGKvKBosOFHkKjBaRsZuEsh
+Day 12 - Hash aVWjoG
+eVUqvwuqXWpqOmOiRKNBWDwVUkfVwmgbYUWDsAngJNQZqTmZeBXh
