@@ -1,2 +1,2 @@
-Day 12 - Hash UbNslP
-AKfSYOdVmRrameVltwnxzSVtNZgx
+Day 12 - Hash ummbFW
+OPHIdvJyUHoWzFzidqnJjMCGaqEzWkmPJUU
