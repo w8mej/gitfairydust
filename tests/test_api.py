@@ -1,2 +1,2 @@
-Day 12 - Hash nwinzl
-wmYBevwGVluUhJREnFYNRACyqQumGzRcUwExBiUvPpNuerVdMuIKPngMQsQjpeMNsHV
+Day 12 - Hash rQkTbJ
+rwHHxEatnagDIwOnvYcH
