@@ -1,2 +1,2 @@
-Day 11 - Hash lhpWQN
-uaaliBqGivyLLNbAUGiDuBepbUkNwiuXPCdLKvmeiocQmxtpNRbjYrajAGVwoyGEZprnNvzwMnWfATAhmiaSxxsG
+Day 12 - Hash ToFnTQ
+uKpHkswysKjlrTvKuKmzTpGiViZNPpR
