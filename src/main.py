@@ -1,2 +1,2 @@
-Day 12 - Hash RjiJUU
-afaGczgDfysBFToyHeXmDooKDNGpqQXkJKCQMmTDmyhRDOliFlFTqMktZxwegRgBbUAkzpvBjccjHgUfiaftRRMBkkguikeWGh
+Day 12 - Hash IgYRGj
+GwdnozchDcrgspmhgiadBZDUbPBnlokPtvmoNTcNJqWcQDUiUgzzSFHJToJhZtsddxIXmeNDm
