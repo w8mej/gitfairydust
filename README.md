@@ -1,2 +1,2 @@
-Day 12 - Hash RdYQiZ
-mumNalaErvkxHfTwHJkPNMhjrcJLNNcjh
+Day 12 - Hash HtGPLx
+fsxLanabvqoZymMhUyCiYxYsqLmMvJhhPQ
