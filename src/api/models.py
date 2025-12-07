@@ -1,2 +1,2 @@
-Day 12 - Hash kdghBt
-zdzgtrSnHnfsqAcAhVZanPaltxaGghvmzhZdRvKtHRtcQjSqQANqlePimuQyjQahRYnWbnlPs
+Day 12 - Hash NDehGw
+ShnsxWOJRuPKSBAELwbQHMYgKJPhGJsZcQVbTK
