@@ -1,2 +1,2 @@
-Day 12 - Hash GDSKIl
-wRPdnKxOghrtEfaEBwRnlfdYwqaKZZnPcHBgQXEDLZRjtzKAeRugyGUpXjNiotpnczBosoDebpzudnSbpCvIArfnSHrh
+Day 12 - Hash SnwVKD
+zDKrAyDsNLULSFQwZeidkkYuRGDSRlziNOzLiKXWjYNhalZYeJueDcVcuOsnCTGO
