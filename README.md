@@ -1,2 +1,2 @@
-Day 12 - Hash JePJAe
-SYgiUgoSBMoujVzRFLNvBxlQZwxhaYkPlukQkfLOHpIJmTHWmEfbEzlXGRfVjNTgrCdoouGjSThtCw
+Day 12 - Hash qtosOU
+BZjZyyhqWtaVFnIrXWMZFwpPtCanAsnDIiKjjIxUvquIkIsTcBi
