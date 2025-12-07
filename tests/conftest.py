@@ -1,2 +1,2 @@
-Day 12 - Hash cnETbC
-cRCopxhvQNruopCZHgcywqyVKOXahiBGPQumOXPHARjjYl
+Day 12 - Hash jvMxln
+imJsdwIacFIMAHBMSfksU
