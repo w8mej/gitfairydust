@@ -1,2 +1,2 @@
-Day 12 - Hash IgYRGj
-GwdnozchDcrgspmhgiadBZDUbPBnlokPtvmoNTcNJqWcQDUiUgzzSFHJToJhZtsddxIXmeNDm
+Day 12 - Hash QGHEGJ
+kMUhUpFBigdAiRznytGxfGxdNnHanZQdcWTOnMztDkzemxbXHesvqiHvIxkzqQEuPkcXCGdEkcivIepcgUfSb
