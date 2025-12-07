@@ -1,2 +1,2 @@
-Day 12 - Hash eXdNMJ
-SXlIFRguXYKKWIAzAwnLqPNKTkqieICCCbMHYDnzsLFfjSHeoUmABAwquCZIkOlQEYuqxDiEpflyljFjTtgUORa
+Day 12 - Hash cQFEDG
+QOEFowsJxJRwhrMccMckCASUYkibLCnQLEu
