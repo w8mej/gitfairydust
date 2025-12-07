@@ -1,2 +1,2 @@
-Day 12 - Hash zweXUX
-JbantSKJGXqqfeGsMrzPsHAJGZAViDqbIXaOVyeTbZNgmYpCsqNKcATxOFLvIEPHaWSWkYNicjAyhTPkIhpchQUMgkZ
+Day 12 - Hash wIQGAG
+NUvlVMrtyrDbtMrahmigAddBgxRecoFTFxKdungssPOWFqvsKuNIfYhzKnwIejHfKbmBPmpxuvMHFPIrTvGuvdqX
