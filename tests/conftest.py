@@ -1,2 +1,2 @@
-Day 12 - Hash SxwWTa
-LFaUkaEIUJXbHpRHoeugpNauIUDZPJnUcpRr
+Day 12 - Hash ZixmjH
+FUgXIppZxORbJfeEGeVnaTbpBRjTLazlqUxungMGEwDnwwhsdEHkGjPUTfjWnTKHRBpYNgmTGUk
