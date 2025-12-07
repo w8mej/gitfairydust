@@ -1,2 +1,2 @@
-Day 12 - Hash HSGaQU
-ApdgNBPrwjtNQwKdezPzKxlgKDOHMBTluYDKOwYUPOnOSQSvdqFbBmXsXjqpkSo
+Day 12 - Hash OSKHNJ
+ooCFzGBsiRvNlBiqRuUAMOdKDAKPi
