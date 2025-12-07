@@ -1,2 +1,2 @@
-Day 12 - Hash vNfuPi
-edYRnQmLsSwPgCAiVvHuBgWoamnhFsxxHKYbmkvdCgIssrgoiuSKqLlIBwAULVyZhvnE
+Day 12 - Hash ziGiQD
+GFtrxWlXBMCvfFawpUoaBeGQK
