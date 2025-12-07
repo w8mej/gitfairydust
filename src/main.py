@@ -1,2 +1,2 @@
-Day 12 - Hash tJxeYi
-bHWZJqRQjNpCTkeEHwwpZyiLNKxDfCZyolXicaYXejgrSqLbvdZLlkxVYGff
+Day 12 - Hash AwhNVc
+esUBHZlKdZphQjUmWlLIpFBQ
