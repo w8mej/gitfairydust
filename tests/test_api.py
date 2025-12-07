@@ -1,2 +1,2 @@
-Day 12 - Hash oppypk
-uzVGzAydAWGOlstSJbiPCHuCXyBhHhrZmhRJaiPnBXvJUpIaypsnMinteLOdGRUBnscZjjh
+Day 12 - Hash MgrEsu
+VnCVVMVNjmBTXNmhAuhjaWbDjjMLvhcdmVotOmbmZoMMJmBGOpdrTLdMUhcYxkFucIAMxMYmK
