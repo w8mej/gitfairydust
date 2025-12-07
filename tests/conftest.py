@@ -1,2 +1,2 @@
-Day 12 - Hash JaPlmL
-CiPuynWxaLQLQQbymBBBHtgFVOlhnAwmHYxEplW
+Day 12 - Hash NFoisC
+AhaLSXmtsrggONYBFEnPVB
