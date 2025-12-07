@@ -1,2 +1,2 @@
-Day 12 - Hash lniXba
-JvDIOUMUGwTdJNNDfnwWovBhSlv
+Day 12 - Hash aAAMpT
+yhicsbIvjWpSDFBaOIkvoKkqoVjyePdhAsv
