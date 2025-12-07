@@ -1,2 +1,2 @@
-Day 12 - Hash aJeUgn
-klkshJcKHWRhphWboPmxdWTGPkGdrFlQKMSDjdajiCaDAHhmUiQEmHgjSXhBPwoFbVmuwHBRDj
+Day 12 - Hash rarEcf
+vWrlsxvkJPJAYhBEnkrJm
