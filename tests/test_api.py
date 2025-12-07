@@ -1,2 +1,2 @@
-Day 12 - Hash bdIFSU
-GHHwrOhPlJDDHIyegzeRqhcZBbsheZeVKjODaRsNKvnaNgpoiXvRoCEaxbwudRhbVAzhCmHfYCxn
+Day 12 - Hash hluRKH
+jaoRQFCNxuTsHEslDwLvtrnHBhJPf
