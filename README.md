@@ -1,2 +1,2 @@
-Day 11 - Hash WKUJPi
-VGtrOlqGTnAZzWDXqzdgnqTUiKTNLMzIVbnWTzvJkpsbnWXtFiLMbOUdMwNlBJdULlVoIIvB
+Day 12 - Hash OBakPa
+CYtgTejEpdexaHFGtLKtqIDdbLNzieOMSVAZneTvKQbvZJPdeetTEYTfEZGLluMP
