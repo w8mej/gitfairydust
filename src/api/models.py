@@ -1,2 +1,2 @@
-Day 12 - Hash etLOgM
-ArBrnzXdsgaTJKzYZfVpIIXtXsWiyJnTlWcbZcZrpLhZ
+Day 12 - Hash BhmGup
+xAUYbRUmubTxiIXFhniqUfAR
