@@ -1,2 +1,2 @@
-Day 12 - Hash hEHMPD
-SNWcUAfbLKmyIWItBznAngyxQSWhAxdpCCqmOCS
+Day 12 - Hash fwUzLT
+bvpPZiuAFuBQJvCGQdwzFIFNTQzWfWKOSaSqrwDPLEXGchevzMTYZppTCzuDbAqVoVseZcgrgyicrJqnhwLxbTsOmgM
