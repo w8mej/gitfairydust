@@ -1,2 +1,2 @@
-Day 12 - Hash cmucyA
-oaPWgCzalMPWzMafjrIWuPiJEpQXqUPAyBGRJCSquhzPJWFtySLxitLyvKYmcgKsYTVcdZidLzWPHmUVPxZhJQaaxLcPUS
+Day 12 - Hash lLvlzk
+drQdnSKCPWbqTEtuVStIvsrhygttdwSRvKrwcXJulntGoQHYaCHSUkWPapnyzKBVZQrChGAFcnKSSiNGdi
