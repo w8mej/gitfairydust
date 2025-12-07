@@ -1,2 +1,2 @@
-Day 12 - Hash WCmpeJ
-FTMUbssybHMWEIdMIoIePwLTypdigHNpdcLWONwTdJkmQqNjbGUExACSBvSzLIJumImAVFepCMctlfOtBhPThVIzMziXkLUEFX
+Day 12 - Hash jzCzKR
+eygTETsxqvgqkKlSmBluDLzqNLXOVCdkhgLfZXQfgAhthZynrMorQjbSiGNXurwAGjSLkVuJxHrrkI
