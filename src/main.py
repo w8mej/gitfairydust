@@ -1,2 +1,2 @@
-Day 12 - Hash xDGsMI
-buPgxssSxSzCInTLytROFLVhsdcONrMqIYsPlACHJmdaZyjt
+Day 12 - Hash UbNslP
+AKfSYOdVmRrameVltwnxzSVtNZgx
