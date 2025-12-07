@@ -1,2 +1,2 @@
-Day 12 - Hash OEtRtQ
-oxUkHsjOjgoqZPmyvvHJBCAIEYMqrgkciMC
+Day 12 - Hash OXAZqL
+miSlJGRRmREKHaCfZnUIcULDtiOXLwdDtIOHpFfHvzinuTMnsBhsQfxVCVYQPvIApHMHQdZfVouCLrdDRLM
