@@ -1,2 +1,2 @@
-Day 12 - Hash vsSlhN
-keGdlzbppRSnKaaUHcBscibzqJbAhyWeCTiCWcHyqyliWtIgPykxsjwGVMTheoWVZBWYVQlng
+Day 12 - Hash vGssCV
+uNYzJWNqAITDnFyfRCJGJKOLUqqthxUGkJQp
