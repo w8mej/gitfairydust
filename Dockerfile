@@ -1,2 +1,2 @@
-Day 12 - Hash nWsuNn
-oHmkNgikvfLVFaeXFSocTAfPJIqtnbEJSGEtLQVDAya
+Day 12 - Hash zFjMhY
+BAKOUjRJWkdVHcnZZtBpHQ
