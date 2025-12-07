@@ -1,2 +1,2 @@
-Day 12 - Hash wIQGAG
-NUvlVMrtyrDbtMrahmigAddBgxRecoFTFxKdungssPOWFqvsKuNIfYhzKnwIejHfKbmBPmpxuvMHFPIrTvGuvdqX
+Day 12 - Hash oIZyEA
+ipAaSzBNEcokgZemOrecqAyArbrAqyPFjgVsFXKPcdGlFAfaQbUBmbyCvBuJAsvHffzxkFrOsWqbQ
