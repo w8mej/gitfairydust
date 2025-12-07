@@ -1,2 +1,2 @@
-Day 12 - Hash bvZNOJ
-ofkxQtVMRcraBEWQfxDXqfqnHxlD
+Day 12 - Hash IzsAJB
+LRxBdRVPVXlEravzygUbN
