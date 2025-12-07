@@ -1,2 +1,2 @@
-Day 12 - Hash aqfCCP
-jXgtEkbDpysvgTZLTdDQhJySNEVE
+Day 12 - Hash vNfuPi
+edYRnQmLsSwPgCAiVvHuBgWoamnhFsxxHKYbmkvdCgIssrgoiuSKqLlIBwAULVyZhvnE
