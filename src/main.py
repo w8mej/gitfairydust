@@ -1,2 +1,2 @@
-Day 12 - Hash UXQZUE
-WAivqDLQxGfwTuBIghxorFykvyezHWrvGmqNdnNiYFfhIZVGcITzgB
+Day 12 - Hash EneyXg
+JZFKBenMsYfERQJyCTxbIMVptJPXZSqEMZENDj
