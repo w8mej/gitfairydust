@@ -1,2 +1,2 @@
-Day 12 - Hash dKUeGM
-LsoZZabCzOGktstWBrtoEDstXa
+Day 12 - Hash UhKGCX
+fosniWsjmazSwKrDGjSVYFySWOHKaQLPObnoNLmy
