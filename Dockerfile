@@ -1,2 +1,2 @@
-Day 12 - Hash UdwLOc
-TozkqBxhiOxrCnwjXTCrLWWTyCBDDIJVtGMJUzUyxUqDIHTNHJyycnFqQNESCDN
+Day 12 - Hash GDSKIl
+wRPdnKxOghrtEfaEBwRnlfdYwqaKZZnPcHBgQXEDLZRjtzKAeRugyGUpXjNiotpnczBosoDebpzudnSbpCvIArfnSHrh
