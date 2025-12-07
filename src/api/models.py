@@ -1,2 +1,2 @@
-Day 12 - Hash lLvlzk
-drQdnSKCPWbqTEtuVStIvsrhygttdwSRvKrwcXJulntGoQHYaCHSUkWPapnyzKBVZQrChGAFcnKSSiNGdi
+Day 12 - Hash BrdVDP
+xNlognHJNgWosltZdbvZhSFlpuYXawWzXLaqnXsWBpCtmrjgu
