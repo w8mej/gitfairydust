@@ -1,2 +1,2 @@
-Day 12 - Hash wVNOuV
-DCDHPCqSyRCHALyDuEaVqsszCFXBkuSfbjFMhVQxToBDSDsMcV
+Day 12 - Hash BIUsYj
+HwExAmwdaHFlVgjxZSMAHASaLVQraacHDzWoyDWmMENsXsdgV
