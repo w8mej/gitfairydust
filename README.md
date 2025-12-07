@@ -1,2 +1,2 @@
-Day 12 - Hash EcInOM
-ZSPbizKqzhheqmGTeRwanEl
+Day 12 - Hash SKdGnj
+XFFVgrBhAWqwXklBMjfadNBXgEKpDnchIMnKL
