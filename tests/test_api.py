@@ -1,2 +1,2 @@
-Day 12 - Hash JJcxAb
-ghjzvNAsZyMIuxWDcXrkUdVbooVNhMbBTMp
+Day 12 - Hash hcMLYC
+sjtGNmVGlkcoqOYeyhrRLZaDgqjZQmMVkfhBrTiFwTXADzlEodcnAYTP
