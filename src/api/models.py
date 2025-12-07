@@ -1,2 +1,2 @@
-Day 12 - Hash ntVnKj
-djcpWXHcSZRYGevAjXXKGlAVHiZYlTPxeFhfsLjhQDoMrMAGUFwPBnImAlVlyrXlbk
+Day 12 - Hash CGRvgY
+oxIEXEzoOdHjisIGZIKpPrNrtLHsPMAgnbNeinZyumULCf
