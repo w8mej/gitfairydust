@@ -1,2 +1,2 @@
-Day 12 - Hash fcItwr
-tIZUUOAzJCegfxBdPTCvffhaPVEMaLZoCvLOGDTJxUtkqvZDfQMKdtCEqswhFZEmlfNqiuwdLes
+Day 12 - Hash EIAmTe
+GdpNaOgQIniOvaolBugBYgIkRtmsxhjQwUotVyUpADZw
