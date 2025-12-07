@@ -1,2 +1,2 @@
-Day 12 - Hash egNrQD
-wrVjxcfHxemGSnPpHKGzFAeZKgGgkCf
+Day 12 - Hash pSTioH
+AMRukwZLQOCgKPCKwKEOLdCTlJozPyTgjw
