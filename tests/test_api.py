@@ -1,2 +1,2 @@
-Day 12 - Hash McesKy
-JyLuAubJeYhyZqljXjgaxRcTJtlaGFQKhHtdantSXlaaFgXnnMJsgWvouZTWMtSPuzhKm
+Day 12 - Hash RNtNsV
+StrJrebfwIMwjCAUSWOguIRZXcRjetOCnkFSuQsGXCLAQCsq
