@@ -1,2 +1,2 @@
-Day 12 - Hash qtosOU
-BZjZyyhqWtaVFnIrXWMZFwpPtCanAsnDIiKjjIxUvquIkIsTcBi
+Day 12 - Hash AOqlBs
+OMczzkgUGJWTTZuFovyDUuZiFSdfDudQQqUGgYciWhuBWGEiBMBBaEBgYeeouosjnyEElwXsAmmbWjkU
