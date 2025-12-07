@@ -1,2 +1,2 @@
-Day 12 - Hash xwOcCS
-avoEJcIZfIcIrLFXFrgSJyfTTHG
+Day 12 - Hash oWuwCr
+GGJqGNWxtMqhefNzZvrFPasQbinBHDDFQJdtmUXguBdNNNVCansTyaHcKUBxIzlzFglBzbiqNetzKtOmxc
