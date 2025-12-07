@@ -1,2 +1,2 @@
-Day 12 - Hash SKdGnj
-XFFVgrBhAWqwXklBMjfadNBXgEKpDnchIMnKL
+Day 12 - Hash fcItwr
+tIZUUOAzJCegfxBdPTCvffhaPVEMaLZoCvLOGDTJxUtkqvZDfQMKdtCEqswhFZEmlfNqiuwdLes
