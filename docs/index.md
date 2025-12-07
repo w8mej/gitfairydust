@@ -1,2 +1,2 @@
-Day 12 - Hash FBnwNB
-lWlJlmWmNelStDbCGksIsHHNSUEUAByUKaMpFFruwqLDhHlkCAPFFikjUeFlgAI
+Day 12 - Hash GnplZY
+ItFkvIDXKzoCNAaqgsGRnKnodvFGmvaxwMiAUMyouDtuUHI
