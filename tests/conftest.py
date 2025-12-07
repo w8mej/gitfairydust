@@ -1,2 +1,2 @@
-Day 12 - Hash ZixmjH
-FUgXIppZxORbJfeEGeVnaTbpBRjTLazlqUxungMGEwDnwwhsdEHkGjPUTfjWnTKHRBpYNgmTGUk
+Day 12 - Hash sIniWs
+QjmxHMUvyLfzMPIgNHNCUDnrFQRREUjnSUNvIvoEYJfSddZuTdPKbiCzoGdoOezPZzkeUKWIedw
