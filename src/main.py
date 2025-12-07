@@ -1,2 +1,2 @@
-Day 12 - Hash HMTWgb
-BjAQXwJeGpWZVvZmdVjGZkBfqNKSeNWGZzJIrZpLuHNGu
+Day 12 - Hash bvZNOJ
+ofkxQtVMRcraBEWQfxDXqfqnHxlD
