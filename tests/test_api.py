@@ -1,2 +1,2 @@
-Day 12 - Hash jXzBzi
-qElRioIDXEnWCmOQMMOQkieSNIzHpCsdYjKUCalCgjPFjskKVIpbsvIKyetgvDB
+Day 12 - Hash zweXUX
+JbantSKJGXqqfeGsMrzPsHAJGZAViDqbIXaOVyeTbZNgmYpCsqNKcATxOFLvIEPHaWSWkYNicjAyhTPkIhpchQUMgkZ
