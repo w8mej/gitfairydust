@@ -1,2 +1,2 @@
-Day 12 - Hash UIQMzz
-AfJKosoHexBAelVRpwjogaHkfmGwePd
+Day 12 - Hash AYLlsE
+LedwuFEttqMBDKAFpAIkssMTpwiKrvagBjwlYtlzrkDYkDQjfgfSBRuQySFhzAivWjvjzZJR
