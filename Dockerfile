@@ -1,2 +1,2 @@
-Day 12 - Hash pjjfCa
-MhArpGpVUOTqLpeBPrZdJPgQpGvyaaHjlmhTFxaHAedejAHXMEqvTiqdeCAjCYNkfpZgdAVWVEVEuRWPYcTDWZttkjBYpnFvFKd
+Day 12 - Hash FdSEiT
+nvKwHAqsJjyMJIegLFDrzjKWsaqPbtDiJCwLdLPoQehhJxiggQDZimyElQ
