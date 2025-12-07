@@ -1,2 +1,2 @@
-Day 12 - Hash mLHwSj
-bqYkcfysovSlbahyCxnVYrcZBSqUDlMAqBXdssXUZJgQROQsMJfCTEMpKfBhDNq
+Day 12 - Hash ukbbZZ
+rqRpLNUsTBcCQoUqKPBOUMalztUOUoLBNVJFjkydsNvOsdyPfCXyTbDHBUrYRwfKFZKLqwfxVlxerLNBQpyWdiiMxawH
