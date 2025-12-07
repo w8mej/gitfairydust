@@ -1,2 +1,2 @@
-Day 12 - Hash zFjMhY
-BAKOUjRJWkdVHcnZZtBpHQ
+Day 12 - Hash pPzFaG
+EBIVeVqWydcSIPrajlnQZxYPmDFHqQpNbwIbahUHtIHEDJUSuDfzEvuBnNFize
