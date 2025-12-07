@@ -1,2 +1,2 @@
-Day 12 - Hash khMLIK
-SJaWNfoaiKZzZmjerixGGysUqQWqOVtCaJmGasXqiZbOmWHqOgxRjZOOVoTORaYyaDNYIXLWVysqsvrMITjpUbkYEqaZpeFUQ
+Day 12 - Hash cnOcdv
+vAeOIInkXqScEtfaJobyMevJtlSsCIjcyzaqhgJOstBgQxpkQVwWtXIiBxiC
