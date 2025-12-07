@@ -1,2 +1,2 @@
-Day 12 - Hash hfkksN
-zDCGPBuCNKxhWdlOYBnzvmfMCoHPNVLIbNtYzgIyMnLGZJaXorWEp
+Day 12 - Hash JJcxAb
+ghjzvNAsZyMIuxWDcXrkUdVbooVNhMbBTMp
