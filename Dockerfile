@@ -1,2 +1,2 @@
-Day 12 - Hash MDWKHS
-hrJpzIuoYOGJIaczfAueGNvyCImjwqMLUbhHTpSAxdMJnCbCafkGcNqwOksaieUX
+Day 12 - Hash dlKiXR
+uiQAxGkSZIHfFEXZGyvzDOPuJbMrcphnpTUiamHkhVnNAQiRmCpQuXtyekr
