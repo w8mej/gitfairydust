@@ -1,2 +1,2 @@
-Day 12 - Hash jRznVm
-JphvXPSUSIhcUdWXcIlnbrvRJVgZZKjCGXZIglujUdQuxhqCvAvzhFU
+Day 12 - Hash gWynFn
+hFThGghAIwrCJWHYKpbXPX
