@@ -1,2 +1,2 @@
-Day 12 - Hash KiGPfZ
-yDIelpZPNYRQxMtuzdergnmfSoppcftINAIxrvEZyhZjmQcIiaqqSncepXPWSdMgxBuFdzfgDTOOZcTyzaNComhJOKaUTvuQumNw
+Day 12 - Hash JLKipC
+ZdRyRsBoVvFYaswpKjQJqRwHQnpG
