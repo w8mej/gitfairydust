@@ -1,2 +1,2 @@
-Day 12 - Hash IzsAJB
-LRxBdRVPVXlEravzygUbN
+Day 12 - Hash lexLGo
+yqMygwyXWNwKEuCuOozDZAPCIyEiIEZuVZCYrQLJssdZmiorkvDecYFoDmyYwqlGKcOmYkBBiBwcerTVNlLsnFfupfnLLw
