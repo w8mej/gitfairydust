@@ -1,2 +1,2 @@
-Day 12 - Hash rtfkVj
-qcqrDYUDMEzGDNglViJJDBSvvtUZSvuCqGkBATFVsXt
+Day 12 - Hash hgKduo
+UqvINYuXYBrxGeOzAnIugsefOAZrjHXJtCHUpOfbrUvMFb
