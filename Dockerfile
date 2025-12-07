@@ -1,2 +1,2 @@
-Day 12 - Hash pfgEyd
-PvxqXqIKxdHOMbdDwMbWRgLutClmAmzrekCELZODAexhNfauisyNUllgLXGCmLUuVjPOjgQSpgPbRklAfTSqadPSwbfUGl
+Day 12 - Hash BduQIE
+fffmioMBGVINBfraWHjBMzbzLUWtmtfaEeouuZogMNmkLLcEeiTjEgQ
