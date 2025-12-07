@@ -1,2 +1,2 @@
-Day 12 - Hash smoTEY
-THfdVGNHkanHfrpmRxatHSHAeUrcfcOJJsSOyjnTTTCVNBAvQUBmsUeyADganKHsxcaQgRx
+Day 12 - Hash ryWkvT
+dsOdMUwMOfTYRUNnbztciiuqfSqbszzyynW
