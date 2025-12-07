@@ -1,2 +1,2 @@
-Day 12 - Hash oSLDHQ
-BzrdkNsLdMrWnAJeuJVnXRymVkKZuZankdcrmXmuyjurHfcpCejFAmsNTdyLHPvxYdvmoYnCMHkmIpgah
+Day 12 - Hash TwrilC
+dtszZGOFZeOwdCNmVvWhLsUXiLCraKnisFxZobIBXxqqaiaFOtvjgWTCAGoktMSTqf
