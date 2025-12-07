@@ -1,2 +1,2 @@
-Day 12 - Hash JNaAsM
-CuGjCmbSqgbNBsZWSRweiTvlhBwmuNwLEpsRGtgpfGgTPpDZwpvCkzZzrPTxpHLyHBBEXVolHyunNppXWxUuuCVYbr
+Day 12 - Hash LaMBWr
+mHXwdTxsfuKQhiiEmpHmSxQQpqBhnoHfdfsiFjCMOddXREhEhVQl
