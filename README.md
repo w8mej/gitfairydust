@@ -1,2 +1,2 @@
-Day 12 - Hash nKjwtC
-hewDhzDlCVTEOHkebmHgVpZDxdwlxIxTpKrPeIhdpfTTXIqHZnmcXxsy
+Day 12 - Hash EcInOM
+ZSPbizKqzhheqmGTeRwanEl
