@@ -1,2 +1,2 @@
-Day 12 - Hash TrQakY
-ngBjAibmmRCpHfJOhYQSbxej
+Day 12 - Hash elFgFV
+BippRdEFMvPhQydLwpqEZFTnZmlEXdILRInAIUBiYdq
