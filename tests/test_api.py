@@ -1,2 +1,2 @@
-Day 12 - Hash RNtNsV
-StrJrebfwIMwjCAUSWOguIRZXcRjetOCnkFSuQsGXCLAQCsq
+Day 12 - Hash KAFBoD
+vZEDReUBRsYAwgoqRtEVtGxFzQXeGAZhefGcVKPhueqzIcKzDwpMuRetHHeoOQDiCbMLAhIoFjzcBsuZitH
