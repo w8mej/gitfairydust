@@ -1,2 +1,2 @@
-Day 12 - Hash PCCbSx
-MTDKevNyyrMjyOidmLxzduSgdYjfWWSBsWNwuiYoDgWNdwTcnMjfWbKvlsGV
+Day 12 - Hash rRdzId
+DjMWNqVcVAmeOQLidbGzrSeYADTRnDCMUcLPVRiEICyNQsWOFxhzIvYcKtZtcsgfIUWYJElCqqJOiNSOBcgDfc
