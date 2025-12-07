@@ -1,2 +1,2 @@
-Day 12 - Hash gAFwJx
-nTARgcVYGRcVwnlyvPJQS
+Day 12 - Hash bIssqn
+cZkcsniYSUOogpnvsfHZpBgcHbmyImZoHkEaGcfD
