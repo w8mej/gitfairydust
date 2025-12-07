@@ -1,2 +1,2 @@
-Day 12 - Hash xoAaXk
-ngMeAaHWxMcEMFDxbfGnUUCqvvOgfyoZHwHiVwNlTeRYLpnxMsmbYbYkCvZYCOqcrtXHpnUpiKRDXLYfagOZATPJkzW
+Day 12 - Hash kjTQJf
+vjSIVOwNhDHinrZzIPxyhjOJhQkunggGQBosr
