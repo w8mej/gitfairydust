@@ -1,2 +1,2 @@
-Day 12 - Hash pkfWuB
-peNHPYWwznqakoJPJCQuQOLUTevPGKFjLthcPrdnRDgGQCOqLqCgQvUzVNvDjCpjMzWKdviizGjoyWRvOLivDpNhXCJbh
+Day 12 - Hash VAzvCE
+NGOKMzPiYiqyszIFHOvQxBvDVmojhUHr
