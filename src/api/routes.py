@@ -1,2 +1,2 @@
-Day 12 - Hash VBQdzt
-zBZcydEBnfaEEBrtOwYlgvSiQRcLfGWiBrQgiArWXZCLXmmIUZwoptGirNoVteVfNvnr
+Day 12 - Hash mHNkfe
+BKeKAXDBMHEpnEtKOOZkZGlZbubzSXsRRsFBXJHZhAIJryZUradFnFtIVHToWP
