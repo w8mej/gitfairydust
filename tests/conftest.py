@@ -1,2 +1,2 @@
-Day 12 - Hash Bbdive
-DRKOAYtTrYVaNbxmxEzWYqpXDWXVOjMOkhzP
+Day 12 - Hash SxwWTa
+LFaUkaEIUJXbHpRHoeugpNauIUDZPJnUcpRr
