@@ -1,2 +1,2 @@
-Day 12 - Hash ZTEtAY
-tPNDaEyFtdFGHZbHkZvXULzPnaELwjsZeqfxxSYhmoRrZJZmHUpbfBMpRJSlhEYqUXdacZcCHY
+Day 12 - Hash jkDnlE
+bIDvKrScbBUzTGWAToOnqpXtWlqapcguYGOxPLDuhLqVBfzWIqBFwtOXSAZQ
