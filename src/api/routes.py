@@ -1,2 +1,2 @@
-Day 12 - Hash dBYAJW
-FMtrXAgpMZJMHdVxogkNIDrjMbi
+Day 12 - Hash zuqdHj
+kbfxPLDYcepTvlbQPSGryK
