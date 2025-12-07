@@ -1,2 +1,2 @@
-Day 12 - Hash mhLqzu
-eKLAoZlQCfvKaJmbxRaqkyTEVYhlPCqUUbljHBuuDaAlAifyQjQIAjSvEOtAQspigqiaziMmqbMaqRXecKRaLFCHa
+Day 12 - Hash lfffcD
+noXojoeAHgOvpovbcIiefCuCCRnNAHRknKGPyxsXscXHINZxaXnXUyOPMQqCJVqeuegewHgdjuUmpYKVuTQkZWDdK
