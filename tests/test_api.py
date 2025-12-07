@@ -1,2 +1,2 @@
-Day 12 - Hash BDYTLJ
-bslIpMtVsPrqpFuOBAspIlbuznSJriDv
+Day 12 - Hash OKwAHx
+RtqElCIrrztHDiDBldwVupiFgRvLfmOCcYAPxFahlPeGonoqFFOzKnHWhuLEYsCHmbtwtBYIrPnWewZNXAhzYPGER
