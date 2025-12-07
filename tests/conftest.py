@@ -1,2 +1,2 @@
-Day 12 - Hash bgtrBF
-EXhVveTWNthEjhSNnhwlkgcJSSRZIpgXolIARBbWvipqBpdiUHuKRxEsWnheTXRIiDIqYsAHbf
+Day 12 - Hash wVNOuV
+DCDHPCqSyRCHALyDuEaVqsszCFXBkuSfbjFMhVQxToBDSDsMcV
