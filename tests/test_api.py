@@ -1,2 +1,2 @@
-Day 12 - Hash IStKUc
-ZdAmICDmJKeISBzPCrBoEVARelGdovXOYocjkbxEkzAuYJsJNxNBtrAzJknKlkzxKIuFmakaUvQwhjxdgkroNhdNlLGIfu
+Day 12 - Hash WWzWRL
+BIMVQtcVxzpuvHwiOhaDqhOGzrQiPvFhEEYuxBnpUAtjvoIkIQdZircdPxkuUxNPrxOjrYudyvsByWztqnoNvPHOJtKiLIEqKTW
