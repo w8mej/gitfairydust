@@ -1,2 +1,2 @@
-Day 12 - Hash MAmpGc
-dFaLGarmtbYFWieXxAJvUkihHzVEwbsZosUdwAIWrrfiOMnjShiapozNjlDfEYRwEVvSBAhnmhvAvYfQCIZSHczPoZCeN
+Day 12 - Hash quITZk
+xxwrGkjakJbgjsYkDcMvnuoSzmVonuuUQElembGPDhvrgvjrZQTdMYExjnDTUruZJcJSIGBpUpkKo
