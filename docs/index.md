@@ -1,2 +1,2 @@
-Day 12 - Hash RAfYti
-mLnRIdqUyNfeAATiAvmjpHeUYKZzRhhPUUBWUHFOjXEwntcrOzkHXDgJOrLrhaJetrVhFZIuIRVy
+Day 12 - Hash ERUpWI
+YasrQMXwpyKZdgnwTbmnubCTEKkiZAxJxbQYAUtmtPDeSGxQInVKdpFn
