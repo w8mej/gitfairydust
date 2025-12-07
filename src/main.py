@@ -1,2 +1,2 @@
-Day 12 - Hash czZTnO
-wZCajzSfFLcDHTOebDVYFtcTnSajlnmFncFRtEpoucIrDgUnhkatcuJikqbOpPhHi
+Day 12 - Hash nDaEtV
+PJakPoLQlEAloBAyGbAAQdjmwydAY
