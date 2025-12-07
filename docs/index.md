@@ -1,2 +1,2 @@
-Day 12 - Hash wwsqjX
-sziUJbvDRQFQxUgPjtkWfMuCiwsJcqMRufidGV
+Day 12 - Hash FDnoWn
+sYNIntFLfjeRZPMmENnEnWXvxiDlctOKtapnFZXSkITazgyHCTYAxsaaBrJknCnIBoXSwbJJALshmVrKhiQ
