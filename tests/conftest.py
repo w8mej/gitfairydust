@@ -1,2 +1,2 @@
-Day 12 - Hash foskhX
-RsPlQySlIdpgTHtFYGKktnyJctHTVWeeMaCBWOyQeizdFgSvNqfu
+Day 12 - Hash BcAxgC
+MkAkHJLqLwiZDrsxNDFXVISLbUAXCDpocOrMiTgmaRMwEvZXIHTSTIWQNQcxCpElNBPAwOgZEYy
