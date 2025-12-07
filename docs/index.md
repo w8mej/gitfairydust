@@ -1,2 +1,2 @@
-Day 11 - Hash ovDBaO
-QQkwCeHPjjNawFQLSTZaQIz
+Day 12 - Hash vsEsnt
+fGLbhqJWcDRkWnLZDdLlvjXMGrDuEQbtkUWCqqKgnJFZBEifHIXqjlhSFlDuiJPUQpvDjptiirAVdUAEbfmPSJOyYTGUaU
