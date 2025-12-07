@@ -1,2 +1,2 @@
-Day 12 - Hash bBAkRV
-pmRvcStkSxeYnLInGvWujvmiibTKASFeolXVvLBUDuHqbVILiReQeCUBjLNErrTmqJNXKjHNRPzzdhfwITCEOa
+Day 12 - Hash azVntg
+wJRoSkOZgEmFeoAGNOpgJMJCUsGGEvpNOmlqv
