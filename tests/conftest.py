@@ -1,2 +1,2 @@
-Day 12 - Hash dSxwvw
-SxqVFXUOIKrNgxjvpJOnmGMGsNCztREwQRmUqvhCoSLpThoiJNNKwyhtuKQuYVA
+Day 12 - Hash TgRaUv
+ktLjMSBEsBgYAOThxCMDnSiyLCJhokwfQyiqlPGlOiUohfsAERnWno
