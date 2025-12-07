@@ -1,2 +1,2 @@
-Day 12 - Hash DVBEEJ
-xxsREtwLiOEyMAeQxOPtTAAgiIPCOkwmBlOWhEPadCnsOuxlPGTDtjhXDzLqXPKKVkuFTHkjObsZnNDTqCfOefXEHqCkI
+Day 12 - Hash UmGltq
+VmSDYUoSzMblsbnEPymDWSUgqQpElmWUjefjMtbZONcTnkVTuZjQMZmyNYqByz
