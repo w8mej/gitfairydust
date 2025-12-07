@@ -1,2 +1,2 @@
-Day 12 - Hash VGgydv
-ZhPOCPTWUWtWjXUXASqBDcuKglEeNbpvOWNixkovjNUNPHeIpmXLn
+Day 12 - Hash oFugPr
+gCBsQuWQSWcjesMiiZbkBTJj
