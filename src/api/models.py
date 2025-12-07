@@ -1,2 +1,2 @@
-Day 12 - Hash BiURUQ
-ZuDgqIRdfWufhpTaEtedjRqBNbkhXhHHtCMLwCQnoeQcoHCDqDrbAwzWtImqyoBSHD
+Day 12 - Hash VHRFqR
+WjJzfgSjVmnUrJsksYSgUxqfyCzyGxBIaCcLWDQCXltBCMBstJPBYnKLbHannE
