@@ -1,2 +1,2 @@
-Day 11 - Hash aOCgbw
-jUjzilrePmVxgpwQPxJdXeRSBScfWmKDomGOHUpaTWpiwF
+Day 12 - Hash ZNbvDj
+YfNfNJxHbpFzAjUmFsPNjQIESZtwRix
