@@ -1,2 +1,2 @@
-Day 12 - Hash AQMQjS
-ddFSJVRQTuMdsxQWlhELAsLigrdIoXnXLeOdgjMfWOebzDiHrkDZxRcRBKAW
+Day 12 - Hash EZjwrO
+ijQCDuIhMNdvjQkLWQezvVaSHlYrrIkbHTXdVOacdhSRDQEHsrPgWNCvAfPyCnvvUFtoMxHbgnGicmEUVEV
