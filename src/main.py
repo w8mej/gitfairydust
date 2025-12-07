@@ -1,2 +1,2 @@
-Day 12 - Hash oLiIlc
-tPwywRLPVdpDlfvgiSzTrXKqTPSkJKPmfCbgENBawRpGJGaUWCndshYcVyPZNBJNniDdrJdNiqqmvSQkhZozNngm
+Day 12 - Hash dKUeGM
+LsoZZabCzOGktstWBrtoEDstXa
