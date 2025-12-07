@@ -1,2 +1,2 @@
-Day 12 - Hash rZRqig
-PQMlyDYPGFCPSRPAwHvWnygWwyUUGjeWXbSWVnIhV
+Day 12 - Hash nVxYLn
+iGXPTnoeDIAJguLUexIeGIlqtBBXiDturUpKrqlnyOtXzGYVgRdNRwyWoViMukYzIDJWbonpcYZEbw
