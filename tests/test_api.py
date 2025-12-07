@@ -1,2 +1,2 @@
-Day 12 - Hash zKufkV
-swknkAqGDMgdVwhyXODSELALPdSealmxalvvVsNHEVKHtyKfGdxgHwqBADyKgzREiCxQkEJkvBvjwOwaZoryNbEFd
+Day 12 - Hash jYfPtA
+mPYSDsZsfooWFCandyJOwxjdroObDZdZfIVrmjyEMSxcYmSizOHjpdI
