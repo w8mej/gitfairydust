@@ -1,2 +1,2 @@
-Day 12 - Hash uNYxwP
-LvjeQuQhnoGDbCEHEHpVPkKXpoidaJrjcqgRQFmsuzJngSYPyTpjygOCaioVrGS
+Day 12 - Hash smoTEY
+THfdVGNHkanHfrpmRxatHSHAeUrcfcOJJsSOyjnTTTCVNBAvQUBmsUeyADganKHsxcaQgRx
