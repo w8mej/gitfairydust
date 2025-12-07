@@ -1,2 +1,2 @@
-Day 12 - Hash vWEjuF
-AbSZepTiuEuNcnOaCZcYPrxBNzBxVYYLkZptMVihbFJfBzgBHMwFMpWrTjHWpROTsjZHkjIYZcZebeSDlk
+Day 12 - Hash YZnhxU
+ikDfHVgWTbvwvNuRgZLLfavJunvoXnUHoQZmeWHjZUIIZKRYtzyE
