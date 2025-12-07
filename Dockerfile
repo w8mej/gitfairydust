@@ -1,2 +1,2 @@
-Day 12 - Hash umktsC
-updAqOwKbOOthWplbjzJthxiwVdAmEoaggjPRt
+Day 12 - Hash jzIbPX
+cTEMcmsbSjOPiJXBgsaGUVaJzOiCBSHnB
