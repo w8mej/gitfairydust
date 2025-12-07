@@ -1,2 +1,2 @@
-Day 12 - Hash AWgVZK
-plwicpXItDZjhdsqbDAuPjdQDWvxuOyDpFeozFWIadZoXkeIDTbrqIEp
+Day 12 - Hash mXayZf
+FHJrVwkmYXFCzxTSPLQRGxWbMOLkzWgsIOvc
