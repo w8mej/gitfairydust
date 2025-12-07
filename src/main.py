@@ -1,2 +1,2 @@
-Day 12 - Hash OIegKK
-mwxPrLJhuOxXHBfSgWMHmHVdDySCOKQLuOLTSERUiRfmkjEPRtipNawCywykcKfvQpGAzIxYIdfLjGqrgHAbFouenCzWflOV
+Day 12 - Hash uWTuiJ
+kQGtNnTlnNMUDJLhFZJRXUWddmhQXeddctjELemFvazWLnPuBhlwuYPuVfBuDnzxnjNSLVjmpVWWqZZQDEVOkFtyKaoz
