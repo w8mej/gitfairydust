@@ -1,2 +1,2 @@
-Day 12 - Hash qmfMYG
-uXzsbjDvNvAXXDCMmPEQjcEIluHiPDgNGueJgQeiqXWwlwlGfAKzDmaGcaCOVxpWWTJZgSaIQxGPKRdDiLfsZ
+Day 12 - Hash JNaAsM
+CuGjCmbSqgbNBsZWSRweiTvlhBwmuNwLEpsRGtgpfGgTPpDZwpvCkzZzrPTxpHLyHBBEXVolHyunNppXWxUuuCVYbr
