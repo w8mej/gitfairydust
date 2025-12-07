@@ -1,2 +1,2 @@
-Day 12 - Hash NEPzUT
-SlpPDrqFmLlYOcxejVUkejIzWBlSZbDpMzttlhPDAaFTrUqyhFsmxbpnBzSR
+Day 12 - Hash VVMVZh
+jZpwqEPBrLZbwiuwQXffpyLniqBxTFbguwqyMlXpKbzLTWLjVoJ
