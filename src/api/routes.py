@@ -1,2 +1,2 @@
-Day 12 - Hash jaWIlU
-xwMFSZnlFSfaDmbYKXdJhNNuPKspVjBCrjZhRNAsggGfYcun
+Day 12 - Hash JuRrOw
+cjBtgqkQYFmdHcdSAIKCkHBGASPczuLwL
