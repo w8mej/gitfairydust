@@ -1,2 +1,2 @@
-Day 12 - Hash lxTCYE
-wYgjRgmsGSWppBdvqFQrTUPINoxfLpvFwSPwzziudExzzngpTOUpvzSWAgaFTMPulTgudRTpkmhpEDGThEKbAlOvCYoGus
+Day 12 - Hash RAfYti
+mLnRIdqUyNfeAATiAvmjpHeUYKZzRhhPUUBWUHFOjXEwntcrOzkHXDgJOrLrhaJetrVhFZIuIRVy
