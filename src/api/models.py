@@ -1,2 +1,2 @@
-Day 12 - Hash NDehGw
-ShnsxWOJRuPKSBAELwbQHMYgKJPhGJsZcQVbTK
+Day 12 - Hash lZMNSA
+XCbUuHMlbVyAhouAbikLlGUAMOmspclsJZConcpgWjbCNyEZbnVwOGJ
