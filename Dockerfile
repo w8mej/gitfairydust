@@ -1,2 +1,2 @@
-Day 12 - Hash FzRWNI
-cSUzKwmoAcJffDUrPPvrNQcBWsZip
+Day 12 - Hash pjjfCa
+MhArpGpVUOTqLpeBPrZdJPgQpGvyaaHjlmhTFxaHAedejAHXMEqvTiqdeCAjCYNkfpZgdAVWVEVEuRWPYcTDWZttkjBYpnFvFKd
