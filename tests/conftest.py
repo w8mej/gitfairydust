@@ -1,2 +1,2 @@
-Day 12 - Hash azVntg
-wJRoSkOZgEmFeoAGNOpgJMJCUsGGEvpNOmlqv
+Day 12 - Hash BekaYs
+jHCPeMGzhPyvXJNCjEdLqVdRhCPMKKHNMcevvMEzByfnuvwyLWbpXqEECdqOJtGfsOAyOLvaAoYLjqIxJQtLB
