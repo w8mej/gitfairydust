@@ -1,2 +1,2 @@
-Day 11 - Hash XDZiya
-iXliZLPllZPyhxcQKFYxFDmrnztYxmBrUKmN
+Day 12 - Hash ArOELI
+cDfaMxsAGJbhjLdHgWmhgMToLpftZVnJrVHASYxZdqlefnttsPkOwFCOmJOScYwWyADyYBcDz
