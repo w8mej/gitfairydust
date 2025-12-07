@@ -1,2 +1,2 @@
-Day 12 - Hash ZbiAcE
-ezIkKWdtpQQBghqYOBGNakuHhTtuOVeXPHyBakQzFxFbDjExGVlQXCWNkWIYAToPbUKDUySuVbWFNDoEDEUVJPLHox
+Day 12 - Hash zTauay
+TQVWkaTGxismwyHHBEPyjcfgpt
