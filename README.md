@@ -1,2 +1,2 @@
-Day 12 - Hash AOqlBs
-OMczzkgUGJWTTZuFovyDUuZiFSdfDudQQqUGgYciWhuBWGEiBMBBaEBgYeeouosjnyEElwXsAmmbWjkU
+Day 12 - Hash NEPzUT
+SlpPDrqFmLlYOcxejVUkejIzWBlSZbDpMzttlhPDAaFTrUqyhFsmxbpnBzSR
