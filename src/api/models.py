@@ -1,2 +1,2 @@
-Day 12 - Hash BhmGup
-xAUYbRUmubTxiIXFhniqUfAR
+Day 12 - Hash PRXBGX
+dtMlFvILBJuVEHDQsIfoeapbXFEPwToZQyDpMSWQCmJlaSLAUusQkcNRudn
