@@ -1,2 +1,2 @@
-Day 12 - Hash ArOELI
-cDfaMxsAGJbhjLdHgWmhgMToLpftZVnJrVHASYxZdqlefnttsPkOwFCOmJOScYwWyADyYBcDz
+Day 12 - Hash pkfWuB
+peNHPYWwznqakoJPJCQuQOLUTevPGKFjLthcPrdnRDgGQCOqLqCgQvUzVNvDjCpjMzWKdviizGjoyWRvOLivDpNhXCJbh
