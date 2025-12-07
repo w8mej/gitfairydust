@@ -1,2 +1,2 @@
-Day 12 - Hash AkqMzc
-QckrgWxdzlqoBiXIKSofQBiyLJquZazBoRElKIqcZQsZAsujtVDHluLtkVHGVrevG
+Day 12 - Hash tZNtls
+nVIcScaEqxfoTIQConSYNLvthxzPJohWVheCcfflHVKFvnAgHGdPawsZAJu
