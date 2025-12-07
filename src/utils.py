@@ -1,2 +1,2 @@
-Day 12 - Hash DDCczL
-WxNRfyzwSyCKpDuSXeLgDDgXiOPdRCSgqsbIJAjCBdiIAQCgDglngjZAPFHmdCHtlgaKZzAEFxgxL
+Day 12 - Hash QZHvlx
+nyGUYPaxjkraTwDuyAYXOpwsbnBOVbpvGrmKtcNSKxIGRDPPcAHKFbESPwm
