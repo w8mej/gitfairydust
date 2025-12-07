@@ -1,2 +1,2 @@
-Day 12 - Hash OXAZqL
-miSlJGRRmREKHaCfZnUIcULDtiOXLwdDtIOHpFfHvzinuTMnsBhsQfxVCVYQPvIApHMHQdZfVouCLrdDRLM
+Day 12 - Hash qmfMYG
+uXzsbjDvNvAXXDCMmPEQjcEIluHiPDgNGueJgQeiqXWwlwlGfAKzDmaGcaCOVxpWWTJZgSaIQxGPKRdDiLfsZ
