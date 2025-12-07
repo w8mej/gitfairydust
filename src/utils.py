@@ -1,2 +1,2 @@
-Day 12 - Hash dFIrEM
-wrHCUPISuQDbnzWOsvxCdDKVDOPUjBUIEziefkebjvZgsXoAWvrRBGCvdRvXEexW
+Day 12 - Hash hhHJpF
+wNAnJzhyKRQgfMdamuINzDypEOQLJdOOYmBnKkcPQftBVnWMZmrAIEDpX
