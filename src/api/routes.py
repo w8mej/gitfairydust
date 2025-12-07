@@ -1,2 +1,2 @@
-Day 12 - Hash UDkbWm
-gwwYxFwYvtdnzTYTYzCOUqDuGzkRPXZZMrcmFmJVimHMYbQUkNKGgsXPGoxMIynxzFRlsttDyGLRLCsNPbpWWpuxxmyMpUw
+Day 12 - Hash WwcXew
+ZaYgVHywFNdfJYhCzKgEDRfvfwUREGHwwlNUQarnmisDmpdOsbntYPYKTvnPfEJhgvh
