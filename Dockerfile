@@ -1,2 +1,2 @@
-Day 12 - Hash ZNbvDj
-YfNfNJxHbpFzAjUmFsPNjQIESZtwRix
+Day 12 - Hash umktsC
+updAqOwKbOOthWplbjzJthxiwVdAmEoaggjPRt
