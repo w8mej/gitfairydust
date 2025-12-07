@@ -1,2 +1,2 @@
-Day 12 - Hash NIMthF
-UFVlTWKkFZfHXRJaMYPPpFIaSASWQUYXklAPiYqYkcfYUPSMLdtddTNsxOhWfhXAOOPTUbjeRQvJYGTxSnqKVytPOLEEfbwLpRW
+Day 12 - Hash AWgVZK
+plwicpXItDZjhdsqbDAuPjdQDWvxuOyDpFeozFWIadZoXkeIDTbrqIEp
