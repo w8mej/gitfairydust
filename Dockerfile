@@ -1,2 +1,2 @@
-Day 12 - Hash nLXHue
-WlTKUFBGFpNzErxXJHeoKpvucroKVyXOEaVVup
+Day 12 - Hash OlBByH
+ojKzahMlATfljwyEClFcoi
