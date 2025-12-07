@@ -1,2 +1,2 @@
-Day 12 - Hash JjJLkl
-AJUllyaGAHwqCdHBUqfmJwwoUxuSMVcrHSYAKYngmxjSRCpwNBvgOahIGjCmNRl
+Day 12 - Hash mtpkJm
+sgsPSfXxDybycamtOtFUHmTUpZtgHahXlHoxUhQRWtlhPXkcZtZnmHwEqJUCWIrnlXfG
