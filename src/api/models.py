@@ -1,2 +1,2 @@
-Day 12 - Hash MdAYIz
-hQzHmmoSaasguDDwAFkoqVMAlDQsZojHyoFsybDmUrRsNJKUCrXvtuXNcRiPmynZBhKjsyJSdZDjiYiLqNFzjCSapdESwR
+Day 12 - Hash smDJZN
+CprPBTOcPMQDbjgueWPWEZFAzlFABMgwDHoZUOKWyskFLzwUwfOnhUqDkjcQXKGQoDDULrvCNQLKAUsOJB
