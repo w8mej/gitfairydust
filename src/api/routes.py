@@ -1,2 +1,2 @@
-Day 12 - Hash LcOXFs
-uLidprAMHBvVwJQTUqVwOIXQoLVDVZaoFrdxJ
+Day 12 - Hash VzVgsS
+qqRsobDZogURAGXEGFcmyCsnQOgtTIifytHOfoGmGYPDfFEbMuzwYMVunVuQqpb
