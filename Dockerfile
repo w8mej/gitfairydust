@@ -1,2 +1,2 @@
-Day 12 - Hash nVxYLn
-iGXPTnoeDIAJguLUexIeGIlqtBBXiDturUpKrqlnyOtXzGYVgRdNRwyWoViMukYzIDJWbonpcYZEbw
+Day 12 - Hash YWYVLM
+BSUFMDuvYYSWSSqrCranspJlgVShnjldHlFaKNzWgKtTehFVzgEPAEezeqzOsTatIMtYlXpwcCHfPQFQbiZfa
