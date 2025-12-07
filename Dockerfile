@@ -1,2 +1,2 @@
-Day 12 - Hash BEGCpT
-QFsQXUNUPIYMFVmfpzQbeFsagwjReZWrIDawNG
+Day 12 - Hash DOHanu
+gtIIkuGqiMHqQTrvyfCVTZicVrHBCBnpzpSSaM
