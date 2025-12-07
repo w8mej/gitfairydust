@@ -1,2 +1,2 @@
-Day 12 - Hash XIIlKa
-rFJdnmcCSVZlNKTrkeEUVmoqwastkKbcOqNDtfNXUKaVParEyIqmVIazwOVdJSfYEiwJzSwVQdkBMbhMotLvKNwtIWNlOMQut
+Day 12 - Hash PhNDqQ
+sQVfFnwQuMduTIQsSUlaeONQCHZMLj
