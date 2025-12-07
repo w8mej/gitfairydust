@@ -1,2 +1,2 @@
-Day 12 - Hash LMeotg
-phuMRHxzNDtaZzFWzUPabNkoRgljyWCfAiaViMyTbmnbkVBtbhYptelPphNaBxCqNuAsmBAMZKPP
+Day 12 - Hash kdLYmi
+PFaqpTUKVqdGvifDrkWZtHtRthpYdHjIBvrLmoMRkkawIExppkFTgmAFKCT
