@@ -1,2 +1,2 @@
-Day 12 - Hash TgRaUv
-ktLjMSBEsBgYAOThxCMDnSiyLCJhokwfQyiqlPGlOiUohfsAERnWno
+Day 12 - Hash mjjteb
+gEaVNotNWTwJKxanyaMXPYXVYVbQldWwLQnvEvghZGKrvE
