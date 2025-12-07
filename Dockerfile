@@ -1,2 +1,2 @@
-Day 12 - Hash FdSEiT
-nvKwHAqsJjyMJIegLFDrzjKWsaqPbtDiJCwLdLPoQehhJxiggQDZimyElQ
+Day 12 - Hash WfmOPf
+rlSicfkGEKJqViijVwVDSQGKkomTZsKmwDhEqjGRVdNMVGHJsLGySApAFDtxfYaRMNLkoGkalLccqthsBvvMebtSaNIIGOlqnr
