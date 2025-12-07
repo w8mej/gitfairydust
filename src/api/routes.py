@@ -1,2 +1,2 @@
-Day 12 - Hash KvWWnQ
-BGcUsKYohDxYwujkTiQaQKLRcXGI
+Day 12 - Hash VkYWIZ
+tTjFFKmmlBMbSgVWlgEoiqDKGtAUxalktdkYENlovcJoA
