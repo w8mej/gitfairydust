@@ -1,2 +1,2 @@
-Day 12 - Hash aVWjoG
-eVUqvwuqXWpqOmOiRKNBWDwVUkfVwmgbYUWDsAngJNQZqTmZeBXh
+Day 12 - Hash BHtxMJ
+kkePHFigQJszLjMaMDwMPHFqjQIoDkmtfmcsxvDXLrqgetiROjEUrCCNzhhlQqbLeNJmHKySUPL
