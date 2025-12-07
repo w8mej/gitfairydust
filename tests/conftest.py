@@ -1,2 +1,2 @@
-Day 12 - Hash XgdzAa
-lmRZhChORuDTREEzYhPOwgWebVJyJLyMTbmABdCLHfkcMQHembXtUDfdPyouirBRSAHCFbTcHqhXCwJuMhZpmvGJJmYw
+Day 12 - Hash kRGVAh
+cvuBirAiGinScBYfmvJgHXqQJuyDRxtkFcFEKumngrawCULnkqHYrDMCTByafiqQzAEXMxptBFzNXXnbuFT
