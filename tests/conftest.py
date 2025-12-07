@@ -1,2 +1,2 @@
-Day 12 - Hash BekaYs
-jHCPeMGzhPyvXJNCjEdLqVdRhCPMKKHNMcevvMEzByfnuvwyLWbpXqEECdqOJtGfsOAyOLvaAoYLjqIxJQtLB
+Day 12 - Hash bgtrBF
+EXhVveTWNthEjhSNnhwlkgcJSSRZIpgXolIARBbWvipqBpdiUHuKRxEsWnheTXRIiDIqYsAHbf
