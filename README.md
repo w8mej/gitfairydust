@@ -1,2 +1,2 @@
-Day 12 - Hash DScbkl
-yXNVbEYZceQcwUhWBCiTYCVxsEFYLGUdVNGnuECnRxAeIBlopEZGRc
+Day 12 - Hash Rocaxs
+BTLHmVnDWKOEryuNXXUa
