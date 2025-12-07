@@ -1,2 +1,2 @@
-Day 12 - Hash vDwXZw
-iedVOnzSiCCvJktQsgFsREdNUkAEzwyWzItCEayQZSOIZRobdFBYvwZhVSaBzAcmBhgleMujeVsDDaAqrIKsaxusnNnxarc
+Day 12 - Hash BiURUQ
+ZuDgqIRdfWufhpTaEtedjRqBNbkhXhHHtCMLwCQnoeQcoHCDqDrbAwzWtImqyoBSHD
