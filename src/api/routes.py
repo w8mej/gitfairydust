@@ -1,2 +1,2 @@
-Day 12 - Hash giXwxq
-FIgkwSBMmyKfkKZDXuvyvjKEhUyGoMjxbOBnpybhkPlvBTsYKUkyyfSohXFegrDHDvuAOgfgQZXrHbbcAtmLNVLxMjfxhpapmMto
+Day 12 - Hash dMsFqW
+JuSKsLbyYxcphzfgpfDgsoIQDhOPPMZxPxrtbOVsMbcchtGprptSFsWeZnfxXZxnIoScNyEL
