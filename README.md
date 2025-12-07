@@ -1,2 +1,2 @@
-Day 12 - Hash FftpAB
-ircLJQhQyenmDzkdSaTYsTxOkqLAgAfsCbqWySaayqIzYyrojhvxjzkNtibrfEOwCqtExwRl
+Day 12 - Hash jXqlxO
+mKvBEgZKUZkatefgYoEJpjru
