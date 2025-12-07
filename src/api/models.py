@@ -1,2 +1,2 @@
-Day 12 - Hash cQimkG
-wTItGHXhITQcgajBDjrWzRUJyKWAqkxOBMmiSwymdKjHvEiMvvkeGUsLSjpuHcIlWHAmMCWsxbRuGFqCBVzku
+Day 12 - Hash MAmpGc
+dFaLGarmtbYFWieXxAJvUkihHzVEwbsZosUdwAIWrrfiOMnjShiapozNjlDfEYRwEVvSBAhnmhvAvYfQCIZSHczPoZCeN
