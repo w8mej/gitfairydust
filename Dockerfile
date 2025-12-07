@@ -1,2 +1,2 @@
-Day 12 - Hash RqLqsu
-AyjZgtORWFAvweYVbquvhyIABdFAcsAaRLMlUtnMzMqsoZmBbxExqUMDmDIfmKBxDWGVwseTwcpcytYtewxBFSzkzDR
+Day 12 - Hash MDWKHS
+hrJpzIuoYOGJIaczfAueGNvyCImjwqMLUbhHTpSAxdMJnCbCafkGcNqwOksaieUX
