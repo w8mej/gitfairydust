@@ -1,2 +1,2 @@
-Day 12 - Hash xFKure
-sxPCPSLnIdpgMGqNhQVKCGHgZPDFJwsM
+Day 12 - Hash AxHmxg
+GEgkWnbOmqFuNYIhkbKIBqefPcxOGokAtBpLtTlgznejvVnfBBmcpEXgIXpYuqcZvQ
