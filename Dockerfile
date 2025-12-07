@@ -1,2 +1,2 @@
-Day 12 - Hash RGfkAK
-fntZuhEDwLGpXTLCRtBRusYJpNmVQOjYQNQEYFuexaYGVNIQUxvIYnVcpet
+Day 12 - Hash hGLYJe
+hufrhSktmyUvaeXbzaYeUrEcciWAkKPXxmhEKLFbAjfshStYdBAcIXoZxyZIhHQicFUdUhGYhaPGoXATGRUkqodUEhmMZBpHju
