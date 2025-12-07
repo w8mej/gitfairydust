@@ -1,2 +1,2 @@
-Day 12 - Hash QGHEGJ
-kMUhUpFBigdAiRznytGxfGxdNnHanZQdcWTOnMztDkzemxbXHesvqiHvIxkzqQEuPkcXCGdEkcivIepcgUfSb
+Day 12 - Hash riKsoi
+HanIcBBsLHWGCtnnPJlioNILpznsdPcbbLPgivwCgveyqsKHfFKHPnAwogoqhKlRXstheNbrfyyre
