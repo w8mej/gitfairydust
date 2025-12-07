@@ -1,2 +1,2 @@
-Day 12 - Hash aAAMpT
-yhicsbIvjWpSDFBaOIkvoKkqoVjyePdhAsv
+Day 12 - Hash gAFwJx
+nTARgcVYGRcVwnlyvPJQS
