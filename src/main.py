@@ -1,2 +1,2 @@
-Day 12 - Hash lexLGo
-yqMygwyXWNwKEuCuOozDZAPCIyEiIEZuVZCYrQLJssdZmiorkvDecYFoDmyYwqlGKcOmYkBBiBwcerTVNlLsnFfupfnLLw
+Day 12 - Hash JHDTEj
+bjvReJZLClbwcjgZwrsBuxpPRemfmgeVifdEpGAaGuhEflPIkgeUrTypcxxk
