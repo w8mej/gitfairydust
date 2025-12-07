@@ -1,2 +1,2 @@
-Day 12 - Hash SyPVcK
-IxgvfXxJqCEYmEiXWymdVxWCryEojDBlfWlXYgdoFbgRniZqIwtzrInrXusdPUaUisTpkYOWclVXFDVbI
+Day 12 - Hash AzmCLc
+UyigDKnbHMesatYvJvxvyhDXljnrPjmMkXUyJBphenIKGlw
