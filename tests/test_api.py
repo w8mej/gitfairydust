@@ -1,2 +1,2 @@
-Day 12 - Hash kUpqNZ
-anunTLURBLXQbaXTCNTYcJflqqlMlaDryargWoeXrLCSkqaaxRkTowEJuKUkLCBWRBrcTlCREP
+Day 12 - Hash UgqNrE
+OfdUubvPlvJljDiZHVzgraCGhRlFWSWjEm
