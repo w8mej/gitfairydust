@@ -1,2 +1,2 @@
-Day 12 - Hash izLqzl
-NwfiwZBlhXJDvHmwCXiwPxanmUdXyuXBaMmGpGlYAjczJMMyKnOnGGZqXmhnYTxfyMzXGuJjGZkponnIKiSeRucEHsPjzNwcw
+Day 12 - Hash JCJHZE
+CHjadxBDcsGhneyDFsQEQCKkvXDXzFoPwNYLPbiwXCdqsSnFaepjGwCNyecROMHimvXGchYXysHZxzRdkeqgOaHDWz
