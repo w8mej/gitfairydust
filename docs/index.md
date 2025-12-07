@@ -1,2 +1,2 @@
-Day 12 - Hash jkDnlE
-bIDvKrScbBUzTGWAToOnqpXtWlqapcguYGOxPLDuhLqVBfzWIqBFwtOXSAZQ
+Day 12 - Hash aGmlFr
+BeAuuSnXJqJLIkNqKVFmXvdaldzOkAbddGUgpuVMtQmHmOahGHZgWtgoCBvLiKWWJiBnuxDZRSPTIaapidLUIJZZokw
