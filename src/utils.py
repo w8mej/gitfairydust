@@ -1,2 +1,2 @@
-Day 11 - Hash iullcG
-BTvIddfzjfFTwMVHdvdRYcTCjkEouHTQTVqdPJEieXvbKvggUdlSVCjZlxwFfhhEVOHOmtkiIDdTtKbmAYKHTOBc
+Day 12 - Hash zeGUZV
+mLRIBIEAhvmIzLxtBRcQPUvEDqppPdUfbAervCibZiVJTZtQQnxKHB
