@@ -1,2 +1,2 @@
-Day 11 - Hash eaxdWZ
-dFSfPyDMgWjEirbDWWcOTmudcJIXghvqH
+Day 12 - Hash UEwwGh
+PefZKxPSHUbcCjiXuiFxiEakgzosWcJnQwqbPgmVNReRqpPWjSfuiwYHSOMwWxScksfFukqmcJfwiQiSXWSxRxkyRUMnOjC
