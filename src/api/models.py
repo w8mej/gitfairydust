@@ -1,2 +1,2 @@
-Day 12 - Hash lZMNSA
-XCbUuHMlbVyAhouAbikLlGUAMOmspclsJZConcpgWjbCNyEZbnVwOGJ
+Day 12 - Hash AndQyo
+gptGiGVkrLnwDDVBvSqbekhBJIyCmsAXLRHn
