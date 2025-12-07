@@ -1,2 +1,2 @@
-Day 12 - Hash sLPRWx
-vOZxhCqqXyFANGybhUASNKWjRDNLwXCERYXBLjAJNEFJianrvivgNnBdoHouMoeyHpPnuPMLWRtuDoJLhwyQoozvrDgOmyNasr
+Day 12 - Hash NFibeA
+MyYitWwypmhvhmwBJpyufVXSPHrpuJSVrnOrRETpoiVyb
