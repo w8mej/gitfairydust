@@ -1,2 +1,2 @@
-Day 12 - Hash jISnal
-bKFKBdsDtSFOJOacThCBNBbhjKGpngxEzRjoLmZFslvRygVfuqrYRBKQRZpEIBCPajdbBsgjfJLaWlpEiJSCjNNRWFqcHB
+Day 12 - Hash ZwhHzY
+tCRMpWnbNqBRQfyJLBUIWVnlZlUwPOhPsTZgKerwGktxL
