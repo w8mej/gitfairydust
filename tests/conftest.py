@@ -1,2 +1,2 @@
-Day 11 - Hash thKiav
-dGfQdKqkWKlSDQmOBVYyXcaDZmPhxYNWefvhkPscKJPEhvEyqmVnAaWiTYwyjCaQDzyrwEgoFdvcfLVKZkUQYlRCcJP
+Day 12 - Hash vjRlJC
+VpRyQpdWjwoSxqYwSAjddxbuCernxR
