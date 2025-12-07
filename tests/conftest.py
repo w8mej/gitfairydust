@@ -1,2 +1,2 @@
-Day 12 - Hash jYRRBL
-YLGYGAglCHqvgAqXKqWnO
+Day 12 - Hash HPRaXC
+pGoytLNkgBSabXEQcKHmFCrDOFFUSUQiOoxmeBgSOlNjCjxkCaVFlMcmdRGzwkMyRQLDMjFYhsWrYiA
