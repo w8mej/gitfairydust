@@ -1,2 +1,2 @@
-Day 12 - Hash EteWsg
-VuJfDLMAmVHNTaOduLJHXCgSwoyzwROftafRlZzbgetkhfaEMFQNMygROILveuwioBQZXlZvILXBStAlNWpRuCVi
+Day 12 - Hash pTfIKK
+MNNwjZSuItNrkTxLRePrxABBzSXoqoNyEBLVURVdySiroZKqnFAKtEYaUMxrDH
