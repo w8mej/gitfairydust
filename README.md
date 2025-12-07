@@ -1,2 +1,2 @@
-Day 12 - Hash EZjwrO
-ijQCDuIhMNdvjQkLWQezvVaSHlYrrIkbHTXdVOacdhSRDQEHsrPgWNCvAfPyCnvvUFtoMxHbgnGicmEUVEV
+Day 12 - Hash hauiGh
+lRAQrgeUIwpTYobrmVLaUY
