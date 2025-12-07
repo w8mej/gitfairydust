@@ -1,2 +1,2 @@
-Day 12 - Hash dmMYuZ
-ovmSvcDmZBdVoZtYYeLfnmUoFnfaIOyBciKBrKvpQwIkbVlqmexEGiJgfHAVUdp
+Day 12 - Hash WCmpeJ
+FTMUbssybHMWEIdMIoIePwLTypdigHNpdcLWONwTdJkmQqNjbGUExACSBvSzLIJumImAVFepCMctlfOtBhPThVIzMziXkLUEFX
