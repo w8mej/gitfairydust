@@ -1,2 +1,2 @@
-Day 12 - Hash BduQIE
-fffmioMBGVINBfraWHjBMzbzLUWtmtfaEeouuZogMNmkLLcEeiTjEgQ
+Day 12 - Hash Ihicpd
+KfPXsNFoURicDzMQkVtgopQPMFZuwEbTXmBPqMqqw
