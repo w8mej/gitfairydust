@@ -1,2 +1,2 @@
-Day 12 - Hash pTfIKK
-MNNwjZSuItNrkTxLRePrxABBzSXoqoNyEBLVURVdySiroZKqnFAKtEYaUMxrDH
+Day 12 - Hash RjiJUU
+afaGczgDfysBFToyHeXmDooKDNGpqQXkJKCQMmTDmyhRDOliFlFTqMktZxwegRgBbUAkzpvBjccjHgUfiaftRRMBkkguikeWGh
