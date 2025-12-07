@@ -1,2 +1,2 @@
-Day 12 - Hash ujumFn
-uEFWjvhdgNGpHakUfuUUTYCDCCgMAFPfLZMkGtZuoPNbqZxGeWEszjusifuib
+Day 12 - Hash oLiIlc
+tPwywRLPVdpDlfvgiSzTrXKqTPSkJKPmfCbgENBawRpGJGaUWCndshYcVyPZNBJNniDdrJdNiqqmvSQkhZozNngm
