@@ -1,2 +1,2 @@
-Day 12 - Hash MpqFOf
-AMAJASiEoWEGUAnZobPDLGhHrAzdZfDtwxvMsuCmMgkLdNWtiahttrkUAXWIQrInyXzQyQ
+Day 12 - Hash qfbIts
+fKukmokDYMVdTnVjCCpGFSqlfLSirwhaCbqdnrKQMQVUzWqlGacxMFuRkFnESeywjuIUXiWTmFZGtzLthHeyWpPfHScvGBldF
