@@ -1,2 +1,2 @@
-Day 12 - Hash oACdBx
-sgVwEksgkizIVaMtcZIIaYKaIdctjtsQhMYrpJsOtgtcUvUy
+Day 12 - Hash nLyZjc
+DTXhiaYEnPQEhKAxdEbCIdtYWyTOdtcTdWsESZHknvTfMszMELTBRVmuDIEcOOtNRXTIPwVVkkb
