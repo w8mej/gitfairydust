@@ -1,2 +1,2 @@
-Day 12 - Hash ziGiQD
-GFtrxWlXBMCvfFawpUoaBeGQK
+Day 12 - Hash VXZQdt
+QPAyLwPlVqBoRMGiaecwlJFrHcSaxPjCahuz
