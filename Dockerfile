@@ -1,2 +1,2 @@
-Day 12 - Hash Ihicpd
-KfPXsNFoURicDzMQkVtgopQPMFZuwEbTXmBPqMqqw
+Day 12 - Hash aarNHx
+zGkRwDmYLAkhNzzgyEpPZgdOcybyRHTUHlvIngTbXUrGApxuOkObyfiiDfxXhzYzXIdvPqiQJDMzRIsjoHcSDxCjRPYAdSxNpZ
