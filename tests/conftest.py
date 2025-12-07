@@ -1,2 +1,2 @@
-Day 12 - Hash NDiSYw
-VHNgjrYVsBxjMtJBSJLMEvmnFrZkIkorToLrObDvmudNRTQzKVfdlpwYKuVbCyPZgaTOOUDwqAXkRuAOTcicvghvPMbFRvJSB
+Day 12 - Hash NNKtFg
+gJwwfurjGmUILJiFYfFbohMlDYAllDUIVb
