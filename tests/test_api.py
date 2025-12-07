@@ -1,2 +1,2 @@
-Day 12 - Hash WWzWRL
-BIMVQtcVxzpuvHwiOhaDqhOGzrQiPvFhEEYuxBnpUAtjvoIkIQdZircdPxkuUxNPrxOjrYudyvsByWztqnoNvPHOJtKiLIEqKTW
+Day 12 - Hash nwinzl
+wmYBevwGVluUhJREnFYNRACyqQumGzRcUwExBiUvPpNuerVdMuIKPngMQsQjpeMNsHV
