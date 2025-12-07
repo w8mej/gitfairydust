@@ -1,2 +1,2 @@
-Day 12 - Hash SnwVKD
-zDKrAyDsNLULSFQwZeidkkYuRGDSRlziNOzLiKXWjYNhalZYeJueDcVcuOsnCTGO
+Day 12 - Hash eakfSU
+FXJSIhRRSvyrtETQZDkfNaojIcucsUBTFYwwmQfAnumanvMuhTXxTOetPcyeAeDHeTkCUnYwVfPqYlqnHfPLwLXiOBBzT
