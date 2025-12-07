@@ -1,2 +1,2 @@
-Day 12 - Hash McZfHQ
-SQAZncnwUdxPgZhsErehQnxBNzVk
+Day 12 - Hash glnBVp
+pbnVObPhTRotjBphiEJSLVFKWiEXPZuDClHxQwXGytKFOBIr
