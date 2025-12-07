@@ -1,2 +1,2 @@
-Day 12 - Hash JuRrOw
-cjBtgqkQYFmdHcdSAIKCkHBGASPczuLwL
+Day 12 - Hash vAwgHC
+vtBwacVRZGwtWCXkNfslUE
