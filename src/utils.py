@@ -1,2 +1,2 @@
-Day 12 - Hash fwUzLT
-bvpPZiuAFuBQJvCGQdwzFIFNTQzWfWKOSaSqrwDPLEXGchevzMTYZppTCzuDbAqVoVseZcgrgyicrJqnhwLxbTsOmgM
+Day 12 - Hash bmzGWP
+PXuQxJpVeWvjjrVHoKwJsJOVdvyUyveDfvQ
