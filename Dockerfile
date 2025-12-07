@@ -1,2 +1,2 @@
-Day 12 - Hash eakfSU
-FXJSIhRRSvyrtETQZDkfNaojIcucsUBTFYwwmQfAnumanvMuhTXxTOetPcyeAeDHeTkCUnYwVfPqYlqnHfPLwLXiOBBzT
+Day 12 - Hash LOUiId
+RrqmUCBOzUNxwJHXmYlquWdJDnVYVXdFtfdVaiamToISULsUE
