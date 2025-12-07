@@ -1,2 +1,2 @@
-Day 12 - Hash rBjcev
-desUHmVlqMUKjyRtIcIAPxVxhUQclskz
+Day 12 - Hash xSHajD
+gZenjQUVnCqHZaTYSxdFBLwlPpFCoQbgSkJvibjPPYJxKKbVO
