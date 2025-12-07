@@ -1,2 +1,2 @@
-Day 12 - Hash FNvWHU
-jxGLjxijFOMSAlvgqglPOozzSHnjLLBQDaWLhXWCCeBGmjajNxcFEyQoemvl
+Day 12 - Hash znLsTz
+lZMHKolGpogcXWrfrMjpZGUCcrrxHbjiNjBEdYkdyvBuWUoKMmSxztsmkprXVvJUUCPLoBMZFtGuhBsfeNez
