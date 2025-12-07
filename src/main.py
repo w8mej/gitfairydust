@@ -1,2 +1,2 @@
-Day 12 - Hash UdcMFK
-cjvnhwxeRKLSiPdfSorzNYwBYmYRwGqXdQliGhuqdggzffufYIRfeCMQhIexwMOAHbuBAKfSRmsnZASSRmXXwiwZed
+Day 12 - Hash EteWsg
+VuJfDLMAmVHNTaOduLJHXCgSwoyzwROftafRlZzbgetkhfaEMFQNMygROILveuwioBQZXlZvILXBStAlNWpRuCVi
