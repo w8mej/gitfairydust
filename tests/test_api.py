@@ -1,2 +1,2 @@
-Day 12 - Hash UgqNrE
-OfdUubvPlvJljDiZHVzgraCGhRlFWSWjEm
+Day 12 - Hash eXdNMJ
+SXlIFRguXYKKWIAzAwnLqPNKTkqieICCCbMHYDnzsLFfjSHeoUmABAwquCZIkOlQEYuqxDiEpflyljFjTtgUORa
