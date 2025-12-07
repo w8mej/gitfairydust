@@ -1,2 +1,2 @@
-Day 12 - Hash ADjfbj
-TamvSeqWSEYgigNYndMhQCfVVEmqXieMidxcsuXWvJmVRQwiAYhklrOojPCxPZYvwmRHORtuNtLnIzP
+Day 12 - Hash afFHEF
+ZAnStqPWBTAbCVblZocphegXSlRbhsUXQSUFmGIqryWYuEmQMfTYAkrPFOKLgMdJZhVDKcfaCWAkUhCfAxKXGrNxwBCugx
