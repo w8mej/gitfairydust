@@ -1,2 +1,2 @@
-Day 12 - Hash weRNsM
-BWRNriKbgapHWbQNeUCsqnkRDFZevKSXeAZRKGBXzTGCMLTbVfAnLUGdYdeKxeKTpglWWItQkGqKO
+Day 12 - Hash BEGCpT
+QFsQXUNUPIYMFVmfpzQbeFsagwjReZWrIDawNG
