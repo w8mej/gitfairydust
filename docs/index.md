@@ -1,2 +1,2 @@
-Day 12 - Hash jiUAXH
-fiqOXdRUhFRqejMrlQJnnfDEZXxGtwulagIsfSUOMzSxGEAwJXMnMnaacVLBhcxTVeRP
+Day 12 - Hash wwsqjX
+sziUJbvDRQFQxUgPjtkWfMuCiwsJcqMRufidGV
