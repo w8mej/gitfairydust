@@ -1,2 +1,2 @@
-Day 12 - Hash MRialF
-OOMwtuxubSNOjMSDatiUOYiloDtNFqDFeEBoJnYexdPz
+Day 12 - Hash mXZgHh
+lqmKWAdOzFCiMKMQDVJRiYKgtzUmXNFQlBsvupCRzdJuJKWWtyxZvzzwYDHmmhAIwKGykZabqOdQATQGSogtB
