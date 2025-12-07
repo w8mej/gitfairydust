@@ -1,2 +1,2 @@
-Day 12 - Hash mxLoPu
-qFDWaZHlXWrHjfvfpEFLHDBrszhCnTHTzpoAZylVODGgXEDz
+Day 12 - Hash LcOXFs
+uLidprAMHBvVwJQTUqVwOIXQoLVDVZaoFrdxJ
