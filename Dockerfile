@@ -1,2 +1,2 @@
-Day 12 - Hash mDVbtX
-FntHuGRFqbgHFKUIbRLgWlLEmYDpteMZGYlmB
+Day 12 - Hash nWsuNn
+oHmkNgikvfLVFaeXFSocTAfPJIqtnbEJSGEtLQVDAya
