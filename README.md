@@ -1,2 +1,2 @@
-Day 12 - Hash KWTCep
-wKpAArHMdUPLzQOAgcXcJErXcKRGuXaDNNHDwEkYSINyokkREqiPmfrHVWKHcAaYIcgij
+Day 12 - Hash RdYQiZ
+mumNalaErvkxHfTwHJkPNMhjrcJLNNcjh
