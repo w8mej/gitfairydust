@@ -1,2 +1,2 @@
-Day 12 - Hash VNqrxA
-oLZqxmFEZvgTSNwVsKNtEIjZZyZnCFhDnSjevtUVZKXKcBxttdeQnmirMczxlwnNLreYjupqWCbx
+Day 12 - Hash FzRWNI
+cSUzKwmoAcJffDUrPPvrNQcBWsZip
