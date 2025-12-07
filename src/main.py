@@ -1,2 +1,2 @@
-Day 12 - Hash riKsoi
-HanIcBBsLHWGCtnnPJlioNILpznsdPcbbLPgivwCgveyqsKHfFKHPnAwogoqhKlRXstheNbrfyyre
+Day 12 - Hash efNbqx
+hZlyIVztjYjQYJSwAOCzXKvdCzcewPMvmEtDKyoKgwZimkmQysDiyzKwMPsKOQZPztGANAHKcki
