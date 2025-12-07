@@ -1,2 +1,2 @@
-Day 12 - Hash sIniWs
-QjmxHMUvyLfzMPIgNHNCUDnrFQRREUjnSUNvIvoEYJfSddZuTdPKbiCzoGdoOezPZzkeUKWIedw
+Day 12 - Hash JaPlmL
+CiPuynWxaLQLQQbymBBBHtgFVOlhnAwmHYxEplW
