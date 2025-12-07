@@ -1,2 +1,2 @@
-Day 12 - Hash cCjMtQ
-qUeXjIZxYkQJXSLYEOEezzYnVtFWMbWmeDBZkLHnHWCnalbwzeQrlkBaDToWPbLAgkqUAtZIbceSHrdCWoOGbvNV
+Day 12 - Hash nLQmNZ
+MnROjMNnRoVNrPhsUIJZncJV
