@@ -1,2 +1,2 @@
-Day 12 - Hash jcojeh
-QDwxxpuPHgSrArTyVTyVXRZkRvL
+Day 12 - Hash HMTWgb
+BjAQXwJeGpWZVvZmdVjGZkBfqNKSeNWGZzJIrZpLuHNGu
