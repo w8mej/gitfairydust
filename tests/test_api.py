@@ -1,2 +1,2 @@
-Day 12 - Hash lZpLOw
-xvGCnazhBVOsaZLnjeNnBctSbYAunOjRVUJrTNITDirgVjSBbBAClQXDNGZ
+Day 12 - Hash fLxMuo
+uosinzdINxZWqdFuYzFtIKRJlEVJONJXWCvIcOcwZkYkcuXrdzTDGzmT
