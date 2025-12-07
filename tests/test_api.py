@@ -1,2 +1,2 @@
-Day 12 - Hash kMBsAV
-hVQYjkaShVcfJIESLkUkAsmDeawvKewhySVoozHpUvxinrELjrKiLaINVhoKeHcREvuZKToZJdaFnUiIcuXXR
+Day 12 - Hash oSLDHQ
+BzrdkNsLdMrWnAJeuJVnXRymVkKZuZankdcrmXmuyjurHfcpCejFAmsNTdyLHPvxYdvmoYnCMHkmIpgah
