@@ -1,2 +1,2 @@
-Day 12 - Hash CcsGsl
-WCJtFafpQdGdyJrEIhGmtVOczzMpIPfWscJhICUJwbS
+Day 12 - Hash RGfkAK
+fntZuhEDwLGpXTLCRtBRusYJpNmVQOjYQNQEYFuexaYGVNIQUxvIYnVcpet
