@@ -1,2 +1,2 @@
-Day 11 - Hash VIZifo
-MtTJWNTYCNtzzOMztgLcsBpWRbDRcUWmlxbblpGgfdoNlFzPC
+Day 11 - Hash kjktNl
+zRJGUCddHFTGuQdpyzLFALopxSnmEtQXQfHmoAmiLqYoDALhzYuWik
