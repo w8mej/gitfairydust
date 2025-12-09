@@ -1,2 +1,2 @@
-Day 10 - Hash NjoNzg
-svBIneZbzbWtflcBSRdUiRkibMYnGDUXXKjqwbzDRuVOBWPCGsPEXYWkwjxFpSyoNCQgoMANJdtjgS
+Day 10 - Hash mLhkmD
+yDEyqdmtgoGjMkaMqLkSLOmhIXTBkpOvzJmvOBvoyaFcuHuSkwYWVJUzyFsUofBabZwgdBerJqCJaiLZJRkDOKYFWzucFU
