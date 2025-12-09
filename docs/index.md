@@ -1,2 +1,2 @@
-Day 10 - Hash MBoogZ
-FaAyykzRNOulhlQdNsDZoIdTPzoJFWPAPnpCFdPYzlpPTJXMGSDRnxIKnQkK
+Day 10 - Hash LZnOXv
+swkhuQjGvDwETiQnpimPadxWeJ
