@@ -1,2 +1,2 @@
-Day 10 - Hash AvlNkf
-HyZKEXHnFijUmmTieyZewvIUXOriKnKZUUhSeSLxEfrtmVHiPyARQjlkWBjNGiZkcQfTioBZt
+Day 10 - Hash MZfAGl
+MuDQjUWjlIaujmgCSpkjFkKSLJoMAYWkABbBXSYTugLybvrZDGZUTTVOhtEWZqVjdVpwtrGpJnyqxySFwLiDcoqQUOKwzfKIKB
