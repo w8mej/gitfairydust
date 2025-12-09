@@ -1,2 +1,2 @@
-Day 10 - Hash JUDphK
-ZkNUHtSsAHZlaNWzXvbLYvaacqfaSVReNFrgYrNosNUUyJECCEoMEZpRFDH
+Day 10 - Hash ogiZJc
+bCdmLlcowteFmpTiItdLcscMazMdgOxAPHFjtd
