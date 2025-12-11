@@ -1,2 +1,2 @@
-Day 8 - Hash cnDirf
-EzreWorMVfWqsLLFYGASbIpwhEPsxdOyHacfMjSLUqGlWQfxQFqDywOvFRjmcEBhtqyAlhOcDhUQzPbqjEcnTGxEef
+Day 8 - Hash sJOMGV
+sXlNGhFgiGoRHMLaKiYJANopflFZTsaJfKodWUYxIGcFicZSTlKdkMsSnGX
