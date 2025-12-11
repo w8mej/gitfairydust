@@ -1,2 +1,2 @@
-Day 7 - Hash rfClPe
-PrZRfPMERieWquhKlMCrzuBlgOUmQITmWWzIFMYvQSgyfBFzFdxtPQoHmstaacJpMbmLbyzBKcGdjtFxVqVpFogERzAuGX
+Day 8 - Hash aWkbiU
+rUAjwjPWqmrkLlZOwNAfTzqzamgiLDFFVpjnuK
