@@ -1,2 +1,2 @@
-Day 8 - Hash KivBGo
-NBfYqIlkNKRDdTFxgfeBaVwObgGo
+Day 8 - Hash HcIFOj
+YAAvrauocfyzmkQdaaaCHxKgXMKtHdyRdobEYCDvInGtDSghDLnSmFKvYiIpCABZzvLimr
