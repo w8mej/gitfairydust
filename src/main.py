@@ -1,2 +1,2 @@
-Day 8 - Hash HcIFOj
-YAAvrauocfyzmkQdaaaCHxKgXMKtHdyRdobEYCDvInGtDSghDLnSmFKvYiIpCABZzvLimr
+Day 8 - Hash CXrHCk
+APxUhOxohnLpPAUkfnnzC
