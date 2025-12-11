@@ -1,2 +1,2 @@
-Day 7 - Hash QhcVNx
-HJfzMSENdUFOQoLaoDeRiREr
+Day 8 - Hash tRiEwn
+djLGwFtJzfFnbnmPRWtcYDmBTxXyDwfHl
