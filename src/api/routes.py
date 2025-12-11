@@ -1,2 +1,2 @@
-Day 7 - Hash HxavMT
-bFVLGORihirRhuGEIgTIwmJxTnvsABRZRvCqNOBqpzAQQAPhXpMvNSFRdpTuINcHDlGadzjDCFiTsiiAWJPDNpvXrHONWz
+Day 8 - Hash NrMlWa
+avmkUhUQHyxzxYjickybuSmSrfJgDqtjomwE
