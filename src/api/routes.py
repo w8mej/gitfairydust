@@ -1,2 +1,2 @@
-Day 8 - Hash MNGSKe
-roBuFyBFevcSTdZzobwzcOgcRlQGXGmqsslJndpTvwEikBZzRRlmztjSndEkhoEwqVDOmzgExkfhQnlMIQsFqllWsWrDp
+Day 8 - Hash HEUzwT
+oWDTMPphNZelqmlpRRxbpGOSqxEAPQRLrDbMddlscyFEnBJrADOWHEINguHyRIjbmCXZDRYhnEDXYlSNnybFQqhnEzUAG
