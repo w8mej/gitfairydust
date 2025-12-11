@@ -1,2 +1,2 @@
-Day 8 - Hash HlqNSw
-MXLrYPGWQHnguqQzVcxNqXgbRrJojIksYMdVdeffdQDOnVXZCKQsKlPvsJLbpJnxHYUQLvWezfGfSrBDJJfnSZu
+Day 8 - Hash rUOCZd
+SoKNPVuTWpZvZyDALTteDXpAp
