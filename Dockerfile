@@ -1,2 +1,2 @@
-Day 8 - Hash uGKnbr
-SCnDyUZzuJOkxYStCJhJOaWPGvhkUARGKoKoZgXhMs
+Day 8 - Hash slyhfK
+UCtSInNrYlMybByrypZrxlQnCSjkUtNaklAAXvkfdALCszTlDFy
