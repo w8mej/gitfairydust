@@ -1,2 +1,2 @@
-Day 7 - Hash lgLdho
-ljCyMzcRXdihgtbwYjLGsaBsUYUmEOfLogRbsjmhCRxBFnvSVVhogiIKnxwXLol
+Day 8 - Hash fQrdaz
+bktMoueGgXvsYMSjyzNRzuCltlhqTvMnyHlbQSGasvOtRakvgBOlMvOLTptSzSZFhdUIFJdkQcbmKwv
