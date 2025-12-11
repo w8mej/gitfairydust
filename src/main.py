@@ -1,2 +1,2 @@
-Day 7 - Hash rJBkYq
-qbgbhqTtZnjEwythUUmtmjUrWdyIsGfKuYeFUUmuvreAhGuZJpuPduAybLLaveHJ
+Day 8 - Hash arKSoc
+OwUDdrhagFGQALVXtyOOQANEVlWKUIFrG
