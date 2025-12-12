@@ -1,2 +1,2 @@
-Day 6 - Hash KLmDvl
-eAlcCmYQCQkHKGddvqcKMgEbHYxvLzkalMBPYhIHyHyHSaDxsoCLe
+Day 7 - Hash sMWEZY
+XdcUAlTgZruXRstCynWqAXJfANBAUVIHjTppfm
