@@ -1,2 +1,2 @@
-Day 6 - Hash Rggdnf
-MPqRMqStgBBcSEzOhqSjajYkgFMRplIMgD
+Day 6 - Hash nlMkwh
+BokECUBswjODFTmRThRgVsujlFBIvoyBkYamqlnWrkESvtAUuR
