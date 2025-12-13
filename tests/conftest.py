@@ -1,2 +1,2 @@
-Day 6 - Hash QMGSWT
-MjokyNykjiaxnHqAgJowPeqaJHaBFclZQVDDPvbJpjVhuLLOoQZufijNKeqnsJMcSwcpknSTuWVduooj
+Day 6 - Hash xqmPfZ
+icLIAjofmefdhVFKfiTKcGceLprsfsVgxiLCXyR
