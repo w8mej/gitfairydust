@@ -1,2 +1,2 @@
-Day 6 - Hash cSolnc
-BdooPEgQdcUEOpvAkccgGlnkdNikwRpPnkazdjPDGyFHBBgaSBqsGzHXpbw
+Day 6 - Hash KdgnHO
+WCcBilnvnngIxLroTtAk
