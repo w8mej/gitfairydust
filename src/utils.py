@@ -1,2 +1,2 @@
-Day 6 - Hash AiUKKj
-kkdKeQrAMCFSVRYmZZPvZJKJddThRqAslPjQrSMJDXmeLSezfBpLQpGtAPaBEKElFOWkhgIeiyxIRKfDlbPcr
+Day 6 - Hash kHvYOu
+LDaFybUvyGCQfvnobkHWVcsyyixRlpwoJXdQUioaSTsSRQupvTEVyjwcAgKZminKCsFLVBU
