@@ -1,2 +1,2 @@
-Day 6 - Hash ikGlDM
-nBnZqyghSIpzvyLoZJdZ
+Day 6 - Hash AMUcqo
+fLomHweYLkdnPvtjZbpusJytFlzkyvzmckRRjMgRQmdnrafXXLFQjvpiiJhfJPNjUkHOjfcEzRXFAvMaPnDDJVyxRAoATot
