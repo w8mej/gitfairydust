@@ -1,2 +1,2 @@
-Day 5 - Hash FzxNdp
-XadAGZiudmCRazXlzlgfgikbfrKqDKsQmHrQiHbcddliKK
+Day 6 - Hash wvUPEF
+zNjAyihhITmDroFskjnC
