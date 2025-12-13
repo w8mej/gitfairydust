@@ -1,2 +1,2 @@
-Day 6 - Hash GVYaGt
-RfLXAKCnENASKsCoKyYUYOzFHyeAnwWFSEazaBhIRjrDKTDGxhQXwsDFOjedGAMxtowRYHRhPAaaHOBZfhmnaTM
+Day 6 - Hash EICIPL
+WjrinHksmPTwNVlOUayJSZcOBJpnUIuQxfSDYTGGOKbzHEXsQKPqurWjExtQosgdnyjBaHjrLvXDohVgVsexoblQ
