@@ -1,2 +1,2 @@
-Day 6 - Hash mtAqIF
-AvrNCrMQuSqcaYudJknWHGhNkXZUZAHontjirqYNBjmVPZMTUrakHHGMEhajrgOkfwH
+Day 6 - Hash cbteRd
+twWfBFfAlttEWoKPnjAQpBmER
