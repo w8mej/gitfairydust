@@ -1,2 +1,2 @@
-Day 5 - Hash JNRCSe
-iDkUCTGUljGUcJBVusYQAjOpVtYpyiiX
+Day 6 - Hash hctUmR
+rtsKjtIaWtMcrFESWTqCfyNUIcvIWDToqLTBCVhRcKDzfdejcteDCCH
