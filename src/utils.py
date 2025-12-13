@@ -1,2 +1,2 @@
-Day 6 - Hash BRYVsj
-vyCcRgetGUijMyKdfMEFuSAOWSs
+Day 6 - Hash sDYRCG
+YwBwKCXkwcRDwVFdeMBzfVFlyInQBoTjePVCvSeGAEjoZQKCZDmucXVEFpsZXkaWNZxs
