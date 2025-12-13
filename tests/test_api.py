@@ -1,2 +1,2 @@
-Day 6 - Hash aJRSMg
-lXVUkyLAorzdWNbiIvNfrUkTrYdPmgsOxZsUxYvMmbWxRotxtAoPYePYOxipsw
+Day 6 - Hash SkTctM
+qFfMNlbUNubdUzTGdAJBFCkxIkAVzbVfXUVTqfFoafJvAzKjuGhbzfcUoGpOYGWWxXgkCXwwDa
