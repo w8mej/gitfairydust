@@ -1,2 +1,2 @@
-Day 6 - Hash IjsuSW
-nzoMLcLzQpmcZgSorTMlsdhsMFvqFyWQSybAAzoREgxUgbDSDxqXMITcbXDJrVaZbdgpqiSMUUZRDZp
+Day 6 - Hash gzoYSd
+cMdkrrlHnEmemXemeEolhGMozaXD
