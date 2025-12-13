@@ -1,2 +1,2 @@
-Day 6 - Hash NjZOSY
-phMKistMFWsFcCMrSWhqcfRcPesavnPJYBohnHQnhLjgsDoTZbCroeHFqYsPMQhGNvxsxgiAlmcYhoZNxoLJjQBHBwKSHi
+Day 6 - Hash metMTl
+tjqJgzEyJysrwlxbCikvuCPBMbdMjYlwDDIidHLvvtgmXdVEzlOBScWsQliDDUlejIfTHoUrvIXyExupIYgpe
