@@ -1,2 +1,2 @@
-Day 6 - Hash AIzSsy
-SGHUAHLpjghbigErIyiRWGnYJpLbWJFLsXDKPzGibOGxVoYPVvFFmwFTzhIjRHXwDVBmeRovTyeUGeqACAWbYaFAEuMiThIrptQr
+Day 6 - Hash FdVdnI
+lFGeeRXExiKKmHeSKdoVzcgonDPxEAjOjnAzxdwnqWqqosOigtIMqFNqceJMRIbaYgKN
