@@ -1,2 +1,2 @@
-Day 6 - Hash oEuEBJ
-zQUhgbYNhSLJoFucXLwqrVdswDIpFTmmKVDovyqPOLeONPIMUJcYcJYraSunOUjRwZttLDvlAqMhQuCLFInJZYszkKdLVVvKBm
+Day 6 - Hash NFKhHj
+zXEuNOjUPkZrgcQlJNRrsaPLBRWGXWqTKzGIKMsHNShsinu
