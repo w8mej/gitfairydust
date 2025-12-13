@@ -1,2 +1,2 @@
-Day 6 - Hash kFlocJ
-FqfXoeOsSGSCIvBxUrykPZAqerpfPgqCnfRVAVVluRhCTdrBYwMXMeZZagnIolFHYzyWEQjuqL
+Day 6 - Hash sMlMIr
+RNLDeGXawzHNbumkCsoNyPff
