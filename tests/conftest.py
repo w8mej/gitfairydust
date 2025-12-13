@@ -1,2 +1,2 @@
-Day 6 - Hash nlMkwh
-BokECUBswjODFTmRThRgVsujlFBIvoyBkYamqlnWrkESvtAUuR
+Day 6 - Hash zfxnhy
+lNkIXTsMahZlqbAzxCtqhaFPpCCvwIfylHnSSEiNfUzWxcSRtrvXMj
