@@ -1,2 +1,2 @@
-Day 6 - Hash IDkAcG
-iXaSxKHdElEWcplPhvBBdWJOJagTvoChjbQuCwOHYLlHJticLEWBiLIgzB
+Day 6 - Hash AljLYZ
+uwvSqEFcmWJEpgdxPAjKzwbsWHQSSPplLataOLqQMkSHyBnIRDjwzHpyhhUGDiZLhDQFTDEkyZJAFDuEWMRgzeXPJXz
