@@ -1,2 +1,2 @@
-Day 6 - Hash GGFuoA
-eZdDhoGeNsMLpEzexGMFuCiwNHqzXnEhVEzdjPzeHVoEeavdzFq
+Day 6 - Hash fqKfzA
+SKSrhsbDzuKFETlRoZAAmXFbkdID
