@@ -1,2 +1,2 @@
-Day 6 - Hash JmbhyS
-CIXAsPqAhZCyAZciIyGEZvUvOHBjOonkNyrBCzjMtWuaxMQfQmDZfHOOGLTXQGIyZI
+Day 6 - Hash nqpOpN
+CabipXjpYQvIUJslgyYdJiBCVodYTUAeFwMdlyqeBiPmYXqMvAEcu
