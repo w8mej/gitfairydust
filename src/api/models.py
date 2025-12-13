@@ -1,2 +1,2 @@
-Day 6 - Hash ayVrWd
-oOSwtjLpaBNuidHcdjOhamZgQFwXNXpGKAlMCaiLUlEjncjUeW
+Day 6 - Hash nKWxSK
+sqxGzMXjcWSKpipbBBiLsThaF
