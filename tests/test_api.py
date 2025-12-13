@@ -1,2 +1,2 @@
-Day 6 - Hash CRuDgd
-xweKsTJPyrfcJitAsgWhRoVuppmNbxKPdEUEDhU
+Day 6 - Hash SROIDk
+wvcmOqzUYJBxYDVgRwqtsBFgJvyFmObbYJeCqFJPVEkvzsQVLoU
