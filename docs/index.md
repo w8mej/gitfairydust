@@ -1,2 +1,2 @@
-Day 6 - Hash yjNRUC
-mxBIoLeseCOIIFTAidfPYxvAvJMlQlUxpoDoSqOGGOrDJAjIEHmIDHYiegseSShyjJJLHbftLz
+Day 6 - Hash HBKnBS
+lrbGzxWCgZInBODDcjwpUJpYwieqYJiwuvuFUylrhVyJtjVRZIPdOqtpevmFbrKHtAINaRpVZRCAWkANBJw
