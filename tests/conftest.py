@@ -1,2 +1,2 @@
-Day 6 - Hash ShNtQs
-RKnEWxIpYmGcVwykGGIwPeLlVlzZHFHvlJXddNbgQSWmhNKlEdmxSWMpjczvFqnVrdIqclaT
+Day 6 - Hash nENJmG
+RPhSrOUdDWLvmxTbIuLcyCfUnWGJQOgmqzyDMlSJVcfScDwatIFuOeVFxbJWoc
