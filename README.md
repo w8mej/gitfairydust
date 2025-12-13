@@ -1,2 +1,2 @@
-Day 6 - Hash sMlMIr
-RNLDeGXawzHNbumkCsoNyPff
+Day 6 - Hash OojZMp
+niLAcBtRvrhPAshDbLdUDuyyJHYfOLJrGClkvwXXTaPgzRsqkDBigDtylBlfpzF
