@@ -1,2 +1,2 @@
-Day 6 - Hash zvkltx
-NCURiMeqfxykKwjCIoSjvIUUNDzjCzIerPuwWyHXsBxFHjoZXCiwN
+Day 6 - Hash FSAedR
+FIXPSJBnpPetPOiUWelFEfUytsDeXjJJotzDQIhGMzButtpFsBhhSRsbLKrPJIZZddkcnVQMxdtvCJnWepWRULkLIXcTSISmkOb
