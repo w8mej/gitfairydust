@@ -1,2 +1,2 @@
-Day 6 - Hash gcaaZF
-zmwMtjqLovvvKfpVaNMLJcpiUFHyHTHeejQoSaaIaHEyjjIZhfFyVEXRIblHeJKonhtteRgvlCzjUX
+Day 6 - Hash pjSiwy
+LBjNfAVQUbSmecxbmpywARJDMziZbMwt
