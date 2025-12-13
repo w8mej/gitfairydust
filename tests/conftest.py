@@ -1,2 +1,2 @@
-Day 6 - Hash Amfqzj
-tRRRccvGtHkVqtmNKOzGBlMSsWCcZEuMCecYGHzQnopHUsvENobOhaulSteYZoCbMQvvcwEZAgGjxzlHeGrTngrWgxDVSJj
+Day 6 - Hash XsEGtF
+QDjfUqImtktuxyGUxKTkAQdaExFqfEElNoHTjZTPrhQOmvEPYvRpOMyzYziOuuHqccSYNwSVKjhMNoIdwmaYhLCc
