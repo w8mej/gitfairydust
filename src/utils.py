@@ -1,2 +1,2 @@
-Day 6 - Hash hctUmR
-rtsKjtIaWtMcrFESWTqCfyNUIcvIWDToqLTBCVhRcKDzfdejcteDCCH
+Day 6 - Hash CwZCwD
+njhbFjiJJuyaHqnhUvuayuxymMZYfdEhcLhVbYNMtVSjBWLCsCwbIk
