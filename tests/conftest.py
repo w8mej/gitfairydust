@@ -1,2 +1,2 @@
-Day 6 - Hash LEZnKI
-lamYzJNlhEylKnAXHmDrnPackBEwVPkSdhKfMuAJNwDXWFaUv
+Day 6 - Hash Amfqzj
+tRRRccvGtHkVqtmNKOzGBlMSsWCcZEuMCecYGHzQnopHUsvENobOhaulSteYZoCbMQvvcwEZAgGjxzlHeGrTngrWgxDVSJj
