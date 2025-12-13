@@ -1,2 +1,2 @@
-Day 6 - Hash kSRWMs
-MMaVwwZXLIXXWcoWLIOLIvfEyuUXsmsSmiMeAzla
+Day 6 - Hash NPBIsH
+NsFJlwKuMABVEJzgBtuyMGLcpYDJHokhLpzctDtswllCMZyLfqpjYfApWVxORrbWMiQARoeYKzctzIgSkJbugSgJIGRzSE
