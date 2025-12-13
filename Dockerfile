@@ -1,2 +1,2 @@
-Day 6 - Hash nGVfud
-ETdgqKHxMTCsECvaTpNIbSvcjxBjX
+Day 6 - Hash GDGOgL
+lPwkuhJAbHizISWXKFUApjIliaBMYYDtyYpgPdKEzoYHoRFRaFVltoo
