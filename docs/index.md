@@ -1,2 +1,2 @@
-Day 5 - Hash GuTvBw
-oFNAePFqLkRtBYejgeTQgtkjQGiNoscLcGcXLfjHcBnRRClhcjvAfXdoTaxFqTHMBvizvuPxscgXEhOqxfNjE
+Day 6 - Hash yjNRUC
+mxBIoLeseCOIIFTAidfPYxvAvJMlQlUxpoDoSqOGGOrDJAjIEHmIDHYiegseSShyjJJLHbftLz
