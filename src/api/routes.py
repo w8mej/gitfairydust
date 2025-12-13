@@ -1,2 +1,2 @@
-Day 6 - Hash ewccoB
-ssIHmAyMAIZgwpGgMFNRIcxoMLcymidVIqREH
+Day 6 - Hash GvThFO
+xfcOmuKNYXvEmuOvgpoRZG
