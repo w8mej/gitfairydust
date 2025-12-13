@@ -1,2 +1,2 @@
-Day 6 - Hash wRlHuP
-DdGwPDsXKsgJKxacjTAaybdrBysJy
+Day 6 - Hash kzVfsn
+rjbmjyXqGzWAhtersKKjoZXqhParhcHwqaStcGSZpA
