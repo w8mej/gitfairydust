@@ -1,2 +1,2 @@
-Day 6 - Hash EQFtGL
-aInHDqBeVWLTZXAyncUmle
+Day 6 - Hash AIzSsy
+SGHUAHLpjghbigErIyiRWGnYJpLbWJFLsXDKPzGibOGxVoYPVvFFmwFTzhIjRHXwDVBmeRovTyeUGeqACAWbYaFAEuMiThIrptQr
