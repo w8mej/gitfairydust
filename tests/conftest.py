@@ -1,2 +1,2 @@
-Day 6 - Hash JjTVaO
-UpSgLYXTgCwDovsTtrhIpPqoqhEmAvqoyEeUlqzFiiHKyVKRbPsxuogYhvMZdCubbmFehiqCrfC
+Day 6 - Hash WUgadg
+bzrbVmszCIxEDSlBxTzDDwiGEMIHRupv
