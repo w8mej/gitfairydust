@@ -1,2 +1,2 @@
-Day 6 - Hash cKyDfi
-aXUFPtsMDFCrhrCVCDoboHpGqqtapeHUVmUMuajoCrnWRPmMNmcSOfRhtuuGtJbiejKoETRYDBIa
+Day 6 - Hash RbjIqL
+dOdsMtjlbNOkJRtrKOZcVKtYVDboCAAwCnGagZNgKXijyYlRJCPUYUC
