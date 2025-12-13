@@ -1,2 +1,2 @@
-Day 6 - Hash bsLRrP
-DKXSzNLEgWLDrhcAnWeONgtMtpYgjOssPqzNSdhvqueZovjDUnpKXAPtVUVYiBPzJtWumKIRhgWRskhrFuKHlmKWy
+Day 6 - Hash MYUVrw
+EwNDyntZstrCuloVxBvclXQKcitFzbhuBiNdudRajorEsTStlcYMVqTMNaaYVsWDRYC
