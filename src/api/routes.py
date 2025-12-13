@@ -1,2 +1,2 @@
-Day 6 - Hash FeApTo
-splNyzTvoUAhGHUrzaNjYkSWYvudTXGmgqTUdNdtVPLPvBOjZNDMUpOuTIgDaSTxFkiaRDReqV
+Day 6 - Hash iLWDDu
+XucMLgmKqyBPvsFeDfTAKqFJMQwZnfGPQXQsRyhHihDZMNELj
