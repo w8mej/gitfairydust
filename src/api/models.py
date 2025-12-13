@@ -1,2 +1,2 @@
-Day 6 - Hash dLtVTY
-LujlZazgkDuVTLoiIVaMtxafcKrVPOcqiqTgBrTrMWhLYXxuALqkphGsOAdOKgQKakgrbL
+Day 6 - Hash JVLjKn
+sioSalYxRehXXzLTpKhTSeLClPqtOofjs
