@@ -1,2 +1,2 @@
-Day 6 - Hash ABQUmW
-IEXcoOBvcwbEVeUWftFrBarEIgcCtgGYGGaaSNYAfLEgyjWKxyKDeTnMQKdFYqCJFDDaDl
+Day 6 - Hash LEZnKI
+lamYzJNlhEylKnAXHmDrnPackBEwVPkSdhKfMuAJNwDXWFaUv
