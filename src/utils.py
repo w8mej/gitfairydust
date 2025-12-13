@@ -1,2 +1,2 @@
-Day 6 - Hash sDYRCG
-YwBwKCXkwcRDwVFdeMBzfVFlyInQBoTjePVCvSeGAEjoZQKCZDmucXVEFpsZXkaWNZxs
+Day 6 - Hash ljXcyR
+bZpQnnVCBXtAXyJVhYKUJKZbUEHbokzyOkMUBuIrFSGZyZoeJjfwATFGQkWrUBneEj
