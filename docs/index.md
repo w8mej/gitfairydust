@@ -1,2 +1,2 @@
-Day 6 - Hash fkMaOB
-WtQXrkcRDYsfTcueUdtaweNlxgWyMLTgweNLMvqdDlNnCzZRXUOegnfDfqQtKwo
+Day 6 - Hash vAuMtZ
+LnfpgyNuNLwBCUUyfTwyEWKjAbMGnSvRDBhrWDxbZguCYIradvyCTYqVgtwaprVjOADGCx
