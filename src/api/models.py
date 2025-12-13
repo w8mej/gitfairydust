@@ -1,2 +1,2 @@
-Day 6 - Hash MYUVrw
-EwNDyntZstrCuloVxBvclXQKcitFzbhuBiNdudRajorEsTStlcYMVqTMNaaYVsWDRYC
+Day 6 - Hash njDExu
+GcZQJmDEkdCTCouGgXNSrJVfLFVHEPvyjuIFFLhZMuSLtyZWEHLFaWbEqk
