@@ -1,2 +1,2 @@
-Day 6 - Hash KJNNcP
-fshpHJMxzaAyTykrCjGGoIOTTqwInvKALJQwuWPrWvDETtUajDEibDzuIgskkeVwwRGKTPUHdrxNcPQPMEwFQSUKwBqOSNhRghKm
+Day 6 - Hash ssXjjA
+bTzSWnimvelIVCWXCVkhirxmjaIaAoais
