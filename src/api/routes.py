@@ -1,2 +1,2 @@
-Day 6 - Hash AqLbAC
-jmoGuhPtHTKAQoMHmpZLNJPEZAnZTBeJSdcIcaUumJVEiYkbuWrzxOPulMo
+Day 6 - Hash LtZIkJ
+cwUBuOfCUjcuGXQnAbrnRXoKtKuxafE
