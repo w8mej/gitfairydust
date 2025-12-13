@@ -1,2 +1,2 @@
-Day 6 - Hash UOUYsW
-OxIzbTSZfpTfITXpSfYIeVfYwljZBxOiHlDYKdUBwlgLZcaaobKivhYtEzIsXtdEly
+Day 6 - Hash zKkwAo
+ykepCXhKBzlOkmdKpUUUZjbUSqrREzLXnCIjzRsqEHYD
