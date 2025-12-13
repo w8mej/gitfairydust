@@ -1,2 +1,2 @@
-Day 6 - Hash JsbTxx
-RfYAljiKIFhDXJThrpOHoSRFwWocBqPVjksIGgzXMagJymVTlFqqDkFwlfXGKFdHRtDdesMPkYXolcIZhbFHnhrnpzQztPjjujW
+Day 6 - Hash EQFtGL
+aInHDqBeVWLTZXAyncUmle
