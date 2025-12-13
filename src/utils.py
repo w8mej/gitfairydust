@@ -1,2 +1,2 @@
-Day 6 - Hash OTlKsO
-jXMCKXlCGQBYlHgNImGpNqAOJqHqctPqaRAFrhQAuBAuziUDIDIlLkWDubSVlFM
+Day 6 - Hash lHOFwB
+GKgPzReUebkcCMoPcozbVMVdgUUFDWVzINJjvVJznpJ
