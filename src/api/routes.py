@@ -1,2 +1,2 @@
-Day 6 - Hash hgishr
-XsTFPgOmIJVOPTxFZmbQmMMLoMjEjNgLlHjcCezif
+Day 6 - Hash WgNhya
+sqhLebUzoQXQZDswvvjYdJFNcnIoIwNpFKbQffOOJZBBrTBsiiqXBvnKdgAxSQSqUCwnLjlFKurlmuU
