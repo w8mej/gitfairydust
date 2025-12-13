@@ -1,2 +1,2 @@
-Day 6 - Hash vAuMtZ
-LnfpgyNuNLwBCUUyfTwyEWKjAbMGnSvRDBhrWDxbZguCYIradvyCTYqVgtwaprVjOADGCx
+Day 6 - Hash XoGEzU
+OzroHOccuhYEridrehgXUymVTRmFDKcyFUvBKFTsVs
