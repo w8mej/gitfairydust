@@ -1,2 +1,2 @@
-Day 6 - Hash aqxHzo
-aZbofKVvdKZTjODQBJiDqJ
+Day 6 - Hash WQGOXg
+XThaZRUWrZlgzOJhNHMVOJOKVCzqYaNbnnOZMCYCjorlWJArKnIjm
