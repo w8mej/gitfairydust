@@ -1,2 +1,2 @@
-Day 6 - Hash bEXxgE
-xadYORrhxQNBTWzwqkREiXjzdrfysLGsNaiiigXQYQ
+Day 6 - Hash cSolnc
+BdooPEgQdcUEOpvAkccgGlnkdNikwRpPnkazdjPDGyFHBBgaSBqsGzHXpbw
