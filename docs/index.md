@@ -1,2 +1,2 @@
-Day 6 - Hash Arisvl
-VSCKYGvDzOymFiVfDIJhocNKEkNkCpuPpTynJypwvYVGTocEpEiTlooaPQgNvXNmvFsMOYPLgKeJCVHxYOPPw
+Day 6 - Hash yiXZME
+FUoIBOgXbPirMboYSiGMTzwBAgnfgRIdTWklXCWDABVlDLWXcnEKVcPatqUXPowwxLil
