@@ -1,2 +1,2 @@
-Day 6 - Hash VpyNZT
-PsTKwXREalXgTWYRCEIKMzlTAOAUwZobgWVsUYiAYnNCFLylOfeNMKLUZaMozahcidAG
+Day 6 - Hash jcWrGD
+FVcnGxWjaEeGIpbpnmrlHCjZEfIeUryvGGsEKQhOHgjnRAPJpmtQIWydiGeUvzzVurdxHACQUhVJWKnmbeSOiySpUciW
