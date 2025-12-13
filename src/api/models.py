@@ -1,2 +1,2 @@
-Day 6 - Hash KWbGdw
-PLrZTHjMmGffBnjPMqdVlJIsJDyaiwSGBngeRVcKeapjugRQTkzqgCUwV
+Day 6 - Hash dLtVTY
+LujlZazgkDuVTLoiIVaMtxafcKrVPOcqiqTgBrTrMWhLYXxuALqkphGsOAdOKgQKakgrbL
