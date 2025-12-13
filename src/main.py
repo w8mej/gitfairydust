@@ -1,2 +1,2 @@
-Day 5 - Hash nsbDMZ
-DsPszcYvLrKHgJrJSSNzJAqHkXssboiJDfKFRHDpGJkKqzhAmitVOqmWRjqSSkVuJWtwqtZJhqJCNu
+Day 6 - Hash kbJBaY
+smWSYwZeTMOojWsrMLEaZBqNsupUOsWNAOUgzeQd
