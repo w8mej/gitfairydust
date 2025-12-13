@@ -1,2 +1,2 @@
-Day 6 - Hash EiMojV
-BEgLSFldCewSsSyTegBvvMGwLSqiRcgCPtWxrsbRWQGczWoYreIgNpIHpSjiotIypbachoqdoQovqQ
+Day 6 - Hash EVsGsJ
+RHVKvaghRpdKXGiyZRradoLNlBJEOEdHMTwFcRlFUJhUhaeNZWhRgaZvdNNmewCLSjatuOmKKGQOWvnFrhzzbLthW
