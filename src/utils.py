@@ -1,2 +1,2 @@
-Day 6 - Hash MFvBBH
-ytFAbjvLxoszmxDYEoroaRxPhWProwpadYunFBCUXHQWqhJOYTSNjWyuqNzPFrIe
+Day 6 - Hash gkOLIB
+kDAwvzssRbpEcjUIRhekcRgVKkyVThEYeKbhK
