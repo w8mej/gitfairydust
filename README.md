@@ -1,2 +1,2 @@
-Day 6 - Hash xIvMxo
-hjIwpHRpWxVaHxEIbPFMHAoZfPbZqwlplKTIKGHNOgwAFKGrdvigOFGhyqUejNIatPwCymwurlbVuUguGpFirwleq
+Day 6 - Hash kCRjgN
+cAbSuaykKgasKsKKlGHzSIfeOIT
