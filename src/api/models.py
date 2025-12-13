@@ -1,2 +1,2 @@
-Day 6 - Hash hDcogo
-LpSlYJxEdCTXayStzfRgWgHMfiByHxiGcWdDMbcmlqrUzAeDLQTSDULBj
+Day 6 - Hash tbicpu
+SykoxZUZpjJQTbqjkoKAitEmdh
