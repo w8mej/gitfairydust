@@ -1,2 +1,2 @@
-Day 6 - Hash oJSlXA
-dddthZDXkCREacKEFWzpdirFLoPrEBRhuykiVzuOvzYqgCcUmZGCbv
+Day 6 - Hash sdwvRP
+cmivmoqWpzwNlkKcdecLGOMFNTYkweuoarNSxKDiecYchXZSyH
