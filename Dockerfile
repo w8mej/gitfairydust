@@ -1,2 +1,2 @@
-Day 6 - Hash COjRnG
-FfgLDQMrhYEkkGSEBrJQIUqkJuKFLcGrZSEXdyYOKvGKHwXKWLKKOYmym
+Day 6 - Hash MxAXKE
+CeIOXGOTnwbVoaPxqtENUJNnZsIyEGGmcfeucDrwKvjL
