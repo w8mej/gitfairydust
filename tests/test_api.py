@@ -1,2 +1,2 @@
-Day 6 - Hash NwmATz
-ArsapKJNxuVDgypZgnVNfzyQCfRhnRjtwYQJzxisEzzYRCNbgnjXuBzocjNHjwqwoCbV
+Day 6 - Hash rTqdyp
+aAkmTfksBLOSCSjaqOTEMiJxLkrsf
