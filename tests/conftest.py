@@ -1,2 +1,2 @@
-Day 6 - Hash SRGKfX
-AEIGvFJehjVFDfQhNSjfCIqDVJnE
+Day 6 - Hash toIfFl
+YlMYoxNJerZwODpuVDZWATzCXkcmyoabZvbSjb
