@@ -1,2 +1,2 @@
-Day 6 - Hash fNSswh
-VCBuSmRINGDbTLKsfCLLlcaAo
+Day 6 - Hash UMyxnJ
+hwVuHrItGnqZNqNshInUN
