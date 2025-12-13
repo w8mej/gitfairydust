@@ -1,2 +1,2 @@
-Day 6 - Hash WctMPI
-YWulvSjYjVxSAMpFFtFUhBoePYkDqgicZrVSNHVHAbeOTRUJUDJAlHgfuPiJWAnclUPYOOUcJf
+Day 6 - Hash GdappW
+GgjBxykoWAXWyFjXGnxbODgRPnJAysfQECaYaCDpjVcLMHUrecumaSBCyjjWRbWerRUgHLLTpheGweaNt
