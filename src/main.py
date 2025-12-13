@@ -1,2 +1,2 @@
-Day 6 - Hash uRmFgG
-AllJVShtfxinKFQYhUUHcxFUwpCbvEVsBsXnRVQQuiWZwosHbnYseWXNCoKKUkDllrVY
+Day 6 - Hash HyWjaU
+AvCPRRsQagejHCqKwueUwVrhnjCgtxVrGrMqFExNUVPNUkqHvkrLXQUNqp
