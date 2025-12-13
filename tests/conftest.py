@@ -1,2 +1,2 @@
-Day 6 - Hash OpcotU
-lKdCDqBEEZHeKHcoaXXdeLybKJcRLtkBYLYpKMUisTPZhxJNsyaEGDQactdBCzoNYokzgcuhBUCpKCJltfp
+Day 6 - Hash sTcvjZ
+ZTKQyTjIXJcniqvjyMQzqnsZFcrzYbjsOokS
