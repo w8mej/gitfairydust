@@ -1,2 +1,2 @@
-Day 6 - Hash AljLYZ
-uwvSqEFcmWJEpgdxPAjKzwbsWHQSSPplLataOLqQMkSHyBnIRDjwzHpyhhUGDiZLhDQFTDEkyZJAFDuEWMRgzeXPJXz
+Day 6 - Hash WwsGAR
+NJyHtsxgiWOscXwnIUUztNaqlxmCIiUSoAPpLaEomNWZzSkSpIocGa
