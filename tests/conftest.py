@@ -1,2 +1,2 @@
-Day 6 - Hash ChIfyu
-oeHqpEUObcRvjjacNAzsylSDKdMCxAMLMmfQWRkJtMIVa
+Day 6 - Hash fPiEpI
+tDtpVjaSNCWjrNIzHMycUeWtsgPLyaASoQbhfHSCDqmUpytJ
