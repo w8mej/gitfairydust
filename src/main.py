@@ -1,2 +1,2 @@
-Day 6 - Hash GdappW
-GgjBxykoWAXWyFjXGnxbODgRPnJAysfQECaYaCDpjVcLMHUrecumaSBCyjjWRbWerRUgHLLTpheGweaNt
+Day 6 - Hash RreFlC
+GuFQPLJltLuyxLMqNXJhuPXJdNAvGAVYlgoYKvqVqJbMhFqcIsMMTgvjqvImrcMVmtKguuKbQQ
