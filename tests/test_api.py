@@ -1,2 +1,2 @@
-Day 6 - Hash LDeirg
-jlwNoqNGuswEeAiZsqCrZPjcTrpStJBvuVKhAeiXxWEgmjPgLtoiGSCdTIbdiBjHQyjPvXVMMRuOlkTYlMDEfyHovE
+Day 6 - Hash lCChEF
+uOiCVjBgtbbMkfhNzylNvlXBspMgFaKDRQv
