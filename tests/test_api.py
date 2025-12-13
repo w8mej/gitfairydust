@@ -1,2 +1,2 @@
-Day 6 - Hash SkTctM
-qFfMNlbUNubdUzTGdAJBFCkxIkAVzbVfXUVTqfFoafJvAzKjuGhbzfcUoGpOYGWWxXgkCXwwDa
+Day 6 - Hash CRuDgd
+xweKsTJPyrfcJitAsgWhRoVuppmNbxKPdEUEDhU
