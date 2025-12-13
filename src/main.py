@@ -1,2 +1,2 @@
-Day 6 - Hash kNaxSl
-KTHuCFiAXsXuXNtwPTaKadNYVWmUxPDgkGXSFbKsjYjKohbvVyhtolTLMlBbPqXlkHGAsqt
+Day 6 - Hash rWCdjW
+eXaVWDXeYmKTtOVQGYmacpowYpKOLuvkHQAZDlJWmmnboFnDtOBOlqSWvyhilsuRZtpvuSvYwgVeoQocYoYR
