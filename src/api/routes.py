@@ -1,2 +1,2 @@
-Day 6 - Hash aLXXDl
-sicBBavbscCdiMiygbFXcexNxtWdcSjasZYVyWtzoShdGRcaw
+Day 6 - Hash WKrEZx
+tEyZYjeMwdzWjHzttrHgmuukXKhlJWeBQVaRszGpLoRCgAfjjZDwMfqloKCMaxnCDEWvnGKwmiVDKTudG
