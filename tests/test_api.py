@@ -1,2 +1,2 @@
-Day 6 - Hash LFsilP
-NabwQCzbcJzFccjPfmOtIkYiIMeDLTbhnHoKmlECBFfdgUNcPmdXayvLkhNpl
+Day 6 - Hash kSRWMs
+MMaVwwZXLIXXWcoWLIOLIvfEyuUXsmsSmiMeAzla
