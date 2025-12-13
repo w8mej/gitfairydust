@@ -1,2 +1,2 @@
-Day 6 - Hash LRguZP
-RAUADuUqAXfuIfIbsDOlrTNFdpTBAQHzSDacpHFidsuWwtITzqdjGCVeqwZrHUiZOhiErOChppEashuaeGNkqSJKLfhzjHeXhRL
+Day 6 - Hash OYNCfv
+DCFehCviRcwnWIsHieMkLYMUKeusMTWrXktBuNyTdcPAYSbAbGOOrHNpjDVMAVOrRWISWHHysliFWguQ
