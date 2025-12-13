@@ -1,2 +1,2 @@
-Day 6 - Hash GJnZae
-MyzTLtaCMGgdhsciWzIrNLrJgGaqYaGOdrafiDaZQcsCjuEGtTrmnQgScRjRZPbNxOLv
+Day 6 - Hash wjaIHo
+LtTyxBZBaRJGSWiOAIjoxCqgomlVdb
