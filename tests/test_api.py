@@ -1,2 +1,2 @@
-Day 6 - Hash deEavg
-indHVetdCmPTreuZpiUHfKkIkFOokBXDBPrhuWztoeFqwEtpKHXYXCktvwYWeaJVwWcNNtFZhJPDTgf
+Day 6 - Hash AWPTRr
+dUQjYhimlwCoSqKbzxDpZcnOToTzZQPOtSJGDZjLPVRvYghVmzEjahKDBIKVcnoNYgonOXnejUNtijKg
