@@ -1,2 +1,2 @@
-Day 6 - Hash XZLUZQ
-ySbTHcIBWdKSUXutvNLuOldklOllddIDDmoqkJLpcSomRdeczHujTViqHRmzjknpvqdo
+Day 6 - Hash yfRhNr
+NOZjvOjqbOAKpPJKqfpyzrXAbdjkLCDPrPxTRZDKnAqWZtuDGaMSaayEoUOnzPFPzDbbigtGZfMKT
