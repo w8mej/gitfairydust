@@ -1,2 +1,2 @@
-Day 6 - Hash tFPbmh
-UfkMELpJbVKbQZpRfyDeNogtydHeCElmJcwHDReJaekIjQhtgHuPrOgwf
+Day 6 - Hash Arisvl
+VSCKYGvDzOymFiVfDIJhocNKEkNkCpuPpTynJypwvYVGTocEpEiTlooaPQgNvXNmvFsMOYPLgKeJCVHxYOPPw
