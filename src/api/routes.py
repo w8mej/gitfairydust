@@ -1,2 +1,2 @@
-Day 6 - Hash EaFVwn
-zWgbkegxakapMihngzKQrfkiedGZBwzxmFTusuBMPJyCVmXwiXCFAexXvxSSQXG
+Day 6 - Hash bjnzat
+OWczvgEClfygBggvQTUYFEWMzmBjpEIqPVyhxUTAEGfjRdihVgwlKwOLXrISBrwYHGYuAPNYwpqxKjOnBjpiGSVt
