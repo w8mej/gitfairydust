@@ -1,2 +1,2 @@
-Day 6 - Hash LhcCBU
-qmhANguRPsdyavPdvEIhOnnMqAJhvNowkKmXENHzmFIiAFVggmSozoIUvGFrZvDHzohdMbkwnsuuk
+Day 6 - Hash MqCODI
+pgbxezoukcwibcUClJvjuqOeWESswOmWCxvnnyEzwDXmMjuiApSxafSgKNcJLdIfGHJPdItWnRyQOAQEJfGdkFRfOvPsDRY
