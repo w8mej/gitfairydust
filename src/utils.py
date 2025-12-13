@@ -1,2 +1,2 @@
-Day 6 - Hash gkOLIB
-kDAwvzssRbpEcjUIRhekcRgVKkyVThEYeKbhK
+Day 6 - Hash cZVKWk
+XsRJWRBkItoBtTDwOcfYiIDGgylMnge
