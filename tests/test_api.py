@@ -1,2 +1,2 @@
-Day 6 - Hash BsBjsi
-YwrhTObnnUMTlVaaffHboLrIdPHDSdAaqxiRCFIoNaWZ
+Day 6 - Hash deEavg
+indHVetdCmPTreuZpiUHfKkIkFOokBXDBPrhuWztoeFqwEtpKHXYXCktvwYWeaJVwWcNNtFZhJPDTgf
