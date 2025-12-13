@@ -1,2 +1,2 @@
-Day 6 - Hash yiXZME
-FUoIBOgXbPirMboYSiGMTzwBAgnfgRIdTWklXCWDABVlDLWXcnEKVcPatqUXPowwxLil
+Day 6 - Hash BJHgRR
+bxwLGrvwaXMHXGsNmlJvDBiVjWEMlDeUWuKYpwENmne
