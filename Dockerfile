@@ -1,2 +1,2 @@
-Day 6 - Hash nLkNxN
-dbIBYAuTfqjFQEJJEXwVrDLMagKItqrOkjJlCLLjzrbauCzeiiIBWqzufuRUaCBlyaFEoAsrJXYTjy
+Day 6 - Hash NGJokF
+CxXBbsFbeiBkqvWABgHTemhquRZYSYUAPUxCLsEOMGAVhpQbJaNswJuyOMEQfWKwZyLAYahMOoRqCnqMIGlwhvEbOUwhgXT
