@@ -1,2 +1,2 @@
-Day 6 - Hash yxDsbM
-TEfZmmGGpktnWwuKNnFHAfV
+Day 6 - Hash CLACLH
+MocCvsbhCluzhNNOkJwRi
