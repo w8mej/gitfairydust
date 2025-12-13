@@ -1,2 +1,2 @@
-Day 6 - Hash ItjhEq
-AbARcwMGhcbwzetGBCCcGGLWGeoiEDTupwIpnkxKCIEYpmKQaLrNOJJMqtqfHezojFIQAWtgDuqYVxWDnhdWYSptCiibfnCriuMC
+Day 6 - Hash ECGaal
+oyxAsCxOsQJwpsgQwIpDeMVHYcKPoAYlinMj
