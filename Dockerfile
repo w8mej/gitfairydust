@@ -1,2 +1,2 @@
-Day 6 - Hash TFTmLv
-syvAfxTHCcqNrkXKnXvdCUBefJVXyybtXzCCNlibtgURKWtyAQFCzBzXmhswCWzZkmBKtdCioKMFFrSdjGfvaWBmmROZQOWa
+Day 6 - Hash fNSswh
+VCBuSmRINGDbTLKsfCLLlcaAo
