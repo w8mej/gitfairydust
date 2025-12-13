@@ -1,2 +1,2 @@
-Day 6 - Hash VATfGG
-ViggKHqCmUSazjLGAzygIFnQjQWqbbkvbAJdjUeXroXNYHFaqZHHJMINuShvwLZTsoYbimQGagTm
+Day 6 - Hash sAmxIm
+MbZFSBfAsLvHXgfUBrDacYIFCurNIGXPkARscLgOUOyAmKtitkbnIGGxj
