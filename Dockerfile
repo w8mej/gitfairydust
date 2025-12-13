@@ -1,2 +1,2 @@
-Day 6 - Hash GDGOgL
-lPwkuhJAbHizISWXKFUApjIliaBMYYDtyYpgPdKEzoYHoRFRaFVltoo
+Day 6 - Hash VPCZRU
+eoPojxoMHsMqdebrxPCldVmHrRYEHaVzNsRvddDtDInvEyquzw
