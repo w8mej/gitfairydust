@@ -1,2 +1,2 @@
-Day 6 - Hash GBwBxT
-ZxBOrOYhYnXaOJLAhcEEKwsTEjgrcpztfBiVogKyiWkNieekqzirhODJFaYTbMebypguNpHjWPuDmVJZgwFKTnH
+Day 6 - Hash aLXXDl
+sicBBavbscCdiMiygbFXcexNxtWdcSjasZYVyWtzoShdGRcaw
