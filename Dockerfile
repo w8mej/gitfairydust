@@ -1,2 +1,2 @@
-Day 6 - Hash lDyHYS
-odPZOYhSbHZZdZRuNjNcMUMffZiXFIsjtZgUJpRdDVFBwmsLJeZRMdQTuaEpNFoQEHMAvuNZe
+Day 6 - Hash vCyJAO
+bSUcyjxGNaDaZpqdLIreh
