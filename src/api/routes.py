@@ -1,2 +1,2 @@
-Day 5 - Hash jmaSBW
-XKrBWoQNwaQjaLjTYqYWHgrpsKHgCFkWKTYsCyorsPWxZCmHLWHIyqlfrAPvVQHSykJHAQXFYEuZRoN
+Day 6 - Hash GBwBxT
+ZxBOrOYhYnXaOJLAhcEEKwsTEjgrcpztfBiVogKyiWkNieekqzirhODJFaYTbMebypguNpHjWPuDmVJZgwFKTnH
