@@ -1,2 +1,2 @@
-Day 6 - Hash gzoYSd
-cMdkrrlHnEmemXemeEolhGMozaXD
+Day 6 - Hash CBtMdM
+XitYSVsrhaaFSYGtcWpVvGpyFZjlDBucfJXcknJDSgpICqibQEyjFxwoXeGp
