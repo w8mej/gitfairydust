@@ -1,2 +1,2 @@
-Day 6 - Hash UWersB
-YjWFPUPhAcTNDsQbdBkOVIOhcoOsYVewayXpTeVAQJDcQPGcgyFQPFFcfwTToCzlTfgWQyLqotCwczsWEPGH
+Day 6 - Hash hDcogo
+LpSlYJxEdCTXayStzfRgWgHMfiByHxiGcWdDMbcmlqrUzAeDLQTSDULBj
