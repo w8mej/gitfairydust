@@ -1,2 +1,2 @@
-Day 6 - Hash UMyxnJ
-hwVuHrItGnqZNqNshInUN
+Day 6 - Hash OtytAQ
+NtmbEsGTNKbonpDcOpiLqhNGpqTQqSLWOKDDAE
