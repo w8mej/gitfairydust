@@ -1,2 +1,2 @@
-Day 6 - Hash hElcSi
-LYNUHBhWKucPEiGDdhqSPeboQnzFGEQSOKfBgewfoenQtokWalfixOSDCPfjkVzSiWkSrofGUV
+Day 6 - Hash LFsilP
+NabwQCzbcJzFccjPfmOtIkYiIMeDLTbhnHoKmlECBFfdgUNcPmdXayvLkhNpl
