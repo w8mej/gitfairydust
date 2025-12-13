@@ -1,2 +1,2 @@
-Day 6 - Hash MqCODI
-pgbxezoukcwibcUClJvjuqOeWESswOmWCxvnnyEzwDXmMjuiApSxafSgKNcJLdIfGHJPdItWnRyQOAQEJfGdkFRfOvPsDRY
+Day 6 - Hash Rggdnf
+MPqRMqStgBBcSEzOhqSjajYkgFMRplIMgD
