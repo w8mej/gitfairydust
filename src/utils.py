@@ -1,2 +1,2 @@
-Day 5 - Hash BLAmQZ
-gdIMXZmZJCLGjMvotdVbGqcauuRsgIrCVZEHEpqDaoGXjIbgmhlDFihasWeQwGzpQA
+Day 5 - Hash AMixNX
+MmvZqcJjquvwNBmMYFNzGrvENZ
