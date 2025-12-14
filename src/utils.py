@@ -1,2 +1,2 @@
-Day 5 - Hash EuMgbT
-WIuKHVaqKFLshxpmqTvxzL
+Day 5 - Hash LNwtKt
+LKlhGCkDycLCNAYXDtfuNTbtzMHwpoVVtkQZYBva
