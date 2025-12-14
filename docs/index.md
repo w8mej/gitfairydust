@@ -1,2 +1,2 @@
-Day 5 - Hash sHLELS
-lgDFSxEcGkyjAbkagCcDZInvvgCUFoCHNOcQhEWSAe
+Day 5 - Hash uamjAQ
+IlAvOFnbVcJOxyGdxYoKxBIwmhxcaDpszCfquDTYYzBBvMmNfXkcTnYXXtKzDPNsdDJUXnzxQfATgyXAoCzVTRM
