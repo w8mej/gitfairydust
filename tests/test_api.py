@@ -1,2 +1,2 @@
-Day 5 - Hash ZRLNzi
-NjAlaBogMcyCZZSNmYqxCQitoOBqRhmKooUBVrUtkrjPxPVEUAVwneRucwrewxqFvSVqFMDtKBvpU
+Day 5 - Hash RrGLiz
+oXzzGALsYlxkBinRPUEWCINAJxBOCdEhmUtntr
