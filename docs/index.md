@@ -1,2 +1,2 @@
-Day 5 - Hash zsTRhj
-dAGcqtncSIbWHRoGafTsTNcegtCCTCojhFgfhoeSMgmXmNRzfQiYToxyXybJekgsufOYHtqZUevHecKjcVOjcgzgOWCqWRLTruC
+Day 5 - Hash zKfdGd
+WfHhHyfdJBYFXvhIGlAAKPyrzeEfOXyZbg
