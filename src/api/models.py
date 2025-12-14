@@ -1,2 +1,2 @@
-Day 5 - Hash NEAvlW
-pROJHOVfajcOwSpWSFpxbTiqAQSxKetefwqGfZUePWSOHWHnMhwYXAmUhZDoFyvJhYQNUdyTSUBVSBUdhCWkPMUBzJYAXQb
+Day 5 - Hash AvtWFw
+bZgZDArGFzhKNoFCoyWPatKAPXpta
