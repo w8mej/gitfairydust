@@ -1,2 +1,2 @@
-Day 5 - Hash jJoINB
-gCHKvoebMPldgfOqRdanaXoRSsu
+Day 5 - Hash LnNfqO
+SGIhSFalUCmYIVTeBqsGPUGeoJtYo
