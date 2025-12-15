@@ -1,2 +1,2 @@
-Day 4 - Hash hokSIK
-cSCPNRRYmWpHyvtqmjzawbORuVJGXrfcWdYHQMWDvyhrWBfHzdiyHSazWBxebhSnfpyfkfAWfJg
+Day 4 - Hash gQuZyL
+kbnzsIlreINqyzwNKCPdXhVmtWafGZpashduqHZuXKpweymB
