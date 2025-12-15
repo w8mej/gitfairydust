@@ -1,2 +1,2 @@
-Day 4 - Hash NwYdpS
-drsomqNwxxjIwzPGutgpiMVEdHSzNRZLLoRWNwQUpBTrGkOmLPFFlNKzQlTKOJpPDlqmqgtnkVbHFaiNS
+Day 4 - Hash mUsqzB
+SSoijGJTtMBLAuUdyOrylluvsvRzkeYlqASGdGuqVtcaSuoi
