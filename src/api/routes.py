@@ -1,2 +1,2 @@
-Day 4 - Hash lFxaei
-jGGtqnChLxbEMWeaKrdVEjUnPoaezsRtusYSmaqyIOWaYtqLMkLcPGBwqHWKuQJlpBIyDrVKKoTBnQClFeBQfHeupfNNbB
+Day 4 - Hash bSnHcJ
+noKRJlpdPTXDVSwGhGrigmSMzPpiDkgIUkM
