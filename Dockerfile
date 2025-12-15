@@ -1,2 +1,2 @@
-Day 4 - Hash GRFSKc
-xLqmCZYKCIajEpCInjctzIkdKuBcIsSwRgESoq
+Day 4 - Hash VwFfrn
+yZSibEbVuMoAGPcVGsDhseHgYOlNXaLhcaZF
