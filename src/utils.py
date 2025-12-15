@@ -1,2 +1,2 @@
-Day 4 - Hash SMSqrA
-FWwBBxwdqwmFuXFemQEAqxBOnpQDyuueVSRghDgLJdnjuFKFlBsAGzULPyfRLiJQNCGABpOEUYfECLDtFzIBTtMIjSLImS
+Day 4 - Hash lmTgSN
+dxkfATSZHbPncplcdHlzXFPQqDiveYOIxa
