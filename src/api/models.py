@@ -1,2 +1,2 @@
-Day 4 - Hash maaFao
-vjLBHLDhjzOeHVBKuQUGcDzkwpxqfyVpKpPHEZJIYwpoVAAIQzRxrILkildxOqdexwPrcVQijOgcGhLCA
+Day 4 - Hash NXLxja
+qotEtbaKFtwEzGvtbQUcUFqvyhnyIsnUQlYWFlrvVJhrM
