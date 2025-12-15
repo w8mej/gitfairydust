@@ -1,2 +1,2 @@
-Day 4 - Hash tMTiFt
-BFVqBqiIkJxgzvNgEqVAcLQlrVmAPemROzRgvHhccEmcCtxrBaVJAJblzomn
+Day 4 - Hash AvgBeE
+ViuUyTqwvnuEcWtfFvGdYqnRAPDAqpQwcyijmxzHZnlaBvJLvhRrEoUCSKODlmKWCMIBPENu
