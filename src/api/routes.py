@@ -1,2 +1,2 @@
-Day 4 - Hash AvgBeE
-ViuUyTqwvnuEcWtfFvGdYqnRAPDAqpQwcyijmxzHZnlaBvJLvhRrEoUCSKODlmKWCMIBPENu
+Day 4 - Hash vuJqyW
+YQjZuQAJeZZeAkfSDGiYXyxaHCGBuIDeUqstpExGWjQQOtzQZyAACsLOLLPWrrgGAnjsfLExUZdIhYevaAxNDvonFblidNidZOCR
