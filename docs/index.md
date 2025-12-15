@@ -1,2 +1,2 @@
-Day 4 - Hash gsuQFU
-eQaihvXSvXmVxqjCpDoqXmzaPcmwatmmadWFTAafCAGsXJWVvqxDVrgnjBxTJWRAQxOzNWmKroRxRD
+Day 4 - Hash uRuEyf
+AznnwHZfPVgaXmbQqBpNKgtBjtowQJlFKaVSquFCWsfAJCJnjmufjHdIlLeFEvDt
