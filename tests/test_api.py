@@ -1,2 +1,2 @@
-Day 4 - Hash ZRtwKh
-lzaWZcmjGCTksRZvQUmxYMCQYbcBTGwmDvaEpmrZyP
+Day 4 - Hash lAENuA
+HBwMLtmNqRLwhpRyvrJjyGVuomvbHkLwwqYUsmxydEdPVtGQ
