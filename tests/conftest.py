@@ -1,2 +1,2 @@
-Day 4 - Hash IdVnIf
-JccGcFfukbCdsiIxZFdZKKqBgeTPjjAuhOwZmMGXzdAxasnqQDWqwfCNfsBrhGMNVgAxlqhNvLUgajxWNyytiyQCROvaslRSpKs
+Day 4 - Hash JGNzLb
+tghXzBnWLyZTmahDxnbebtxuxSGquCGLmtJBVZMJYlEFuDLWCdnBpwJbGwCJmNwgqNxPuXUKjbGkxLy
