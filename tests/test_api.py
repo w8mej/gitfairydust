@@ -1,2 +1,2 @@
-Day 4 - Hash gggNIG
-oNzXAeDrUUJUARMPpJZVltXvdTVmYjALgxHGJnOePHwXtMcYuTWniQzDptwRSODHmWLUSkpAammTxPSFEpVJSEBSesCyOBROFjBe
+Day 4 - Hash CNsRZO
+ycDxhOfcSmGpAFIzwieZx
