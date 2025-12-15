@@ -1,2 +1,2 @@
-Day 4 - Hash hgfCOF
-uMrcxnkkkmuKHWhmtiNpbZkzRkXiIZBMvxUPxEJbRqzwwoKshNGqhFcRstbUlwChZaRHfGmJaRPAtRGdARDiPDlbjbRwM
+Day 4 - Hash bZiJnn
+rBQLPpJzcHESVkJEfKhYvCWRmRjGnlEDpcfUWgBriKVwWUlvvpzfmcgrEPQeAAiFhIxS
