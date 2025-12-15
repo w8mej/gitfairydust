@@ -1,2 +1,2 @@
-Day 4 - Hash MonXXQ
-azZsKpnWnYOMBQWBTUtIWhmtOqscVVfgCPgTKWZPkwThsQ
+Day 4 - Hash VGJCZh
+ayJIZwTkFvcELsLJfxbheLXfLWtIMcLWkakXYmOzfqLeclZsZwPGfLGLPJWPFCSlWiZVgfTeIQnnhGNBkKJdx
