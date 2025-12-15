@@ -1,2 +1,2 @@
-Day 4 - Hash NVCMqM
-BIIaRJlaLNoOhZxkxeoZVIigMMlEdztJDmnpaPDOhNSJEhvuuaBlUgXsvdfFqpniMpbPEUdIpr
+Day 4 - Hash wuHSwj
+qgWhJKFdTHcoinpWdlxnZPigSptAAZnnYAGAwReQOPyaFxOlgu
