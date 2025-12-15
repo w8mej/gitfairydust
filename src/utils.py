@@ -1,2 +1,2 @@
-Day 4 - Hash uOLStT
-mRnbIANPuUOIERumVivuSyxIyFtGNHmsAttSKflePWkkZUFALoKlTFiXAYSdzmZunCVHDmhCwkBApeeSlTUkpeQxcmXbFUMEfd
+Day 4 - Hash WgQvgN
+ogmBiFboOiCxNOfFaypNbjwBognotHNjiNxmXNVvhmjVYjbmfvSyqRGZAOrjgGcqxlMVFcjVscImqUbGdPB
