@@ -1,2 +1,2 @@
-Day 4 - Hash HVugoc
-wGxWFXtTSWPrcqbZskOWMAPzyJfNxATGZZPfkErfklsjghaWnwSmxApaWLyKFlbyexlHDLKKWga
+Day 4 - Hash RLbvHL
+cvjRoYdilWSGXYbFfIFw
