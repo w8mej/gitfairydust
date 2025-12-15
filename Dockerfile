@@ -1,2 +1,2 @@
-Day 4 - Hash qbstbH
-iuXXhunTXTcyWxcopkkwkaYPCztvRGrNhMZQRhjWllJAcncn
+Day 4 - Hash GRFSKc
+xLqmCZYKCIajEpCInjctzIkdKuBcIsSwRgESoq
