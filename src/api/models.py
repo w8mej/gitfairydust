@@ -1,2 +1,2 @@
-Day 4 - Hash aXBRUr
-NnPzTFTmLfhZWMNIuLhmbEVEoTRTmjBnWFLXNsqUOpiTXOVPduMQYEGxirlSOBFgWbKMlNERcIFPVHBXFBsKQSnFJqShQcHfBZ
+Day 4 - Hash FskyDg
+ZNwmiNwVncycsRbWvDHlxqtSAwJgxsCINPgRSacJdHxxV
