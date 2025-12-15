@@ -1,2 +1,2 @@
-Day 4 - Hash vmskGo
-AKgMgiwULEyDQyuGVzzmWyrkYoAHcRFBeHFgGXkDAlZPSaTxmIXemrOzmtesoUCDqodnCGrYiKHmweRQZXywTqFpuPzU
+Day 4 - Hash GDWxeE
+cnWOmPogctmrBaiCTwILiAIvzCqpprbvngCELjJPvezTROdHJJqwLXbXJoEaBtQ
