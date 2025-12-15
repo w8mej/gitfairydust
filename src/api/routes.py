@@ -1,2 +1,2 @@
-Day 4 - Hash gaCuFA
-aSZprfTQwHRdazznWmkOFbfAzFgWVjdKgrJODHTsVFAqJiMUXmfciGzcrcJSxRIMWfnqHFJyyDvSfcPxpDX
+Day 4 - Hash WTykkr
+LcMQeKQRsHKzJBjAOlakCWJelbzfmn
