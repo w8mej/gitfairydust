@@ -1,2 +1,2 @@
-Day 4 - Hash aWcVzk
-fqbiDlOmuRqvCIIUyZCuTIJWuSyFqlsaqpHyfqIRyBzmvVSZHZtDlRWeVMKWBvtaKd
+Day 4 - Hash oKPZvK
+KwkMLniGmsGJfcpdoJUlkWEWAUjpwFmsFSh
