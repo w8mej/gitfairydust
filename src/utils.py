@@ -1,2 +1,2 @@
-Day 4 - Hash aubwoW
-JahkcgHYEQGJwnRtvjLuxPvUXFAOXhXNHOHyePYaZtVAIcpBuEStUNoAeuqlhULrEAZLmWHkFqEjBaCOESfrV
+Day 4 - Hash WsiqGT
+SZFOjeIBnEsJpEroBnfcybPZkBZHAlxzV
