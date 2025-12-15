@@ -1,2 +1,2 @@
-Day 4 - Hash GTzZtl
-JDSJndqemvjgKKoePPRVgppnbkArSiiNpmcvsqcOGZMDlGShoNQUKAINKWXRdeqbYRSzSCYEvZmCrOauGHps
+Day 4 - Hash HxcKrF
+hIuuXLAMdakIfuKLOxxowHOBwqAbIBTEKZnIPtRG
