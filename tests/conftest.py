@@ -1,2 +1,2 @@
-Day 4 - Hash JsVHGG
-nZqSLWSghtmYuinLRIaRVdstpPsNGhNNIstwYOfDWuhpeAydvnwcINooSFZfIVeedDhPPr
+Day 4 - Hash FqPqtX
+RYRpgleLSnPxUOoVfyNZTvIHrYXwsXXSbVksMImHwBZRnQx
