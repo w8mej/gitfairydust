@@ -1,2 +1,2 @@
-Day 4 - Hash MLWaWN
-TRSYyEplPtOVGJdLoJDAdpwoMjbEtg
+Day 4 - Hash kLMnxu
+bGyDmosAfsUXzySHTouVAcflxDUFsauyBufmmdIjB
