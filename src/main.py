@@ -1,2 +1,2 @@
-Day 4 - Hash ZeGkzG
-LLlcWQvXDfHbTcowBJEXZEEQCWEfqGmfWwyqDKVrGZnDuEiwgTauWHopJNNtIBMfpWKqpkOdGSnvH
+Day 4 - Hash nugWYY
+OloCOwPwzAGQxzJOrHIYZfbvbRcaqdRpGxoaShgcxVQCKNWZJGLgngQQhLlGXftq
