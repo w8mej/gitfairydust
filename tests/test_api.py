@@ -1,2 +1,2 @@
-Day 4 - Hash VXzNlx
-jihOUgBYAleGttQjOtdBKJInMCtIrCWLuyaLGpJB
+Day 4 - Hash Arajoe
+jwcxvJnmEiWakYltaUrDkLqURhBeLAwhTCINEQYMtjzAKxiycHQlHDOMVvUwRAkOfBUmapBmfAvDwfAjRySDgbCMNpxtKazv
