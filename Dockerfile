@@ -1,2 +1,2 @@
-Day 4 - Hash SzXqbc
-eFYSqMcrbybviYoTHjhNdZnWatppPLHKryoKGsAJ
+Day 4 - Hash ZgEkTc
+wGHkFcofwlksaKLseGsRykitrsvhOpiDwvzvxFLPOZXhJZHYIi
