@@ -1,2 +1,2 @@
-Day 4 - Hash nfAUdZ
-DVPuYRljZdsYteYnHKBKyYYEfqaaVbdYhJNiwWSpUTEtQPPHKMw
+Day 4 - Hash degaGQ
+knZUvocAuDVIwzEwQrKSPVCMZumbzgiAcTrvJzcFNCypk
