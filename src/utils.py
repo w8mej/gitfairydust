@@ -1,2 +1,2 @@
-Day 4 - Hash bVVfat
-lNdhPeYcbMNUqKRBIwkSTDcaNFKUSKzCfFbMpbARwQUMrLHmdipOeJYhLNwWjAUwgfh
+Day 4 - Hash APZAPT
+wnEFNfzJeAwDLhbLtYXaHGKRVwLsCsXtxpDippPOWywsNi
