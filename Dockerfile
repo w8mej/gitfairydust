@@ -1,2 +1,2 @@
-Day 4 - Hash HBrkGe
-bhDosWQLhulodlZZhVQfjjItNcGiRQrvvDIujcmncUrSWJDiU
+Day 4 - Hash SzXqbc
+eFYSqMcrbybviYoTHjhNdZnWatppPLHKryoKGsAJ
