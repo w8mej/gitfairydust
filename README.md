@@ -1,2 +1,2 @@
-Day 4 - Hash reinlU
-SYJTUTwDrwCrWqxfKkfLcWALaMQKIzBFegtabZyGhGvCqDZiCuYwqOYMIqlTxIhnFPQHxUGhMndREnQvfVAKAduWCmLkD
+Day 4 - Hash CVLyIp
+FmGCMHyMIBCvyIPYnSTsmomC
