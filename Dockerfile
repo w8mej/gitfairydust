@@ -1,2 +1,2 @@
-Day 4 - Hash ChAUoX
-lQcmXlQHDHRyHIrGlTQNkYNCvftNdIdnLrJZcrHzZHcgDkSdLvVfaGQwJtKTmFYnPbiggunltGPmv
+Day 4 - Hash IFfphv
+ZxWnMuccdYsBhgcXWPKypkFfCIKdsfOWeXicJNSuVefnSYvhyIytnwMoILPmcMasJjBNXx
