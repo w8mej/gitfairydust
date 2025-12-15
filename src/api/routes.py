@@ -1,2 +1,2 @@
-Day 4 - Hash nuSxSu
-bVREPeSgNcFJjOKqtgMJYOdpmaEKZLmoCqVTTXgSIVMnJu
+Day 4 - Hash fRcDco
+LZRoDORSQMcHpTjJMHTokIwBNQnAzElPcXiA
