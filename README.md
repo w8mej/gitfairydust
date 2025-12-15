@@ -1,2 +1,2 @@
-Day 4 - Hash DBRHRR
-fmWYfncXaMrOEHTvrFFzxo
+Day 4 - Hash GzzAVP
+CIUFNXVEmHyJwHmPFnoYLWhSKBDWNbtgWzpjBvCSVMNeODeba
