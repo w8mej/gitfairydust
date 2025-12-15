@@ -1,2 +1,2 @@
-Day 4 - Hash bbqDfO
-MeHaTBcYmpHmeSpzODtEMyWWXTFlGVhvCPHZOsKqigzBzmSsXhdxGzjmLKodDiZbIhFmsP
+Day 4 - Hash sZXGIR
+AlQNCbeJmXtmVKEPtPvGGFFvqFnyOtbaoXiuNOJzeWLgyLRH
