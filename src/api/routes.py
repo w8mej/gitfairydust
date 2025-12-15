@@ -1,2 +1,2 @@
-Day 4 - Hash fRcDco
-LZRoDORSQMcHpTjJMHTokIwBNQnAzElPcXiA
+Day 4 - Hash UGWszB
+oGkldLzZQxpqglovkEcIaxmXuvNLXkcAgHxtqc
