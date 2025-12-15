@@ -1,2 +1,2 @@
-Day 4 - Hash sZXGIR
-AlQNCbeJmXtmVKEPtPvGGFFvqFnyOtbaoXiuNOJzeWLgyLRH
+Day 4 - Hash olMUej
+LTEWRPAzApTkulwnWEusuebrVJCRwxNDaLtcVvnCB
