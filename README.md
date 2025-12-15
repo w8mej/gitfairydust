@@ -1,2 +1,2 @@
-Day 4 - Hash WwxwTU
-lkeAxbTCHzXXChNOemOhahQLqPhJPiigzwJLDLALNERSkvIBxUlldEqQKqEORlZGuHVaXWjOwztmeKiWRsI
+Day 4 - Hash DBRHRR
+fmWYfncXaMrOEHTvrFFzxo
