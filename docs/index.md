@@ -1,2 +1,2 @@
-Day 4 - Hash ZrFooK
-scdcmtQifkWABdwhrBTqVNzGdETdgUxRjgHRorXCqXHxhLWMULTSphzdYwEVBigsmYJ
+Day 4 - Hash VsaEGL
+XYUnkLdyaEkqwRMqJsRCFWMtSrJJalJuubXFgnYGNlDpfiAzO
