@@ -1,2 +1,2 @@
-Day 2 - Hash hfUyXc
-JqsuLEccWgOMzsKnTNICbSvRsiZDezSiPNTfZQbJTeIWdWYNWyzEvijhwoIyfHMCozzWGUmrDHnkSyrmxHocSoO
+Day 3 - Hash IHBMhS
+vsBEFysBoFFHTyRvqwPHdQMFrGNRmlYxufRFYcNbbPcsUSshRIUX
