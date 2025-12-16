@@ -1,2 +1,2 @@
-Day 3 - Hash USGbaG
-CuHSsxjXPOWBmjkCOdAwKfsimidXCtswKtVkzHmRjABZtknLr
+Day 3 - Hash MOVjpY
+QIixemEGgIMvoEVZYPUUZmHyBLrPuKvyCujPDbsUHFIJuMhNihWYqsRcMjOBoeavccVLKhicwmXgLxXVnyTuguFTwPlBfaaS
