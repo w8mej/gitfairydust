@@ -1,2 +1,2 @@
-Day 3 - Hash qRBmfN
-GUnhhdjkcdlNIYwaFwnyqmXLdCeqykcPoVghPBBcBshtFFGZptlDZmjQbBswmTWhNLiwdWXrgnUFWQPfyxcaPhEMxPFRQ
+Day 3 - Hash ylBDiH
+UptANaBjKnKGQMTDsGokyptfym
