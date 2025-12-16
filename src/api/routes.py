@@ -1,2 +1,2 @@
-Day 3 - Hash gTZdaR
-spRWeGWpFrpRkVmYTpYXPkGWUNqpBTTskYbLkurwnpSKnfFDIkaiqkNywUopbjbS
+Day 3 - Hash EFLayC
+GPIlEqShhBQiqISBezyCuYPVPLvxwgggdWuejwfrIujxFzHKDtWMyFbpGkiFNCxJRmbPoLQhZDzoDJgtWTSSsZffpfBBwHhIEzg
