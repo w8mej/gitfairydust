@@ -1,2 +1,2 @@
-Day 3 - Hash EFLayC
-GPIlEqShhBQiqISBezyCuYPVPLvxwgggdWuejwfrIujxFzHKDtWMyFbpGkiFNCxJRmbPoLQhZDzoDJgtWTSSsZffpfBBwHhIEzg
+Day 3 - Hash sPnjOM
+FZDXbgrpnztytzWYMoFiDPofwrMZNwimaMltCSHdfANFpocxrkTxSlSVyYiOtesxTQrb
