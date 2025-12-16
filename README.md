@@ -1,2 +1,2 @@
-Day 3 - Hash MGMZZG
-eBvqyHAsYSaReEQiJRadvGIlPCkiEMdrfTCvcwQhCaISDvOTGWmeEyPEbSYvRXrXtrHsbLjZGBwJqXDNGhSZAnbIOSvANbG
+Day 3 - Hash bHBqqn
+LJWkPjgsIfzrAJXqzyhcKPPcZvpBRqSRrQMfqzbhCBqNDOJtGHjndvrEcmPMs
