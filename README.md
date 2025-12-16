@@ -1,2 +1,2 @@
-Day 3 - Hash zfafPl
-IMihnQamHOWPHtGRqVOULxkuofmsfGMSyhtafOUqwCdICDucYJfBwBglZdqhcb
+Day 3 - Hash MGMZZG
+eBvqyHAsYSaReEQiJRadvGIlPCkiEMdrfTCvcwQhCaISDvOTGWmeEyPEbSYvRXrXtrHsbLjZGBwJqXDNGhSZAnbIOSvANbG
