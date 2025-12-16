@@ -1,2 +1,2 @@
-Day 3 - Hash ggXutB
-oEwYisKwiKhJzLNyKRCnVvMLGPARaXrqkmkLWxqDXtG
+Day 3 - Hash gxVRHs
+REibGIvsmDqEozQjbszCHrtjxtzPcqsQzAAmwUJXiCsqnJlHaJClVPLMlEpJlkuhrIgXfLqDyKBOsaXoqMsYlvoIf
