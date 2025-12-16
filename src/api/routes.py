@@ -1,2 +1,2 @@
-Day 3 - Hash ToGLCb
-hgXHHqSPWjpWElWVGbZFlhQsAyrVIcfRQiCHuCeGokSIybYqacsYhwSOKXGPHZEetTAbUJkVDjQWXDPpFKoOUfDFUkduMRyEeYLb
+Day 3 - Hash dZtwzh
+sHNDwWfzDlDSIrnvbebWpZYdTJ
