@@ -1,2 +1,2 @@
-Day 2 - Hash nmzdln
-HgJrkQzLVsBOirUgEFHppKbthBKdYmczoYuOeXqhEkOHbF
+Day 3 - Hash FuqGJj
+ixaJIVqIeuScljPexHCnOJKyej
