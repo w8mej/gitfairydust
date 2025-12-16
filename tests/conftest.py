@@ -1,2 +1,2 @@
-Day 3 - Hash stgCMD
-tQARFAbDWybFvtnouTapmDzwWjoGdSXFGSDGGriTGPHtzBLoWdXSKdBZNxVLdwyMWaZEnpPDboMJTldiNmQZlNPncdRYjOdkn
+Day 3 - Hash jscDZl
+hUUbAMmOOVeoZniSrbCmIICfrIMJKqtzUCYmBvdnpdJQHCvyKqxoRRdjHZKNhKOJHwfSHtHdiqkLoMbQtqodKVwUzsVZIMWtR
