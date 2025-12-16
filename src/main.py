@@ -1,2 +1,2 @@
-Day 2 - Hash EEiPwG
-RVtOSkKHhUYpROhpLhlwDERTaEyTzqWWOeVORVMQBqzLZxBAhEhUGSFunQotNgxEzSMLYGHojAxPRGHesKAHSLRl
+Day 3 - Hash OGumlb
+kulJJkypkhyyFAgkCPucveBIFKct
