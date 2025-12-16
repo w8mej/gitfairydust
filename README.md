@@ -1,2 +1,2 @@
-Day 2 - Hash UnSLBf
-wzXFgFvAgCBnDdEboNWOqqnYHtFPDbSRciKqVTYJDwLcHdaqRIqWzwbLGVwCLyzGrjBsdfSDklAGaMqFMhgwaFlNnUTyFLmOvYt
+Day 3 - Hash lKIjUP
+fuarfGLolsXXMXQARsfJzjOMrCVBpRuSE
