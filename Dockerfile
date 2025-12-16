@@ -1,2 +1,2 @@
-Day 3 - Hash OvkatL
-mPnaJbhyfAgRYPPLHDcDXYISWNoVKQksGlPmzWZbNKcmVwkyacJWyEJNXoSqiGqelPVaQPmyKjRFS
+Day 3 - Hash eRcsYp
+yuDBSaIggJXEHggMFlbKQXMPCrWemLGFsOoVOGpHCHGhWsXvmDkYMLInnwdSalmSzwyHkDuwtxIjOR
