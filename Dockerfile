@@ -1,2 +1,2 @@
-Day 3 - Hash ZoZNXO
-IKGtvYONvMAKNEBZYivGfyWyoenQAZkXqCAjCQfguukiVSgiQZIdZBjNpEHnjkZIqNSIzCBktNUOKzQXBnbHKUfVdQq
+Day 3 - Hash MxyCFk
+HcfGMbAeSnXvQxwsOGAYCozXVEbaJUQgfDl
