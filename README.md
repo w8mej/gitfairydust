@@ -1,2 +1,2 @@
-Day 3 - Hash EoCAUD
-TtFQGZnvnBlCxxJCzbGlfxpTiKEwbvgMvpSZcpDMaQasbWHiljfvsnLvkiYKRmqZWrdUjoqCzCfYbhGOlzLvCoJLWBO
+Day 3 - Hash sxTTmT
+CwnepyyAUBSYxRNKJhzk
