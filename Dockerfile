@@ -1,2 +1,2 @@
-Day 3 - Hash kxZxcq
-ZKYyBOOaTKrmIkeXBUmkTIAlAUtwjNFQachxmEMEfQOGGOflyzAQXEKjYFyWgTiEIAmgvcQHsakiobNimCDCQsQlDMoKSKuGKMb
+Day 3 - Hash ggXutB
+oEwYisKwiKhJzLNyKRCnVvMLGPARaXrqkmkLWxqDXtG
