@@ -1,2 +1,2 @@
-Day 3 - Hash ryJtZE
-rTNhQXRAqfkFqTuDVXcKwTXTvkIouZMDNZfgEiyketqCutJNerbAPo
+Day 3 - Hash rmjRdZ
+wlWcxzWHTTPzgeVickdfjPsqERGYjfEMgaBFEINfRMkedtK
