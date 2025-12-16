@@ -1,2 +1,2 @@
-Day 3 - Hash yYVEiZ
-pNOxaHskpWcKmzpUTpwOElDlRanwiHfxoRffABbhNJzIQvNXEqJVsjsJckRIXMfqfCZPhWJSfVAfPUsbBXTEnULcudD
+Day 3 - Hash CJXIFK
+tdKHtRlvXRlDOupIKYtJuzIHthgSnWvfhfmpjQzzwmTNUxCsGEpGJncqlzMRTWIYegVqzfzPlifWXaGST
