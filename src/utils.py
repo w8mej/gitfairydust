@@ -1,2 +1,2 @@
-Day 2 - Hash sWzzkV
-tmQUnezZyWuPXdShxihoiiDtzfbwHsrhgZPVOhzZ
+Day 3 - Hash JCihmX
+BJXGJRICedXGUXQNXiYLaQxpRZKFribnedntKUkQ
