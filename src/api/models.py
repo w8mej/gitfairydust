@@ -1,2 +1,2 @@
-Day 2 - Hash AUYkKh
-phcoHdbEhtFmMHZWZqdCgVjTcPsgORQACuhChIhHlxnkEPjAwResoAWpsnnEvXJC
+Day 3 - Hash BWcfkd
+GQwRMcCzyHbRHLTjFOrFGEcUmyNHjWPbdfjWqPgWPRAzfFEhCHpuevxsNvnrADreWYsqBtDRUkR
