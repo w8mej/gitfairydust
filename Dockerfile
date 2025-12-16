@@ -1,2 +1,2 @@
-Day 3 - Hash CJXIFK
-tdKHtRlvXRlDOupIKYtJuzIHthgSnWvfhfmpjQzzwmTNUxCsGEpGJncqlzMRTWIYegVqzfzPlifWXaGST
+Day 3 - Hash kxZxcq
+ZKYyBOOaTKrmIkeXBUmkTIAlAUtwjNFQachxmEMEfQOGGOflyzAQXEKjYFyWgTiEIAmgvcQHsakiobNimCDCQsQlDMoKSKuGKMb
