@@ -1,2 +1,2 @@
-Day 3 - Hash OHBkyO
-OHQUaxgUNRvXNtjtunBZenjwfDYRMpnpMyhmRQuLrdpTlTGbMuJzWxfjSX
+Day 3 - Hash oJZtuD
+pTKTXlKbxHbPHDtGjJnGapEyJcLRDeINXDHohhMlVxgPXiqukz
