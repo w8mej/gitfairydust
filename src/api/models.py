@@ -1,2 +1,2 @@
-Day 3 - Hash BWcfkd
-GQwRMcCzyHbRHLTjFOrFGEcUmyNHjWPbdfjWqPgWPRAzfFEhCHpuevxsNvnrADreWYsqBtDRUkR
+Day 3 - Hash AuNSKM
+UqpeFvWdQUboPYVmmgcFbCipVlNGxeoF
