@@ -1,2 +1,2 @@
-Day 3 - Hash KuQNbW
-BtUtXxrIckOJCQmAIYDMwQIIsPoKlRKUcVjOQHnwpXsGaqqLGHMdlqVQuRlngKAIwDdsYZRdzhtHlJnxzESIQ
+Day 3 - Hash GzMdGs
+gHhYZuXuHjdqhoUpXqOIceWxvirfSzPfzy
