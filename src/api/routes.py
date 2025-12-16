@@ -1,2 +1,2 @@
-Day 3 - Hash bUWOEP
-QzeXKNYFVmuuudTOxdONAryMMvWlabqrUi
+Day 3 - Hash lgGkKv
+ZxVlaiPwbFkCluXaiHTYySgwTeVbtsECiAMIEXfErGZjwCpzjLmFEkhTyKGpfOlYZRNYeHPggvZOhfxDLyHYoGzkeGozEYY
