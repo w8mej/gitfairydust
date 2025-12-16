@@ -1,2 +1,2 @@
-Day 3 - Hash sxTTmT
-CwnepyyAUBSYxRNKJhzk
+Day 3 - Hash zfafPl
+IMihnQamHOWPHtGRqVOULxkuofmsfGMSyhtafOUqwCdICDucYJfBwBglZdqhcb
