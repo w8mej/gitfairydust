@@ -1,2 +1,2 @@
-Day 2 - Hash hICbdu
-LiaSaGhlTMWzMqLtOqufiasPdr
+Day 3 - Hash stgCMD
+tQARFAbDWybFvtnouTapmDzwWjoGdSXFGSDGGriTGPHtzBLoWdXSKdBZNxVLdwyMWaZEnpPDboMJTldiNmQZlNPncdRYjOdkn
