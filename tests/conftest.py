@@ -1,2 +1,2 @@
-Day 3 - Hash LumDIp
-pVMaLXHfrIGLZNZqFHDTEpGrPHFHyoNAXsSoZFtTPquftzcwsMgnoQyWDiNTzfZZlMozkdHLEEOGcOVSFDllXWEBGSo
+Day 3 - Hash MwZUxt
+arxLNDDOonIZwLGVmlGyCvbyibraniAdUBIvBUrvfRnwCBiIKvCRg
