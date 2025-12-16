@@ -1,2 +1,2 @@
-Day 3 - Hash nzIvlX
-QuEUotHnGsxqFVJNTkxFgfvPBjLmKymxOwlfcyMRQdRVVdrXbmzYLeiwRBHamiSpYDEOzNepSERWWFbNIrueIBMuVb
+Day 3 - Hash CKeHzP
+UPspCDqXfQPEWNwHcNUuMGVFubzBa
