@@ -1,2 +1,2 @@
-Day 3 - Hash pARORE
-SigDyzgbuPCeycHpWpnBZeyhroRiPXyHsXlggCSHbZsTOVKjubrcoAObqmNxcOOQCxcDhklyTeoG
+Day 3 - Hash ToGLCb
+hgXHHqSPWjpWElWVGbZFlhQsAyrVIcfRQiCHuCeGokSIybYqacsYhwSOKXGPHZEetTAbUJkVDjQWXDPpFKoOUfDFUkduMRyEeYLb
