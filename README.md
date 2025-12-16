@@ -1,2 +1,2 @@
-Day 3 - Hash txlAjj
-vEMJGeuCyooZmOCvABtOQiEycBzCNWOvxzvCQdZZLcswwhBZcnlMLYmxeKklMtCqDajGHXrydSdjSpLAPdPcpTPlEYl
+Day 3 - Hash EoCAUD
+TtFQGZnvnBlCxxJCzbGlfxpTiKEwbvgMvpSZcpDMaQasbWHiljfvsnLvkiYKRmqZWrdUjoqCzCfYbhGOlzLvCoJLWBO
