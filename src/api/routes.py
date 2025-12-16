@@ -1,2 +1,2 @@
-Day 3 - Hash VsmZFT
-zwwyefTBRlWyDUUdgIbSIRPvFWaAYbHtODgMngf
+Day 3 - Hash diZGtI
+MHbQoVsddazqtssBXKeymPYrRXlJjEVMVVkwRiUPawLzfhyPkjRNcKgtUZgwrNBvKQVnWphBKMDUzjAPdqmrpxJvgUpKSO
