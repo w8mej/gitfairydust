@@ -1,2 +1,2 @@
-Day 3 - Hash lKIjUP
-fuarfGLolsXXMXQARsfJzjOMrCVBpRuSE
+Day 3 - Hash JgWfHa
+cxWDAvFMSLuKdfNRrAzqkxWBifgoBYquBXuXmdYkwFbDnpoDLzICGebrIf
