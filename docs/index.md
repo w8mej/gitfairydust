@@ -1,2 +1,2 @@
-Day 3 - Hash GzMdGs
-gHhYZuXuHjdqhoUpXqOIceWxvirfSzPfzy
+Day 3 - Hash ITAYWR
+aCApxxDfMsmOrfJRLmhaPmGIvaBaXWmWlFNnpOaJFDXSAdUxv
