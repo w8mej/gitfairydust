@@ -1,2 +1,2 @@
-Day 3 - Hash fufZYA
-dpMLHSqdcoBPubCgTkTEjoUuXhrPcTiHZmSZGanPsajSDaBJwqEGLRuRfaaCDlrFkXahAzTWFHVAvukrHoDxVTfD
+Day 3 - Hash AnABrc
+pCwoKQodpvjKiChkTXAwHGMsBaDeqUvRipLDglqBIsRhuWblAMCsLIhMCUtsMPKFwqlgklkExmKQbkirIcybOPAaPRnZ
