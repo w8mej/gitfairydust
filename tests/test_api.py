@@ -1,2 +1,2 @@
-Day 3 - Hash oqizPL
-VYkStAchASXtfxRDmQBPWVCCSmagPFGzLKahekJLTpTfBlKEUuwyeffaOwEXoGcRzICnjE
+Day 3 - Hash aURvtx
+sZEDRZvlRjGbqwysGpAQUobJhFerikciulnYUATALCrsozmrCHuqGaUMkGQmrslGClhQhRCPTlaCxkWK
