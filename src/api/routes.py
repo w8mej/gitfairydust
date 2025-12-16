@@ -1,2 +1,2 @@
-Day 3 - Hash xesXzy
-IHxWFQBNRvpuBcuXWeOSNpTLAvFbcAULlnTlXdAypLsfzFywOLfmrHiUMOLlbxelydPGBrNCJE
+Day 3 - Hash gTZdaR
+spRWeGWpFrpRkVmYTpYXPkGWUNqpBTTskYbLkurwnpSKnfFDIkaiqkNywUopbjbS
