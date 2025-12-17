@@ -1,2 +1,2 @@
-Day 2 - Hash cjoAif
-GQOKMwXiahPEovPKhTkUUJIcjDaurNVYYSRwVHLRYtPiaNbxaccOkuhAoAqdPpKBOyfxhdEjwQt
+Day 2 - Hash ipNpnZ
+zNjgWEAkxZQMVtPlSzIqPyyWHWRDGocTOPHDUtOapLKoGKJqZlkxKGCLQfcrxZHJVLFJtiAEJYzamcKMBitozzw
