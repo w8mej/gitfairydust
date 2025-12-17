@@ -1,2 +1,2 @@
-Day 2 - Hash zUgpIS
-cObhobSAgyUaPmwQDMfQUJViCOFNGdCyrIMOFHOxc
+Day 2 - Hash LZYnXW
+LAluOHmzlMLKzDKLjFSCUwDwtHIEXmOeydWbonAwLttglFHUXyEKwSEzCOUmHleKSbJLvkErOESeYjq
