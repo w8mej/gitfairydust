@@ -1,2 +1,2 @@
-Day 2 - Hash bWNPXx
-VBefwDICfSFawVOiyouRlBzoPoFwujSnWuiNWeEXrJLQx
+Day 2 - Hash yvIJHQ
+WsrYWzDfvsKMAdiLzEcBXMPuYBnIek
