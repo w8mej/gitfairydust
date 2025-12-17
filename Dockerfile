@@ -1,2 +1,2 @@
-Day 1 - Hash LWILUB
-iEWYSwhkRQfIAMaeBfGGYVJVvckyaZjsGBvrINHneRguOHCJmHGAEDSLDwCNURUXxQOdfTHLf
+Day 2 - Hash QNjwwx
+CEejnttMcEmxkjtdBkdtbQZQPyWOCSEsCaCDwgWwiIbObRuLpiyudyjiTdeSUMZNPrOTyzlEQLfsmdXLSjnzXCNsnKzrdfFATNhG
