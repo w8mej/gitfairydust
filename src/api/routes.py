@@ -1,2 +1,2 @@
-Day 2 - Hash gOhcWJ
-WEfmWMVPJvCXYGbUgzyysrWNTRDuxkKvAbLamZCJIjGgprqGgPIoiyzbfYMhcPZIIPpltfwUvKu
+Day 2 - Hash cjoAif
+GQOKMwXiahPEovPKhTkUUJIcjDaurNVYYSRwVHLRYtPiaNbxaccOkuhAoAqdPpKBOyfxhdEjwQt
