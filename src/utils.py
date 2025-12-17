@@ -1,2 +1,2 @@
-Day 2 - Hash LIlMpL
-nXVWUaypsmZScovGpNKUeiMWRJupS
+Day 2 - Hash emIDIU
+OgAWmqDGbEjmqcPlMXeaVvDzFOtvihulyhbmzyKFuHJSpdwYKBzXs
