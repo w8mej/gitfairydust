@@ -1,2 +1,2 @@
-Day 1 - Hash eWImgz
-yfdhYrXeQWnCaihAzsFfaI
+Day 2 - Hash JjsPhW
+CgQtavultcJtPvjyXzYYYoTkSDJjiEEOeVLoqNskEYDKnXUxsjAvLwjXvlMbScgHTNWZCQqpt
