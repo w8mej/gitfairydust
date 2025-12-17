@@ -1,2 +1,2 @@
-Day 2 - Hash BZQFGh
-sFUoxtzJaUjvPzqJjpnTXEJSEadserVYUrqqvUMxZnxEzQLuDpmoTsCzmJdFfZzKAmLfMoyJDEjdeZXxJvFk
+Day 2 - Hash KNdxho
+QWcQGlyROKakZMHRfiIcJYHJ
