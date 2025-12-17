@@ -1,2 +1,2 @@
-Day 1 - Hash vgrLHx
-cezyHkjvOekhUIGxhsFuuwaFWBuFQMAIYAqMCsQZPyVwFgcsFeYwtUzzv
+Day 2 - Hash wArqoq
+kvbQZusMWgffqSrPEOlEEHPaUrlwnFJ
