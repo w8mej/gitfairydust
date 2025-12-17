@@ -1,2 +1,2 @@
-Day 2 - Hash cELnxg
-CZzSUzNhCaKRhgOAbCqWQdhynLndOOKRmYcJyXMEpELvQKuJHwMVMJqDmvcXfXSJbkjVRogJcJHrcaUUXVUaO
+Day 2 - Hash sjUVYz
+vQSaehoWarkGWAFvjaJEjJXzYCVVKuclzcJUwvvakHxRV
