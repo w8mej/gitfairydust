@@ -1,2 +1,2 @@
-Day 2 - Hash RwJkOD
-gGcitWJHdvMxCgbSvfxYedLzwshVJFGEAAaHFIJxgZUnlFcpnKgcYoWxO
+Day 2 - Hash aGTxFi
+hIoEQKHZxtillWMOtQLhFSkOazpcRufNLW
