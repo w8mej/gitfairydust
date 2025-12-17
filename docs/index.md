@@ -1,2 +1,2 @@
-Day 2 - Hash WjUrld
-rfkpKLtyWKqDGNRjAWhjWANjfQJlwLxKJPHvaFaEziRRIBHopKpFetpQNZIzGdA
+Day 2 - Hash bCmWnh
+VKxWwdButwXRwdlZaRSSsMYxbTpAZCKxRqgHnZhlWimTPdM
