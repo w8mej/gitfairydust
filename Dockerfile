@@ -1,2 +1,2 @@
-Day 2 - Hash OKmoUW
-GrEQeODDtLKpDWxNravtWzrKoOEiLjzNpALJXDRfJTLwtBajqDMJnhqKbzSMgtwxwpDxHT
+Day 2 - Hash rLdvNK
+DBYupReNpqHbuUTOnZtOPBDwjUXpcWBKvsLsdKuEYzTylkKUNHgWQaPDxEK
