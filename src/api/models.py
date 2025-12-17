@@ -1,2 +1,2 @@
-Day 2 - Hash JjsPhW
-CgQtavultcJtPvjyXzYYYoTkSDJjiEEOeVLoqNskEYDKnXUxsjAvLwjXvlMbScgHTNWZCQqpt
+Day 2 - Hash ZoxSZp
+LAySoIzZugDCQCsNSAOgrwDKJDIU
