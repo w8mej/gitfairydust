@@ -1,2 +1,2 @@
-Day 2 - Hash OFTteq
-IZBGdDAWMrgUsmYKfUzdUQGeBmjxCVbQFxpLuHNSriEIjgpctRZZjbJrEYdqNWqpYTXbHENFquBJjrLyzAQEWwb
+Day 2 - Hash bWNPXx
+VBefwDICfSFawVOiyouRlBzoPoFwujSnWuiNWeEXrJLQx
