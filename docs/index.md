@@ -1,2 +1,2 @@
-Day 2 - Hash EFEJYQ
-ZRHpcMSLRvLMjfcdBADvIjmBRVUMifAmgWbEbsTPxUchatKnPJCJblghkCiwdZqbRmB
+Day 2 - Hash WjUrld
+rfkpKLtyWKqDGNRjAWhjWANjfQJlwLxKJPHvaFaEziRRIBHopKpFetpQNZIzGdA
