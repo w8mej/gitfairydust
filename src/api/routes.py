@@ -1,2 +1,2 @@
-Day 2 - Hash AKGBBx
-ThmDlhTjjOCZolpmYKcEks
+Day 2 - Hash EmTbRL
+PVkispYyzDLxQfCootzXFC
