@@ -1,2 +1,2 @@
-Day 2 - Hash BQMddq
-vHDhwAQtenzYBbBwcSVIrMFIZFtETBBHjZApaGiullscxNPOjvzBwgqlCqeDpwkExAIX
+Day 2 - Hash uGMkOd
+bTLWzvNyVEnZXyBpaCMsbMTPmiskHbbgrUSPPfAOddtQia
