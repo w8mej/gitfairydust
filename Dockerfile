@@ -1,2 +1,2 @@
-Day 2 - Hash DIDDKH
-VhxlXdwBrQvvktIZsRIxaspppSHmWNWOWBmW
+Day 2 - Hash UYvLVE
+XDOLwuZxhLigPbiyKpHmlYfSRhmYmIBwsbfTieRofwqDytYfmnwasCdjKfVNA
