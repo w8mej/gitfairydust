@@ -1,2 +1,2 @@
-Day 2 - Hash sGNrcw
-rwejouZBZwslAOkHBEcwqVgongopMcJn
+Day 2 - Hash GPuhZQ
+kbXpDEVkYMXgrwdtpnvCoCT
