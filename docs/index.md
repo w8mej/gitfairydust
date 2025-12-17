@@ -1,2 +1,2 @@
-Day 2 - Hash mcLIcS
-GWtuIRwYQqbIUbxksjFCzcdpmSTwqXZXYzRQUBLfWvdiykqjTTflNCnMRiarf
+Day 2 - Hash zUgpIS
+cObhobSAgyUaPmwQDMfQUJViCOFNGdCyrIMOFHOxc
