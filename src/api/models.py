@@ -1,2 +1,2 @@
-Day 2 - Hash yStniN
-JiqoqiLLqBvQQcQwtOslRpgngfbzDVsWIgfVsiIErapuXyJcahriqzVMrxVpyu
+Day 2 - Hash cGWYbu
+vGtpLudXkvbcXpFwPPeOAKFuuaMiiYOjlrLQEPrgqUwmnGHl
