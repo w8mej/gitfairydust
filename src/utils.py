@@ -1,2 +1,2 @@
-Day 2 - Hash qxAxdd
-rIdKbMUxmIXtGkFbJtrsBJBofTbFGuZYmokQdNqzKHWkbmPWasHXEBTMnglICsOQh
+Day 2 - Hash sWzzkV
+tmQUnezZyWuPXdShxihoiiDtzfbwHsrhgZPVOhzZ
