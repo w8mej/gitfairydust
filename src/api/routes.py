@@ -1,2 +1,2 @@
-Day 1 - Hash dkQYUG
-ooUcszjINGZoVHsceTDOPmziMVpKdWQrbFqLDQzDFljANSjQKJGCwKaePDIbUJOXqSdpkoCmdtpgwwWRhgiMBzhHyJybylHwaow
+Day 2 - Hash BimHBP
+rablKtEmhcJlqQlCYjArWdGJJvRUjoFSSiFCdvO
