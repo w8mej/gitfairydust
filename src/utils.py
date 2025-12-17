@@ -1,2 +1,2 @@
-Day 2 - Hash Ejsfpv
-pPwDTHrEBNiifuzvVDNlfUKhrtlUpbIHTcuQGfDxCkcWxlmPHNRwJpsBBOmkWHkWmUwQxP
+Day 2 - Hash XvtAuh
+PemOfWcToUCILOfCWEpHNeiTQdbEFPkypxcVRIMUPQgCZCLLwHpedLs
