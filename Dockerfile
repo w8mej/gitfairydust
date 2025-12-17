@@ -1,2 +1,2 @@
-Day 2 - Hash JgZZLb
-XHGYIVQzAyAkcmKvdALcwVoiTVlNNgEJXLIkgUIwJWnQTtcINSulrV
+Day 2 - Hash mtPrLy
+OWzjYFtfwVnQuCaPJVmM
