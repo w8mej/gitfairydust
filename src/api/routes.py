@@ -1,2 +1,2 @@
-Day 2 - Hash ipNpnZ
-zNjgWEAkxZQMVtPlSzIqPyyWHWRDGocTOPHDUtOapLKoGKJqZlkxKGCLQfcrxZHJVLFJtiAEJYzamcKMBitozzw
+Day 2 - Hash jHAzzh
+cuHniLgBUMoThlKNYWkryvx
