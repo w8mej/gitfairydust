@@ -1,2 +1,2 @@
-Day 2 - Hash EKNCbx
-aeRHhEMXzuvWJxwQJdzFixNiSEUtFSOZHjoeERFMPOVPuoeluUGapPGfZDDUP
+Day 2 - Hash AvQLLb
+EQFNUnhKRUHAdDFHxiKguTQnTGIMdlbetHRaoAfgsIuvhMqZpIWZBqmGONpjFhPibevVGgbBZQoKpeOPkkqEBsI
