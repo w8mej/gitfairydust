@@ -1,2 +1,2 @@
-Day 2 - Hash bFRowc
-EvRxRMCKoIbUtEZzrkSVNgwchhoGNDiNtgavrZJjNHndAuHBjzXcDVnmFnmMpIUpzuRFcwwrwNYdMvpgVcWBquBAhISplXBCIrMQ
+Day 2 - Hash BDLuri
+jJYRgdtvuRxUVhSdLzMBKMKvmtGpunkcHSNhrXclNOrWczb
