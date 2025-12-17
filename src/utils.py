@@ -1,2 +1,2 @@
-Day 2 - Hash PTJwoF
-GRGzxFLbtzPGyRVwbHFvXOcjWFsIVpfxFZUWYGMvkvMkFDGPUOxDACxSIPrwbhhMngXTpfJjVRUzLxikFIPZjFiaJBCQbXcwFPV
+Day 2 - Hash LIlMpL
+nXVWUaypsmZScovGpNKUeiMWRJupS
