@@ -1,2 +1,2 @@
-Day 2 - Hash Zcslwl
-zAVksBeiGbfzBYGWEKHSRGOfvxZGOfOjWQQNOhQjpRlcnXVORkIIbGMGEpyVpsAZUCiSKpChIKIKsDgwfppyVznQrWpSxBOi
+Day 2 - Hash BZQFGh
+sFUoxtzJaUjvPzqJjpnTXEJSEadserVYUrqqvUMxZnxEzQLuDpmoTsCzmJdFfZzKAmLfMoyJDEjdeZXxJvFk
