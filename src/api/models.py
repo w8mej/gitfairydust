@@ -1,2 +1,2 @@
-Day 2 - Hash cGWYbu
-vGtpLudXkvbcXpFwPPeOAKFuuaMiiYOjlrLQEPrgqUwmnGHl
+Day 2 - Hash RwJkOD
+gGcitWJHdvMxCgbSvfxYedLzwshVJFGEAAaHFIJxgZUnlFcpnKgcYoWxO
