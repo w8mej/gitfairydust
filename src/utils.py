@@ -1,2 +1,2 @@
-Day 2 - Hash DBotbn
-frKQCMuEOYeVclvQyohRhWTEyzKlOIrEsCxeXCjSrFyBiZtJlvGqJfeAxRMdnfiFHWL
+Day 2 - Hash RiKdWS
+XyWVnhUqvEFpicIVqmXxopgnz
