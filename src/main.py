@@ -1,2 +1,2 @@
-Day 2 - Hash zjjFRi
-RKTOLLpDOtWjJWYNYPxbdGJLzbyPlhHfyrVjyKcHOavTXiAjrDydfaqoUuxPvFHOmzVIkAhPjrTzvaBoHrUfPXlWdyYBONVfi
+Day 2 - Hash LwVRjT
+HCfHmXKYtOnAhQmKVaKpxMIFibazmCOoQoKvqgbou
