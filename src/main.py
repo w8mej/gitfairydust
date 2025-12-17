@@ -1,2 +1,2 @@
-Day 2 - Hash JAXEQe
-aiCsmqYrRlNxixkSeusAqraTtmoORoHqHOlLMubXQvVeqdgeWlWEirLKARoGKoSONAIwoNcxCswR
+Day 2 - Hash KuSKVw
+aFXlEfjSkacMHmiVUVpdGdpiIqOXPYINqaEjhbcgcjHYldcSOqVNeAqDZRkFSYvNXLnXdnjmfnXpZgoyHZvXfOxjgxqqbxTKadG
