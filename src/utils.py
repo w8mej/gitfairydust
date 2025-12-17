@@ -1,2 +1,2 @@
-Day 2 - Hash rGAChL
-yAwTUxGaBhxZYGGoAcyUwiGWyKZExSzrbXUWuBUbjWwZjOPPrOTMMwYYNfTLXZXXIQ
+Day 2 - Hash aQrDJM
+RYAOmatVScjnjaBzFgRglX
