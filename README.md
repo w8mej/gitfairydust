@@ -1,2 +1,2 @@
-Day 2 - Hash LDfEYT
-uhZFmxanKFmvCsHnbksmaPfubNjNZawelhGnRfDflGkbEdRARPGkANAshEiEOpOySGrfEUyhLTcqJKASkqDPOhPsQPFhuIbzH
+Day 2 - Hash xtxEuc
+dKRsDuyrurqPzeTiFqFFySkjJzhyQmaTxl
