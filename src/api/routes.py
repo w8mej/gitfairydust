@@ -1,2 +1,2 @@
-Day 2 - Hash CfVFaJ
-qtElWoYTrvmovrMjALPowRgaMelsnEKUKbNzTyaVklBqqlYFGuZXtLXDUtHmnFFyJiOFlYuJkBgERDMhqRABrcqGcGOA
+Day 2 - Hash AKGBBx
+ThmDlhTjjOCZolpmYKcEks
