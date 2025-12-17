@@ -1,2 +1,2 @@
-Day 2 - Hash wArqoq
-kvbQZusMWgffqSrPEOlEEHPaUrlwnFJ
+Day 2 - Hash BbxAgU
+TZbiZVxLoZZhsrxZpsyvDgofOuWrJJYiDilBobNuJBkDFSeVC
