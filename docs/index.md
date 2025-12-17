@@ -1,2 +1,2 @@
-Day 2 - Hash JssxOa
-WhQhRnpEtffruwZJXMBYiGoYWeqfrfXTLtLAbqtSRyjYCpfIdJxDohuCDegrRcJ
+Day 2 - Hash stiNaY
+HoztzyYPOmTEFOZMvYztdVjeJlNZrFkRFJFipHgCazYmDdvWnaFOfXKOgzirlIvkOXURFoTheVkoJoAvglW
