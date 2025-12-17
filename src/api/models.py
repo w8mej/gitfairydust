@@ -1,2 +1,2 @@
-Day 2 - Hash aGTxFi
-hIoEQKHZxtillWMOtQLhFSkOazpcRufNLW
+Day 2 - Hash AUYkKh
+phcoHdbEhtFmMHZWZqdCgVjTcPsgORQACuhChIhHlxnkEPjAwResoAWpsnnEvXJC
