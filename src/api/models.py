@@ -1,2 +1,2 @@
-Day 2 - Hash ZoxSZp
-LAySoIzZugDCQCsNSAOgrwDKJDIU
+Day 2 - Hash xWYGgV
+NeqxSjSZWaxCvJrCReujFjDtDwrhBKqmQpDNIlAfzBwREvkmARkyWCsoiLggWdhHaxDXr
