@@ -1,2 +1,2 @@
-Day 1 - Hash pxxZvE
-mAZzcrWPbnaGkmSGSygNOmYuyUKkgwXjTJyqqrOnjdCXHFvNTSrUgJXpbDrrwLZHSaUOu
+Day 2 - Hash mcLIcS
+GWtuIRwYQqbIUbxksjFCzcdpmSTwqXZXYzRQUBLfWvdiykqjTTflNCnMRiarf
