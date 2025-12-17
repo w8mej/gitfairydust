@@ -1,2 +1,2 @@
-Day 2 - Hash nwNFEl
-tashgaeyPsoFEecDfNkLdqqtGf
+Day 2 - Hash qxAxdd
+rIdKbMUxmIXtGkFbJtrsBJBofTbFGuZYmokQdNqzKHWkbmPWasHXEBTMnglICsOQh
