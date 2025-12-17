@@ -1,2 +1,2 @@
-Day 2 - Hash iJWAQI
-XcQhXYkdtOBBnzcDzQMDpwXQJlLjHWlmOznCqXpyPjBDlKTfrVuNhPTaVtLZlZBBBicMwBEDJnz
+Day 2 - Hash EFEJYQ
+ZRHpcMSLRvLMjfcdBADvIjmBRVUMifAmgWbEbsTPxUchatKnPJCJblghkCiwdZqbRmB
