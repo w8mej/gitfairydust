@@ -1,2 +1,2 @@
-Day 2 - Hash QbjteF
-AVChZLCYDYsimMJQYjtoLlRKqXeXprfyJKaAEnSQRKzQRyKUuOpkGLVggedYULRtXCwfoWnHPX
+Day 2 - Hash GNqwRW
+CTbmSnrmDcoSTwpWxwpCOiESBWSctgPpHKfYuDWpCsTWknWuJkHbuRrOGGTJPbvPWLUZQkpKBuBjL
