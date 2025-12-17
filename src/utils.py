@@ -1,2 +1,2 @@
-Day 2 - Hash igHxvV
-epujDaieXhXLUYixsehzDGtCUzUvoXKmpLmpEozNVGCzzGRBIdgGWNmVUDrlejDjQWMMBSlhpXycRkBanCi
+Day 2 - Hash vqjcOL
+mYNHCehmOnsNuQifdinAYxsKX
