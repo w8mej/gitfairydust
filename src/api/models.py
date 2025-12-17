@@ -1,2 +1,2 @@
-Day 2 - Hash uxwWRj
-xlPNJRjNyHBeAMiWLFxtwjNEMUPAWfQC
+Day 2 - Hash ZoiWaC
+EeiyKkASzUpifmjyUYrFAGHmHTnnpBRRAgmyzimejLvYyjmCOAESRxXYMWh
