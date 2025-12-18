@@ -1,2 +1,2 @@
-Day 1 - Hash YHFnBs
-kEwnduxeVhyqRUrxQtfYhmiVHOwCQdziPxOfglPHJGCyTkXjwPrhCecAXjWxqCoQFUihkeeecgPnPBnrXKwpteyMwxKmeXbxXUoA
+Day 1 - Hash SiAaxn
+DgaajPxYxLUMqpwFBXGVwNXUXUZ
