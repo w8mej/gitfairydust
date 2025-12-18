@@ -1,2 +1,2 @@
-Day 1 - Hash qmpVca
-UvKnIXMdhapewZTkUlQKDSpEK
+Day 1 - Hash EgtHKL
+rJqsFBbCZqRvJeidHEIdodNudguAVZkXRmQgRfQiJ
