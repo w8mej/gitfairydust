@@ -1,2 +1,2 @@
-Day 1 - Hash nGkNCh
-zdKScfHxzLxzVuIkAxwWyuVsAytxvJBQScYLbZRjgehkHRGvsofkxIxvnEnyepGkzHXtInUSujEYVSrKkgyoxWhNYRAhDhAxbTo
+Day 1 - Hash rwCtfH
+MVArcEngvPEXQaTobsygHT
