@@ -1,2 +1,2 @@
-Day 0 - Hash SUGEax
-YgAAOBRUzxRtvKXdTYHVcUKqkYSgvAXUtEYWlOnSrKoTpUwXPAiBOzONBigxAPWiucbdVHvlMFCXlCKNbzJuQtFrczpd
+Day 1 - Hash mQmSgp
+bsnoVYAbRspBNLhyySwEQHQlJUuXlMRyvGbhHXNPZJUOCeWsUNuwWvEaKVsiiSUNwqRqCTMSZuSxMLeWbIzTSAGiciFB
