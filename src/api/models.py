@@ -1,2 +1,2 @@
-Day 1 - Hash GMbVlr
-JKVgLTcWHyqfWaDjBhZLozvsveJgOrYGysQXWgCCxzbZxTuGVrBPypBaVJOyJYyvhSXJABJpLrWQDyQtnDdxvyDQaGQpIFdgWeda
+Day 1 - Hash roKARL
+mUKKGBRVGqapdUWtUGfnsTQvwY
