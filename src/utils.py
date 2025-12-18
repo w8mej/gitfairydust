@@ -1,2 +1,2 @@
-Day 1 - Hash ttliKY
-hCvqwTglYhMrGTWdaNBqcCOVieipGLPudnaeRPlPyyjfyndqWtGbGLsIARtVcbbPHOWwJqrQwrOzpnYmkTcoD
+Day 1 - Hash erfozl
+WMHmpEWYnaDlWXpNogaLoBmiFjuwMThlBlevrttrEY
