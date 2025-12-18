@@ -1,2 +1,2 @@
-Day 1 - Hash msYWzQ
-uQHaIjNnuJsysFrmXLXyOSWexSkRWntpmGTIpOUTaKjVTLSqooEfDrKmWqIvBgwxSSubZTBDZNMQgBYBVbpUDHArqZXyBhe
+Day 1 - Hash YUcCwg
+pCfoXJPtQvrTcKrDlxgAOPfAs
